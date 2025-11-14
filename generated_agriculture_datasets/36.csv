@@ -1,0 +1,3001 @@
+tree_density,species,sowing_date,leaf_count,wildlife_presence,organic_certified,region
+69,Triticum aestivum,2021-06-06,34,Low,Not Certified,Israel
+516,Glycine max,2023-07-17,11,High,Certified,Trinidad and Tobago
+127,Triticum aestivum,2023-07-01,36,Moderate,Certified,Sao Tome and Principe
+418,Zea mays,2021-04-19,26,Low,Not Certified,Serbia
+945,Glycine max,2024-04-29,4,High,Certified,Iraq
+302,Oryza sativa,2024-09-04,37,High,Certified,Indonesia
+452,Zea mays,2021-05-28,47,None,Not Certified,Cambodia
+225,Zea mays,2023-09-25,16,High,Certified,Cayman Islands
+783,Zea mays,2022-05-06,14,High,Not Certified,Thailand
+406,Glycine max,2023-11-26,45,High,Not Certified,Sweden
+313,Zea mays,2020-08-23,40,High,Certified,Qatar
+793,Glycine max,2020-04-10,10,None,Certified,Sudan
+381,Zea mays,2023-06-02,38,Low,Certified,France
+920,Zea mays,2023-05-16,2,Moderate,Certified,Myanmar
+224,Oryza sativa,2022-09-21,23,High,Certified,French Polynesia
+665,Glycine max,2021-08-31,36,Low,Certified,Eritrea
+871,Oryza sativa,2023-10-16,21,None,Certified,France
+359,Oryza sativa,2024-03-01,28,None,Certified,Malawi
+259,Triticum aestivum,2025-03-30,5,High,Certified,Israel
+421,Glycine max,2024-12-31,24,Moderate,Not Certified,Congo
+355,Triticum aestivum,2022-11-24,12,High,Not Certified,Fiji
+230,Glycine max,2021-06-30,20,None,Not Certified,Mongolia
+444,Oryza sativa,2024-04-02,2,High,Not Certified,Myanmar
+360,Zea mays,2024-06-13,46,None,Certified,Malaysia
+123,Triticum aestivum,2022-08-30,3,None,Certified,Portugal
+877,Zea mays,2024-06-07,21,None,Not Certified,Gambia
+269,Zea mays,2020-05-24,43,High,Certified,Samoa
+463,Oryza sativa,2021-04-28,29,Low,Certified,Malawi
+797,Oryza sativa,2021-03-01,45,None,Certified,Mauritania
+295,Glycine max,2024-11-19,7,High,Certified,Albania
+941,Triticum aestivum,2022-05-02,25,High,Not Certified,New Caledonia
+941,Glycine max,2021-09-23,37,None,Certified,Colombia
+492,Zea mays,2021-08-23,30,None,Not Certified,Liechtenstein
+290,Zea mays,2024-08-24,3,Moderate,Certified,Mauritania
+707,Triticum aestivum,2021-12-18,36,Low,Not Certified,Cote d'Ivoire
+357,Oryza sativa,2021-06-25,19,Low,Certified,Czech Republic
+510,Triticum aestivum,2021-03-07,15,High,Certified,Croatia
+91,Oryza sativa,2021-04-26,11,Low,Certified,Rwanda
+868,Zea mays,2023-01-31,12,None,Not Certified,Yemen
+173,Glycine max,2020-10-25,30,None,Not Certified,Panama
+611,Glycine max,2022-04-13,40,High,Certified,Estonia
+996,Oryza sativa,2023-12-27,4,High,Certified,Holy See (Vatican City State)
+792,Zea mays,2025-01-10,28,Moderate,Certified,Azerbaijan
+109,Zea mays,2021-01-09,48,Moderate,Certified,Tonga
+767,Triticum aestivum,2023-06-13,15,High,Certified,United States Minor Outlying Islands
+201,Oryza sativa,2022-05-18,41,Low,Not Certified,Uzbekistan
+254,Glycine max,2021-11-07,24,None,Not Certified,Iceland
+876,Glycine max,2022-05-20,35,None,Not Certified,Andorra
+842,Oryza sativa,2021-10-02,48,Low,Certified,Iran
+712,Triticum aestivum,2024-08-03,9,Low,Certified,Ethiopia
+626,Zea mays,2022-04-05,33,Low,Not Certified,Norway
+472,Glycine max,2024-06-11,7,Low,Certified,Estonia
+926,Triticum aestivum,2024-08-10,33,None,Certified,Gambia
+144,Oryza sativa,2025-03-06,46,Low,Certified,Bhutan
+482,Zea mays,2023-07-04,23,High,Certified,Portugal
+730,Oryza sativa,2023-06-01,6,Low,Not Certified,Pakistan
+120,Glycine max,2025-03-24,44,Low,Not Certified,Netherlands
+878,Zea mays,2021-03-01,22,None,Not Certified,Madagascar
+947,Zea mays,2022-11-10,13,High,Certified,Aruba
+263,Triticum aestivum,2023-01-29,24,Low,Certified,Guyana
+948,Triticum aestivum,2021-11-17,5,Low,Certified,Cape Verde
+395,Oryza sativa,2022-07-19,39,Moderate,Not Certified,Pakistan
+879,Zea mays,2024-09-22,40,Low,Certified,Palestinian Territory
+234,Zea mays,2025-01-30,9,Moderate,Certified,Korea
+438,Glycine max,2022-03-31,31,None,Certified,Algeria
+772,Oryza sativa,2020-05-15,23,High,Not Certified,Bolivia
+950,Triticum aestivum,2022-12-03,7,Moderate,Certified,Brunei Darussalam
+444,Zea mays,2021-06-11,21,Moderate,Not Certified,United States of America
+147,Triticum aestivum,2022-10-21,48,High,Not Certified,Belgium
+254,Glycine max,2022-10-24,34,Low,Not Certified,Croatia
+244,Triticum aestivum,2024-10-17,12,Low,Not Certified,Bahrain
+189,Zea mays,2024-12-31,38,None,Not Certified,Mauritius
+39,Triticum aestivum,2024-05-12,49,High,Certified,Estonia
+946,Oryza sativa,2024-05-12,31,Moderate,Not Certified,United States of America
+458,Triticum aestivum,2022-04-04,25,Low,Certified,Christmas Island
+235,Zea mays,2020-07-30,4,Moderate,Not Certified,United States Virgin Islands
+820,Triticum aestivum,2022-07-20,15,Low,Not Certified,Saint Martin
+652,Triticum aestivum,2024-09-10,40,Low,Certified,Croatia
+401,Zea mays,2022-04-22,42,High,Certified,Panama
+957,Oryza sativa,2022-05-27,37,None,Certified,Afghanistan
+433,Triticum aestivum,2022-11-15,30,None,Certified,Benin
+26,Zea mays,2020-10-30,23,High,Certified,Libyan Arab Jamahiriya
+517,Glycine max,2022-07-29,46,None,Not Certified,Netherlands
+226,Oryza sativa,2023-04-01,11,Low,Not Certified,Serbia
+75,Oryza sativa,2023-11-22,19,Moderate,Certified,Lithuania
+744,Triticum aestivum,2021-03-03,26,None,Not Certified,Qatar
+644,Glycine max,2021-10-12,26,None,Not Certified,Swaziland
+800,Triticum aestivum,2023-03-05,23,Moderate,Certified,Korea
+492,Oryza sativa,2021-02-13,28,Low,Certified,Dominica
+673,Zea mays,2020-06-11,26,None,Certified,Pakistan
+389,Zea mays,2024-02-13,5,Low,Not Certified,Lithuania
+104,Triticum aestivum,2022-08-08,23,None,Certified,Luxembourg
+65,Glycine max,2024-04-11,8,High,Not Certified,Bahamas
+961,Triticum aestivum,2020-10-27,49,Moderate,Not Certified,Guadeloupe
+443,Oryza sativa,2024-12-23,22,High,Not Certified,Central African Republic
+345,Zea mays,2024-10-15,2,None,Certified,Guadeloupe
+351,Triticum aestivum,2023-07-08,38,Moderate,Certified,Brazil
+77,Zea mays,2020-04-11,5,Moderate,Not Certified,Taiwan
+367,Oryza sativa,2024-01-29,9,High,Certified,South Africa
+10,Zea mays,2024-11-20,36,None,Not Certified,Liberia
+54,Zea mays,2022-04-15,32,Low,Certified,Saint Vincent and the Grenadines
+873,Zea mays,2023-03-26,9,Moderate,Certified,Iran
+145,Glycine max,2025-03-07,10,Low,Not Certified,Trinidad and Tobago
+764,Triticum aestivum,2024-06-03,12,None,Certified,Turkmenistan
+94,Zea mays,2024-05-13,22,Low,Not Certified,Armenia
+106,Oryza sativa,2022-10-06,40,Moderate,Not Certified,New Caledonia
+573,Zea mays,2021-03-27,47,None,Certified,Saudi Arabia
+208,Glycine max,2020-10-20,28,Moderate,Not Certified,Monaco
+899,Oryza sativa,2024-09-29,9,None,Not Certified,Namibia
+765,Zea mays,2021-12-27,46,Low,Not Certified,Nicaragua
+567,Oryza sativa,2021-10-19,17,Moderate,Certified,Kyrgyz Republic
+714,Glycine max,2021-11-05,26,None,Not Certified,Guadeloupe
+363,Oryza sativa,2021-05-07,20,None,Certified,Antarctica (the territory South of 60 deg S)
+367,Triticum aestivum,2021-01-28,9,Low,Certified,Bermuda
+538,Glycine max,2021-12-06,22,None,Certified,Moldova
+907,Glycine max,2020-08-03,10,None,Not Certified,Indonesia
+237,Zea mays,2022-07-07,11,Moderate,Certified,Saint Barthelemy
+20,Triticum aestivum,2023-05-19,39,High,Certified,Svalbard & Jan Mayen Islands
+239,Zea mays,2023-03-26,3,None,Certified,Nigeria
+154,Oryza sativa,2022-10-13,39,None,Certified,Ecuador
+606,Glycine max,2024-02-20,24,Moderate,Not Certified,Slovenia
+527,Zea mays,2022-04-29,4,Moderate,Not Certified,Norfolk Island
+812,Zea mays,2024-03-11,49,None,Certified,Iceland
+882,Glycine max,2022-03-23,12,None,Certified,Falkland Islands (Malvinas)
+603,Triticum aestivum,2023-03-02,39,None,Not Certified,Croatia
+343,Zea mays,2025-01-24,49,None,Not Certified,Palau
+90,Oryza sativa,2025-03-09,24,None,Not Certified,China
+479,Oryza sativa,2023-09-08,7,None,Certified,Comoros
+617,Zea mays,2024-04-04,4,Low,Not Certified,Reunion
+619,Triticum aestivum,2020-07-29,41,None,Not Certified,Azerbaijan
+973,Oryza sativa,2022-10-15,7,None,Not Certified,Lithuania
+106,Oryza sativa,2021-11-28,12,None,Certified,Lebanon
+311,Triticum aestivum,2021-11-28,26,High,Certified,Zimbabwe
+534,Glycine max,2025-01-02,47,None,Certified,Palau
+83,Glycine max,2024-12-29,12,High,Certified,Sweden
+448,Oryza sativa,2021-11-23,41,None,Certified,Colombia
+854,Triticum aestivum,2020-11-29,21,Moderate,Certified,Congo
+322,Triticum aestivum,2025-02-03,2,Moderate,Not Certified,Belarus
+191,Triticum aestivum,2022-04-14,20,Moderate,Not Certified,Netherlands Antilles
+752,Triticum aestivum,2022-05-15,33,None,Not Certified,Burkina Faso
+677,Oryza sativa,2022-08-11,33,None,Certified,Panama
+730,Zea mays,2024-12-30,44,High,Certified,Micronesia
+207,Zea mays,2023-05-09,29,Moderate,Certified,Belarus
+222,Oryza sativa,2023-02-26,13,High,Certified,Brazil
+801,Oryza sativa,2022-02-28,31,Moderate,Certified,Lao People's Democratic Republic
+348,Triticum aestivum,2024-12-19,12,High,Certified,Armenia
+966,Zea mays,2023-02-04,26,High,Not Certified,Malta
+161,Triticum aestivum,2021-09-06,12,None,Certified,Guernsey
+417,Triticum aestivum,2024-02-02,20,None,Not Certified,Lebanon
+843,Oryza sativa,2024-04-22,4,Moderate,Not Certified,Japan
+708,Zea mays,2024-03-15,16,Low,Not Certified,Cocos (Keeling) Islands
+577,Triticum aestivum,2025-01-25,37,None,Certified,Singapore
+406,Glycine max,2024-12-21,14,Moderate,Certified,Senegal
+44,Triticum aestivum,2024-08-25,49,None,Certified,Tunisia
+947,Zea mays,2022-06-04,14,None,Not Certified,Bermuda
+316,Triticum aestivum,2023-04-03,27,Moderate,Not Certified,Mauritania
+142,Zea mays,2021-12-29,27,Moderate,Not Certified,Puerto Rico
+831,Glycine max,2024-01-14,46,Moderate,Certified,Botswana
+241,Triticum aestivum,2024-12-28,47,Low,Not Certified,Iraq
+716,Glycine max,2024-04-10,23,High,Not Certified,Greenland
+979,Zea mays,2023-04-12,9,None,Certified,Cuba
+472,Glycine max,2022-08-10,22,Low,Not Certified,Niue
+194,Zea mays,2020-06-30,20,Low,Not Certified,Kyrgyz Republic
+433,Oryza sativa,2021-05-26,40,High,Certified,New Caledonia
+576,Oryza sativa,2021-02-05,27,High,Not Certified,Burkina Faso
+805,Triticum aestivum,2022-02-28,41,None,Certified,Guernsey
+260,Oryza sativa,2020-07-27,28,Moderate,Certified,Belarus
+759,Glycine max,2024-02-23,36,High,Not Certified,Brunei Darussalam
+597,Zea mays,2024-06-12,23,High,Certified,Switzerland
+409,Triticum aestivum,2024-06-26,40,None,Certified,El Salvador
+293,Triticum aestivum,2021-02-09,23,Low,Certified,Canada
+187,Zea mays,2021-08-22,19,High,Not Certified,Serbia
+641,Zea mays,2025-01-14,11,High,Certified,Panama
+730,Oryza sativa,2022-09-16,34,None,Not Certified,Papua New Guinea
+696,Glycine max,2024-12-06,49,High,Certified,New Caledonia
+744,Triticum aestivum,2021-05-17,27,High,Not Certified,Swaziland
+857,Glycine max,2022-09-03,11,High,Certified,Holy See (Vatican City State)
+440,Glycine max,2024-06-18,12,Moderate,Not Certified,Tunisia
+462,Triticum aestivum,2024-02-01,9,Moderate,Certified,Bhutan
+234,Zea mays,2022-09-05,27,Moderate,Certified,French Guiana
+443,Zea mays,2020-12-11,20,High,Not Certified,Congo
+224,Oryza sativa,2024-07-27,31,Moderate,Not Certified,Bermuda
+210,Triticum aestivum,2023-11-01,30,Low,Not Certified,Fiji
+255,Oryza sativa,2022-10-21,45,High,Certified,Libyan Arab Jamahiriya
+541,Triticum aestivum,2022-03-17,31,Moderate,Not Certified,Pitcairn Islands
+74,Oryza sativa,2022-06-24,9,Low,Certified,Oman
+102,Oryza sativa,2023-05-28,21,High,Not Certified,Qatar
+797,Glycine max,2022-03-22,36,None,Certified,Swaziland
+256,Oryza sativa,2020-07-12,10,None,Not Certified,Heard Island and McDonald Islands
+799,Oryza sativa,2021-05-09,45,None,Certified,El Salvador
+403,Zea mays,2024-04-06,32,High,Certified,Cape Verde
+813,Glycine max,2023-05-08,14,Moderate,Certified,Costa Rica
+651,Triticum aestivum,2023-01-26,32,High,Not Certified,Luxembourg
+620,Zea mays,2021-11-30,32,Low,Not Certified,Liberia
+973,Oryza sativa,2022-10-24,35,Moderate,Certified,Cook Islands
+108,Glycine max,2023-12-06,14,High,Not Certified,France
+255,Zea mays,2023-10-11,33,None,Certified,Bahrain
+607,Zea mays,2025-02-19,23,Low,Not Certified,Mongolia
+878,Zea mays,2023-07-09,31,None,Certified,Nigeria
+495,Triticum aestivum,2023-08-19,2,Moderate,Certified,Switzerland
+372,Zea mays,2021-08-31,17,None,Not Certified,New Caledonia
+719,Zea mays,2022-06-26,36,None,Certified,French Polynesia
+725,Glycine max,2022-04-20,7,Moderate,Not Certified,Romania
+109,Glycine max,2021-08-30,5,Moderate,Certified,Fiji
+524,Zea mays,2021-03-25,30,High,Not Certified,Mozambique
+102,Glycine max,2023-01-26,37,High,Certified,Norway
+848,Triticum aestivum,2022-07-23,44,Moderate,Not Certified,Eritrea
+779,Zea mays,2023-07-22,30,Moderate,Not Certified,Belize
+549,Oryza sativa,2021-12-29,26,None,Not Certified,Falkland Islands (Malvinas)
+531,Oryza sativa,2023-07-01,7,Moderate,Certified,Malta
+338,Glycine max,2023-12-16,30,None,Not Certified,Chile
+888,Glycine max,2022-08-17,27,None,Not Certified,Qatar
+434,Glycine max,2023-04-17,19,High,Certified,Montenegro
+285,Glycine max,2020-04-18,8,None,Not Certified,Austria
+501,Triticum aestivum,2021-07-23,47,Moderate,Certified,Iraq
+478,Zea mays,2024-12-01,46,Low,Not Certified,Falkland Islands (Malvinas)
+903,Zea mays,2023-10-12,50,Moderate,Not Certified,Saint Barthelemy
+995,Zea mays,2023-12-21,16,High,Certified,Oman
+395,Zea mays,2020-07-15,4,Low,Not Certified,Northern Mariana Islands
+44,Glycine max,2021-05-10,36,Low,Certified,Moldova
+937,Zea mays,2024-08-22,36,Low,Certified,Lebanon
+200,Triticum aestivum,2025-02-11,7,Moderate,Not Certified,French Southern Territories
+372,Zea mays,2023-12-14,6,None,Certified,Australia
+624,Glycine max,2022-10-13,45,Low,Certified,Saint Pierre and Miquelon
+235,Glycine max,2022-12-13,3,Low,Certified,Burkina Faso
+708,Glycine max,2023-10-09,33,None,Certified,Korea
+476,Oryza sativa,2021-02-01,3,Low,Certified,United States of America
+971,Oryza sativa,2020-07-05,15,Low,Not Certified,Cuba
+59,Glycine max,2022-03-06,39,Moderate,Not Certified,France
+429,Oryza sativa,2024-05-25,35,Low,Not Certified,Mexico
+548,Oryza sativa,2024-01-07,6,Moderate,Not Certified,Myanmar
+884,Glycine max,2024-11-29,22,High,Certified,Western Sahara
+676,Triticum aestivum,2023-03-29,42,None,Certified,Aruba
+845,Triticum aestivum,2024-11-04,23,None,Not Certified,Bermuda
+606,Glycine max,2024-02-16,32,Low,Certified,El Salvador
+423,Glycine max,2021-11-25,10,Moderate,Certified,Grenada
+451,Triticum aestivum,2023-04-18,7,Low,Certified,Tuvalu
+231,Triticum aestivum,2023-07-05,12,High,Not Certified,Zambia
+443,Oryza sativa,2020-12-12,11,High,Not Certified,Moldova
+271,Glycine max,2024-08-04,3,High,Not Certified,Austria
+723,Oryza sativa,2025-03-30,26,High,Not Certified,Turkmenistan
+872,Glycine max,2023-04-24,28,High,Certified,Heard Island and McDonald Islands
+778,Oryza sativa,2024-04-13,13,Moderate,Not Certified,Cocos (Keeling) Islands
+557,Triticum aestivum,2022-06-12,4,High,Certified,Spain
+354,Zea mays,2021-03-17,31,Low,Not Certified,Afghanistan
+236,Zea mays,2024-08-11,34,None,Not Certified,Korea
+587,Zea mays,2022-01-18,24,None,Certified,Malaysia
+807,Triticum aestivum,2023-03-13,26,Low,Certified,Somalia
+680,Oryza sativa,2023-12-10,29,None,Not Certified,Israel
+830,Triticum aestivum,2021-01-17,20,High,Not Certified,British Virgin Islands
+668,Glycine max,2022-12-20,36,Moderate,Not Certified,Heard Island and McDonald Islands
+551,Glycine max,2023-08-06,2,High,Certified,Armenia
+220,Triticum aestivum,2020-09-18,12,Moderate,Not Certified,Nauru
+265,Glycine max,2022-06-18,8,Low,Certified,Dominica
+506,Triticum aestivum,2024-08-17,19,None,Not Certified,Canada
+312,Triticum aestivum,2024-10-08,5,High,Not Certified,Israel
+793,Glycine max,2023-06-11,14,Moderate,Certified,Malawi
+933,Oryza sativa,2022-12-18,47,High,Certified,Malawi
+188,Triticum aestivum,2022-06-05,45,High,Not Certified,Puerto Rico
+390,Glycine max,2020-12-29,39,Moderate,Certified,Ireland
+641,Zea mays,2021-08-27,36,Low,Certified,Switzerland
+173,Glycine max,2020-12-31,39,None,Certified,Finland
+551,Triticum aestivum,2023-08-15,3,Low,Not Certified,Syrian Arab Republic
+10,Oryza sativa,2021-02-03,47,High,Not Certified,Turks and Caicos Islands
+99,Oryza sativa,2020-05-30,2,High,Not Certified,Mozambique
+552,Zea mays,2021-05-20,23,Low,Not Certified,Antigua and Barbuda
+856,Zea mays,2022-11-28,5,High,Certified,Martinique
+335,Zea mays,2022-10-07,26,None,Not Certified,India
+226,Zea mays,2021-01-23,11,None,Certified,Pakistan
+864,Triticum aestivum,2024-08-24,3,High,Not Certified,Botswana
+169,Oryza sativa,2020-09-16,18,High,Certified,Hungary
+865,Glycine max,2021-01-12,6,High,Certified,Canada
+435,Triticum aestivum,2021-05-08,26,Moderate,Not Certified,Serbia
+527,Triticum aestivum,2023-06-22,23,Low,Certified,Timor-Leste
+593,Triticum aestivum,2020-10-29,33,Moderate,Not Certified,Norfolk Island
+185,Glycine max,2023-08-03,26,High,Certified,Mali
+415,Triticum aestivum,2020-11-16,41,High,Not Certified,Netherlands Antilles
+641,Triticum aestivum,2022-04-04,4,None,Not Certified,Moldova
+454,Triticum aestivum,2023-12-19,4,None,Certified,Gibraltar
+303,Triticum aestivum,2023-08-12,8,Low,Certified,Nigeria
+879,Glycine max,2022-02-12,29,Moderate,Certified,Canada
+351,Glycine max,2025-01-09,19,Moderate,Certified,Yemen
+536,Zea mays,2020-08-18,13,Low,Certified,Bosnia and Herzegovina
+387,Triticum aestivum,2023-01-22,24,Low,Certified,Liechtenstein
+785,Glycine max,2021-12-28,11,None,Certified,Djibouti
+146,Zea mays,2020-06-18,45,Moderate,Certified,Macao
+839,Oryza sativa,2020-06-17,9,Moderate,Certified,Guadeloupe
+757,Oryza sativa,2024-08-30,46,None,Not Certified,Philippines
+256,Zea mays,2025-03-30,15,None,Certified,Ethiopia
+475,Triticum aestivum,2022-11-20,25,High,Not Certified,Poland
+280,Triticum aestivum,2024-02-18,48,Low,Not Certified,Chile
+748,Zea mays,2020-08-17,11,High,Certified,Bahamas
+531,Oryza sativa,2025-04-07,4,High,Not Certified,Belgium
+141,Oryza sativa,2023-12-17,4,Low,Certified,Turkey
+819,Triticum aestivum,2021-06-07,20,High,Certified,Lebanon
+372,Oryza sativa,2024-06-11,9,None,Certified,Iran
+511,Oryza sativa,2024-10-06,49,High,Not Certified,Cote d'Ivoire
+213,Zea mays,2020-05-14,40,High,Not Certified,Tanzania
+762,Triticum aestivum,2023-09-13,44,Low,Not Certified,Guadeloupe
+122,Triticum aestivum,2022-04-16,2,Moderate,Not Certified,Malaysia
+57,Triticum aestivum,2023-09-14,4,Low,Not Certified,Martinique
+476,Glycine max,2025-03-09,36,None,Certified,Zimbabwe
+204,Glycine max,2024-11-27,18,Low,Not Certified,Liberia
+40,Oryza sativa,2022-08-30,32,Low,Not Certified,Brazil
+414,Oryza sativa,2021-06-30,22,High,Not Certified,Taiwan
+340,Oryza sativa,2020-11-14,33,Low,Not Certified,Svalbard & Jan Mayen Islands
+63,Triticum aestivum,2022-11-13,6,Low,Certified,Seychelles
+838,Glycine max,2021-03-31,27,Moderate,Not Certified,Austria
+407,Oryza sativa,2022-09-04,43,None,Certified,Kyrgyz Republic
+297,Triticum aestivum,2021-12-14,45,Moderate,Not Certified,Japan
+274,Triticum aestivum,2023-05-10,14,Moderate,Certified,British Virgin Islands
+193,Oryza sativa,2023-06-25,12,Low,Not Certified,Western Sahara
+326,Zea mays,2020-07-22,42,Low,Certified,Papua New Guinea
+771,Oryza sativa,2020-09-19,7,None,Not Certified,Reunion
+403,Zea mays,2021-08-09,11,Low,Certified,Wallis and Futuna
+658,Oryza sativa,2025-04-02,47,High,Certified,Togo
+190,Zea mays,2022-05-09,34,Moderate,Not Certified,Guyana
+370,Oryza sativa,2025-02-14,48,None,Not Certified,Saint Martin
+891,Zea mays,2025-01-07,5,Moderate,Not Certified,India
+519,Glycine max,2024-03-06,12,Moderate,Not Certified,United States of America
+617,Glycine max,2023-01-27,15,Low,Not Certified,Aruba
+740,Oryza sativa,2021-06-06,26,High,Not Certified,Ecuador
+43,Zea mays,2024-11-19,44,Low,Not Certified,Norfolk Island
+897,Glycine max,2023-11-23,15,None,Certified,Iran
+568,Zea mays,2025-02-16,3,None,Not Certified,Nigeria
+546,Triticum aestivum,2023-04-04,32,Low,Certified,Pakistan
+443,Zea mays,2020-12-02,25,Moderate,Not Certified,Cayman Islands
+427,Glycine max,2023-02-09,20,High,Certified,Iraq
+910,Oryza sativa,2024-05-16,48,None,Certified,Saint Helena
+545,Triticum aestivum,2023-04-26,25,High,Not Certified,Burundi
+928,Triticum aestivum,2023-11-03,19,Low,Not Certified,Benin
+14,Glycine max,2024-12-26,38,Low,Certified,Thailand
+705,Glycine max,2024-01-06,7,None,Certified,Guatemala
+489,Triticum aestivum,2020-06-14,43,High,Not Certified,Estonia
+813,Oryza sativa,2021-09-26,33,Moderate,Not Certified,Sweden
+297,Zea mays,2022-02-20,35,Low,Certified,Falkland Islands (Malvinas)
+244,Triticum aestivum,2023-11-14,21,Moderate,Certified,Norfolk Island
+977,Zea mays,2024-05-26,25,None,Not Certified,Dominican Republic
+219,Oryza sativa,2024-04-14,42,Low,Certified,Nigeria
+998,Oryza sativa,2025-03-28,4,Moderate,Certified,Russian Federation
+229,Zea mays,2021-09-29,14,None,Certified,Colombia
+118,Zea mays,2025-01-07,8,None,Not Certified,Turkey
+853,Triticum aestivum,2020-10-26,14,High,Certified,Morocco
+915,Zea mays,2022-04-04,37,Low,Certified,Burundi
+34,Triticum aestivum,2022-03-04,42,None,Not Certified,Niger
+749,Oryza sativa,2022-06-24,2,Low,Certified,Netherlands Antilles
+795,Zea mays,2024-11-27,34,Low,Certified,Tokelau
+251,Zea mays,2022-01-31,10,Low,Certified,Guinea
+338,Triticum aestivum,2021-12-05,30,High,Not Certified,Kiribati
+378,Zea mays,2022-08-10,16,High,Certified,Albania
+65,Glycine max,2025-01-26,2,Low,Not Certified,Libyan Arab Jamahiriya
+492,Zea mays,2024-08-14,18,None,Certified,Pitcairn Islands
+942,Zea mays,2023-04-27,16,Moderate,Not Certified,Serbia
+664,Triticum aestivum,2021-01-17,34,High,Not Certified,Liechtenstein
+812,Zea mays,2023-06-02,34,Low,Certified,South Georgia and the South Sandwich Islands
+110,Glycine max,2024-11-27,50,Low,Not Certified,Mauritius
+948,Glycine max,2020-08-22,50,None,Certified,Guadeloupe
+299,Zea mays,2022-09-30,2,Low,Not Certified,Macao
+485,Glycine max,2024-10-15,29,Moderate,Certified,Tunisia
+407,Glycine max,2024-09-22,36,High,Not Certified,Zimbabwe
+204,Zea mays,2020-09-25,14,High,Not Certified,Greenland
+509,Zea mays,2022-05-11,44,Low,Not Certified,Slovenia
+385,Triticum aestivum,2022-03-10,16,Low,Certified,Mauritania
+283,Oryza sativa,2022-09-25,47,High,Certified,Congo
+892,Zea mays,2022-09-18,37,Moderate,Certified,Nauru
+13,Glycine max,2024-06-28,28,None,Not Certified,Chile
+796,Glycine max,2024-05-25,41,None,Certified,Canada
+128,Glycine max,2024-01-28,10,None,Not Certified,Anguilla
+155,Triticum aestivum,2023-12-28,45,Moderate,Not Certified,Netherlands Antilles
+966,Oryza sativa,2023-02-17,36,Low,Not Certified,Nigeria
+504,Zea mays,2025-02-01,47,Low,Certified,Iraq
+920,Oryza sativa,2021-02-13,29,None,Certified,Bouvet Island (Bouvetoya)
+33,Zea mays,2023-06-18,19,High,Not Certified,Indonesia
+269,Triticum aestivum,2021-07-19,42,Low,Certified,Papua New Guinea
+86,Zea mays,2020-07-21,50,None,Certified,Bahamas
+475,Triticum aestivum,2022-03-13,50,Moderate,Certified,Croatia
+52,Triticum aestivum,2020-10-03,37,Low,Not Certified,Uruguay
+544,Glycine max,2021-10-19,36,Moderate,Certified,Malawi
+675,Glycine max,2021-07-10,40,Moderate,Not Certified,Central African Republic
+377,Triticum aestivum,2021-02-13,13,Moderate,Certified,Netherlands Antilles
+51,Zea mays,2022-06-02,40,Low,Certified,Svalbard & Jan Mayen Islands
+795,Glycine max,2020-06-01,38,None,Not Certified,Sao Tome and Principe
+68,Zea mays,2020-11-27,4,Moderate,Certified,British Virgin Islands
+939,Triticum aestivum,2020-06-21,48,High,Not Certified,Canada
+593,Zea mays,2021-02-20,13,High,Certified,Mongolia
+868,Oryza sativa,2024-01-14,46,Moderate,Not Certified,Tunisia
+433,Oryza sativa,2024-05-24,40,Low,Certified,Cyprus
+537,Zea mays,2021-10-07,48,Moderate,Not Certified,Germany
+623,Oryza sativa,2022-06-16,37,None,Not Certified,China
+58,Triticum aestivum,2020-07-05,47,Moderate,Not Certified,Palau
+841,Oryza sativa,2022-03-16,49,None,Not Certified,Cayman Islands
+764,Triticum aestivum,2021-03-01,8,None,Not Certified,French Polynesia
+568,Triticum aestivum,2021-11-25,5,Moderate,Not Certified,Tunisia
+501,Glycine max,2024-11-06,31,None,Not Certified,Uganda
+841,Glycine max,2023-08-05,15,Low,Not Certified,Burundi
+552,Zea mays,2021-10-26,36,Moderate,Certified,Saudi Arabia
+137,Glycine max,2022-08-20,23,None,Certified,Maldives
+828,Oryza sativa,2021-11-01,22,Moderate,Certified,El Salvador
+247,Triticum aestivum,2024-07-05,47,None,Not Certified,Seychelles
+12,Oryza sativa,2025-04-01,12,Moderate,Not Certified,Saint Pierre and Miquelon
+836,Zea mays,2024-11-18,9,Moderate,Certified,Philippines
+445,Oryza sativa,2024-04-11,5,Moderate,Not Certified,Zimbabwe
+758,Glycine max,2023-05-26,43,High,Not Certified,Honduras
+992,Zea mays,2022-03-14,46,Moderate,Not Certified,Tajikistan
+402,Glycine max,2021-03-28,16,High,Not Certified,Angola
+660,Glycine max,2023-04-14,24,Moderate,Not Certified,Qatar
+329,Glycine max,2023-04-06,31,None,Certified,Belize
+285,Oryza sativa,2020-11-08,30,None,Certified,Djibouti
+459,Zea mays,2021-03-24,15,Low,Not Certified,British Indian Ocean Territory (Chagos Archipelago)
+966,Zea mays,2021-08-13,46,High,Certified,Singapore
+407,Triticum aestivum,2020-08-12,40,Low,Certified,Tuvalu
+445,Triticum aestivum,2021-09-24,49,Low,Certified,Benin
+735,Triticum aestivum,2023-05-03,39,High,Certified,Costa Rica
+449,Oryza sativa,2023-07-01,32,High,Certified,Comoros
+458,Zea mays,2021-05-27,40,Low,Not Certified,Luxembourg
+503,Zea mays,2024-03-05,6,Low,Not Certified,Colombia
+502,Zea mays,2021-06-16,26,Low,Certified,Falkland Islands (Malvinas)
+141,Zea mays,2021-06-21,50,High,Certified,United Kingdom
+479,Zea mays,2022-03-10,16,Moderate,Certified,Falkland Islands (Malvinas)
+448,Oryza sativa,2022-06-20,50,High,Certified,Pitcairn Islands
+260,Zea mays,2023-02-12,23,Moderate,Certified,Georgia
+115,Zea mays,2022-09-10,17,None,Certified,Israel
+287,Glycine max,2022-10-28,9,Low,Not Certified,Cook Islands
+988,Glycine max,2024-04-08,6,Low,Certified,Nepal
+59,Triticum aestivum,2024-07-01,45,Low,Certified,Peru
+449,Oryza sativa,2025-02-17,36,None,Certified,French Southern Territories
+631,Zea mays,2023-11-07,29,None,Not Certified,Pitcairn Islands
+220,Triticum aestivum,2022-12-10,18,Low,Not Certified,Congo
+278,Oryza sativa,2021-02-22,33,Low,Certified,Djibouti
+521,Triticum aestivum,2021-05-04,35,Moderate,Certified,Estonia
+554,Oryza sativa,2022-03-28,46,Moderate,Not Certified,Angola
+774,Zea mays,2021-02-08,41,Low,Certified,Northern Mariana Islands
+235,Triticum aestivum,2025-03-13,12,Moderate,Certified,Somalia
+617,Glycine max,2022-05-15,6,Low,Certified,Poland
+84,Triticum aestivum,2022-03-26,9,None,Certified,Gibraltar
+789,Triticum aestivum,2024-10-18,49,High,Certified,Albania
+194,Triticum aestivum,2022-09-29,15,Low,Not Certified,Samoa
+171,Zea mays,2020-07-24,2,None,Certified,Faroe Islands
+110,Zea mays,2022-12-04,16,None,Certified,Serbia
+559,Glycine max,2021-07-22,10,High,Certified,Micronesia
+88,Triticum aestivum,2022-06-23,39,None,Not Certified,Tonga
+266,Triticum aestivum,2025-02-20,50,High,Certified,Korea
+38,Triticum aestivum,2022-01-23,43,Low,Not Certified,Benin
+971,Glycine max,2025-03-09,39,Moderate,Certified,Albania
+475,Zea mays,2021-02-16,35,None,Not Certified,Zimbabwe
+385,Triticum aestivum,2021-07-04,29,Moderate,Certified,Mayotte
+726,Triticum aestivum,2025-02-20,23,Low,Not Certified,Cayman Islands
+714,Zea mays,2024-11-10,21,Moderate,Not Certified,Mauritius
+120,Oryza sativa,2023-12-26,19,Moderate,Not Certified,Samoa
+992,Oryza sativa,2025-03-22,30,None,Certified,Mauritius
+468,Glycine max,2021-05-03,42,High,Certified,Grenada
+561,Triticum aestivum,2025-03-21,49,None,Not Certified,Austria
+906,Glycine max,2021-05-01,3,Low,Not Certified,Saint Kitts and Nevis
+926,Oryza sativa,2024-10-17,47,High,Not Certified,Sweden
+462,Glycine max,2024-01-13,15,Low,Certified,Ecuador
+579,Triticum aestivum,2021-02-23,29,Low,Certified,Lithuania
+565,Oryza sativa,2021-02-01,43,Low,Certified,Norway
+656,Triticum aestivum,2022-01-22,5,Low,Not Certified,South Africa
+114,Triticum aestivum,2024-11-07,20,Low,Certified,French Southern Territories
+861,Oryza sativa,2022-08-31,33,None,Certified,Mongolia
+949,Glycine max,2024-05-06,35,Low,Not Certified,American Samoa
+941,Zea mays,2021-10-09,10,Moderate,Certified,Yemen
+544,Zea mays,2020-12-05,45,High,Not Certified,Antarctica (the territory South of 60 deg S)
+853,Triticum aestivum,2023-04-07,38,Moderate,Certified,French Southern Territories
+83,Zea mays,2022-11-13,37,Moderate,Not Certified,Estonia
+868,Zea mays,2021-06-05,20,Moderate,Certified,Egypt
+242,Zea mays,2021-01-21,26,High,Certified,Haiti
+691,Zea mays,2022-08-22,7,Moderate,Not Certified,Sierra Leone
+422,Triticum aestivum,2024-10-21,24,Low,Not Certified,Canada
+370,Oryza sativa,2024-03-26,4,Low,Not Certified,Uruguay
+992,Zea mays,2022-08-14,16,None,Certified,Haiti
+243,Zea mays,2023-10-12,6,None,Certified,Falkland Islands (Malvinas)
+201,Triticum aestivum,2025-01-04,27,Moderate,Not Certified,Slovakia (Slovak Republic)
+742,Triticum aestivum,2024-09-08,40,Moderate,Not Certified,Palestinian Territory
+621,Oryza sativa,2024-01-04,39,Low,Certified,Czech Republic
+670,Zea mays,2024-02-28,29,High,Not Certified,Norfolk Island
+512,Oryza sativa,2021-03-11,33,Low,Certified,Indonesia
+694,Glycine max,2023-10-03,37,None,Certified,New Caledonia
+725,Triticum aestivum,2025-03-05,28,Low,Certified,Nauru
+976,Glycine max,2020-08-06,19,Moderate,Certified,Palau
+54,Triticum aestivum,2022-09-20,28,High,Not Certified,Cape Verde
+617,Zea mays,2020-12-06,34,Moderate,Certified,Vietnam
+547,Zea mays,2022-12-25,8,High,Certified,Nepal
+196,Glycine max,2020-05-02,39,None,Certified,Morocco
+564,Oryza sativa,2021-05-18,32,None,Not Certified,Liechtenstein
+317,Zea mays,2020-05-15,26,None,Certified,Niue
+608,Oryza sativa,2022-02-15,26,High,Not Certified,Kyrgyz Republic
+830,Glycine max,2024-08-08,9,Low,Not Certified,Grenada
+119,Triticum aestivum,2022-01-15,23,None,Certified,Turks and Caicos Islands
+905,Triticum aestivum,2021-05-12,49,Low,Certified,Guyana
+10,Zea mays,2024-02-07,48,High,Not Certified,Kyrgyz Republic
+795,Zea mays,2023-10-17,16,High,Certified,Guyana
+648,Glycine max,2021-03-19,33,Moderate,Not Certified,Palau
+433,Triticum aestivum,2024-03-22,49,Low,Not Certified,Croatia
+406,Glycine max,2021-12-29,32,High,Certified,Liechtenstein
+208,Triticum aestivum,2021-12-19,34,High,Not Certified,Aruba
+380,Triticum aestivum,2021-09-03,20,None,Certified,Ethiopia
+198,Glycine max,2023-12-18,50,High,Not Certified,Azerbaijan
+442,Glycine max,2023-05-07,11,None,Certified,Malta
+38,Oryza sativa,2022-11-21,17,Low,Certified,Faroe Islands
+568,Triticum aestivum,2023-05-19,39,Moderate,Certified,Togo
+47,Triticum aestivum,2024-08-25,29,High,Not Certified,Iraq
+341,Zea mays,2024-08-10,20,Moderate,Certified,Armenia
+205,Oryza sativa,2021-06-24,42,None,Not Certified,Kuwait
+497,Zea mays,2021-05-21,12,Moderate,Not Certified,Comoros
+335,Glycine max,2024-01-11,49,Moderate,Not Certified,Japan
+270,Triticum aestivum,2022-05-30,40,Moderate,Not Certified,Comoros
+491,Zea mays,2020-07-03,40,None,Certified,Germany
+733,Oryza sativa,2024-05-03,45,Moderate,Certified,Mauritius
+639,Triticum aestivum,2024-09-21,3,Moderate,Not Certified,Haiti
+411,Oryza sativa,2024-02-25,8,Low,Not Certified,Turkmenistan
+1000,Oryza sativa,2021-03-09,30,None,Certified,French Southern Territories
+696,Zea mays,2020-10-11,45,Low,Not Certified,Nicaragua
+992,Zea mays,2024-12-11,28,High,Certified,Nicaragua
+963,Zea mays,2023-08-20,28,High,Not Certified,Barbados
+614,Zea mays,2021-05-10,4,None,Certified,Saint Kitts and Nevis
+236,Zea mays,2020-08-23,34,Moderate,Not Certified,Guyana
+22,Zea mays,2021-06-04,14,Moderate,Not Certified,Korea
+754,Triticum aestivum,2024-10-08,16,High,Certified,Brunei Darussalam
+879,Oryza sativa,2023-08-23,13,Moderate,Not Certified,Christmas Island
+254,Zea mays,2023-11-08,48,High,Certified,Barbados
+683,Triticum aestivum,2022-09-14,48,Low,Not Certified,Israel
+968,Glycine max,2024-08-07,7,High,Not Certified,Namibia
+940,Glycine max,2024-01-15,42,Moderate,Not Certified,Lithuania
+34,Zea mays,2020-04-15,16,Low,Not Certified,Myanmar
+426,Zea mays,2023-10-01,19,High,Certified,Mali
+816,Oryza sativa,2024-03-28,10,Low,Not Certified,Papua New Guinea
+347,Triticum aestivum,2023-03-10,41,High,Not Certified,British Virgin Islands
+854,Glycine max,2021-05-14,37,Low,Certified,Norway
+313,Zea mays,2024-08-17,37,Low,Not Certified,Jersey
+881,Zea mays,2024-08-25,41,Moderate,Not Certified,Saint Vincent and the Grenadines
+912,Triticum aestivum,2023-11-04,45,None,Not Certified,Azerbaijan
+829,Triticum aestivum,2022-01-12,47,Moderate,Certified,Cayman Islands
+435,Triticum aestivum,2020-11-10,12,Low,Certified,Algeria
+993,Triticum aestivum,2022-04-26,45,High,Certified,Burkina Faso
+817,Zea mays,2021-08-07,44,Moderate,Certified,Niue
+721,Triticum aestivum,2024-12-27,44,High,Not Certified,Russian Federation
+651,Triticum aestivum,2023-05-28,15,Low,Certified,Kazakhstan
+478,Glycine max,2020-11-22,24,None,Certified,Slovenia
+738,Zea mays,2024-09-18,30,Moderate,Not Certified,Ukraine
+778,Glycine max,2024-09-12,15,High,Certified,Canada
+26,Glycine max,2021-08-28,24,Low,Not Certified,Romania
+506,Triticum aestivum,2024-09-28,19,High,Not Certified,Cocos (Keeling) Islands
+696,Zea mays,2021-03-27,24,None,Certified,Vietnam
+569,Oryza sativa,2022-09-09,13,High,Not Certified,Niger
+92,Zea mays,2021-04-17,6,None,Not Certified,Greenland
+267,Glycine max,2022-12-16,19,High,Not Certified,United Arab Emirates
+73,Glycine max,2021-08-25,50,Moderate,Certified,Falkland Islands (Malvinas)
+313,Triticum aestivum,2020-05-15,50,None,Certified,Liechtenstein
+126,Oryza sativa,2024-11-04,42,High,Not Certified,Hong Kong
+583,Triticum aestivum,2021-04-05,24,Low,Certified,United States Minor Outlying Islands
+207,Triticum aestivum,2021-08-05,48,None,Certified,Tuvalu
+764,Glycine max,2023-08-30,14,Low,Not Certified,Ghana
+387,Triticum aestivum,2022-07-12,21,None,Not Certified,Ethiopia
+659,Triticum aestivum,2024-12-26,38,None,Not Certified,Christmas Island
+971,Oryza sativa,2024-02-17,23,High,Certified,Botswana
+848,Triticum aestivum,2021-07-26,4,High,Not Certified,Indonesia
+470,Glycine max,2022-10-23,38,None,Certified,Korea
+34,Glycine max,2022-07-08,46,Moderate,Not Certified,Saint Martin
+587,Triticum aestivum,2022-11-28,42,Low,Not Certified,Haiti
+260,Glycine max,2023-11-05,28,Low,Certified,Guam
+354,Glycine max,2021-07-28,27,High,Certified,Greece
+533,Glycine max,2021-06-29,12,Moderate,Certified,Cameroon
+557,Glycine max,2022-01-08,3,Moderate,Not Certified,Egypt
+372,Triticum aestivum,2023-01-22,23,Moderate,Not Certified,Zambia
+551,Glycine max,2022-11-22,17,High,Not Certified,Dominican Republic
+607,Glycine max,2021-06-06,37,None,Certified,South Georgia and the South Sandwich Islands
+268,Zea mays,2020-08-02,22,None,Certified,Trinidad and Tobago
+268,Zea mays,2025-01-11,6,None,Not Certified,North Macedonia
+1000,Triticum aestivum,2022-11-18,2,High,Certified,Russian Federation
+814,Oryza sativa,2020-11-17,37,None,Not Certified,Antarctica (the territory South of 60 deg S)
+709,Glycine max,2023-08-20,2,Low,Not Certified,Denmark
+844,Zea mays,2021-06-15,43,Low,Not Certified,Azerbaijan
+500,Triticum aestivum,2022-05-21,20,High,Certified,Thailand
+928,Zea mays,2022-11-07,31,None,Not Certified,Faroe Islands
+402,Zea mays,2022-12-03,24,None,Not Certified,Afghanistan
+964,Triticum aestivum,2024-11-04,8,Moderate,Not Certified,Jordan
+402,Glycine max,2023-12-25,30,Low,Certified,Saint Lucia
+595,Oryza sativa,2024-06-25,31,High,Not Certified,Lesotho
+456,Glycine max,2022-11-16,19,Low,Certified,Turks and Caicos Islands
+576,Glycine max,2024-07-01,49,Moderate,Certified,Sierra Leone
+699,Triticum aestivum,2023-03-18,42,None,Certified,Lesotho
+669,Zea mays,2022-04-18,22,Moderate,Certified,Georgia
+915,Zea mays,2025-01-06,36,None,Not Certified,Chile
+664,Oryza sativa,2022-06-02,33,High,Not Certified,Tajikistan
+843,Zea mays,2022-09-15,20,High,Not Certified,Comoros
+829,Triticum aestivum,2020-04-10,34,None,Certified,Luxembourg
+843,Zea mays,2021-11-03,21,Low,Certified,North Macedonia
+770,Glycine max,2023-09-20,34,None,Certified,Mali
+731,Zea mays,2023-07-12,27,Moderate,Certified,Czech Republic
+578,Oryza sativa,2021-07-03,43,None,Certified,Chile
+645,Oryza sativa,2023-09-14,35,Moderate,Not Certified,Greece
+843,Zea mays,2021-11-01,17,Moderate,Certified,Czech Republic
+762,Zea mays,2023-08-23,32,Moderate,Not Certified,Ethiopia
+672,Triticum aestivum,2022-10-24,32,Moderate,Not Certified,Timor-Leste
+228,Glycine max,2022-02-15,42,High,Not Certified,Mexico
+608,Oryza sativa,2023-02-14,5,High,Not Certified,Brunei Darussalam
+280,Glycine max,2020-04-18,21,Low,Certified,Nepal
+165,Zea mays,2023-12-24,5,None,Not Certified,Turkey
+845,Glycine max,2023-05-12,44,High,Certified,Svalbard & Jan Mayen Islands
+308,Zea mays,2020-04-24,9,Low,Not Certified,Liechtenstein
+566,Glycine max,2021-12-26,6,Low,Certified,Finland
+211,Zea mays,2020-05-01,2,Moderate,Not Certified,Armenia
+868,Oryza sativa,2020-08-31,5,Moderate,Certified,Western Sahara
+116,Glycine max,2025-02-03,6,None,Certified,Hungary
+439,Zea mays,2022-10-18,3,Moderate,Not Certified,Suriname
+642,Oryza sativa,2024-09-16,36,High,Certified,Netherlands Antilles
+548,Oryza sativa,2024-12-14,31,High,Not Certified,Gibraltar
+19,Zea mays,2020-12-23,25,None,Not Certified,Ecuador
+615,Oryza sativa,2023-02-10,4,High,Certified,Kyrgyz Republic
+955,Triticum aestivum,2023-01-21,15,Moderate,Certified,Saint Vincent and the Grenadines
+936,Triticum aestivum,2021-05-14,38,Low,Not Certified,Niger
+184,Glycine max,2020-07-15,38,None,Not Certified,Austria
+309,Oryza sativa,2022-10-20,36,Low,Not Certified,New Caledonia
+107,Oryza sativa,2024-02-11,2,Moderate,Certified,Martinique
+561,Zea mays,2020-07-27,30,Moderate,Certified,Swaziland
+66,Zea mays,2023-01-28,36,Low,Not Certified,Ghana
+770,Triticum aestivum,2024-06-02,39,Low,Certified,Indonesia
+287,Oryza sativa,2020-11-15,17,Moderate,Certified,Macao
+517,Glycine max,2021-06-14,38,None,Not Certified,Bouvet Island (Bouvetoya)
+354,Triticum aestivum,2022-09-25,5,High,Certified,Tonga
+718,Triticum aestivum,2024-09-23,24,Low,Certified,India
+642,Glycine max,2023-05-31,2,None,Not Certified,Malta
+279,Oryza sativa,2022-03-15,22,None,Not Certified,Montenegro
+136,Zea mays,2024-01-02,27,Moderate,Certified,Saint Pierre and Miquelon
+289,Zea mays,2022-10-14,32,High,Not Certified,Bulgaria
+103,Glycine max,2023-08-21,37,Moderate,Certified,Pakistan
+630,Oryza sativa,2021-05-13,25,Low,Certified,Slovenia
+18,Triticum aestivum,2022-02-07,37,Moderate,Certified,Guatemala
+612,Oryza sativa,2022-09-24,26,High,Certified,Mauritius
+880,Oryza sativa,2025-03-28,18,None,Certified,Denmark
+123,Oryza sativa,2021-12-17,28,Moderate,Not Certified,Cape Verde
+762,Glycine max,2020-04-28,22,Low,Certified,Honduras
+29,Triticum aestivum,2024-10-16,29,High,Not Certified,Jordan
+700,Zea mays,2022-07-01,15,None,Certified,Gabon
+579,Zea mays,2020-12-11,22,None,Not Certified,Dominica
+722,Glycine max,2020-08-03,3,High,Not Certified,Turks and Caicos Islands
+705,Zea mays,2021-02-20,50,High,Not Certified,Martinique
+589,Zea mays,2020-06-09,44,Moderate,Not Certified,Isle of Man
+238,Glycine max,2024-04-06,19,None,Not Certified,Guadeloupe
+247,Triticum aestivum,2021-04-30,43,Moderate,Certified,Namibia
+928,Triticum aestivum,2022-08-07,41,Moderate,Certified,Lesotho
+223,Triticum aestivum,2022-02-10,15,Moderate,Certified,Jersey
+332,Glycine max,2021-04-22,39,High,Certified,Chad
+928,Glycine max,2021-01-19,40,High,Not Certified,Chad
+384,Glycine max,2023-06-13,16,None,Not Certified,Lebanon
+10,Oryza sativa,2023-10-30,37,Moderate,Certified,Montserrat
+352,Oryza sativa,2025-02-25,10,None,Not Certified,Greenland
+907,Glycine max,2023-11-19,24,High,Not Certified,Korea
+79,Triticum aestivum,2021-01-11,39,High,Not Certified,Bahrain
+123,Zea mays,2021-11-26,27,Low,Certified,Holy See (Vatican City State)
+839,Oryza sativa,2020-04-28,10,Moderate,Certified,Falkland Islands (Malvinas)
+28,Triticum aestivum,2022-04-13,30,Moderate,Not Certified,South Georgia and the South Sandwich Islands
+368,Triticum aestivum,2024-05-06,4,Low,Not Certified,Bahamas
+737,Triticum aestivum,2024-01-07,3,High,Not Certified,Haiti
+159,Triticum aestivum,2021-11-04,43,Moderate,Certified,China
+553,Zea mays,2021-05-23,21,None,Not Certified,Andorra
+952,Triticum aestivum,2023-09-01,2,High,Not Certified,Guatemala
+150,Zea mays,2023-12-15,5,Moderate,Not Certified,Cyprus
+789,Oryza sativa,2020-10-06,45,High,Certified,Israel
+676,Triticum aestivum,2024-12-11,29,Moderate,Not Certified,Mexico
+360,Oryza sativa,2021-08-13,18,Low,Not Certified,British Indian Ocean Territory (Chagos Archipelago)
+669,Zea mays,2020-07-17,35,None,Certified,Turkey
+861,Zea mays,2023-04-13,20,High,Certified,Heard Island and McDonald Islands
+276,Zea mays,2023-05-23,13,Moderate,Certified,Panama
+527,Triticum aestivum,2023-02-07,20,None,Certified,Slovenia
+284,Triticum aestivum,2020-09-30,46,High,Not Certified,Morocco
+358,Glycine max,2025-02-23,35,Low,Certified,Libyan Arab Jamahiriya
+972,Glycine max,2024-08-01,37,None,Certified,Albania
+878,Triticum aestivum,2024-01-19,32,Moderate,Not Certified,Antarctica (the territory South of 60 deg S)
+666,Triticum aestivum,2022-05-09,4,Moderate,Not Certified,Haiti
+643,Oryza sativa,2021-11-28,42,None,Not Certified,Suriname
+277,Triticum aestivum,2021-03-05,23,None,Not Certified,Guyana
+267,Zea mays,2020-09-05,30,High,Not Certified,Montenegro
+299,Triticum aestivum,2022-01-04,2,None,Certified,Grenada
+721,Zea mays,2021-12-03,9,Low,Not Certified,Saint Vincent and the Grenadines
+659,Zea mays,2022-07-29,47,High,Not Certified,Latvia
+254,Oryza sativa,2024-03-09,2,Moderate,Certified,Libyan Arab Jamahiriya
+265,Zea mays,2021-12-11,47,None,Not Certified,American Samoa
+408,Glycine max,2020-07-02,14,Low,Certified,Slovakia (Slovak Republic)
+950,Glycine max,2023-10-15,45,Moderate,Certified,Pakistan
+536,Zea mays,2021-05-16,29,None,Certified,Liberia
+790,Oryza sativa,2023-05-27,27,None,Certified,Moldova
+724,Zea mays,2024-11-07,4,Low,Not Certified,Morocco
+628,Oryza sativa,2024-08-09,29,Low,Not Certified,Belarus
+875,Oryza sativa,2021-11-10,45,Moderate,Certified,Norfolk Island
+760,Oryza sativa,2020-11-29,11,Moderate,Not Certified,Zambia
+689,Zea mays,2021-02-20,46,Low,Not Certified,Sao Tome and Principe
+968,Triticum aestivum,2020-08-30,45,Moderate,Certified,Andorra
+676,Glycine max,2023-11-10,41,Low,Not Certified,Taiwan
+716,Zea mays,2024-09-04,2,Moderate,Certified,Namibia
+752,Oryza sativa,2024-10-27,17,High,Not Certified,Albania
+303,Zea mays,2024-01-12,39,High,Not Certified,Burkina Faso
+965,Glycine max,2025-02-07,7,High,Not Certified,Congo
+296,Glycine max,2022-10-12,38,Moderate,Certified,Puerto Rico
+829,Zea mays,2020-07-16,23,Moderate,Certified,Malawi
+693,Oryza sativa,2023-02-22,32,High,Not Certified,Niger
+336,Glycine max,2024-12-02,2,Moderate,Certified,Tuvalu
+680,Triticum aestivum,2022-08-03,21,Low,Certified,Trinidad and Tobago
+969,Zea mays,2023-05-26,11,High,Certified,Korea
+300,Triticum aestivum,2020-05-06,43,None,Not Certified,Timor-Leste
+244,Oryza sativa,2022-06-20,50,None,Not Certified,Ireland
+855,Zea mays,2023-08-04,11,None,Not Certified,Bulgaria
+237,Triticum aestivum,2022-12-18,35,High,Not Certified,Nepal
+187,Oryza sativa,2023-04-13,25,Moderate,Certified,United States Minor Outlying Islands
+552,Glycine max,2020-11-14,15,High,Not Certified,Guinea-Bissau
+436,Zea mays,2021-01-24,18,Low,Not Certified,Saint Kitts and Nevis
+255,Glycine max,2021-09-27,50,High,Not Certified,Kyrgyz Republic
+469,Oryza sativa,2022-10-03,24,High,Certified,Ghana
+145,Glycine max,2022-07-11,28,High,Certified,United States of America
+189,Zea mays,2022-03-05,49,Moderate,Certified,Bahrain
+67,Oryza sativa,2023-11-13,12,Low,Not Certified,Sierra Leone
+438,Triticum aestivum,2020-09-06,24,Moderate,Certified,Cape Verde
+503,Oryza sativa,2021-12-08,20,High,Not Certified,Lesotho
+940,Triticum aestivum,2023-11-29,23,None,Not Certified,Egypt
+136,Glycine max,2021-07-24,44,None,Certified,Seychelles
+430,Zea mays,2021-05-24,10,None,Not Certified,Turks and Caicos Islands
+634,Zea mays,2024-10-16,31,High,Not Certified,Sierra Leone
+445,Zea mays,2020-08-18,28,None,Not Certified,Comoros
+472,Triticum aestivum,2020-06-06,12,High,Certified,Bolivia
+717,Oryza sativa,2024-08-26,42,High,Certified,Kazakhstan
+523,Glycine max,2024-10-27,38,Moderate,Not Certified,Samoa
+534,Zea mays,2024-05-29,7,None,Certified,Dominica
+564,Zea mays,2020-11-04,36,None,Not Certified,Grenada
+541,Triticum aestivum,2020-06-04,3,Low,Not Certified,Seychelles
+850,Glycine max,2024-01-09,29,Moderate,Certified,Macao
+516,Glycine max,2023-06-24,29,High,Certified,Vietnam
+223,Zea mays,2021-09-12,32,High,Certified,Honduras
+372,Zea mays,2022-02-25,45,Low,Not Certified,Niue
+771,Triticum aestivum,2021-08-13,29,High,Certified,India
+534,Zea mays,2020-11-02,18,None,Not Certified,Bahrain
+472,Triticum aestivum,2020-05-02,41,Low,Certified,Tonga
+678,Zea mays,2021-05-08,27,Moderate,Certified,Pakistan
+75,Zea mays,2020-07-11,9,Moderate,Certified,Kiribati
+169,Zea mays,2022-04-16,11,Moderate,Not Certified,Germany
+560,Glycine max,2022-07-25,38,High,Not Certified,Mexico
+273,Glycine max,2020-06-09,8,Low,Certified,Rwanda
+93,Zea mays,2024-10-31,37,None,Certified,Nepal
+594,Glycine max,2020-05-06,48,Low,Not Certified,Andorra
+704,Glycine max,2020-09-02,10,Moderate,Certified,Malaysia
+522,Oryza sativa,2020-04-10,7,None,Not Certified,Poland
+69,Triticum aestivum,2024-12-22,40,Moderate,Not Certified,Mali
+303,Triticum aestivum,2024-05-13,34,Low,Certified,Burundi
+817,Zea mays,2021-04-15,39,None,Certified,Swaziland
+701,Oryza sativa,2024-11-30,33,Low,Certified,Cayman Islands
+957,Triticum aestivum,2024-05-05,11,Low,Certified,United Arab Emirates
+899,Zea mays,2022-08-03,43,Low,Not Certified,Belarus
+444,Glycine max,2022-08-23,2,Moderate,Certified,Grenada
+506,Zea mays,2020-11-20,31,None,Not Certified,Serbia
+654,Triticum aestivum,2023-05-08,18,None,Not Certified,Pitcairn Islands
+400,Zea mays,2020-10-07,42,None,Certified,Anguilla
+887,Zea mays,2022-07-19,46,Low,Not Certified,Netherlands
+167,Zea mays,2020-09-14,29,None,Not Certified,Mongolia
+341,Glycine max,2020-06-10,7,High,Not Certified,Chad
+381,Oryza sativa,2024-11-19,47,Low,Certified,Norfolk Island
+976,Zea mays,2024-04-26,2,Low,Not Certified,United States Virgin Islands
+187,Triticum aestivum,2021-09-13,39,High,Not Certified,Egypt
+118,Triticum aestivum,2021-03-27,7,None,Not Certified,Turks and Caicos Islands
+647,Triticum aestivum,2020-04-12,45,Low,Not Certified,Martinique
+175,Glycine max,2021-07-14,25,None,Not Certified,Lao People's Democratic Republic
+952,Oryza sativa,2022-05-30,37,Low,Certified,Lao People's Democratic Republic
+887,Glycine max,2024-01-01,47,High,Certified,Serbia
+609,Triticum aestivum,2024-12-30,43,Low,Not Certified,Liberia
+723,Zea mays,2020-05-25,4,High,Not Certified,Jersey
+987,Triticum aestivum,2023-08-29,2,None,Not Certified,Germany
+95,Zea mays,2025-01-24,11,Moderate,Certified,Greenland
+367,Zea mays,2023-09-15,26,Moderate,Not Certified,Venezuela
+979,Zea mays,2021-12-21,6,Low,Not Certified,Bolivia
+1000,Zea mays,2021-01-13,23,Low,Certified,Chad
+179,Zea mays,2020-11-07,26,Low,Not Certified,Malta
+108,Oryza sativa,2021-06-18,14,None,Not Certified,Guatemala
+109,Oryza sativa,2022-09-17,26,None,Not Certified,Anguilla
+571,Triticum aestivum,2023-02-20,31,None,Not Certified,Venezuela
+572,Glycine max,2022-06-29,41,High,Not Certified,Romania
+806,Glycine max,2021-02-08,28,None,Certified,Ethiopia
+311,Triticum aestivum,2022-11-23,33,Low,Certified,Kenya
+377,Triticum aestivum,2024-05-17,38,None,Not Certified,Spain
+44,Glycine max,2024-07-31,19,Low,Not Certified,Finland
+855,Glycine max,2021-02-01,34,High,Not Certified,Sudan
+398,Zea mays,2024-08-03,13,None,Certified,Lesotho
+963,Zea mays,2020-11-27,47,Moderate,Not Certified,Korea
+575,Triticum aestivum,2020-09-09,15,Low,Certified,Pitcairn Islands
+599,Oryza sativa,2025-03-28,14,Low,Certified,Denmark
+162,Oryza sativa,2024-01-15,40,Low,Not Certified,Kenya
+485,Triticum aestivum,2023-06-02,13,None,Not Certified,India
+374,Triticum aestivum,2022-02-26,28,Low,Not Certified,Marshall Islands
+602,Zea mays,2020-10-08,41,None,Not Certified,Antigua and Barbuda
+706,Zea mays,2022-05-25,14,Low,Not Certified,Nepal
+988,Triticum aestivum,2023-07-11,19,Moderate,Not Certified,Puerto Rico
+440,Glycine max,2021-05-05,17,High,Certified,Czech Republic
+937,Glycine max,2023-04-06,6,None,Certified,Slovakia (Slovak Republic)
+831,Glycine max,2021-10-25,16,Low,Not Certified,Turkey
+347,Oryza sativa,2024-03-01,37,Moderate,Certified,Ukraine
+36,Zea mays,2022-04-02,34,Moderate,Not Certified,Christmas Island
+655,Oryza sativa,2024-07-22,29,Low,Not Certified,Luxembourg
+509,Oryza sativa,2023-12-24,28,None,Not Certified,Suriname
+437,Oryza sativa,2023-12-21,18,Moderate,Not Certified,Saint Barthelemy
+503,Oryza sativa,2022-06-16,48,Moderate,Not Certified,Anguilla
+217,Zea mays,2024-06-01,6,High,Certified,Falkland Islands (Malvinas)
+226,Oryza sativa,2023-11-30,31,None,Not Certified,Cyprus
+870,Zea mays,2023-09-20,50,Low,Not Certified,Oman
+328,Zea mays,2023-09-17,29,None,Certified,United States Virgin Islands
+806,Triticum aestivum,2021-12-11,27,Low,Certified,Chile
+268,Triticum aestivum,2023-04-27,18,Low,Certified,Angola
+713,Oryza sativa,2023-08-16,5,Moderate,Certified,Micronesia
+720,Glycine max,2023-09-13,49,High,Certified,Togo
+79,Zea mays,2022-03-29,14,High,Certified,Holy See (Vatican City State)
+634,Oryza sativa,2023-03-23,10,None,Certified,Guernsey
+823,Glycine max,2022-11-15,18,None,Not Certified,Lithuania
+157,Zea mays,2023-05-20,10,None,Certified,Honduras
+183,Oryza sativa,2023-11-28,32,High,Certified,Indonesia
+199,Oryza sativa,2021-10-14,40,Moderate,Certified,Sweden
+32,Glycine max,2024-05-25,21,High,Certified,Hong Kong
+84,Zea mays,2023-02-21,7,None,Certified,Bulgaria
+581,Triticum aestivum,2025-03-01,13,Low,Certified,Cyprus
+621,Zea mays,2020-12-09,48,Moderate,Not Certified,Heard Island and McDonald Islands
+904,Zea mays,2020-06-16,20,Moderate,Not Certified,Israel
+969,Zea mays,2021-01-19,9,None,Certified,China
+972,Oryza sativa,2023-04-29,45,None,Certified,Heard Island and McDonald Islands
+426,Glycine max,2022-04-24,42,Low,Certified,Sri Lanka
+807,Triticum aestivum,2022-02-19,44,None,Certified,Switzerland
+184,Glycine max,2020-04-20,47,Moderate,Certified,North Macedonia
+13,Oryza sativa,2025-02-26,34,Low,Certified,French Guiana
+467,Glycine max,2024-04-06,30,None,Certified,Seychelles
+627,Oryza sativa,2022-03-26,44,Low,Certified,Morocco
+794,Glycine max,2020-12-06,12,Low,Not Certified,Aruba
+773,Zea mays,2024-12-11,2,High,Not Certified,Poland
+873,Zea mays,2020-11-21,11,None,Not Certified,Bouvet Island (Bouvetoya)
+888,Triticum aestivum,2021-12-25,18,Moderate,Certified,American Samoa
+884,Triticum aestivum,2023-03-31,5,Moderate,Certified,Cambodia
+611,Glycine max,2020-06-17,15,High,Not Certified,Kazakhstan
+174,Zea mays,2024-07-02,39,Low,Certified,Guam
+723,Oryza sativa,2024-05-25,50,Moderate,Not Certified,Japan
+262,Zea mays,2023-08-04,36,Moderate,Certified,Korea
+989,Triticum aestivum,2020-10-09,9,Low,Certified,Cayman Islands
+273,Triticum aestivum,2021-10-25,45,None,Certified,Dominica
+754,Triticum aestivum,2021-04-07,31,Moderate,Not Certified,San Marino
+829,Zea mays,2023-12-31,22,Low,Not Certified,Sweden
+844,Glycine max,2023-03-26,5,High,Certified,Mayotte
+942,Glycine max,2020-09-12,50,Moderate,Certified,India
+591,Triticum aestivum,2020-07-28,49,Low,Certified,Cape Verde
+54,Zea mays,2020-12-12,41,High,Not Certified,China
+242,Triticum aestivum,2020-08-17,45,None,Certified,British Indian Ocean Territory (Chagos Archipelago)
+198,Zea mays,2021-08-29,47,Moderate,Certified,Indonesia
+408,Zea mays,2020-11-23,11,Low,Not Certified,Romania
+966,Glycine max,2022-03-26,37,None,Certified,Bhutan
+635,Zea mays,2022-12-16,13,Low,Certified,Cook Islands
+91,Triticum aestivum,2022-04-18,32,Low,Certified,Svalbard & Jan Mayen Islands
+369,Triticum aestivum,2023-01-02,35,Moderate,Not Certified,Oman
+249,Glycine max,2024-09-20,6,Moderate,Certified,Estonia
+172,Triticum aestivum,2022-12-10,40,High,Certified,Kuwait
+942,Triticum aestivum,2021-04-30,28,High,Certified,Solomon Islands
+836,Oryza sativa,2021-04-26,9,High,Not Certified,Poland
+77,Zea mays,2024-02-13,32,None,Certified,Jordan
+567,Glycine max,2023-10-13,33,None,Certified,Peru
+474,Zea mays,2023-01-14,11,Moderate,Certified,Isle of Man
+625,Oryza sativa,2022-04-17,50,Low,Not Certified,Burundi
+499,Zea mays,2020-06-10,30,Low,Not Certified,Guam
+229,Zea mays,2023-07-20,30,None,Not Certified,Ecuador
+385,Zea mays,2025-03-11,44,Low,Not Certified,Myanmar
+638,Zea mays,2021-08-24,37,Low,Not Certified,Vietnam
+928,Triticum aestivum,2023-12-15,30,Low,Not Certified,Botswana
+501,Glycine max,2020-12-01,16,Low,Certified,Trinidad and Tobago
+877,Glycine max,2020-05-18,12,None,Not Certified,Eritrea
+604,Glycine max,2023-09-03,43,High,Not Certified,Hong Kong
+914,Oryza sativa,2025-03-09,43,Low,Certified,Andorra
+838,Glycine max,2024-07-11,48,High,Not Certified,Kuwait
+967,Zea mays,2022-01-12,11,High,Certified,Malaysia
+235,Triticum aestivum,2021-12-15,4,None,Not Certified,Mozambique
+943,Zea mays,2021-07-31,7,Low,Not Certified,Uzbekistan
+563,Zea mays,2024-12-11,25,None,Not Certified,Equatorial Guinea
+792,Zea mays,2020-05-06,20,High,Certified,San Marino
+665,Oryza sativa,2025-01-22,32,High,Certified,Tunisia
+922,Oryza sativa,2024-12-31,20,High,Certified,Denmark
+900,Zea mays,2021-07-21,19,High,Certified,Hong Kong
+832,Zea mays,2021-12-17,28,Low,Not Certified,Antarctica (the territory South of 60 deg S)
+143,Glycine max,2025-01-02,17,None,Not Certified,Micronesia
+895,Glycine max,2023-07-19,48,Moderate,Certified,Saint Helena
+231,Triticum aestivum,2022-03-11,39,Low,Certified,Poland
+871,Triticum aestivum,2021-01-22,33,Low,Not Certified,Sweden
+612,Glycine max,2022-06-02,33,High,Certified,Turkmenistan
+40,Oryza sativa,2024-06-04,32,Low,Not Certified,Chile
+340,Triticum aestivum,2024-04-06,33,None,Not Certified,Antigua and Barbuda
+370,Glycine max,2024-02-21,32,None,Not Certified,Tajikistan
+815,Triticum aestivum,2023-07-16,7,Low,Not Certified,Falkland Islands (Malvinas)
+176,Triticum aestivum,2023-04-20,35,Low,Not Certified,Solomon Islands
+235,Triticum aestivum,2020-05-28,23,Moderate,Not Certified,Greece
+186,Triticum aestivum,2024-08-18,18,None,Certified,Congo
+734,Glycine max,2022-09-04,3,High,Certified,Uruguay
+868,Triticum aestivum,2022-07-01,42,Low,Certified,Saint Martin
+39,Triticum aestivum,2023-06-13,3,Moderate,Not Certified,Micronesia
+791,Glycine max,2024-03-30,14,Moderate,Not Certified,Samoa
+622,Zea mays,2021-09-06,20,Low,Certified,Greenland
+878,Oryza sativa,2025-01-07,34,Moderate,Not Certified,Korea
+68,Zea mays,2021-08-13,50,None,Not Certified,Portugal
+296,Triticum aestivum,2020-04-15,25,Moderate,Certified,Zambia
+433,Zea mays,2023-08-10,14,Moderate,Certified,Heard Island and McDonald Islands
+149,Zea mays,2024-03-04,9,High,Certified,Uganda
+506,Oryza sativa,2020-12-07,46,None,Certified,Portugal
+643,Glycine max,2021-04-22,5,None,Certified,United States of America
+445,Glycine max,2024-05-19,9,Low,Certified,Switzerland
+752,Glycine max,2023-02-21,25,None,Not Certified,Tonga
+293,Oryza sativa,2023-05-16,16,Moderate,Certified,Aruba
+275,Oryza sativa,2021-12-06,12,Low,Certified,Belize
+764,Oryza sativa,2020-12-12,31,Low,Not Certified,Isle of Man
+792,Glycine max,2022-07-22,23,None,Not Certified,French Guiana
+457,Glycine max,2020-09-24,48,Moderate,Certified,Bolivia
+230,Zea mays,2021-12-13,39,None,Not Certified,Canada
+361,Oryza sativa,2024-02-13,47,Low,Certified,Chile
+778,Triticum aestivum,2023-01-23,26,None,Certified,Tanzania
+88,Glycine max,2023-03-27,43,Low,Certified,Spain
+587,Glycine max,2023-10-31,3,Moderate,Not Certified,South Africa
+524,Triticum aestivum,2021-09-16,25,Moderate,Not Certified,Niger
+512,Glycine max,2024-02-07,19,None,Certified,Netherlands Antilles
+147,Glycine max,2024-03-17,3,High,Certified,Congo
+740,Zea mays,2023-09-15,32,Moderate,Not Certified,Tuvalu
+218,Zea mays,2023-08-12,19,Moderate,Certified,Norfolk Island
+989,Zea mays,2020-10-31,41,None,Not Certified,Italy
+552,Triticum aestivum,2023-09-24,50,Moderate,Not Certified,Singapore
+774,Oryza sativa,2020-12-10,20,High,Not Certified,Mauritius
+722,Triticum aestivum,2020-10-23,43,Moderate,Certified,Croatia
+386,Glycine max,2022-05-10,6,High,Certified,Switzerland
+888,Glycine max,2022-10-14,46,None,Certified,Tanzania
+47,Triticum aestivum,2024-08-07,15,Low,Certified,Guernsey
+188,Zea mays,2021-08-21,27,Moderate,Not Certified,Tunisia
+85,Zea mays,2022-05-07,33,High,Not Certified,Puerto Rico
+63,Oryza sativa,2022-08-13,32,None,Not Certified,Monaco
+192,Triticum aestivum,2022-07-19,13,High,Certified,Pakistan
+895,Oryza sativa,2023-05-04,10,Moderate,Certified,Comoros
+127,Oryza sativa,2022-11-16,32,High,Certified,United States Minor Outlying Islands
+927,Glycine max,2023-10-18,22,Low,Not Certified,Syrian Arab Republic
+464,Triticum aestivum,2023-11-28,17,Moderate,Certified,Maldives
+424,Oryza sativa,2022-04-15,11,None,Not Certified,Benin
+91,Oryza sativa,2024-02-02,24,Moderate,Certified,Austria
+980,Glycine max,2021-02-25,46,Low,Not Certified,Guinea-Bissau
+299,Oryza sativa,2024-07-07,41,None,Certified,Reunion
+253,Triticum aestivum,2021-06-24,44,High,Certified,Armenia
+862,Triticum aestivum,2022-09-25,11,High,Not Certified,Grenada
+133,Oryza sativa,2023-02-05,50,High,Certified,Portugal
+946,Triticum aestivum,2021-09-08,32,Low,Certified,Cayman Islands
+744,Glycine max,2022-05-10,6,Low,Certified,Liberia
+952,Zea mays,2022-11-25,11,High,Not Certified,Sri Lanka
+831,Zea mays,2020-12-23,12,Low,Not Certified,Australia
+250,Oryza sativa,2022-10-16,14,None,Certified,Saint Lucia
+177,Oryza sativa,2022-07-31,12,High,Not Certified,Guadeloupe
+403,Oryza sativa,2025-02-28,35,None,Not Certified,Cape Verde
+957,Zea mays,2024-03-12,47,Low,Not Certified,Haiti
+671,Oryza sativa,2024-02-09,12,High,Not Certified,Kenya
+846,Zea mays,2021-05-31,2,None,Not Certified,Isle of Man
+583,Glycine max,2024-02-20,29,High,Not Certified,Niger
+540,Oryza sativa,2021-12-18,41,None,Not Certified,Moldova
+881,Zea mays,2024-03-05,23,None,Not Certified,Czech Republic
+1000,Oryza sativa,2025-02-06,9,High,Not Certified,Poland
+775,Triticum aestivum,2020-04-14,15,Moderate,Not Certified,Argentina
+849,Glycine max,2021-01-07,43,Low,Certified,Germany
+853,Oryza sativa,2020-09-06,34,None,Certified,Djibouti
+417,Zea mays,2023-07-08,16,Low,Certified,Kiribati
+665,Glycine max,2020-04-10,42,None,Not Certified,Namibia
+755,Zea mays,2022-05-06,41,None,Not Certified,Germany
+109,Oryza sativa,2023-08-07,8,High,Certified,Kiribati
+859,Triticum aestivum,2022-01-27,40,High,Certified,Gibraltar
+778,Triticum aestivum,2021-01-13,42,Low,Certified,Japan
+724,Triticum aestivum,2022-03-07,26,Moderate,Not Certified,Kyrgyz Republic
+206,Triticum aestivum,2024-03-01,40,None,Certified,Christmas Island
+31,Triticum aestivum,2021-06-22,29,Low,Certified,Iceland
+288,Oryza sativa,2023-05-27,33,High,Certified,Isle of Man
+450,Triticum aestivum,2022-06-19,41,Moderate,Not Certified,Botswana
+503,Triticum aestivum,2021-12-19,26,High,Not Certified,Belarus
+40,Oryza sativa,2023-07-19,6,None,Certified,Benin
+278,Oryza sativa,2022-10-28,27,None,Certified,Zambia
+558,Zea mays,2022-12-19,35,Low,Not Certified,Cuba
+511,Oryza sativa,2025-04-02,29,None,Certified,Rwanda
+582,Oryza sativa,2024-01-30,27,Low,Not Certified,Djibouti
+291,Triticum aestivum,2025-01-24,20,Moderate,Not Certified,Maldives
+595,Oryza sativa,2023-11-26,8,Moderate,Certified,Burkina Faso
+556,Glycine max,2021-03-24,16,Moderate,Not Certified,Spain
+689,Zea mays,2021-05-29,50,Moderate,Certified,Niue
+182,Oryza sativa,2021-12-12,27,None,Not Certified,Ireland
+638,Zea mays,2021-01-16,40,High,Not Certified,Singapore
+648,Zea mays,2022-12-28,16,High,Certified,Japan
+283,Triticum aestivum,2021-08-12,3,None,Not Certified,Equatorial Guinea
+396,Triticum aestivum,2024-11-20,13,Low,Certified,Vanuatu
+804,Zea mays,2022-02-05,40,Moderate,Not Certified,Mali
+172,Glycine max,2022-07-25,16,None,Not Certified,Peru
+836,Triticum aestivum,2023-02-07,2,None,Certified,Cameroon
+260,Oryza sativa,2020-10-27,46,Moderate,Certified,Poland
+159,Oryza sativa,2022-10-26,48,Moderate,Not Certified,Seychelles
+387,Triticum aestivum,2020-10-10,3,None,Not Certified,British Virgin Islands
+806,Triticum aestivum,2024-12-05,21,Low,Certified,Suriname
+324,Triticum aestivum,2025-03-08,3,None,Not Certified,Turks and Caicos Islands
+68,Oryza sativa,2024-10-07,35,None,Certified,Madagascar
+319,Zea mays,2020-05-12,48,None,Certified,Senegal
+315,Glycine max,2024-07-15,2,Moderate,Not Certified,Antigua and Barbuda
+566,Triticum aestivum,2023-03-09,8,High,Certified,Kuwait
+95,Triticum aestivum,2020-06-17,2,High,Not Certified,Hong Kong
+989,Triticum aestivum,2021-07-10,8,Moderate,Not Certified,Norfolk Island
+16,Oryza sativa,2021-09-06,29,High,Certified,Macao
+50,Triticum aestivum,2024-10-11,33,Moderate,Not Certified,Reunion
+34,Zea mays,2021-04-16,37,High,Certified,Kyrgyz Republic
+893,Triticum aestivum,2020-08-14,24,Low,Certified,Montserrat
+249,Glycine max,2021-04-04,34,Low,Not Certified,Saint Vincent and the Grenadines
+184,Oryza sativa,2023-02-06,47,Low,Not Certified,Lithuania
+927,Oryza sativa,2022-03-02,4,None,Not Certified,Bangladesh
+606,Zea mays,2024-04-06,29,Low,Not Certified,Bosnia and Herzegovina
+458,Oryza sativa,2023-12-05,26,Moderate,Certified,Aruba
+319,Glycine max,2023-05-30,7,None,Certified,United States Minor Outlying Islands
+407,Oryza sativa,2021-03-19,45,Low,Certified,Burundi
+118,Zea mays,2022-03-01,9,High,Not Certified,Azerbaijan
+148,Oryza sativa,2021-02-16,12,None,Certified,Mauritania
+746,Triticum aestivum,2024-11-09,43,Low,Not Certified,Cameroon
+327,Zea mays,2023-06-15,8,High,Certified,Serbia
+247,Glycine max,2022-11-07,12,High,Certified,Colombia
+684,Zea mays,2023-11-15,20,None,Not Certified,Pitcairn Islands
+405,Glycine max,2021-07-08,34,High,Not Certified,Saint Kitts and Nevis
+596,Oryza sativa,2020-05-02,27,Moderate,Certified,Kuwait
+188,Triticum aestivum,2022-10-26,23,Low,Certified,Dominican Republic
+429,Triticum aestivum,2020-04-16,47,Moderate,Not Certified,Ecuador
+694,Oryza sativa,2021-07-25,4,High,Not Certified,Antarctica (the territory South of 60 deg S)
+926,Oryza sativa,2022-02-08,25,Moderate,Certified,Guam
+887,Zea mays,2024-02-11,41,Low,Not Certified,Zambia
+908,Triticum aestivum,2024-07-09,14,None,Not Certified,Northern Mariana Islands
+877,Zea mays,2023-07-13,14,Low,Certified,Equatorial Guinea
+53,Zea mays,2022-06-27,11,Moderate,Certified,El Salvador
+14,Zea mays,2025-01-05,41,High,Not Certified,Norfolk Island
+787,Triticum aestivum,2025-03-08,9,High,Certified,Hong Kong
+559,Triticum aestivum,2021-04-29,36,None,Certified,Mauritius
+991,Zea mays,2022-06-25,14,Low,Certified,Haiti
+853,Triticum aestivum,2020-04-19,10,None,Not Certified,Greece
+880,Glycine max,2024-10-03,34,Moderate,Certified,Guam
+564,Triticum aestivum,2021-03-09,25,None,Certified,Saint Pierre and Miquelon
+267,Zea mays,2020-08-15,24,Moderate,Certified,Lao People's Democratic Republic
+543,Oryza sativa,2022-12-10,27,Low,Certified,Kazakhstan
+255,Oryza sativa,2022-01-15,31,High,Certified,Taiwan
+414,Triticum aestivum,2021-10-15,16,Low,Certified,Holy See (Vatican City State)
+632,Glycine max,2023-03-21,14,Low,Not Certified,Slovenia
+337,Zea mays,2023-01-11,37,High,Certified,Tanzania
+969,Glycine max,2022-07-01,39,Low,Certified,Moldova
+204,Oryza sativa,2021-06-04,39,Low,Not Certified,Bermuda
+793,Oryza sativa,2022-08-24,38,Moderate,Certified,Jordan
+134,Oryza sativa,2024-05-27,43,Low,Not Certified,American Samoa
+829,Zea mays,2020-08-28,9,High,Not Certified,Saint Martin
+599,Triticum aestivum,2024-12-12,3,Moderate,Certified,Sao Tome and Principe
+519,Triticum aestivum,2022-05-28,38,Low,Not Certified,Benin
+67,Glycine max,2023-05-21,17,Low,Not Certified,South Africa
+117,Glycine max,2020-08-10,4,Moderate,Certified,Iceland
+199,Zea mays,2020-10-12,18,High,Not Certified,Western Sahara
+661,Oryza sativa,2024-09-13,25,Moderate,Not Certified,Greece
+495,Triticum aestivum,2024-09-18,12,Low,Not Certified,Latvia
+698,Zea mays,2024-05-12,31,Low,Not Certified,Lao People's Democratic Republic
+702,Zea mays,2024-09-13,21,Low,Certified,Guernsey
+210,Oryza sativa,2020-05-14,40,Low,Certified,Norway
+64,Triticum aestivum,2023-11-20,32,None,Not Certified,Morocco
+289,Oryza sativa,2024-02-24,33,None,Certified,Kazakhstan
+771,Oryza sativa,2023-12-08,4,Moderate,Certified,Svalbard & Jan Mayen Islands
+757,Triticum aestivum,2021-01-06,25,High,Certified,Ethiopia
+300,Zea mays,2022-10-17,14,Moderate,Not Certified,Indonesia
+973,Oryza sativa,2024-05-26,39,None,Certified,Latvia
+820,Oryza sativa,2024-06-08,23,High,Not Certified,Jamaica
+787,Zea mays,2023-12-27,25,None,Certified,Norfolk Island
+314,Oryza sativa,2020-11-21,13,High,Certified,Reunion
+970,Glycine max,2020-05-12,47,None,Not Certified,Monaco
+382,Zea mays,2020-11-18,38,Moderate,Not Certified,Papua New Guinea
+173,Glycine max,2024-03-19,20,None,Not Certified,Kazakhstan
+158,Zea mays,2020-05-05,43,Moderate,Certified,Nigeria
+744,Glycine max,2023-11-17,19,Moderate,Certified,Philippines
+83,Glycine max,2025-02-07,46,High,Not Certified,Tunisia
+341,Oryza sativa,2024-10-30,45,Moderate,Certified,French Southern Territories
+289,Oryza sativa,2023-10-13,32,Low,Certified,Guam
+951,Oryza sativa,2023-10-02,34,None,Certified,Belize
+254,Glycine max,2020-11-13,23,Low,Not Certified,Maldives
+299,Zea mays,2023-07-11,12,None,Not Certified,Hungary
+235,Glycine max,2021-03-27,26,High,Certified,Montenegro
+523,Triticum aestivum,2020-11-01,34,High,Not Certified,Lithuania
+149,Triticum aestivum,2024-10-05,45,High,Not Certified,Honduras
+81,Triticum aestivum,2023-12-27,36,High,Certified,French Polynesia
+863,Oryza sativa,2020-10-10,32,None,Certified,Maldives
+474,Triticum aestivum,2024-11-29,38,Moderate,Not Certified,Canada
+700,Zea mays,2020-04-28,40,Low,Certified,Benin
+568,Oryza sativa,2021-01-22,7,Low,Not Certified,Germany
+345,Oryza sativa,2022-04-14,46,None,Not Certified,Western Sahara
+876,Zea mays,2020-07-17,13,None,Not Certified,Monaco
+278,Glycine max,2020-10-22,44,None,Not Certified,French Guiana
+986,Oryza sativa,2023-12-06,4,Low,Not Certified,Chad
+915,Oryza sativa,2021-10-18,17,High,Certified,Niue
+811,Triticum aestivum,2020-08-28,48,None,Not Certified,Wallis and Futuna
+658,Oryza sativa,2021-02-06,4,None,Not Certified,Panama
+53,Zea mays,2020-10-26,23,High,Certified,Venezuela
+854,Glycine max,2021-09-30,13,None,Certified,Falkland Islands (Malvinas)
+500,Zea mays,2024-04-12,29,Moderate,Not Certified,Belgium
+768,Oryza sativa,2025-02-05,22,Moderate,Certified,Malta
+255,Oryza sativa,2022-07-28,39,None,Not Certified,Russian Federation
+718,Triticum aestivum,2024-09-05,4,Low,Certified,Angola
+737,Glycine max,2024-12-13,25,Moderate,Not Certified,Italy
+89,Oryza sativa,2022-06-23,13,High,Not Certified,Netherlands
+910,Triticum aestivum,2025-03-14,36,Moderate,Not Certified,Cote d'Ivoire
+870,Glycine max,2020-04-11,12,None,Certified,Cocos (Keeling) Islands
+18,Zea mays,2023-07-31,39,Moderate,Not Certified,Croatia
+253,Triticum aestivum,2024-08-16,17,High,Certified,Puerto Rico
+108,Glycine max,2020-11-12,33,Moderate,Certified,British Virgin Islands
+901,Glycine max,2020-11-14,50,Moderate,Certified,American Samoa
+484,Zea mays,2022-10-18,10,Low,Not Certified,Hungary
+18,Zea mays,2022-10-31,20,High,Not Certified,Bolivia
+219,Oryza sativa,2024-04-05,50,None,Not Certified,Panama
+335,Glycine max,2023-02-14,30,Low,Not Certified,Turks and Caicos Islands
+878,Glycine max,2024-04-23,45,High,Certified,Belarus
+711,Zea mays,2024-11-25,9,High,Certified,Norfolk Island
+512,Oryza sativa,2021-01-14,50,High,Certified,Taiwan
+149,Glycine max,2025-03-13,2,High,Certified,Iraq
+270,Triticum aestivum,2025-01-31,44,Low,Not Certified,Mozambique
+113,Triticum aestivum,2021-06-09,33,Moderate,Certified,Algeria
+693,Zea mays,2020-07-22,40,Moderate,Certified,Holy See (Vatican City State)
+402,Zea mays,2024-08-24,24,High,Certified,Angola
+155,Triticum aestivum,2020-05-03,44,High,Certified,Singapore
+69,Glycine max,2023-01-06,11,High,Not Certified,Monaco
+545,Oryza sativa,2023-01-10,14,None,Not Certified,Germany
+126,Zea mays,2024-10-04,9,High,Not Certified,Pitcairn Islands
+740,Triticum aestivum,2021-07-25,48,Moderate,Not Certified,Singapore
+342,Zea mays,2022-02-22,43,High,Not Certified,Cocos (Keeling) Islands
+285,Triticum aestivum,2022-04-11,16,None,Not Certified,Guadeloupe
+433,Zea mays,2023-07-08,23,Moderate,Not Certified,Algeria
+568,Zea mays,2021-05-09,42,High,Not Certified,South Georgia and the South Sandwich Islands
+851,Oryza sativa,2024-09-14,2,None,Not Certified,Eritrea
+869,Glycine max,2024-08-31,2,Low,Certified,Greece
+638,Oryza sativa,2022-12-05,22,Moderate,Certified,Antigua and Barbuda
+154,Triticum aestivum,2023-04-09,5,Moderate,Not Certified,Chile
+211,Zea mays,2022-08-11,7,Moderate,Certified,Mauritius
+28,Triticum aestivum,2022-06-23,5,Low,Certified,San Marino
+227,Glycine max,2021-03-02,43,Low,Not Certified,Japan
+809,Oryza sativa,2023-04-27,14,Low,Not Certified,Timor-Leste
+621,Oryza sativa,2021-08-16,37,High,Not Certified,Reunion
+935,Zea mays,2020-05-25,44,Moderate,Certified,Congo
+465,Glycine max,2024-05-16,43,Moderate,Certified,Saint Helena
+833,Zea mays,2024-03-22,22,Low,Not Certified,Mayotte
+711,Oryza sativa,2025-02-23,14,Low,Not Certified,Albania
+144,Zea mays,2021-12-07,42,High,Certified,Turkey
+343,Oryza sativa,2021-07-20,34,None,Certified,Uganda
+965,Glycine max,2023-04-05,43,Low,Certified,Switzerland
+562,Zea mays,2022-07-15,27,Low,Not Certified,Netherlands
+669,Glycine max,2024-05-17,26,Low,Not Certified,Saint Kitts and Nevis
+866,Glycine max,2021-09-10,45,Moderate,Certified,Heard Island and McDonald Islands
+374,Triticum aestivum,2023-12-22,7,Moderate,Certified,France
+691,Triticum aestivum,2024-02-12,27,Moderate,Not Certified,Ghana
+454,Triticum aestivum,2022-12-17,36,High,Certified,Tanzania
+351,Oryza sativa,2022-05-10,6,Moderate,Certified,Madagascar
+952,Zea mays,2022-03-18,47,Low,Not Certified,Philippines
+644,Oryza sativa,2020-10-08,49,Moderate,Certified,Palestinian Territory
+285,Zea mays,2020-08-07,16,Moderate,Certified,Mali
+952,Oryza sativa,2020-04-29,35,Low,Not Certified,Moldova
+439,Oryza sativa,2020-07-31,33,High,Not Certified,Montenegro
+326,Oryza sativa,2025-01-28,47,Low,Not Certified,Maldives
+632,Oryza sativa,2020-07-13,19,High,Not Certified,Kenya
+103,Glycine max,2020-04-21,25,Low,Certified,United States of America
+948,Glycine max,2022-08-22,12,None,Not Certified,Pakistan
+381,Glycine max,2021-07-14,23,None,Not Certified,Georgia
+575,Oryza sativa,2023-05-19,23,Low,Not Certified,Ireland
+207,Zea mays,2024-07-11,40,None,Not Certified,Syrian Arab Republic
+425,Oryza sativa,2023-02-28,36,High,Certified,Malaysia
+108,Oryza sativa,2024-01-08,33,Low,Not Certified,Vietnam
+336,Oryza sativa,2022-08-09,42,None,Not Certified,Anguilla
+865,Glycine max,2021-04-14,25,High,Certified,Senegal
+925,Glycine max,2022-09-28,26,Low,Not Certified,Belgium
+66,Oryza sativa,2020-05-22,33,Moderate,Not Certified,Congo
+164,Oryza sativa,2021-11-11,3,None,Certified,Mozambique
+939,Zea mays,2024-11-26,42,Moderate,Not Certified,Germany
+835,Zea mays,2022-11-08,26,Low,Not Certified,Dominica
+259,Glycine max,2023-12-16,49,High,Not Certified,Guadeloupe
+837,Zea mays,2022-10-29,6,High,Certified,Iran
+183,Oryza sativa,2021-04-21,22,None,Not Certified,Cote d'Ivoire
+889,Glycine max,2020-07-07,25,Low,Not Certified,Iceland
+348,Triticum aestivum,2022-02-03,44,Low,Not Certified,Burkina Faso
+952,Zea mays,2023-06-12,12,Moderate,Not Certified,Svalbard & Jan Mayen Islands
+555,Glycine max,2022-05-21,49,High,Not Certified,Timor-Leste
+114,Oryza sativa,2023-06-27,42,Low,Not Certified,Saint Lucia
+237,Glycine max,2024-11-26,46,Moderate,Certified,Greenland
+119,Oryza sativa,2023-06-29,35,Moderate,Certified,Iran
+415,Oryza sativa,2021-04-24,24,Moderate,Certified,Lebanon
+358,Glycine max,2024-09-03,23,High,Not Certified,Gibraltar
+421,Zea mays,2024-02-24,32,None,Certified,Bahrain
+735,Oryza sativa,2020-09-12,21,Low,Certified,Uruguay
+709,Oryza sativa,2023-02-11,32,High,Not Certified,Guinea-Bissau
+905,Oryza sativa,2021-02-18,6,None,Certified,India
+834,Triticum aestivum,2024-08-15,39,High,Not Certified,Luxembourg
+276,Triticum aestivum,2020-12-08,35,Moderate,Certified,Trinidad and Tobago
+496,Oryza sativa,2020-12-19,17,Low,Certified,Tuvalu
+801,Triticum aestivum,2024-12-23,45,Moderate,Not Certified,Tanzania
+534,Zea mays,2024-05-01,29,Moderate,Certified,San Marino
+100,Triticum aestivum,2020-06-05,21,Moderate,Certified,Bahamas
+522,Glycine max,2023-04-25,22,Moderate,Certified,Saint Pierre and Miquelon
+221,Oryza sativa,2023-01-07,40,Moderate,Not Certified,Burkina Faso
+858,Triticum aestivum,2020-07-13,45,Low,Not Certified,India
+431,Glycine max,2024-11-11,6,Low,Not Certified,Guatemala
+986,Triticum aestivum,2021-01-12,10,High,Certified,Honduras
+605,Oryza sativa,2023-01-19,42,Low,Certified,Norfolk Island
+368,Triticum aestivum,2024-11-24,29,None,Certified,Czech Republic
+118,Triticum aestivum,2024-12-13,13,High,Not Certified,Mexico
+590,Oryza sativa,2020-05-08,47,None,Certified,Botswana
+549,Zea mays,2022-08-17,16,None,Certified,Nicaragua
+537,Triticum aestivum,2021-12-26,50,None,Not Certified,Denmark
+983,Zea mays,2023-10-02,30,High,Certified,Angola
+928,Zea mays,2021-05-07,47,High,Certified,Bolivia
+114,Oryza sativa,2023-08-05,48,Low,Not Certified,Thailand
+643,Zea mays,2022-04-21,6,None,Not Certified,Congo
+646,Oryza sativa,2020-12-13,35,High,Not Certified,Ukraine
+99,Triticum aestivum,2020-08-31,5,Low,Certified,Central African Republic
+377,Triticum aestivum,2024-07-31,10,None,Not Certified,Togo
+304,Zea mays,2023-09-09,27,None,Not Certified,Netherlands
+754,Oryza sativa,2020-05-15,40,Low,Certified,Sierra Leone
+340,Glycine max,2023-02-12,7,High,Not Certified,San Marino
+906,Zea mays,2023-11-08,40,Moderate,Certified,Faroe Islands
+363,Oryza sativa,2022-02-21,32,High,Certified,Oman
+1000,Zea mays,2023-08-07,13,None,Certified,Andorra
+873,Zea mays,2022-11-04,35,High,Not Certified,Korea
+570,Oryza sativa,2020-12-14,39,None,Not Certified,Sudan
+216,Triticum aestivum,2023-06-20,9,Low,Not Certified,United States Minor Outlying Islands
+367,Oryza sativa,2024-09-30,29,Moderate,Not Certified,Oman
+267,Oryza sativa,2021-05-21,17,Moderate,Not Certified,Lithuania
+151,Zea mays,2024-09-18,45,None,Certified,United Arab Emirates
+667,Zea mays,2023-12-04,15,High,Not Certified,Antarctica (the territory South of 60 deg S)
+684,Glycine max,2022-11-02,44,Low,Not Certified,Hungary
+56,Oryza sativa,2021-08-24,23,Low,Not Certified,Northern Mariana Islands
+890,Glycine max,2021-12-20,27,None,Not Certified,Saudi Arabia
+362,Zea mays,2020-04-23,27,High,Not Certified,Nepal
+338,Oryza sativa,2023-06-07,29,High,Certified,Cyprus
+901,Glycine max,2020-04-30,17,Low,Certified,Estonia
+244,Triticum aestivum,2022-10-06,27,Moderate,Not Certified,Bouvet Island (Bouvetoya)
+804,Zea mays,2023-05-02,28,Low,Certified,Cook Islands
+197,Zea mays,2021-03-11,16,Low,Not Certified,Guadeloupe
+725,Zea mays,2022-12-10,34,High,Not Certified,French Guiana
+803,Zea mays,2024-12-11,30,Low,Certified,Mauritius
+747,Triticum aestivum,2023-05-06,44,Low,Not Certified,Malaysia
+415,Zea mays,2024-02-01,29,Low,Certified,Mali
+547,Zea mays,2024-03-28,22,Moderate,Not Certified,British Virgin Islands
+369,Zea mays,2024-08-17,45,Low,Not Certified,Mauritius
+91,Zea mays,2020-09-14,37,None,Not Certified,Egypt
+382,Triticum aestivum,2024-02-15,35,High,Not Certified,Benin
+393,Glycine max,2020-06-26,10,None,Certified,India
+978,Zea mays,2023-07-19,49,Low,Not Certified,Solomon Islands
+693,Glycine max,2025-02-20,15,None,Not Certified,Niger
+241,Oryza sativa,2022-08-04,11,High,Certified,Cook Islands
+260,Oryza sativa,2020-08-25,22,None,Certified,Isle of Man
+586,Oryza sativa,2024-08-17,39,None,Not Certified,Fiji
+67,Glycine max,2023-12-11,26,None,Certified,Falkland Islands (Malvinas)
+213,Zea mays,2024-02-24,6,Low,Certified,Congo
+420,Oryza sativa,2020-09-29,23,None,Certified,Niue
+727,Oryza sativa,2021-05-24,38,Low,Not Certified,Kenya
+96,Triticum aestivum,2020-11-05,12,Moderate,Not Certified,Marshall Islands
+977,Glycine max,2021-05-23,42,High,Not Certified,Philippines
+94,Oryza sativa,2021-05-26,50,None,Certified,Georgia
+364,Triticum aestivum,2024-06-08,32,Moderate,Certified,China
+267,Triticum aestivum,2022-01-06,50,Low,Certified,India
+602,Triticum aestivum,2023-01-10,33,Low,Certified,Australia
+630,Glycine max,2025-03-29,26,Moderate,Not Certified,Syrian Arab Republic
+824,Oryza sativa,2020-05-06,17,Moderate,Certified,Andorra
+933,Zea mays,2025-01-06,38,Moderate,Not Certified,Bosnia and Herzegovina
+26,Zea mays,2021-09-02,28,None,Not Certified,Ukraine
+274,Glycine max,2021-05-21,39,None,Certified,Zimbabwe
+757,Zea mays,2023-10-27,44,Moderate,Not Certified,Comoros
+211,Zea mays,2020-12-14,11,Moderate,Certified,Syrian Arab Republic
+511,Oryza sativa,2020-08-05,8,High,Not Certified,Nigeria
+928,Oryza sativa,2022-11-21,37,Low,Certified,Nigeria
+377,Oryza sativa,2023-05-22,19,Low,Not Certified,Poland
+339,Oryza sativa,2023-10-08,49,Moderate,Certified,Vanuatu
+826,Zea mays,2023-06-26,8,Moderate,Not Certified,Ecuador
+784,Oryza sativa,2023-12-25,50,Moderate,Not Certified,Djibouti
+648,Glycine max,2020-09-17,40,Moderate,Certified,Belgium
+278,Oryza sativa,2022-07-30,35,Low,Certified,Heard Island and McDonald Islands
+818,Oryza sativa,2021-08-29,24,None,Certified,Mexico
+459,Zea mays,2023-03-29,4,High,Not Certified,Brazil
+328,Glycine max,2021-03-31,14,Moderate,Certified,Monaco
+861,Triticum aestivum,2024-06-02,17,Moderate,Certified,British Virgin Islands
+966,Zea mays,2023-02-18,48,Low,Certified,Botswana
+891,Glycine max,2024-12-03,15,High,Not Certified,Malawi
+888,Glycine max,2023-03-17,11,High,Certified,Wallis and Futuna
+294,Glycine max,2022-12-09,23,None,Certified,Samoa
+781,Zea mays,2021-01-23,49,High,Not Certified,Malaysia
+196,Glycine max,2020-12-26,19,Low,Certified,Israel
+161,Oryza sativa,2021-04-29,37,Moderate,Certified,Vanuatu
+200,Triticum aestivum,2022-05-02,29,High,Certified,Bouvet Island (Bouvetoya)
+190,Zea mays,2024-07-24,38,None,Certified,Kyrgyz Republic
+615,Zea mays,2020-09-17,18,Low,Certified,Finland
+328,Glycine max,2023-05-12,48,Low,Not Certified,French Southern Territories
+523,Triticum aestivum,2025-02-11,11,High,Certified,Belize
+974,Oryza sativa,2023-05-14,34,High,Certified,Zimbabwe
+185,Oryza sativa,2024-09-15,20,Moderate,Not Certified,Malawi
+406,Oryza sativa,2022-02-06,43,High,Certified,French Guiana
+892,Glycine max,2023-06-18,39,Low,Certified,Congo
+733,Triticum aestivum,2024-04-27,47,Low,Certified,Anguilla
+457,Glycine max,2022-03-19,37,Moderate,Certified,Greenland
+652,Oryza sativa,2023-06-07,5,Moderate,Certified,Trinidad and Tobago
+330,Zea mays,2021-05-24,37,High,Certified,Zimbabwe
+265,Zea mays,2024-03-13,23,Low,Certified,Aruba
+819,Glycine max,2021-10-07,27,Moderate,Not Certified,Fiji
+874,Glycine max,2022-08-04,44,High,Not Certified,India
+360,Oryza sativa,2021-03-13,40,Moderate,Certified,Martinique
+226,Zea mays,2020-09-24,26,High,Not Certified,Cook Islands
+261,Glycine max,2023-08-27,20,Low,Not Certified,Cocos (Keeling) Islands
+504,Oryza sativa,2022-12-12,18,Moderate,Not Certified,Malta
+640,Zea mays,2024-10-12,36,Low,Not Certified,Cayman Islands
+859,Glycine max,2020-09-04,24,Low,Not Certified,Angola
+880,Zea mays,2022-02-17,8,High,Not Certified,British Indian Ocean Territory (Chagos Archipelago)
+519,Oryza sativa,2024-01-19,40,None,Certified,Northern Mariana Islands
+49,Oryza sativa,2022-10-24,13,Low,Certified,Russian Federation
+304,Oryza sativa,2023-10-27,14,None,Not Certified,New Caledonia
+518,Glycine max,2022-03-20,7,Moderate,Certified,Antigua and Barbuda
+782,Zea mays,2024-02-11,8,High,Certified,Eritrea
+912,Zea mays,2021-04-04,28,Low,Certified,Heard Island and McDonald Islands
+904,Glycine max,2021-06-13,23,High,Not Certified,Svalbard & Jan Mayen Islands
+234,Glycine max,2020-04-18,49,High,Certified,Egypt
+449,Triticum aestivum,2022-10-27,44,None,Not Certified,Aruba
+908,Oryza sativa,2024-01-16,33,Moderate,Not Certified,Qatar
+380,Triticum aestivum,2025-02-06,11,High,Certified,Guyana
+483,Glycine max,2021-07-13,10,Moderate,Not Certified,Vanuatu
+811,Glycine max,2022-04-12,44,None,Not Certified,Guatemala
+845,Glycine max,2020-06-08,39,Low,Certified,Singapore
+471,Triticum aestivum,2021-08-29,41,High,Not Certified,Nepal
+661,Zea mays,2024-04-18,29,High,Not Certified,Luxembourg
+284,Oryza sativa,2022-09-18,49,High,Not Certified,Georgia
+973,Triticum aestivum,2022-07-17,8,High,Not Certified,Western Sahara
+251,Triticum aestivum,2022-01-28,38,Moderate,Certified,Malaysia
+267,Triticum aestivum,2023-04-16,5,Moderate,Certified,Christmas Island
+657,Triticum aestivum,2023-08-29,36,Moderate,Certified,Saudi Arabia
+506,Glycine max,2022-09-07,35,High,Not Certified,Georgia
+149,Zea mays,2025-03-10,38,Moderate,Certified,Turkmenistan
+510,Zea mays,2025-01-16,46,High,Certified,United Arab Emirates
+717,Triticum aestivum,2025-03-21,45,Moderate,Certified,Guadeloupe
+419,Triticum aestivum,2023-11-19,13,Moderate,Not Certified,Sierra Leone
+277,Oryza sativa,2020-06-21,12,Low,Not Certified,Argentina
+656,Zea mays,2021-06-13,47,Low,Certified,Uzbekistan
+329,Glycine max,2023-07-09,36,Moderate,Certified,Marshall Islands
+775,Zea mays,2022-05-29,34,Low,Certified,South Africa
+851,Oryza sativa,2020-04-17,12,High,Not Certified,Cote d'Ivoire
+225,Oryza sativa,2025-02-17,15,Moderate,Certified,Solomon Islands
+915,Glycine max,2024-07-05,20,None,Certified,Saint Martin
+519,Zea mays,2020-06-02,12,None,Not Certified,Djibouti
+496,Oryza sativa,2023-12-25,42,None,Not Certified,Niue
+246,Triticum aestivum,2025-03-24,42,High,Certified,Central African Republic
+908,Oryza sativa,2025-04-02,21,None,Certified,Netherlands Antilles
+446,Triticum aestivum,2021-03-09,10,High,Not Certified,United States of America
+192,Glycine max,2021-09-16,35,Low,Not Certified,Bahamas
+968,Zea mays,2025-02-11,11,None,Certified,Guadeloupe
+607,Glycine max,2023-06-03,26,Low,Not Certified,Antarctica (the territory South of 60 deg S)
+329,Triticum aestivum,2020-06-09,20,Moderate,Certified,Guatemala
+394,Glycine max,2020-12-15,26,High,Not Certified,Slovenia
+104,Triticum aestivum,2024-03-07,49,None,Not Certified,Saint Lucia
+74,Oryza sativa,2021-11-28,12,None,Not Certified,Hong Kong
+471,Zea mays,2024-05-01,23,Moderate,Not Certified,Vietnam
+45,Oryza sativa,2023-04-25,49,High,Certified,Trinidad and Tobago
+439,Zea mays,2020-08-21,45,None,Not Certified,Cape Verde
+284,Glycine max,2024-12-22,5,None,Not Certified,Macao
+118,Glycine max,2022-04-27,45,High,Not Certified,Panama
+637,Zea mays,2020-10-18,17,High,Not Certified,Bahrain
+93,Oryza sativa,2022-06-11,28,Low,Not Certified,Pakistan
+264,Glycine max,2022-08-10,20,Moderate,Not Certified,Tuvalu
+694,Triticum aestivum,2021-04-02,27,Moderate,Not Certified,Tuvalu
+874,Triticum aestivum,2023-09-19,16,Low,Certified,Pakistan
+263,Triticum aestivum,2024-02-06,27,High,Not Certified,Iraq
+982,Oryza sativa,2024-10-21,15,High,Not Certified,Greenland
+43,Glycine max,2021-10-13,3,High,Certified,Bangladesh
+843,Zea mays,2024-10-24,44,Moderate,Certified,Bouvet Island (Bouvetoya)
+984,Triticum aestivum,2021-03-31,36,Low,Certified,Liberia
+515,Oryza sativa,2022-10-17,43,High,Certified,Jordan
+193,Glycine max,2023-04-16,46,None,Not Certified,Bermuda
+230,Triticum aestivum,2025-02-01,23,None,Certified,Uganda
+230,Oryza sativa,2021-01-15,35,Low,Not Certified,Benin
+668,Zea mays,2022-03-01,42,High,Not Certified,Nigeria
+917,Zea mays,2021-05-22,35,Moderate,Not Certified,Samoa
+141,Zea mays,2021-06-18,47,Moderate,Certified,Swaziland
+43,Glycine max,2022-06-04,41,None,Not Certified,Spain
+983,Oryza sativa,2020-10-12,41,Low,Certified,Norfolk Island
+626,Glycine max,2023-12-21,9,High,Not Certified,Tajikistan
+814,Zea mays,2023-02-02,27,Moderate,Not Certified,Peru
+978,Oryza sativa,2022-10-10,22,Moderate,Not Certified,Isle of Man
+494,Zea mays,2024-08-28,5,Moderate,Certified,Australia
+884,Glycine max,2021-05-20,32,Low,Certified,Korea
+30,Oryza sativa,2024-10-16,16,Low,Not Certified,Dominican Republic
+953,Oryza sativa,2022-06-20,2,Low,Not Certified,Nepal
+684,Oryza sativa,2020-06-02,32,Low,Not Certified,Cote d'Ivoire
+169,Triticum aestivum,2022-12-21,48,Moderate,Certified,Northern Mariana Islands
+422,Zea mays,2023-07-10,23,High,Not Certified,Chile
+405,Triticum aestivum,2021-09-10,44,None,Certified,Denmark
+43,Zea mays,2021-03-12,49,None,Certified,Uganda
+787,Oryza sativa,2020-09-23,28,Low,Certified,South Georgia and the South Sandwich Islands
+767,Triticum aestivum,2021-11-07,48,None,Certified,Croatia
+257,Triticum aestivum,2024-01-28,24,High,Certified,Saint Pierre and Miquelon
+978,Glycine max,2022-12-23,17,Low,Not Certified,Saint Pierre and Miquelon
+509,Glycine max,2020-11-29,49,Moderate,Certified,Czech Republic
+848,Zea mays,2021-07-09,13,High,Not Certified,Mauritius
+409,Glycine max,2023-05-07,31,High,Not Certified,Niger
+427,Oryza sativa,2021-11-08,11,Low,Not Certified,El Salvador
+884,Triticum aestivum,2023-03-26,30,High,Not Certified,Wallis and Futuna
+780,Triticum aestivum,2023-04-27,37,None,Certified,Egypt
+924,Triticum aestivum,2023-06-04,47,High,Not Certified,Philippines
+286,Triticum aestivum,2021-06-02,29,None,Certified,Nigeria
+521,Triticum aestivum,2023-04-16,21,None,Not Certified,Reunion
+471,Zea mays,2020-04-11,17,High,Not Certified,El Salvador
+426,Oryza sativa,2023-09-14,38,Moderate,Not Certified,United States Virgin Islands
+205,Zea mays,2022-05-30,25,Low,Certified,Japan
+382,Zea mays,2023-02-15,2,Moderate,Not Certified,Mayotte
+426,Oryza sativa,2023-11-07,8,None,Not Certified,Guyana
+441,Zea mays,2023-01-12,4,None,Certified,Philippines
+119,Zea mays,2021-12-28,14,None,Not Certified,Lithuania
+365,Oryza sativa,2022-09-06,34,Low,Certified,Latvia
+416,Glycine max,2023-11-14,47,High,Not Certified,Cyprus
+19,Oryza sativa,2024-03-09,27,Low,Certified,Benin
+785,Triticum aestivum,2021-04-19,30,High,Certified,Anguilla
+984,Triticum aestivum,2020-08-30,43,None,Not Certified,Andorra
+503,Oryza sativa,2021-08-28,28,Low,Certified,Djibouti
+795,Glycine max,2023-12-21,22,Moderate,Not Certified,Panama
+412,Triticum aestivum,2022-11-23,7,Moderate,Certified,Hungary
+456,Zea mays,2022-10-05,32,Low,Not Certified,Denmark
+158,Oryza sativa,2020-07-01,48,None,Certified,Madagascar
+513,Triticum aestivum,2024-05-06,18,Moderate,Not Certified,Afghanistan
+139,Triticum aestivum,2024-04-27,37,High,Certified,Maldives
+563,Triticum aestivum,2022-03-11,29,None,Not Certified,Paraguay
+416,Glycine max,2022-07-19,38,Moderate,Not Certified,Japan
+35,Oryza sativa,2023-06-08,46,High,Certified,Croatia
+189,Glycine max,2021-10-11,3,Moderate,Not Certified,Kuwait
+599,Zea mays,2021-03-09,3,Moderate,Certified,Anguilla
+105,Zea mays,2022-07-15,16,Low,Not Certified,Turks and Caicos Islands
+80,Glycine max,2023-04-15,23,None,Not Certified,Belarus
+947,Glycine max,2024-10-22,48,Moderate,Certified,Mozambique
+190,Glycine max,2024-06-10,42,None,Not Certified,Mexico
+992,Glycine max,2021-01-30,18,None,Not Certified,Greenland
+371,Glycine max,2021-10-22,3,Low,Certified,Czech Republic
+261,Zea mays,2025-01-05,49,Moderate,Certified,Burkina Faso
+253,Oryza sativa,2021-02-21,6,Low,Certified,Pakistan
+658,Zea mays,2023-09-20,27,None,Certified,Argentina
+725,Oryza sativa,2022-02-27,47,High,Not Certified,Bolivia
+47,Glycine max,2024-06-16,23,Moderate,Not Certified,Vietnam
+382,Zea mays,2024-02-01,39,High,Certified,Reunion
+882,Oryza sativa,2023-04-05,2,Low,Not Certified,Svalbard & Jan Mayen Islands
+29,Glycine max,2023-10-16,17,None,Not Certified,Saint Lucia
+734,Oryza sativa,2021-08-15,4,Low,Certified,Niger
+415,Zea mays,2024-09-21,33,Low,Certified,Holy See (Vatican City State)
+257,Zea mays,2025-02-05,32,Low,Certified,Sudan
+660,Glycine max,2021-01-11,16,Moderate,Not Certified,Palestinian Territory
+381,Glycine max,2021-05-23,16,Low,Certified,Suriname
+722,Glycine max,2020-05-17,34,Moderate,Not Certified,Latvia
+358,Oryza sativa,2021-01-25,2,High,Certified,Guatemala
+64,Oryza sativa,2020-12-08,40,Low,Not Certified,Norway
+825,Oryza sativa,2025-01-16,17,None,Not Certified,Korea
+275,Oryza sativa,2025-03-06,33,None,Certified,Reunion
+208,Glycine max,2021-09-08,22,Low,Not Certified,Uzbekistan
+156,Triticum aestivum,2023-01-15,24,High,Not Certified,Pitcairn Islands
+486,Zea mays,2023-08-31,40,None,Certified,Afghanistan
+403,Triticum aestivum,2024-02-14,39,Moderate,Certified,Mauritius
+985,Triticum aestivum,2023-08-12,43,Low,Not Certified,Ukraine
+686,Triticum aestivum,2024-03-20,17,None,Not Certified,Heard Island and McDonald Islands
+966,Oryza sativa,2024-03-05,23,None,Certified,United Arab Emirates
+806,Zea mays,2023-01-24,39,Moderate,Certified,New Caledonia
+935,Zea mays,2022-01-28,20,High,Not Certified,Marshall Islands
+240,Zea mays,2021-03-05,49,High,Certified,Singapore
+616,Zea mays,2024-05-13,17,Low,Certified,Bangladesh
+890,Triticum aestivum,2023-08-28,38,Low,Certified,Comoros
+175,Triticum aestivum,2021-07-23,24,Low,Not Certified,Greenland
+552,Zea mays,2025-03-05,49,High,Not Certified,United States Minor Outlying Islands
+210,Triticum aestivum,2020-06-28,30,None,Certified,Mauritius
+982,Oryza sativa,2021-10-21,29,Low,Not Certified,Botswana
+561,Triticum aestivum,2024-04-10,4,None,Not Certified,French Guiana
+531,Glycine max,2022-11-21,45,Low,Not Certified,Micronesia
+818,Glycine max,2023-10-03,16,None,Not Certified,Macao
+158,Triticum aestivum,2025-03-14,6,Moderate,Not Certified,Suriname
+24,Glycine max,2025-01-29,48,High,Certified,United States Virgin Islands
+282,Triticum aestivum,2024-02-10,18,Moderate,Not Certified,South Georgia and the South Sandwich Islands
+490,Zea mays,2020-10-07,23,Moderate,Not Certified,Macao
+300,Oryza sativa,2024-08-09,26,None,Not Certified,Haiti
+599,Triticum aestivum,2021-11-19,29,Moderate,Certified,Jersey
+905,Glycine max,2023-01-05,48,None,Not Certified,Guyana
+453,Zea mays,2025-01-24,20,Low,Certified,Solomon Islands
+536,Oryza sativa,2023-11-08,28,None,Certified,Italy
+168,Glycine max,2022-09-29,42,None,Not Certified,Central African Republic
+667,Zea mays,2023-03-27,3,Moderate,Certified,Svalbard & Jan Mayen Islands
+739,Glycine max,2020-12-27,45,High,Not Certified,Australia
+316,Zea mays,2021-12-14,10,High,Not Certified,Reunion
+148,Oryza sativa,2024-04-02,36,High,Certified,Antigua and Barbuda
+332,Zea mays,2022-03-20,38,High,Certified,Heard Island and McDonald Islands
+680,Triticum aestivum,2022-11-10,37,Low,Not Certified,Marshall Islands
+231,Zea mays,2023-06-27,33,Moderate,Certified,Anguilla
+528,Zea mays,2024-05-06,28,High,Certified,Cote d'Ivoire
+814,Glycine max,2023-10-23,30,High,Certified,Swaziland
+548,Glycine max,2020-07-23,16,None,Not Certified,Indonesia
+940,Glycine max,2021-05-18,6,Low,Not Certified,Qatar
+920,Glycine max,2022-11-30,30,High,Not Certified,Ukraine
+788,Oryza sativa,2023-09-18,39,None,Certified,Timor-Leste
+51,Triticum aestivum,2025-02-05,34,High,Not Certified,Mali
+356,Oryza sativa,2021-05-03,14,Low,Certified,Uzbekistan
+377,Zea mays,2024-08-04,2,High,Certified,Northern Mariana Islands
+475,Triticum aestivum,2022-04-09,17,Moderate,Not Certified,Ecuador
+547,Triticum aestivum,2021-09-24,40,High,Not Certified,Tanzania
+60,Glycine max,2022-02-09,39,None,Not Certified,Barbados
+655,Oryza sativa,2021-12-03,22,None,Not Certified,Latvia
+346,Glycine max,2022-03-12,30,Moderate,Certified,Christmas Island
+257,Triticum aestivum,2021-10-13,35,Moderate,Not Certified,United Arab Emirates
+835,Triticum aestivum,2022-07-21,42,Low,Not Certified,France
+987,Glycine max,2025-01-10,12,High,Certified,Czech Republic
+206,Glycine max,2022-03-05,5,Moderate,Certified,Sri Lanka
+296,Oryza sativa,2021-02-10,43,None,Certified,Montserrat
+492,Zea mays,2024-10-15,11,Moderate,Not Certified,Nauru
+135,Triticum aestivum,2023-04-28,3,Low,Certified,Tuvalu
+173,Oryza sativa,2025-04-01,20,Low,Certified,Benin
+546,Triticum aestivum,2024-05-29,40,Moderate,Certified,Italy
+739,Triticum aestivum,2021-06-20,5,None,Not Certified,Denmark
+727,Zea mays,2025-02-16,37,Moderate,Not Certified,Netherlands Antilles
+560,Triticum aestivum,2024-08-22,33,Moderate,Certified,Moldova
+248,Glycine max,2024-06-04,47,Moderate,Certified,Italy
+89,Glycine max,2022-08-18,33,Low,Not Certified,Pitcairn Islands
+318,Zea mays,2022-12-29,35,Moderate,Certified,Jordan
+910,Glycine max,2020-05-13,50,None,Not Certified,Vanuatu
+791,Zea mays,2022-11-26,2,High,Not Certified,Papua New Guinea
+287,Zea mays,2025-02-07,33,Moderate,Not Certified,Mauritania
+18,Triticum aestivum,2024-08-13,50,None,Certified,Svalbard & Jan Mayen Islands
+321,Glycine max,2023-12-28,49,High,Not Certified,Latvia
+153,Oryza sativa,2024-03-07,34,Low,Certified,Lebanon
+878,Triticum aestivum,2022-12-27,10,Low,Certified,Tanzania
+923,Glycine max,2023-04-08,23,Moderate,Certified,Mauritius
+896,Oryza sativa,2022-10-31,17,Moderate,Certified,Jersey
+133,Oryza sativa,2021-10-08,6,High,Certified,Mozambique
+108,Zea mays,2022-12-15,50,None,Certified,Qatar
+495,Oryza sativa,2021-05-11,36,Moderate,Certified,Cuba
+94,Oryza sativa,2024-10-07,50,Low,Certified,Fiji
+814,Zea mays,2023-07-26,41,High,Certified,Haiti
+815,Oryza sativa,2020-04-21,9,Low,Not Certified,United States Minor Outlying Islands
+828,Triticum aestivum,2022-12-30,28,Low,Not Certified,Armenia
+178,Zea mays,2022-11-28,15,Moderate,Certified,Faroe Islands
+794,Glycine max,2023-12-26,41,High,Not Certified,Vanuatu
+363,Oryza sativa,2021-09-09,19,Low,Certified,Turkmenistan
+521,Zea mays,2023-03-31,35,High,Certified,Guinea
+373,Triticum aestivum,2023-02-09,41,Low,Not Certified,India
+153,Oryza sativa,2024-08-10,18,High,Not Certified,Guernsey
+429,Triticum aestivum,2024-11-12,10,Low,Not Certified,Papua New Guinea
+133,Oryza sativa,2020-04-11,42,Moderate,Not Certified,Israel
+839,Glycine max,2023-12-05,47,Low,Not Certified,British Indian Ocean Territory (Chagos Archipelago)
+630,Glycine max,2024-10-17,47,Low,Not Certified,Singapore
+193,Glycine max,2022-10-28,21,Moderate,Certified,Pitcairn Islands
+830,Oryza sativa,2023-10-14,13,High,Not Certified,Iran
+486,Zea mays,2023-03-11,11,None,Certified,Morocco
+225,Glycine max,2024-03-03,8,Moderate,Not Certified,Montserrat
+916,Oryza sativa,2023-10-26,7,None,Not Certified,Brunei Darussalam
+778,Triticum aestivum,2022-10-14,37,High,Not Certified,France
+489,Zea mays,2022-04-15,41,Moderate,Certified,Tokelau
+214,Triticum aestivum,2021-07-22,8,Moderate,Not Certified,Guam
+991,Glycine max,2024-01-27,8,Low,Not Certified,Saint Barthelemy
+906,Triticum aestivum,2024-09-09,49,Low,Certified,Tonga
+418,Zea mays,2024-06-01,17,High,Not Certified,Thailand
+594,Zea mays,2024-06-18,39,Low,Certified,Dominican Republic
+78,Triticum aestivum,2023-11-16,33,None,Certified,North Macedonia
+166,Zea mays,2020-09-19,48,Low,Not Certified,Honduras
+216,Zea mays,2023-06-20,16,Low,Certified,Panama
+132,Oryza sativa,2021-06-22,31,Low,Not Certified,Tuvalu
+723,Glycine max,2024-02-05,27,None,Not Certified,Vietnam
+820,Zea mays,2024-02-08,50,Low,Not Certified,Denmark
+153,Triticum aestivum,2022-07-10,29,High,Not Certified,Montenegro
+208,Glycine max,2023-07-06,35,High,Not Certified,Saint Kitts and Nevis
+161,Oryza sativa,2022-06-13,16,Low,Certified,Western Sahara
+521,Oryza sativa,2021-12-28,18,Low,Not Certified,Senegal
+381,Zea mays,2023-10-19,13,Moderate,Not Certified,Jersey
+354,Triticum aestivum,2020-12-08,6,None,Not Certified,Benin
+130,Zea mays,2021-05-04,13,High,Certified,Lithuania
+981,Triticum aestivum,2021-05-22,3,None,Not Certified,Montserrat
+832,Oryza sativa,2022-04-05,12,High,Not Certified,Ghana
+384,Oryza sativa,2023-03-25,34,None,Not Certified,Svalbard & Jan Mayen Islands
+245,Zea mays,2022-11-19,8,Low,Certified,Djibouti
+637,Zea mays,2021-06-21,48,Low,Certified,Bolivia
+606,Zea mays,2022-04-26,43,Low,Not Certified,Oman
+614,Glycine max,2023-07-05,9,Moderate,Certified,Libyan Arab Jamahiriya
+309,Zea mays,2023-12-20,44,High,Not Certified,Cocos (Keeling) Islands
+658,Zea mays,2020-05-19,41,None,Not Certified,Vanuatu
+590,Zea mays,2020-07-30,8,Low,Not Certified,Guam
+182,Triticum aestivum,2021-01-07,43,High,Certified,Latvia
+514,Oryza sativa,2022-06-14,2,High,Certified,Taiwan
+404,Triticum aestivum,2023-09-24,7,High,Certified,Mozambique
+715,Oryza sativa,2023-05-30,22,None,Certified,Montserrat
+10,Oryza sativa,2024-01-05,10,None,Certified,Hungary
+294,Zea mays,2021-10-02,6,None,Certified,Norfolk Island
+608,Zea mays,2021-01-25,34,High,Certified,French Polynesia
+759,Glycine max,2024-01-12,47,Low,Certified,Fiji
+447,Triticum aestivum,2022-12-21,30,Low,Certified,Bangladesh
+558,Triticum aestivum,2022-09-24,29,High,Not Certified,Jamaica
+615,Oryza sativa,2021-11-18,28,None,Certified,Egypt
+10,Glycine max,2021-10-17,41,None,Certified,Trinidad and Tobago
+258,Triticum aestivum,2021-11-30,18,High,Certified,Antarctica (the territory South of 60 deg S)
+156,Glycine max,2022-02-04,10,Low,Certified,French Polynesia
+678,Triticum aestivum,2022-07-17,2,None,Certified,French Guiana
+878,Zea mays,2024-08-26,50,High,Not Certified,Greenland
+594,Oryza sativa,2022-09-13,47,High,Not Certified,Malta
+431,Triticum aestivum,2025-03-02,5,None,Certified,Israel
+969,Zea mays,2024-09-05,37,Moderate,Certified,Isle of Man
+926,Oryza sativa,2023-11-17,47,High,Not Certified,Qatar
+559,Oryza sativa,2025-03-01,31,Low,Not Certified,Bermuda
+598,Glycine max,2022-05-30,24,Moderate,Certified,South Africa
+160,Triticum aestivum,2023-01-27,33,Moderate,Not Certified,Ukraine
+505,Oryza sativa,2023-04-10,29,High,Certified,Botswana
+109,Oryza sativa,2022-10-29,29,High,Certified,Cyprus
+943,Oryza sativa,2023-10-01,11,High,Certified,Iran
+450,Triticum aestivum,2022-01-24,23,High,Certified,Aruba
+893,Glycine max,2023-12-12,35,None,Not Certified,Honduras
+440,Zea mays,2024-03-19,31,Moderate,Certified,Iran
+36,Triticum aestivum,2025-01-22,48,High,Not Certified,Georgia
+637,Triticum aestivum,2023-09-26,36,None,Not Certified,Congo
+230,Glycine max,2021-10-12,34,Low,Not Certified,Antigua and Barbuda
+715,Zea mays,2024-04-27,49,Moderate,Certified,Montenegro
+334,Oryza sativa,2021-05-20,21,Low,Certified,Iceland
+186,Triticum aestivum,2023-12-23,36,Low,Certified,Argentina
+608,Glycine max,2021-08-03,22,Moderate,Certified,Saint Lucia
+391,Oryza sativa,2025-04-09,31,Low,Not Certified,British Virgin Islands
+504,Glycine max,2023-09-09,6,None,Certified,Luxembourg
+365,Triticum aestivum,2022-03-15,41,Low,Not Certified,Nigeria
+66,Triticum aestivum,2022-05-09,29,None,Certified,Dominica
+452,Zea mays,2020-08-11,4,Moderate,Not Certified,Costa Rica
+556,Glycine max,2025-02-28,33,None,Not Certified,American Samoa
+846,Glycine max,2024-07-22,43,High,Certified,Cuba
+109,Glycine max,2020-11-04,7,Moderate,Certified,Sweden
+252,Zea mays,2025-01-16,16,None,Not Certified,Korea
+505,Glycine max,2021-11-11,33,None,Not Certified,Isle of Man
+120,Zea mays,2024-02-09,7,Low,Not Certified,Christmas Island
+792,Triticum aestivum,2023-09-20,47,High,Certified,Bolivia
+687,Zea mays,2021-09-02,44,None,Not Certified,Dominica
+934,Glycine max,2023-01-28,50,High,Not Certified,Samoa
+279,Triticum aestivum,2024-08-30,5,High,Certified,Congo
+299,Triticum aestivum,2020-06-03,9,None,Not Certified,Wallis and Futuna
+588,Triticum aestivum,2023-10-17,30,Moderate,Certified,Syrian Arab Republic
+806,Triticum aestivum,2024-07-01,16,Moderate,Not Certified,Swaziland
+559,Triticum aestivum,2023-03-24,6,None,Not Certified,Guinea-Bissau
+224,Triticum aestivum,2024-07-03,30,Moderate,Not Certified,Congo
+395,Glycine max,2020-12-21,30,Moderate,Not Certified,Andorra
+864,Triticum aestivum,2022-06-04,19,None,Not Certified,Gibraltar
+603,Glycine max,2023-06-07,45,High,Certified,Congo
+136,Triticum aestivum,2021-12-29,42,Moderate,Certified,Eritrea
+322,Triticum aestivum,2023-04-24,42,High,Not Certified,Lebanon
+194,Glycine max,2022-03-19,18,High,Not Certified,Falkland Islands (Malvinas)
+669,Triticum aestivum,2022-02-16,44,Moderate,Not Certified,San Marino
+587,Oryza sativa,2021-10-17,18,Low,Not Certified,Ghana
+292,Zea mays,2022-01-31,14,Moderate,Not Certified,Libyan Arab Jamahiriya
+384,Triticum aestivum,2024-07-29,19,Low,Certified,Myanmar
+865,Oryza sativa,2022-03-26,10,High,Not Certified,Aruba
+476,Triticum aestivum,2024-03-01,3,Moderate,Certified,Angola
+249,Zea mays,2021-06-06,44,Low,Not Certified,Burkina Faso
+878,Oryza sativa,2024-11-03,45,None,Not Certified,Sweden
+63,Glycine max,2022-10-28,9,Low,Not Certified,Moldova
+881,Glycine max,2023-09-14,19,Low,Certified,Anguilla
+755,Zea mays,2023-07-12,15,High,Not Certified,Lao People's Democratic Republic
+750,Triticum aestivum,2024-06-29,17,Moderate,Certified,Dominica
+543,Oryza sativa,2022-01-07,25,Low,Not Certified,Vanuatu
+56,Triticum aestivum,2024-03-27,27,Moderate,Not Certified,Benin
+730,Glycine max,2021-06-29,4,Moderate,Certified,Jordan
+529,Zea mays,2020-09-19,35,Low,Not Certified,Malawi
+234,Triticum aestivum,2021-05-25,28,None,Certified,Australia
+111,Oryza sativa,2020-06-15,31,None,Not Certified,Bolivia
+842,Glycine max,2024-06-29,48,High,Not Certified,Morocco
+249,Triticum aestivum,2023-09-08,44,None,Not Certified,France
+63,Triticum aestivum,2022-10-04,24,Low,Certified,Saint Kitts and Nevis
+479,Triticum aestivum,2024-05-12,20,Moderate,Certified,Guadeloupe
+882,Oryza sativa,2025-03-05,9,Moderate,Certified,Angola
+257,Zea mays,2024-07-31,3,High,Not Certified,Slovenia
+701,Triticum aestivum,2021-04-28,30,High,Certified,Kuwait
+30,Zea mays,2024-08-23,40,Low,Certified,Malta
+734,Oryza sativa,2024-11-19,15,High,Not Certified,Jamaica
+271,Triticum aestivum,2024-11-20,22,High,Not Certified,Anguilla
+725,Oryza sativa,2023-06-01,16,High,Certified,Vietnam
+673,Oryza sativa,2020-04-16,4,None,Certified,Cote d'Ivoire
+515,Oryza sativa,2023-07-20,11,Moderate,Not Certified,Saudi Arabia
+633,Triticum aestivum,2020-07-20,2,Low,Certified,Egypt
+181,Glycine max,2024-10-07,29,None,Certified,Guam
+329,Glycine max,2021-01-16,38,None,Certified,Samoa
+895,Zea mays,2024-03-16,18,Low,Certified,Mongolia
+983,Oryza sativa,2024-03-04,6,Low,Certified,Malawi
+372,Zea mays,2022-06-30,33,Moderate,Not Certified,Uruguay
+278,Oryza sativa,2020-07-29,24,Low,Certified,India
+632,Zea mays,2024-10-14,38,High,Not Certified,Saint Lucia
+52,Zea mays,2021-03-28,21,Low,Not Certified,Bulgaria
+946,Oryza sativa,2020-11-22,41,Low,Not Certified,United Kingdom
+488,Oryza sativa,2021-09-03,36,Moderate,Certified,Germany
+85,Glycine max,2023-03-13,19,Low,Not Certified,Guernsey
+271,Glycine max,2020-11-27,38,None,Certified,Jersey
+183,Triticum aestivum,2023-03-23,30,Moderate,Not Certified,Uruguay
+907,Glycine max,2023-12-05,26,High,Not Certified,Germany
+874,Glycine max,2021-11-30,46,None,Certified,Nigeria
+359,Oryza sativa,2024-12-23,41,Moderate,Not Certified,Bouvet Island (Bouvetoya)
+908,Glycine max,2025-02-26,6,Moderate,Not Certified,Antigua and Barbuda
+844,Triticum aestivum,2023-08-24,48,Moderate,Not Certified,Micronesia
+935,Glycine max,2022-06-27,33,Low,Certified,Cameroon
+647,Oryza sativa,2021-01-23,26,None,Certified,Saint Barthelemy
+370,Glycine max,2020-05-22,42,Low,Not Certified,Cuba
+654,Glycine max,2020-08-08,23,Moderate,Certified,Bosnia and Herzegovina
+218,Oryza sativa,2021-10-22,7,None,Certified,Central African Republic
+360,Triticum aestivum,2024-02-11,6,None,Certified,Togo
+19,Glycine max,2025-02-05,33,Low,Not Certified,Norfolk Island
+121,Triticum aestivum,2020-12-10,4,High,Certified,Oman
+177,Oryza sativa,2023-12-10,28,High,Not Certified,Benin
+609,Oryza sativa,2023-07-22,45,Moderate,Not Certified,Burkina Faso
+376,Triticum aestivum,2020-06-20,10,Low,Certified,Netherlands
+240,Triticum aestivum,2021-12-29,42,None,Not Certified,Afghanistan
+237,Oryza sativa,2020-04-16,26,Low,Not Certified,Hong Kong
+81,Glycine max,2024-06-24,33,High,Not Certified,Tokelau
+511,Zea mays,2024-02-08,15,Moderate,Certified,North Macedonia
+822,Oryza sativa,2023-05-04,9,Moderate,Certified,Saint Pierre and Miquelon
+411,Zea mays,2020-10-27,16,Moderate,Not Certified,Samoa
+105,Oryza sativa,2021-07-10,29,Moderate,Not Certified,San Marino
+250,Glycine max,2023-02-06,28,Moderate,Not Certified,Egypt
+609,Oryza sativa,2023-08-09,45,Low,Not Certified,Pitcairn Islands
+17,Oryza sativa,2022-04-14,50,Moderate,Not Certified,Paraguay
+923,Zea mays,2024-04-22,35,None,Not Certified,Cuba
+691,Triticum aestivum,2024-07-29,8,Low,Certified,Mauritius
+245,Zea mays,2021-03-10,2,None,Certified,United Arab Emirates
+588,Triticum aestivum,2022-11-07,50,Low,Certified,Korea
+187,Glycine max,2022-02-20,50,Moderate,Certified,Cuba
+916,Zea mays,2021-05-28,18,Low,Not Certified,Samoa
+67,Zea mays,2024-12-16,20,Moderate,Not Certified,Sudan
+324,Triticum aestivum,2023-12-01,26,None,Not Certified,Gambia
+985,Zea mays,2023-03-16,34,Moderate,Certified,Ukraine
+868,Glycine max,2021-02-17,7,Moderate,Certified,Guinea
+794,Triticum aestivum,2022-11-07,20,Moderate,Not Certified,Northern Mariana Islands
+657,Zea mays,2023-05-10,36,Moderate,Not Certified,Cook Islands
+947,Oryza sativa,2021-02-27,26,High,Not Certified,Western Sahara
+575,Triticum aestivum,2020-10-23,9,Moderate,Certified,Wallis and Futuna
+19,Glycine max,2022-03-05,22,None,Certified,Cayman Islands
+116,Zea mays,2023-02-01,29,Low,Certified,Belgium
+864,Oryza sativa,2022-09-14,43,None,Certified,Taiwan
+415,Glycine max,2023-02-03,9,Moderate,Certified,Western Sahara
+108,Triticum aestivum,2021-08-07,44,None,Certified,Liechtenstein
+75,Zea mays,2021-04-17,7,Low,Certified,Northern Mariana Islands
+974,Glycine max,2021-06-12,3,Moderate,Certified,Western Sahara
+188,Oryza sativa,2021-01-15,18,Low,Certified,Guadeloupe
+421,Oryza sativa,2022-05-26,19,None,Certified,Antarctica (the territory South of 60 deg S)
+58,Zea mays,2021-01-26,8,Low,Not Certified,Western Sahara
+649,Glycine max,2023-05-20,40,Low,Not Certified,Yemen
+17,Glycine max,2022-09-14,10,Low,Certified,Peru
+609,Oryza sativa,2021-05-02,20,High,Certified,Uzbekistan
+175,Zea mays,2022-04-09,34,None,Certified,Singapore
+325,Triticum aestivum,2021-12-06,40,Low,Not Certified,British Virgin Islands
+770,Glycine max,2024-10-14,31,None,Not Certified,Wallis and Futuna
+447,Oryza sativa,2024-03-31,21,Low,Not Certified,Guinea-Bissau
+740,Glycine max,2021-11-15,12,High,Not Certified,Kazakhstan
+861,Zea mays,2024-03-31,8,Moderate,Not Certified,Luxembourg
+904,Zea mays,2023-06-19,38,High,Not Certified,Nauru
+655,Glycine max,2024-11-18,38,None,Not Certified,China
+720,Zea mays,2024-12-05,17,Low,Not Certified,Jersey
+380,Oryza sativa,2021-02-22,17,Moderate,Certified,Iran
+547,Triticum aestivum,2021-07-30,5,Moderate,Not Certified,Taiwan
+53,Oryza sativa,2021-11-04,18,None,Not Certified,Bosnia and Herzegovina
+360,Triticum aestivum,2024-01-18,13,None,Certified,North Macedonia
+374,Triticum aestivum,2024-03-13,19,Moderate,Certified,Yemen
+398,Zea mays,2024-09-09,30,Moderate,Not Certified,Tokelau
+954,Glycine max,2020-11-24,12,Moderate,Certified,Anguilla
+196,Oryza sativa,2021-09-27,22,High,Not Certified,Singapore
+63,Oryza sativa,2023-04-20,5,None,Not Certified,Costa Rica
+738,Oryza sativa,2020-08-05,24,Moderate,Not Certified,Grenada
+90,Oryza sativa,2021-12-23,34,None,Certified,Algeria
+738,Zea mays,2022-02-09,38,Moderate,Certified,Peru
+634,Glycine max,2022-07-25,39,High,Certified,Libyan Arab Jamahiriya
+215,Oryza sativa,2023-06-21,2,Low,Certified,Uganda
+301,Triticum aestivum,2024-10-18,18,None,Certified,Togo
+576,Oryza sativa,2024-10-16,38,None,Certified,United States Virgin Islands
+337,Glycine max,2022-08-15,11,High,Certified,Guam
+131,Zea mays,2025-04-08,21,High,Certified,Serbia
+127,Triticum aestivum,2023-12-09,18,High,Not Certified,Indonesia
+566,Zea mays,2023-02-06,24,Moderate,Certified,Liberia
+601,Oryza sativa,2022-11-24,7,None,Certified,Iraq
+235,Triticum aestivum,2021-01-28,34,High,Certified,Vanuatu
+942,Oryza sativa,2020-10-11,37,None,Not Certified,Gambia
+886,Glycine max,2020-11-22,16,Moderate,Certified,Switzerland
+358,Glycine max,2022-12-12,20,High,Not Certified,Uganda
+693,Triticum aestivum,2025-03-17,28,None,Not Certified,New Caledonia
+528,Oryza sativa,2022-09-22,35,Low,Not Certified,Sierra Leone
+480,Zea mays,2023-02-07,35,None,Not Certified,Angola
+18,Oryza sativa,2023-12-05,13,None,Certified,Palestinian Territory
+172,Zea mays,2022-03-24,45,Moderate,Certified,Bangladesh
+938,Zea mays,2025-02-19,42,High,Certified,Guinea-Bissau
+316,Glycine max,2021-10-29,10,Moderate,Certified,Panama
+809,Zea mays,2021-06-11,47,Low,Certified,Afghanistan
+360,Glycine max,2020-11-01,36,Low,Certified,Comoros
+998,Zea mays,2022-10-22,2,High,Not Certified,Uganda
+110,Zea mays,2022-11-01,25,Low,Not Certified,Saint Lucia
+807,Zea mays,2022-08-09,31,High,Certified,Saint Helena
+461,Oryza sativa,2024-03-01,37,High,Not Certified,Bahrain
+589,Triticum aestivum,2023-12-25,3,Moderate,Not Certified,Belgium
+409,Zea mays,2023-05-17,4,Moderate,Certified,Nigeria
+339,Zea mays,2024-08-16,15,Moderate,Certified,Sweden
+944,Zea mays,2023-07-04,34,None,Not Certified,Monaco
+951,Triticum aestivum,2022-09-06,16,High,Certified,United States Virgin Islands
+641,Triticum aestivum,2022-03-13,14,None,Certified,Somalia
+96,Oryza sativa,2022-07-10,12,Low,Not Certified,Trinidad and Tobago
+142,Oryza sativa,2024-11-22,22,High,Not Certified,French Southern Territories
+306,Triticum aestivum,2023-10-12,26,None,Certified,United Kingdom
+410,Glycine max,2025-02-06,44,Moderate,Not Certified,Botswana
+450,Triticum aestivum,2024-12-28,36,High,Certified,Cuba
+593,Triticum aestivum,2024-12-31,29,Low,Certified,Netherlands Antilles
+11,Zea mays,2021-10-11,7,Moderate,Certified,Korea
+607,Oryza sativa,2021-10-08,27,Moderate,Certified,Dominican Republic
+487,Zea mays,2022-10-29,47,High,Not Certified,North Macedonia
+71,Glycine max,2024-03-05,17,None,Certified,Zambia
+53,Oryza sativa,2021-01-07,3,High,Not Certified,Colombia
+769,Zea mays,2024-12-25,20,Low,Certified,Uruguay
+304,Zea mays,2021-09-20,43,Moderate,Not Certified,Sri Lanka
+143,Glycine max,2025-03-05,42,None,Not Certified,Latvia
+284,Glycine max,2020-10-18,47,Low,Certified,Poland
+758,Triticum aestivum,2020-11-12,44,None,Not Certified,Colombia
+653,Triticum aestivum,2023-02-12,25,High,Certified,Finland
+932,Oryza sativa,2022-07-02,31,Moderate,Not Certified,New Caledonia
+37,Triticum aestivum,2023-05-29,50,None,Certified,Mexico
+837,Glycine max,2022-12-16,14,Low,Certified,Greenland
+617,Triticum aestivum,2020-12-01,31,Low,Certified,Libyan Arab Jamahiriya
+385,Zea mays,2022-12-06,11,Low,Certified,Iceland
+764,Oryza sativa,2021-01-06,8,Low,Not Certified,Thailand
+745,Oryza sativa,2023-09-20,34,None,Not Certified,Iran
+131,Oryza sativa,2022-08-28,48,Low,Certified,Albania
+874,Oryza sativa,2023-05-30,48,Low,Not Certified,Hong Kong
+273,Triticum aestivum,2021-08-20,37,High,Not Certified,Yemen
+785,Zea mays,2021-08-14,17,Moderate,Certified,Malawi
+769,Triticum aestivum,2021-05-09,28,None,Certified,Ethiopia
+532,Triticum aestivum,2023-03-15,43,High,Certified,Finland
+570,Glycine max,2021-05-19,21,None,Not Certified,Spain
+402,Zea mays,2022-06-01,28,High,Certified,Panama
+354,Zea mays,2024-06-03,6,None,Certified,Dominica
+799,Oryza sativa,2021-04-25,39,Low,Not Certified,Morocco
+311,Oryza sativa,2020-09-30,26,None,Certified,Tuvalu
+782,Oryza sativa,2021-09-06,31,High,Certified,Armenia
+587,Triticum aestivum,2021-06-11,21,High,Certified,Cayman Islands
+82,Zea mays,2024-01-09,16,None,Not Certified,Honduras
+959,Zea mays,2023-12-15,47,High,Certified,Mozambique
+922,Triticum aestivum,2020-05-10,7,Moderate,Certified,Ghana
+602,Zea mays,2020-09-30,27,Moderate,Not Certified,Ireland
+880,Zea mays,2025-03-26,2,None,Certified,Marshall Islands
+782,Zea mays,2025-01-02,14,Moderate,Not Certified,Cote d'Ivoire
+433,Triticum aestivum,2020-10-20,37,Low,Certified,Costa Rica
+788,Zea mays,2020-09-25,48,Low,Certified,Brazil
+932,Zea mays,2025-02-01,38,Moderate,Not Certified,Dominican Republic
+905,Triticum aestivum,2021-03-07,4,Moderate,Not Certified,Djibouti
+131,Zea mays,2024-09-27,43,None,Not Certified,Guatemala
+405,Oryza sativa,2020-04-27,27,None,Certified,Grenada
+907,Triticum aestivum,2024-12-22,29,None,Not Certified,Aruba
+728,Oryza sativa,2024-05-13,13,Low,Certified,Nauru
+475,Glycine max,2021-12-24,48,None,Certified,Anguilla
+28,Oryza sativa,2022-06-21,18,High,Certified,Oman
+820,Zea mays,2023-04-18,7,High,Not Certified,Lao People's Democratic Republic
+289,Glycine max,2022-02-27,23,Low,Not Certified,Ghana
+55,Zea mays,2023-09-20,11,Moderate,Certified,Kuwait
+819,Triticum aestivum,2024-04-07,36,Moderate,Not Certified,Czech Republic
+684,Oryza sativa,2022-02-16,34,Moderate,Certified,Iran
+250,Glycine max,2021-10-12,42,None,Not Certified,Philippines
+358,Zea mays,2022-04-26,32,Low,Not Certified,Grenada
+847,Glycine max,2022-02-26,40,High,Certified,Latvia
+448,Oryza sativa,2024-01-05,8,High,Certified,North Macedonia
+374,Oryza sativa,2024-06-23,29,High,Certified,Belgium
+438,Triticum aestivum,2020-06-06,18,None,Certified,Cayman Islands
+214,Glycine max,2021-12-29,49,None,Not Certified,United Kingdom
+231,Glycine max,2023-08-29,30,None,Certified,Afghanistan
+286,Oryza sativa,2023-05-14,36,High,Certified,Falkland Islands (Malvinas)
+427,Glycine max,2021-12-03,44,Low,Not Certified,Serbia
+335,Triticum aestivum,2022-09-08,22,None,Certified,Malawi
+294,Zea mays,2023-03-03,19,Low,Not Certified,Fiji
+831,Glycine max,2022-06-04,32,None,Not Certified,Eritrea
+103,Oryza sativa,2023-10-30,2,Moderate,Certified,Guernsey
+334,Oryza sativa,2024-01-27,26,Low,Not Certified,Puerto Rico
+592,Glycine max,2023-12-02,29,Low,Not Certified,Bosnia and Herzegovina
+473,Zea mays,2023-05-27,41,High,Certified,Congo
+499,Zea mays,2022-01-14,10,None,Not Certified,Swaziland
+233,Oryza sativa,2020-07-02,19,High,Not Certified,Cook Islands
+350,Triticum aestivum,2023-04-06,30,High,Not Certified,Paraguay
+751,Triticum aestivum,2024-01-24,28,None,Not Certified,Japan
+359,Triticum aestivum,2023-02-08,3,Low,Certified,Equatorial Guinea
+520,Glycine max,2024-10-26,37,Low,Certified,Tokelau
+306,Glycine max,2023-11-15,24,Moderate,Certified,Georgia
+699,Glycine max,2022-09-07,45,None,Not Certified,Aruba
+968,Glycine max,2024-09-08,30,None,Certified,El Salvador
+441,Glycine max,2024-08-11,40,Moderate,Not Certified,Syrian Arab Republic
+423,Oryza sativa,2024-03-23,7,None,Not Certified,Sudan
+704,Oryza sativa,2022-02-25,5,Moderate,Not Certified,Belarus
+923,Zea mays,2025-02-07,25,Moderate,Not Certified,Nauru
+627,Zea mays,2022-09-11,29,None,Certified,France
+701,Triticum aestivum,2025-02-27,30,None,Not Certified,Spain
+532,Glycine max,2020-05-12,18,High,Certified,Heard Island and McDonald Islands
+774,Triticum aestivum,2023-03-11,44,Low,Certified,Holy See (Vatican City State)
+560,Oryza sativa,2023-07-06,39,Moderate,Certified,Korea
+676,Glycine max,2020-07-07,38,Low,Not Certified,Guam
+536,Zea mays,2022-01-21,7,Moderate,Certified,Chad
+858,Oryza sativa,2023-03-31,26,None,Certified,Brazil
+597,Glycine max,2024-10-11,7,High,Certified,Spain
+537,Oryza sativa,2020-06-09,23,High,Not Certified,Burundi
+386,Zea mays,2022-05-22,15,None,Certified,South Africa
+393,Oryza sativa,2024-01-01,18,High,Not Certified,British Indian Ocean Territory (Chagos Archipelago)
+334,Glycine max,2021-10-31,26,High,Certified,Norway
+30,Oryza sativa,2022-04-17,9,High,Certified,Moldova
+47,Zea mays,2023-09-14,11,High,Certified,Falkland Islands (Malvinas)
+111,Glycine max,2021-10-22,7,Moderate,Not Certified,Angola
+612,Zea mays,2024-11-05,31,None,Certified,Cote d'Ivoire
+193,Oryza sativa,2022-12-02,17,High,Not Certified,Korea
+524,Zea mays,2025-02-28,32,High,Not Certified,San Marino
+279,Triticum aestivum,2022-10-13,4,High,Not Certified,Saint Helena
+176,Triticum aestivum,2023-06-20,5,High,Certified,Somalia
+417,Oryza sativa,2022-02-13,14,High,Not Certified,Spain
+469,Zea mays,2024-04-13,32,None,Certified,Syrian Arab Republic
+759,Zea mays,2022-04-06,23,None,Certified,Solomon Islands
+661,Oryza sativa,2024-01-23,15,Moderate,Not Certified,French Southern Territories
+44,Zea mays,2024-11-30,10,High,Not Certified,Palau
+274,Zea mays,2021-04-29,47,None,Not Certified,Yemen
+678,Oryza sativa,2023-09-11,11,High,Certified,Nicaragua
+222,Glycine max,2022-09-09,45,Moderate,Not Certified,Japan
+206,Zea mays,2020-12-30,19,Moderate,Not Certified,Montenegro
+842,Glycine max,2023-10-29,36,Moderate,Certified,Guam
+732,Triticum aestivum,2021-05-15,43,Moderate,Not Certified,Maldives
+695,Oryza sativa,2024-06-28,9,Moderate,Not Certified,Costa Rica
+221,Zea mays,2021-03-06,36,Low,Not Certified,Armenia
+104,Triticum aestivum,2024-12-25,9,High,Certified,Croatia
+654,Zea mays,2023-06-08,3,Low,Certified,Turkmenistan
+233,Triticum aestivum,2024-07-16,48,High,Certified,Sri Lanka
+478,Glycine max,2025-02-10,8,Moderate,Certified,Armenia
+517,Triticum aestivum,2021-05-25,40,Low,Certified,Venezuela
+123,Oryza sativa,2024-10-07,14,Moderate,Certified,Holy See (Vatican City State)
+143,Triticum aestivum,2020-10-28,45,Moderate,Not Certified,Cote d'Ivoire
+213,Glycine max,2022-10-01,4,High,Not Certified,Brazil
+19,Oryza sativa,2023-03-14,25,Low,Certified,Cameroon
+463,Glycine max,2023-06-11,10,Low,Not Certified,Yemen
+191,Triticum aestivum,2022-02-23,43,Low,Certified,Suriname
+717,Glycine max,2024-09-17,18,None,Certified,Cape Verde
+683,Glycine max,2024-08-02,7,High,Certified,India
+111,Triticum aestivum,2023-08-19,25,Low,Not Certified,British Virgin Islands
+424,Oryza sativa,2023-10-24,24,High,Not Certified,Guyana
+670,Zea mays,2020-09-13,21,Moderate,Certified,Zambia
+877,Triticum aestivum,2021-12-02,35,Moderate,Certified,Ghana
+881,Glycine max,2023-04-26,42,Moderate,Certified,Korea
+430,Glycine max,2023-09-13,23,Moderate,Certified,Svalbard & Jan Mayen Islands
+884,Zea mays,2021-02-08,47,High,Certified,Saint Barthelemy
+413,Triticum aestivum,2022-05-09,9,Moderate,Certified,Bahrain
+883,Oryza sativa,2022-02-09,32,Low,Not Certified,Trinidad and Tobago
+520,Zea mays,2023-12-25,27,Low,Certified,Mexico
+119,Oryza sativa,2024-02-10,24,High,Certified,Philippines
+900,Zea mays,2025-01-03,39,High,Certified,Djibouti
+117,Glycine max,2023-09-13,49,None,Certified,Oman
+889,Glycine max,2020-05-21,29,Low,Not Certified,Nepal
+890,Glycine max,2020-10-20,31,High,Not Certified,Tuvalu
+769,Triticum aestivum,2022-09-09,35,High,Not Certified,Pitcairn Islands
+303,Triticum aestivum,2025-01-28,34,Moderate,Certified,Colombia
+101,Triticum aestivum,2023-08-26,45,Moderate,Not Certified,Nicaragua
+445,Zea mays,2022-03-13,4,High,Not Certified,Montserrat
+615,Zea mays,2021-11-04,21,Moderate,Certified,Norway
+111,Glycine max,2022-03-03,43,High,Certified,North Macedonia
+446,Glycine max,2021-03-09,37,None,Not Certified,Venezuela
+148,Triticum aestivum,2020-07-02,48,Low,Not Certified,Vietnam
+150,Oryza sativa,2020-09-16,45,High,Certified,Antarctica (the territory South of 60 deg S)
+440,Zea mays,2021-09-11,14,High,Certified,Belize
+418,Triticum aestivum,2022-06-19,15,None,Certified,Mauritania
+751,Triticum aestivum,2023-01-01,48,None,Certified,Tokelau
+206,Oryza sativa,2022-08-30,45,None,Certified,Netherlands
+133,Glycine max,2024-07-02,47,Moderate,Certified,Somalia
+884,Oryza sativa,2020-05-25,45,None,Not Certified,Iraq
+726,Triticum aestivum,2021-08-15,17,None,Certified,Indonesia
+110,Zea mays,2024-08-08,26,High,Certified,Palestinian Territory
+899,Triticum aestivum,2025-01-05,13,Moderate,Not Certified,Somalia
+537,Triticum aestivum,2023-03-24,40,Moderate,Certified,Ethiopia
+170,Triticum aestivum,2024-09-20,43,Low,Not Certified,Montenegro
+273,Glycine max,2023-08-12,23,Moderate,Not Certified,Czech Republic
+140,Glycine max,2024-03-12,20,Moderate,Not Certified,Costa Rica
+55,Triticum aestivum,2023-05-18,42,Moderate,Not Certified,Mauritius
+107,Triticum aestivum,2020-09-25,37,High,Certified,Bermuda
+856,Triticum aestivum,2020-12-27,41,High,Certified,Indonesia
+652,Zea mays,2022-10-28,40,Low,Not Certified,Bahamas
+257,Triticum aestivum,2020-12-01,5,High,Certified,Saint Pierre and Miquelon
+323,Zea mays,2020-11-18,22,None,Certified,New Caledonia
+59,Glycine max,2024-08-02,29,Low,Not Certified,Germany
+327,Zea mays,2024-03-08,3,None,Certified,Monaco
+145,Oryza sativa,2024-06-08,40,None,Certified,Afghanistan
+267,Triticum aestivum,2022-05-19,16,High,Certified,Anguilla
+772,Triticum aestivum,2021-06-01,13,None,Certified,Cyprus
+47,Triticum aestivum,2023-08-25,47,None,Not Certified,Russian Federation
+147,Triticum aestivum,2023-06-17,42,High,Not Certified,British Indian Ocean Territory (Chagos Archipelago)
+830,Glycine max,2021-08-05,42,Low,Certified,Georgia
+296,Zea mays,2020-09-01,26,High,Certified,British Indian Ocean Territory (Chagos Archipelago)
+16,Glycine max,2020-11-11,15,High,Certified,Burundi
+679,Glycine max,2020-08-25,25,Moderate,Not Certified,Palau
+325,Zea mays,2022-06-26,25,Low,Certified,Indonesia
+669,Triticum aestivum,2020-08-08,31,Moderate,Not Certified,Heard Island and McDonald Islands
+809,Glycine max,2022-06-17,30,Low,Certified,Jordan
+795,Oryza sativa,2023-12-10,15,Low,Certified,Portugal
+288,Triticum aestivum,2022-08-17,46,None,Not Certified,Canada
+871,Glycine max,2022-01-21,4,Moderate,Not Certified,Mayotte
+507,Oryza sativa,2024-09-14,5,Moderate,Not Certified,Panama
+953,Oryza sativa,2024-11-13,7,Low,Certified,Lesotho
+611,Oryza sativa,2022-01-17,18,High,Not Certified,Yemen
+663,Oryza sativa,2024-01-02,2,None,Not Certified,Nicaragua
+497,Oryza sativa,2020-11-21,21,Low,Certified,Solomon Islands
+105,Zea mays,2020-09-24,22,High,Not Certified,Czech Republic
+356,Glycine max,2024-10-21,18,None,Certified,Pitcairn Islands
+753,Zea mays,2022-05-06,39,Low,Certified,Palau
+430,Zea mays,2020-12-05,8,Low,Not Certified,Wallis and Futuna
+370,Glycine max,2024-05-22,37,Low,Certified,China
+612,Oryza sativa,2022-05-14,9,Low,Certified,Tunisia
+113,Triticum aestivum,2024-02-05,17,None,Certified,Korea
+450,Triticum aestivum,2020-11-05,9,High,Not Certified,Mexico
+600,Zea mays,2022-06-24,27,High,Not Certified,Zimbabwe
+475,Glycine max,2021-04-24,36,Low,Not Certified,Northern Mariana Islands
+502,Glycine max,2020-05-13,49,Moderate,Certified,Argentina
+870,Zea mays,2024-08-20,37,Low,Certified,Cook Islands
+925,Triticum aestivum,2024-12-23,48,Low,Not Certified,Eritrea
+821,Glycine max,2021-06-17,11,Moderate,Certified,Papua New Guinea
+173,Zea mays,2021-10-22,23,Low,Certified,Fiji
+276,Triticum aestivum,2023-01-01,47,None,Not Certified,French Southern Territories
+845,Oryza sativa,2025-02-24,40,None,Not Certified,Timor-Leste
+934,Oryza sativa,2022-10-28,7,Low,Certified,Cameroon
+633,Oryza sativa,2021-03-19,45,None,Not Certified,Burkina Faso
+479,Triticum aestivum,2024-09-01,36,None,Certified,Palau
+140,Triticum aestivum,2021-02-27,31,None,Not Certified,French Southern Territories
+800,Triticum aestivum,2024-02-26,34,Low,Certified,American Samoa
+103,Triticum aestivum,2023-02-17,19,High,Certified,Albania
+814,Oryza sativa,2023-02-15,9,None,Not Certified,San Marino
+629,Triticum aestivum,2022-04-06,32,High,Not Certified,Mali
+414,Glycine max,2020-11-10,47,Low,Not Certified,Saint Vincent and the Grenadines
+569,Oryza sativa,2023-02-19,30,None,Not Certified,San Marino
+183,Triticum aestivum,2022-09-02,45,Low,Certified,Tokelau
+527,Triticum aestivum,2023-11-30,25,High,Certified,Anguilla
+49,Zea mays,2023-05-01,24,Moderate,Certified,Faroe Islands
+452,Oryza sativa,2025-01-26,25,Moderate,Not Certified,Bahamas
+705,Oryza sativa,2024-02-18,48,Low,Not Certified,Costa Rica
+297,Zea mays,2024-11-02,8,None,Not Certified,Isle of Man
+370,Glycine max,2021-10-29,33,Low,Certified,Switzerland
+812,Zea mays,2025-03-11,43,High,Not Certified,Czech Republic
+240,Zea mays,2020-09-23,32,Low,Not Certified,Tonga
+726,Glycine max,2020-10-29,32,Moderate,Not Certified,Oman
+244,Triticum aestivum,2020-12-30,30,Moderate,Not Certified,El Salvador
+370,Glycine max,2021-02-02,21,Low,Certified,Indonesia
+762,Oryza sativa,2023-01-18,9,High,Not Certified,Oman
+861,Triticum aestivum,2024-06-08,3,High,Certified,United States Minor Outlying Islands
+299,Glycine max,2025-04-06,18,Low,Not Certified,North Macedonia
+596,Zea mays,2020-12-26,30,High,Not Certified,Saint Martin
+739,Triticum aestivum,2021-11-24,31,Low,Certified,Saint Pierre and Miquelon
+545,Oryza sativa,2023-07-13,50,Low,Certified,Finland
+824,Glycine max,2024-05-21,35,None,Not Certified,Chile
+318,Triticum aestivum,2023-03-24,5,None,Certified,Germany
+914,Triticum aestivum,2020-12-17,2,None,Certified,Western Sahara
+695,Oryza sativa,2021-03-11,17,Low,Not Certified,British Indian Ocean Territory (Chagos Archipelago)
+348,Glycine max,2024-05-25,2,Moderate,Not Certified,Thailand
+456,Glycine max,2024-10-08,48,High,Not Certified,Gambia
+146,Oryza sativa,2020-07-10,43,High,Not Certified,Afghanistan
+333,Oryza sativa,2022-08-24,23,Low,Not Certified,Cook Islands
+760,Oryza sativa,2024-03-21,35,Low,Not Certified,Myanmar
+827,Glycine max,2023-01-02,20,None,Not Certified,Indonesia
+193,Glycine max,2024-01-26,6,None,Certified,Tokelau
+495,Glycine max,2020-06-30,41,Moderate,Not Certified,Cote d'Ivoire
+658,Triticum aestivum,2020-06-10,8,None,Certified,Saudi Arabia
+91,Oryza sativa,2023-02-03,24,None,Certified,Croatia
+692,Triticum aestivum,2023-10-29,31,None,Not Certified,Congo
+915,Oryza sativa,2023-06-24,15,High,Not Certified,Vanuatu
+550,Glycine max,2024-02-01,46,Low,Not Certified,Palau
+14,Oryza sativa,2021-08-12,32,None,Not Certified,Saint Barthelemy
+791,Zea mays,2024-07-24,16,None,Not Certified,Tonga
+88,Oryza sativa,2023-11-16,17,None,Certified,Burkina Faso
+24,Glycine max,2020-06-29,8,None,Certified,Morocco
+384,Oryza sativa,2020-10-20,39,Low,Not Certified,Syrian Arab Republic
+43,Oryza sativa,2021-10-19,9,None,Certified,Brunei Darussalam
+632,Triticum aestivum,2022-10-26,34,High,Not Certified,Brunei Darussalam
+549,Zea mays,2025-02-07,22,Low,Not Certified,Guinea-Bissau
+750,Oryza sativa,2022-07-17,6,Low,Not Certified,Uruguay
+546,Triticum aestivum,2021-02-19,2,Low,Certified,Comoros
+290,Zea mays,2020-09-14,41,None,Not Certified,Romania
+757,Zea mays,2022-12-02,30,Low,Not Certified,Turkmenistan
+44,Zea mays,2023-04-01,7,High,Certified,Ukraine
+579,Zea mays,2023-10-01,41,Low,Not Certified,Cambodia
+521,Triticum aestivum,2021-02-25,32,Low,Not Certified,Cook Islands
+293,Glycine max,2024-12-30,50,Low,Not Certified,Somalia
+924,Zea mays,2024-03-18,50,Low,Not Certified,Kyrgyz Republic
+360,Glycine max,2024-01-05,7,Moderate,Certified,Guinea-Bissau
+883,Zea mays,2024-08-10,32,High,Not Certified,Tunisia
+465,Oryza sativa,2020-07-30,4,None,Not Certified,Cote d'Ivoire
+437,Triticum aestivum,2024-07-25,18,Low,Certified,Malawi
+26,Zea mays,2021-02-26,50,Moderate,Not Certified,Palestinian Territory
+441,Zea mays,2020-11-30,44,Low,Not Certified,Bosnia and Herzegovina
+156,Glycine max,2022-08-11,25,High,Certified,Comoros
+363,Zea mays,2021-01-25,38,None,Certified,Gabon
+993,Oryza sativa,2023-07-30,8,Low,Not Certified,Sri Lanka
+939,Oryza sativa,2024-11-09,35,Low,Not Certified,Korea
+613,Glycine max,2022-11-20,9,None,Not Certified,Myanmar
+12,Triticum aestivum,2024-10-04,31,High,Not Certified,Djibouti
+821,Zea mays,2024-08-08,47,None,Not Certified,Holy See (Vatican City State)
+23,Zea mays,2021-10-29,32,High,Not Certified,Northern Mariana Islands
+642,Glycine max,2020-04-15,7,Moderate,Certified,Germany
+326,Oryza sativa,2022-10-10,21,High,Not Certified,Namibia
+413,Glycine max,2023-05-19,37,Low,Not Certified,Haiti
+694,Oryza sativa,2021-04-13,4,Low,Certified,France
+11,Oryza sativa,2020-06-07,13,Moderate,Certified,Iceland
+412,Glycine max,2023-06-23,28,Low,Not Certified,Suriname
+626,Triticum aestivum,2021-06-09,18,High,Not Certified,San Marino
+528,Glycine max,2025-04-07,35,Moderate,Not Certified,Bahrain
+486,Oryza sativa,2021-09-30,19,Moderate,Certified,American Samoa
+777,Oryza sativa,2020-09-16,2,Moderate,Certified,Ireland
+739,Triticum aestivum,2022-03-31,44,None,Certified,Suriname
+45,Zea mays,2020-10-21,3,None,Certified,Djibouti
+185,Oryza sativa,2021-03-13,47,Low,Not Certified,Mauritania
+164,Zea mays,2025-02-27,22,None,Certified,Peru
+992,Zea mays,2021-10-02,30,High,Not Certified,Spain
+543,Triticum aestivum,2020-12-06,2,Low,Certified,Bermuda
+652,Triticum aestivum,2022-03-16,5,High,Certified,Canada
+521,Glycine max,2023-07-23,22,Moderate,Not Certified,Mayotte
+547,Glycine max,2020-05-15,5,High,Certified,French Guiana
+470,Glycine max,2021-12-25,33,Low,Certified,New Zealand
+809,Oryza sativa,2024-09-02,27,None,Certified,Lithuania
+234,Oryza sativa,2023-12-21,38,Moderate,Certified,Armenia
+328,Oryza sativa,2024-08-05,20,Moderate,Not Certified,Palau
+655,Triticum aestivum,2022-10-08,29,High,Certified,Mauritius
+896,Glycine max,2024-01-16,28,None,Not Certified,Congo
+350,Glycine max,2022-06-28,47,Moderate,Certified,Somalia
+604,Oryza sativa,2024-05-01,17,High,Certified,Taiwan
+783,Oryza sativa,2020-10-09,44,High,Not Certified,Eritrea
+407,Triticum aestivum,2023-07-28,19,None,Certified,Djibouti
+905,Glycine max,2025-01-20,33,Moderate,Not Certified,Kuwait
+70,Glycine max,2024-07-05,48,Moderate,Not Certified,Belize
+700,Glycine max,2021-07-16,12,High,Not Certified,Singapore
+719,Oryza sativa,2021-07-17,3,High,Certified,Martinique
+301,Oryza sativa,2024-03-31,3,None,Not Certified,Belarus
+810,Zea mays,2024-09-09,18,Low,Certified,Mali
+275,Glycine max,2022-08-19,45,Low,Not Certified,Lebanon
+590,Triticum aestivum,2021-05-16,30,None,Not Certified,Norway
+948,Triticum aestivum,2021-08-27,35,None,Not Certified,Saint Vincent and the Grenadines
+993,Oryza sativa,2024-04-05,16,None,Certified,Tajikistan
+787,Glycine max,2025-03-31,11,High,Not Certified,Kuwait
+963,Triticum aestivum,2022-05-17,17,Moderate,Not Certified,Malawi
+247,Triticum aestivum,2024-02-12,47,None,Not Certified,Tajikistan
+645,Triticum aestivum,2024-05-10,13,High,Certified,Turks and Caicos Islands
+541,Oryza sativa,2021-04-07,3,Low,Not Certified,China
+515,Triticum aestivum,2021-03-25,48,Low,Certified,Svalbard & Jan Mayen Islands
+796,Zea mays,2023-06-24,4,Moderate,Certified,Macao
+778,Triticum aestivum,2024-03-16,39,Moderate,Certified,Czech Republic
+632,Triticum aestivum,2022-06-16,11,Moderate,Not Certified,Serbia
+112,Oryza sativa,2024-11-11,7,Moderate,Not Certified,Korea
+120,Oryza sativa,2025-04-08,6,None,Not Certified,Guam
+243,Glycine max,2024-11-23,20,High,Certified,Mauritania
+780,Triticum aestivum,2020-07-05,11,Moderate,Certified,Mauritius
+304,Triticum aestivum,2024-02-23,42,Moderate,Not Certified,Congo
+81,Glycine max,2022-11-01,38,Moderate,Not Certified,Uzbekistan
+833,Oryza sativa,2023-04-27,18,High,Not Certified,Kyrgyz Republic
+523,Triticum aestivum,2021-02-26,46,Low,Certified,Saint Kitts and Nevis
+938,Zea mays,2021-12-09,22,High,Certified,American Samoa
+317,Zea mays,2024-10-20,17,None,Not Certified,Latvia
+446,Oryza sativa,2025-03-15,6,None,Certified,Greece
+200,Glycine max,2020-09-26,6,Moderate,Not Certified,Malawi
+145,Glycine max,2020-08-19,7,Low,Certified,Croatia
+672,Zea mays,2020-06-15,40,None,Not Certified,Fiji
+831,Glycine max,2021-02-06,42,None,Not Certified,Congo
+378,Zea mays,2021-03-13,30,None,Not Certified,Micronesia
+221,Triticum aestivum,2022-01-04,24,Low,Certified,Saint Helena
+704,Oryza sativa,2021-05-17,10,High,Certified,Netherlands Antilles
+553,Glycine max,2021-12-05,7,Low,Certified,Guinea
+789,Glycine max,2020-07-31,40,None,Not Certified,Ghana
+349,Zea mays,2022-05-29,32,None,Certified,Nauru
+277,Glycine max,2020-12-14,10,Moderate,Certified,Netherlands Antilles
+646,Oryza sativa,2020-11-01,23,High,Not Certified,Morocco
+937,Triticum aestivum,2020-08-05,45,Moderate,Not Certified,Lebanon
+941,Zea mays,2021-02-26,10,Moderate,Not Certified,Guernsey
+553,Zea mays,2022-09-25,42,Low,Certified,Congo
+505,Oryza sativa,2022-01-05,21,Low,Not Certified,Uganda
+269,Oryza sativa,2024-03-14,49,High,Certified,Myanmar
+74,Triticum aestivum,2021-11-12,48,Moderate,Not Certified,Cameroon
+48,Triticum aestivum,2025-03-28,28,Low,Certified,New Zealand
+341,Oryza sativa,2021-02-06,14,None,Certified,Pakistan
+590,Oryza sativa,2022-08-04,32,High,Certified,Solomon Islands
+213,Triticum aestivum,2021-09-13,48,Low,Not Certified,Zambia
+781,Triticum aestivum,2021-04-30,11,High,Certified,Trinidad and Tobago
+822,Zea mays,2020-06-06,50,Low,Certified,Sri Lanka
+371,Glycine max,2020-10-05,25,None,Certified,Greece
+107,Glycine max,2022-10-06,32,High,Certified,Cameroon
+282,Zea mays,2024-02-20,43,Moderate,Certified,United States Minor Outlying Islands
+495,Triticum aestivum,2023-04-03,9,None,Certified,Indonesia
+524,Triticum aestivum,2020-11-17,40,High,Not Certified,Saint Barthelemy
+931,Zea mays,2022-11-01,27,High,Certified,Cote d'Ivoire
+817,Triticum aestivum,2020-11-29,38,Moderate,Not Certified,El Salvador
+11,Triticum aestivum,2024-09-04,34,High,Not Certified,Andorra
+818,Glycine max,2022-01-22,29,Moderate,Certified,Oman
+828,Oryza sativa,2023-04-16,16,Low,Not Certified,Mauritius
+741,Triticum aestivum,2025-03-30,5,Moderate,Certified,American Samoa
+603,Triticum aestivum,2024-04-21,26,None,Not Certified,Madagascar
+338,Oryza sativa,2021-07-12,36,High,Certified,Gabon
+448,Glycine max,2025-04-07,46,None,Certified,Gibraltar
+775,Zea mays,2023-02-23,36,High,Not Certified,American Samoa
+10,Glycine max,2022-09-25,38,None,Not Certified,Lao People's Democratic Republic
+213,Zea mays,2021-06-22,44,High,Certified,Reunion
+22,Zea mays,2020-09-11,5,High,Certified,Saint Kitts and Nevis
+23,Triticum aestivum,2020-11-14,32,High,Not Certified,Nigeria
+289,Glycine max,2020-08-16,34,Moderate,Not Certified,Sierra Leone
+126,Glycine max,2020-08-11,25,Moderate,Not Certified,Malta
+204,Oryza sativa,2024-10-09,37,High,Not Certified,Grenada
+164,Zea mays,2020-11-07,34,Moderate,Certified,Uruguay
+590,Glycine max,2023-05-16,3,Moderate,Not Certified,Slovakia (Slovak Republic)
+543,Oryza sativa,2021-09-11,3,High,Certified,Saint Barthelemy
+304,Glycine max,2020-09-25,41,Low,Certified,Argentina
+170,Zea mays,2022-05-04,22,None,Certified,Finland
+357,Zea mays,2023-10-09,23,High,Certified,Tunisia
+191,Triticum aestivum,2024-10-14,23,Low,Not Certified,Cape Verde
+917,Glycine max,2024-07-17,4,None,Certified,India
+821,Triticum aestivum,2024-09-11,49,High,Not Certified,Norfolk Island
+891,Triticum aestivum,2025-01-25,46,Low,Not Certified,Latvia
+222,Triticum aestivum,2022-11-02,34,None,Certified,Saint Kitts and Nevis
+249,Triticum aestivum,2024-11-28,9,Low,Certified,Luxembourg
+30,Triticum aestivum,2024-04-18,44,High,Certified,Venezuela
+411,Zea mays,2023-08-30,23,Moderate,Certified,Saint Kitts and Nevis
+769,Triticum aestivum,2021-02-26,42,Moderate,Not Certified,Montenegro
+673,Glycine max,2022-02-16,24,High,Not Certified,Honduras
+12,Zea mays,2022-09-19,38,None,Not Certified,Guyana
+126,Triticum aestivum,2020-10-30,27,High,Certified,Nepal
+559,Glycine max,2024-08-04,28,Moderate,Certified,Mauritania
+97,Triticum aestivum,2023-03-13,17,Low,Not Certified,Malaysia
+546,Oryza sativa,2025-02-03,37,None,Not Certified,Burkina Faso
+419,Oryza sativa,2020-10-08,44,High,Certified,Serbia
+474,Triticum aestivum,2022-10-17,48,High,Certified,Guinea-Bissau
+787,Triticum aestivum,2024-10-13,21,High,Not Certified,Turkmenistan
+210,Triticum aestivum,2023-03-03,23,High,Not Certified,French Southern Territories
+489,Glycine max,2020-09-07,40,None,Not Certified,Chad
+42,Zea mays,2024-08-05,11,Moderate,Certified,Kazakhstan
+699,Zea mays,2023-12-13,21,High,Certified,Somalia
+204,Glycine max,2023-06-25,6,Moderate,Certified,Cuba
+898,Glycine max,2022-04-21,50,None,Not Certified,Saint Lucia
+585,Glycine max,2022-03-26,14,Low,Not Certified,Montenegro
+975,Oryza sativa,2022-03-24,38,Moderate,Certified,Senegal
+859,Triticum aestivum,2025-03-05,34,High,Not Certified,Moldova
+953,Zea mays,2023-12-04,5,High,Certified,North Macedonia
+732,Triticum aestivum,2021-03-26,50,Moderate,Not Certified,Aruba
+661,Oryza sativa,2022-04-18,47,High,Certified,Chad
+721,Zea mays,2022-10-18,3,Low,Certified,Maldives
+620,Glycine max,2024-10-10,35,Moderate,Not Certified,Montenegro
+488,Zea mays,2024-06-09,27,Moderate,Certified,Fiji
+271,Zea mays,2025-03-28,27,Low,Not Certified,Turks and Caicos Islands
+104,Oryza sativa,2025-03-06,2,Moderate,Certified,Jordan
+643,Triticum aestivum,2023-11-11,4,Low,Certified,Greenland
+43,Triticum aestivum,2021-01-20,26,Low,Certified,Cambodia
+722,Glycine max,2022-12-09,5,High,Certified,Ethiopia
+452,Oryza sativa,2021-05-21,35,None,Certified,Zimbabwe
+123,Oryza sativa,2022-10-22,45,None,Certified,Senegal
+386,Glycine max,2022-07-18,3,Moderate,Certified,Papua New Guinea
+74,Triticum aestivum,2022-08-29,33,High,Certified,Kiribati
+321,Glycine max,2023-03-15,14,None,Not Certified,Cuba
+512,Glycine max,2021-11-05,24,High,Not Certified,Vanuatu
+742,Glycine max,2022-07-06,10,Moderate,Not Certified,Niger
+626,Zea mays,2022-09-26,38,None,Certified,Malawi
+918,Triticum aestivum,2024-03-29,10,High,Not Certified,Antarctica (the territory South of 60 deg S)
+748,Glycine max,2025-01-15,12,High,Certified,Indonesia
+117,Oryza sativa,2023-12-17,46,High,Not Certified,United States Minor Outlying Islands
+302,Zea mays,2021-06-26,45,Low,Certified,United States Minor Outlying Islands
+446,Zea mays,2022-09-21,18,Low,Not Certified,Pakistan
+449,Oryza sativa,2024-09-11,37,Low,Not Certified,Macao
+873,Oryza sativa,2022-03-06,39,None,Certified,Costa Rica
+87,Glycine max,2023-02-25,19,None,Not Certified,Fiji
+131,Zea mays,2023-05-29,18,Low,Certified,New Zealand
+826,Zea mays,2022-02-12,34,Moderate,Not Certified,Kyrgyz Republic
+547,Triticum aestivum,2024-04-02,35,Moderate,Not Certified,Andorra
+324,Glycine max,2022-10-14,46,None,Not Certified,Mongolia
+891,Triticum aestivum,2024-03-17,40,Low,Certified,Ireland
+681,Glycine max,2024-05-13,31,None,Certified,Heard Island and McDonald Islands
+639,Glycine max,2023-07-01,46,None,Not Certified,Gibraltar
+164,Oryza sativa,2023-08-02,12,None,Certified,Somalia
+324,Triticum aestivum,2023-01-17,10,None,Certified,Niue
+171,Triticum aestivum,2024-11-07,12,High,Not Certified,Montserrat
+391,Zea mays,2023-08-27,3,High,Not Certified,Mali
+79,Zea mays,2022-10-07,32,None,Not Certified,Micronesia
+124,Zea mays,2021-08-03,45,High,Not Certified,American Samoa
+676,Glycine max,2023-06-07,47,None,Not Certified,Ireland
+82,Zea mays,2022-04-04,18,Moderate,Certified,Panama
+990,Zea mays,2022-06-09,27,High,Not Certified,United States of America
+15,Glycine max,2023-04-01,16,None,Certified,Zambia
+448,Triticum aestivum,2022-01-16,38,Moderate,Not Certified,Venezuela
+258,Glycine max,2020-12-29,31,Low,Certified,Madagascar
+399,Triticum aestivum,2025-04-05,46,None,Certified,Sri Lanka
+840,Triticum aestivum,2023-05-14,49,Moderate,Not Certified,Papua New Guinea
+703,Glycine max,2021-10-28,29,Low,Certified,Bosnia and Herzegovina
+223,Glycine max,2023-04-01,21,None,Certified,South Georgia and the South Sandwich Islands
+788,Oryza sativa,2021-04-05,20,None,Certified,Togo
+89,Oryza sativa,2025-01-25,7,Low,Not Certified,Czech Republic
+565,Triticum aestivum,2020-06-30,6,None,Not Certified,Thailand
+450,Glycine max,2020-05-20,6,Low,Certified,Bangladesh
+636,Triticum aestivum,2022-08-25,29,None,Not Certified,Mexico
+53,Triticum aestivum,2024-12-06,44,None,Certified,Lithuania
+203,Triticum aestivum,2022-07-30,50,Moderate,Not Certified,Botswana
+873,Glycine max,2021-11-27,16,None,Certified,Bouvet Island (Bouvetoya)
+50,Triticum aestivum,2023-01-21,40,High,Not Certified,Spain
+851,Triticum aestivum,2024-08-08,48,None,Not Certified,Austria
+638,Zea mays,2025-02-20,13,Low,Not Certified,Israel
+223,Zea mays,2022-04-13,12,High,Certified,Niue
+585,Zea mays,2022-02-18,50,Low,Not Certified,Saudi Arabia
+743,Zea mays,2022-07-01,8,Low,Not Certified,Wallis and Futuna
+849,Zea mays,2024-06-22,41,None,Not Certified,Hong Kong
+495,Glycine max,2025-02-02,41,Low,Not Certified,Nicaragua
+489,Glycine max,2023-02-16,9,Low,Certified,Algeria
+512,Oryza sativa,2023-03-15,31,Moderate,Not Certified,Austria
+928,Oryza sativa,2022-05-18,17,Moderate,Not Certified,Denmark
+375,Triticum aestivum,2025-03-28,26,None,Not Certified,Fiji
+21,Zea mays,2021-12-23,40,Low,Certified,Belgium
+247,Triticum aestivum,2020-11-08,35,Low,Not Certified,Cook Islands
+222,Triticum aestivum,2025-04-04,41,Moderate,Not Certified,French Southern Territories
+51,Oryza sativa,2020-04-27,16,None,Certified,Canada
+709,Oryza sativa,2020-07-01,4,None,Certified,Canada
+383,Zea mays,2024-02-01,15,Moderate,Not Certified,Brazil
+269,Oryza sativa,2021-06-14,38,Low,Not Certified,Kazakhstan
+88,Zea mays,2020-11-17,9,Low,Not Certified,Italy
+889,Oryza sativa,2024-09-10,45,High,Not Certified,Slovenia
+956,Zea mays,2022-06-06,44,None,Certified,Bangladesh
+93,Triticum aestivum,2021-10-19,5,Low,Not Certified,Madagascar
+431,Zea mays,2021-01-02,23,High,Certified,Iran
+542,Oryza sativa,2023-11-01,32,None,Not Certified,Japan
+497,Oryza sativa,2020-09-08,5,High,Not Certified,New Zealand
+643,Glycine max,2023-01-26,31,High,Certified,Zambia
+748,Oryza sativa,2022-09-03,45,High,Not Certified,Croatia
+12,Triticum aestivum,2022-05-05,37,Low,Certified,Gibraltar
+450,Oryza sativa,2023-02-25,10,None,Certified,British Virgin Islands
+595,Zea mays,2022-02-28,31,Moderate,Certified,Cape Verde
+210,Glycine max,2021-07-31,20,High,Not Certified,Namibia
+372,Glycine max,2021-12-14,21,High,Not Certified,United States of America
+593,Zea mays,2021-08-11,20,Low,Certified,Canada
+968,Glycine max,2023-02-22,5,Low,Certified,Mauritius
+580,Triticum aestivum,2022-03-25,2,Low,Certified,Congo
+874,Zea mays,2023-07-13,7,Low,Certified,Cote d'Ivoire
+145,Glycine max,2022-11-13,38,High,Certified,Mauritania
+113,Triticum aestivum,2022-11-16,49,None,Certified,Mali
+361,Zea mays,2024-04-17,40,High,Not Certified,Sweden
+92,Glycine max,2023-11-05,40,Low,Certified,Sri Lanka
+962,Triticum aestivum,2020-05-24,24,None,Certified,Honduras
+393,Glycine max,2025-04-01,46,Low,Not Certified,Tanzania
+19,Glycine max,2024-05-14,37,Moderate,Not Certified,Maldives
+666,Zea mays,2024-01-12,33,None,Certified,Congo
+152,Oryza sativa,2023-02-23,50,High,Not Certified,China
+251,Triticum aestivum,2020-09-06,10,Moderate,Certified,China
+320,Oryza sativa,2022-11-13,25,Low,Certified,Greenland
+407,Zea mays,2024-08-26,41,Moderate,Not Certified,Lao People's Democratic Republic
+573,Zea mays,2023-11-28,28,High,Certified,Heard Island and McDonald Islands
+139,Oryza sativa,2024-03-31,23,Moderate,Not Certified,Namibia
+758,Triticum aestivum,2020-08-09,26,Moderate,Not Certified,Nicaragua
+406,Glycine max,2022-04-01,33,Moderate,Certified,Switzerland
+695,Triticum aestivum,2024-06-02,50,None,Not Certified,Sri Lanka
+668,Zea mays,2021-06-13,22,Moderate,Certified,American Samoa
+19,Zea mays,2020-10-09,20,Low,Not Certified,Bulgaria
+731,Glycine max,2021-07-26,29,High,Certified,Wallis and Futuna
+949,Glycine max,2025-01-25,15,High,Certified,China
+121,Glycine max,2020-09-12,28,Moderate,Not Certified,Holy See (Vatican City State)
+142,Triticum aestivum,2024-04-06,32,None,Certified,Nepal
+252,Glycine max,2024-04-21,40,Moderate,Certified,Chad
+376,Triticum aestivum,2022-01-13,47,Low,Not Certified,Cocos (Keeling) Islands
+14,Zea mays,2024-06-15,32,Low,Not Certified,Brunei Darussalam
+761,Zea mays,2024-12-25,10,None,Not Certified,Trinidad and Tobago
+287,Triticum aestivum,2021-11-19,37,High,Not Certified,New Caledonia
+711,Triticum aestivum,2024-11-17,33,High,Not Certified,Luxembourg
+721,Zea mays,2023-01-18,13,Moderate,Certified,Guatemala
+789,Triticum aestivum,2020-05-23,33,High,Not Certified,Burkina Faso
+888,Triticum aestivum,2023-04-21,41,Low,Not Certified,India
+544,Glycine max,2022-11-05,31,High,Certified,United Arab Emirates
+610,Oryza sativa,2024-12-19,4,Low,Certified,Northern Mariana Islands
+543,Triticum aestivum,2025-03-23,45,Moderate,Not Certified,Chile
+25,Oryza sativa,2020-08-08,32,None,Certified,Finland
+338,Triticum aestivum,2020-08-14,41,None,Certified,Croatia
+934,Glycine max,2020-11-25,3,High,Not Certified,Kuwait
+851,Triticum aestivum,2022-08-29,42,None,Certified,Myanmar
+523,Zea mays,2020-10-09,41,Low,Not Certified,Bouvet Island (Bouvetoya)
+503,Glycine max,2021-10-27,29,High,Not Certified,Albania
+37,Zea mays,2023-06-29,5,High,Certified,Guyana
+420,Oryza sativa,2022-09-04,30,Moderate,Certified,Tajikistan
+987,Zea mays,2021-01-24,7,High,Certified,Sierra Leone
+753,Zea mays,2021-12-04,45,None,Certified,Egypt
+933,Oryza sativa,2022-02-17,26,High,Certified,Bosnia and Herzegovina
+733,Triticum aestivum,2022-03-30,39,Moderate,Certified,Equatorial Guinea
+736,Zea mays,2024-07-24,48,None,Certified,Kazakhstan
+406,Oryza sativa,2023-04-29,35,High,Certified,Mayotte
+831,Glycine max,2021-09-06,23,High,Not Certified,British Indian Ocean Territory (Chagos Archipelago)
+878,Oryza sativa,2021-09-26,11,Low,Certified,Cote d'Ivoire
+719,Glycine max,2025-01-23,45,Moderate,Not Certified,Cook Islands
+141,Oryza sativa,2021-07-24,16,Moderate,Not Certified,Turkey
+693,Glycine max,2021-07-29,27,None,Not Certified,Sri Lanka
+355,Oryza sativa,2020-07-05,44,None,Not Certified,Anguilla
+307,Glycine max,2022-08-29,38,Moderate,Certified,El Salvador
+796,Triticum aestivum,2021-08-19,18,Moderate,Certified,Anguilla
+105,Zea mays,2021-04-13,35,High,Not Certified,Switzerland
+358,Zea mays,2021-09-22,7,High,Certified,Turkmenistan
+753,Oryza sativa,2021-12-31,5,None,Not Certified,Saint Kitts and Nevis
+679,Glycine max,2023-01-20,11,High,Certified,Ecuador
+475,Oryza sativa,2021-03-11,23,None,Not Certified,Sudan
+888,Glycine max,2023-01-03,16,High,Not Certified,Mauritania
+902,Triticum aestivum,2021-12-25,28,None,Not Certified,Moldova
+785,Oryza sativa,2020-06-12,50,Low,Certified,Svalbard & Jan Mayen Islands
+822,Oryza sativa,2024-12-28,13,None,Certified,Central African Republic
+343,Zea mays,2023-06-21,2,Low,Certified,South Africa
+120,Oryza sativa,2023-06-15,11,High,Certified,Congo
+546,Glycine max,2021-07-16,49,None,Certified,Nigeria
+439,Glycine max,2022-10-03,20,Low,Not Certified,Western Sahara
+886,Zea mays,2021-12-19,2,None,Certified,Armenia
+316,Triticum aestivum,2022-09-19,18,Low,Certified,South Georgia and the South Sandwich Islands
+736,Zea mays,2022-11-24,6,None,Certified,Lao People's Democratic Republic
+372,Oryza sativa,2025-02-23,4,High,Not Certified,Faroe Islands
+575,Oryza sativa,2020-04-25,7,High,Not Certified,Greenland
+482,Zea mays,2022-08-31,37,Low,Not Certified,Malawi
+723,Glycine max,2025-01-15,6,High,Not Certified,Italy
+786,Oryza sativa,2024-03-18,42,Low,Not Certified,Senegal
+64,Glycine max,2021-07-11,9,None,Certified,Ireland
+998,Glycine max,2021-11-24,7,Low,Not Certified,Wallis and Futuna
+788,Glycine max,2021-05-01,42,Moderate,Certified,British Indian Ocean Territory (Chagos Archipelago)
+200,Triticum aestivum,2022-01-02,41,Moderate,Certified,Saint Kitts and Nevis
+592,Zea mays,2023-10-05,16,Low,Not Certified,Denmark
+698,Glycine max,2022-04-12,50,High,Certified,Congo
+973,Zea mays,2023-02-03,16,Low,Certified,Turkmenistan
+194,Triticum aestivum,2025-03-23,50,None,Certified,Comoros
+659,Zea mays,2022-07-31,19,Moderate,Certified,Nepal
+486,Zea mays,2020-10-24,37,None,Certified,Martinique
+940,Oryza sativa,2020-05-04,8,Moderate,Certified,Moldova
+94,Zea mays,2021-01-31,37,High,Not Certified,Colombia
+356,Triticum aestivum,2021-07-29,35,Moderate,Certified,Thailand
+434,Triticum aestivum,2022-07-29,40,Low,Not Certified,Suriname
+885,Glycine max,2023-12-03,15,High,Not Certified,Colombia
+46,Triticum aestivum,2020-05-23,28,High,Not Certified,Reunion
+915,Triticum aestivum,2024-04-10,47,Moderate,Not Certified,Micronesia
+459,Triticum aestivum,2021-06-23,16,High,Certified,Nicaragua
+186,Triticum aestivum,2024-04-26,2,Low,Not Certified,Jersey
+772,Glycine max,2022-02-06,45,Low,Certified,Saint Vincent and the Grenadines
+554,Glycine max,2023-03-26,2,None,Certified,Sao Tome and Principe
+242,Zea mays,2021-04-11,10,None,Not Certified,Syrian Arab Republic
+206,Oryza sativa,2020-08-22,20,Moderate,Not Certified,Montserrat
+870,Triticum aestivum,2021-02-26,14,High,Not Certified,United Arab Emirates
+630,Zea mays,2021-09-13,14,High,Not Certified,Philippines
+276,Triticum aestivum,2024-10-14,27,Low,Certified,Namibia
+699,Glycine max,2022-07-30,2,Low,Certified,Lesotho
+371,Oryza sativa,2021-09-25,26,Low,Certified,Timor-Leste
+118,Oryza sativa,2025-01-26,35,None,Certified,Madagascar
+593,Triticum aestivum,2021-05-28,16,Low,Certified,Wallis and Futuna
+706,Glycine max,2021-07-27,23,Moderate,Certified,Estonia
+251,Glycine max,2021-08-02,24,Moderate,Certified,Thailand
+572,Triticum aestivum,2024-06-20,7,None,Not Certified,Greece
+799,Glycine max,2023-05-25,3,None,Certified,Bosnia and Herzegovina
+893,Zea mays,2020-06-28,48,High,Not Certified,Antarctica (the territory South of 60 deg S)
+505,Glycine max,2022-07-18,47,High,Certified,Central African Republic
+973,Zea mays,2021-04-24,11,High,Not Certified,United Arab Emirates
+95,Glycine max,2020-11-29,11,Moderate,Not Certified,Australia
+972,Oryza sativa,2023-12-30,40,High,Certified,Finland
+514,Glycine max,2022-12-13,7,Low,Certified,Trinidad and Tobago
+699,Zea mays,2022-08-23,16,Moderate,Not Certified,Aruba
+44,Glycine max,2020-05-18,10,High,Certified,Jamaica
+105,Glycine max,2025-04-08,16,High,Certified,Liberia
+410,Oryza sativa,2024-09-14,32,High,Not Certified,Taiwan
+820,Glycine max,2022-03-11,45,Low,Not Certified,Moldova
+379,Oryza sativa,2021-02-16,33,Low,Certified,Armenia
+983,Zea mays,2024-03-03,2,Low,Not Certified,Montserrat
+321,Glycine max,2024-09-20,40,Moderate,Not Certified,Albania
+924,Oryza sativa,2024-01-27,9,Low,Not Certified,Suriname
+921,Zea mays,2023-08-15,27,Moderate,Certified,Montenegro
+509,Glycine max,2020-07-08,10,Moderate,Certified,United Kingdom
+245,Oryza sativa,2023-07-28,10,High,Certified,Egypt
+443,Zea mays,2020-07-20,16,Moderate,Not Certified,Costa Rica
+655,Zea mays,2025-01-05,34,Low,Certified,Honduras
+152,Glycine max,2022-07-30,45,Low,Not Certified,Fiji
+143,Glycine max,2024-07-21,50,High,Certified,Turkmenistan
+279,Triticum aestivum,2023-11-06,12,None,Certified,Niue
+172,Triticum aestivum,2021-12-16,44,Moderate,Certified,Congo
+442,Oryza sativa,2024-03-17,14,High,Not Certified,Turks and Caicos Islands
+484,Triticum aestivum,2023-10-17,19,Moderate,Certified,Holy See (Vatican City State)
+216,Triticum aestivum,2021-08-31,36,High,Not Certified,Canada
+929,Triticum aestivum,2022-07-22,21,High,Certified,Austria
+962,Oryza sativa,2021-10-27,17,None,Certified,Suriname
+719,Zea mays,2024-02-07,19,High,Not Certified,Jordan
+76,Triticum aestivum,2023-01-01,3,High,Certified,Liberia
+415,Triticum aestivum,2024-03-18,46,Low,Certified,Jamaica
+100,Triticum aestivum,2024-10-16,43,Low,Certified,Seychelles
+622,Triticum aestivum,2023-05-13,30,None,Not Certified,Mexico
+363,Triticum aestivum,2020-11-20,30,None,Certified,Greenland
+426,Zea mays,2022-07-16,43,Moderate,Certified,Tonga
+156,Oryza sativa,2024-11-29,17,None,Not Certified,Netherlands Antilles
+107,Glycine max,2024-05-04,36,Low,Certified,Slovenia
+548,Oryza sativa,2022-08-13,29,None,Not Certified,Burundi
+62,Zea mays,2023-06-07,50,High,Certified,Turks and Caicos Islands
+307,Triticum aestivum,2023-07-10,43,Low,Not Certified,Gibraltar
+491,Triticum aestivum,2020-06-06,49,None,Not Certified,Montserrat
+947,Zea mays,2023-05-08,25,None,Not Certified,Argentina
+811,Zea mays,2020-10-25,43,None,Not Certified,Malawi
+462,Glycine max,2023-09-02,33,Moderate,Not Certified,Algeria
+199,Glycine max,2024-05-29,20,Moderate,Not Certified,Cocos (Keeling) Islands
+727,Triticum aestivum,2022-01-14,40,High,Certified,Philippines
+47,Oryza sativa,2021-08-25,32,High,Certified,Lithuania
+185,Triticum aestivum,2022-02-17,8,None,Not Certified,Uruguay
+370,Oryza sativa,2024-05-17,18,Moderate,Not Certified,United States Minor Outlying Islands
+613,Triticum aestivum,2022-04-16,7,Low,Not Certified,Cayman Islands
+854,Triticum aestivum,2024-01-09,10,None,Not Certified,Spain
+527,Glycine max,2024-06-02,27,None,Not Certified,Syrian Arab Republic
+204,Oryza sativa,2023-11-19,8,High,Not Certified,Ireland
+432,Triticum aestivum,2024-09-20,29,High,Certified,Papua New Guinea
+837,Glycine max,2020-11-22,2,High,Not Certified,Puerto Rico
+126,Zea mays,2025-03-10,50,Low,Certified,Sudan
+512,Glycine max,2023-10-21,29,Moderate,Certified,Sao Tome and Principe
+619,Zea mays,2023-05-09,10,Moderate,Not Certified,Nepal
+679,Glycine max,2023-10-13,14,Low,Certified,Niue
+587,Zea mays,2021-08-16,27,Moderate,Certified,Pakistan
+195,Triticum aestivum,2023-05-22,5,Low,Not Certified,Western Sahara
+237,Triticum aestivum,2022-05-28,38,None,Certified,Holy See (Vatican City State)
+954,Zea mays,2023-10-25,33,High,Not Certified,Thailand
+733,Zea mays,2020-04-25,35,Moderate,Not Certified,Iraq
+143,Zea mays,2025-02-07,49,High,Certified,Comoros
+252,Oryza sativa,2020-12-30,7,Moderate,Certified,Kyrgyz Republic
+811,Triticum aestivum,2020-07-13,50,Moderate,Certified,American Samoa
+791,Oryza sativa,2022-09-23,40,Moderate,Certified,Australia
+98,Oryza sativa,2025-02-15,50,High,Certified,Comoros
+28,Glycine max,2024-08-21,29,Moderate,Certified,Malaysia
+465,Triticum aestivum,2021-07-10,12,Low,Certified,Rwanda
+655,Zea mays,2023-01-10,27,Moderate,Not Certified,Portugal
+615,Zea mays,2023-05-07,10,None,Certified,Finland
+391,Triticum aestivum,2020-08-19,10,Moderate,Not Certified,Tuvalu
+678,Glycine max,2021-12-04,45,Moderate,Not Certified,San Marino
+643,Triticum aestivum,2021-11-09,47,None,Certified,Costa Rica
+478,Glycine max,2022-06-14,13,High,Not Certified,Uzbekistan
+549,Oryza sativa,2024-09-23,39,Moderate,Not Certified,Peru
+732,Oryza sativa,2024-05-28,19,None,Certified,United States Virgin Islands
+674,Glycine max,2024-10-29,43,None,Certified,Saint Martin
+946,Oryza sativa,2021-07-06,24,None,Certified,Azerbaijan
+561,Glycine max,2024-09-24,44,High,Certified,Malta
+569,Oryza sativa,2021-03-18,7,Moderate,Certified,Eritrea
+130,Glycine max,2022-07-19,43,High,Certified,Guam
+82,Oryza sativa,2022-04-22,13,Low,Not Certified,Belize
+621,Oryza sativa,2023-08-12,4,Moderate,Certified,Ghana
+282,Triticum aestivum,2021-09-03,17,Low,Certified,Greece
+770,Triticum aestivum,2022-12-10,6,High,Not Certified,Myanmar
+894,Oryza sativa,2022-09-13,25,High,Certified,Kyrgyz Republic
+331,Zea mays,2024-09-05,28,Low,Not Certified,Guernsey
+537,Zea mays,2023-05-22,25,Moderate,Certified,Cameroon
+77,Triticum aestivum,2024-01-21,41,Moderate,Not Certified,Netherlands Antilles
+804,Triticum aestivum,2022-11-09,50,None,Not Certified,China
+52,Glycine max,2024-05-23,9,High,Certified,Finland
+627,Triticum aestivum,2021-05-12,8,Moderate,Certified,Qatar
+279,Triticum aestivum,2024-08-21,25,None,Not Certified,United Arab Emirates
+853,Glycine max,2023-11-08,9,None,Not Certified,Netherlands
+449,Oryza sativa,2024-03-10,14,None,Not Certified,Saint Vincent and the Grenadines
+888,Zea mays,2021-03-21,21,Low,Not Certified,Kyrgyz Republic
+290,Glycine max,2022-01-12,11,High,Certified,Poland
+520,Triticum aestivum,2021-03-13,47,None,Not Certified,Saint Martin
+754,Triticum aestivum,2023-09-22,42,None,Certified,Reunion
+700,Zea mays,2023-04-11,17,None,Not Certified,Timor-Leste
+170,Oryza sativa,2025-01-23,17,Low,Certified,Cambodia
+504,Zea mays,2023-09-13,4,None,Certified,Venezuela
+155,Triticum aestivum,2024-08-10,28,None,Certified,Tonga
+712,Zea mays,2025-01-06,35,None,Not Certified,Latvia
+818,Zea mays,2024-07-27,39,High,Not Certified,Iceland
+878,Zea mays,2023-12-22,21,High,Not Certified,Western Sahara
+441,Glycine max,2021-06-06,42,Low,Certified,Libyan Arab Jamahiriya
+788,Triticum aestivum,2024-02-16,41,Moderate,Not Certified,Jordan
+269,Oryza sativa,2023-10-19,9,None,Not Certified,Fiji
+397,Glycine max,2022-06-20,47,None,Not Certified,Saint Helena
+376,Zea mays,2021-06-24,25,None,Certified,Australia
+558,Triticum aestivum,2022-05-18,2,Moderate,Not Certified,France
+21,Zea mays,2022-12-13,15,Moderate,Certified,Dominican Republic
+305,Glycine max,2022-02-04,45,Low,Certified,Slovakia (Slovak Republic)
+550,Triticum aestivum,2021-06-02,18,Low,Not Certified,Morocco
+22,Oryza sativa,2024-12-25,3,Low,Certified,Comoros
+902,Glycine max,2023-12-07,18,Moderate,Certified,Mauritania
+42,Zea mays,2022-11-20,48,Moderate,Certified,Yemen
+861,Zea mays,2020-11-05,20,None,Certified,Guernsey
+228,Oryza sativa,2023-12-31,8,None,Not Certified,Congo
+24,Glycine max,2021-06-14,45,None,Not Certified,Sweden
+168,Triticum aestivum,2023-02-08,8,None,Not Certified,Netherlands Antilles
+652,Oryza sativa,2021-01-21,4,Moderate,Certified,Mozambique
+278,Oryza sativa,2022-01-22,43,High,Not Certified,Mayotte
+597,Oryza sativa,2023-04-22,31,None,Certified,Slovakia (Slovak Republic)
+1000,Oryza sativa,2022-02-18,15,Low,Not Certified,Papua New Guinea
+641,Oryza sativa,2023-10-22,48,None,Not Certified,Senegal
+508,Triticum aestivum,2024-02-09,10,High,Certified,Saint Pierre and Miquelon
+874,Zea mays,2021-08-27,9,High,Certified,Isle of Man
+563,Oryza sativa,2023-07-18,20,Moderate,Not Certified,Mali
+42,Glycine max,2020-09-19,22,Moderate,Not Certified,Guernsey
+790,Triticum aestivum,2021-07-16,18,None,Not Certified,Wallis and Futuna
+739,Glycine max,2021-09-14,21,Low,Certified,Bahrain
+111,Triticum aestivum,2021-03-28,42,None,Not Certified,Kazakhstan
+824,Oryza sativa,2022-03-25,2,Moderate,Certified,Grenada
+81,Zea mays,2020-08-19,22,High,Certified,Libyan Arab Jamahiriya
+283,Glycine max,2023-10-12,33,Moderate,Certified,Syrian Arab Republic
+237,Glycine max,2022-08-16,47,Moderate,Not Certified,Bouvet Island (Bouvetoya)
+164,Glycine max,2024-06-04,15,Moderate,Not Certified,Lesotho
+744,Triticum aestivum,2022-04-14,48,Low,Not Certified,Myanmar
+798,Zea mays,2021-10-30,47,High,Certified,Palestinian Territory
+488,Zea mays,2024-03-17,25,Low,Not Certified,Saint Vincent and the Grenadines
+750,Zea mays,2025-03-07,20,Low,Certified,Ukraine
+29,Triticum aestivum,2023-12-30,25,None,Certified,Venezuela
+199,Zea mays,2020-06-11,34,None,Certified,Belarus
+213,Triticum aestivum,2021-05-05,27,Low,Certified,Mozambique
+806,Triticum aestivum,2024-09-13,5,None,Certified,Albania
+511,Oryza sativa,2021-09-18,33,Low,Not Certified,Uzbekistan
+394,Glycine max,2020-05-02,29,High,Not Certified,Iran
+734,Glycine max,2022-07-01,8,Low,Not Certified,Uzbekistan
+445,Triticum aestivum,2022-01-15,8,Low,Not Certified,Finland
+780,Glycine max,2020-11-12,28,Low,Certified,Guatemala
+999,Zea mays,2024-04-15,50,None,Not Certified,Wallis and Futuna
+61,Glycine max,2024-02-27,22,Moderate,Not Certified,Angola
+787,Oryza sativa,2024-08-11,45,Moderate,Not Certified,Singapore
+11,Oryza sativa,2024-09-19,27,None,Certified,Singapore
+138,Glycine max,2020-12-11,4,None,Not Certified,Mayotte
+67,Triticum aestivum,2022-03-02,22,High,Certified,Rwanda
+373,Triticum aestivum,2023-10-24,36,High,Certified,Qatar
+220,Glycine max,2023-03-14,12,Low,Certified,Saint Vincent and the Grenadines
+744,Zea mays,2022-11-25,23,Low,Certified,Libyan Arab Jamahiriya
+233,Triticum aestivum,2021-10-19,2,High,Certified,Congo
+478,Zea mays,2020-11-25,45,High,Certified,Solomon Islands
+187,Glycine max,2024-10-04,40,Low,Not Certified,Marshall Islands
+101,Glycine max,2023-05-20,25,Low,Not Certified,Afghanistan
+355,Oryza sativa,2020-06-19,47,Low,Not Certified,British Indian Ocean Territory (Chagos Archipelago)
+297,Glycine max,2022-06-16,35,High,Certified,Benin
+28,Glycine max,2023-02-06,46,None,Not Certified,Tonga
+415,Oryza sativa,2024-09-02,49,Moderate,Certified,Niger
+128,Glycine max,2021-02-21,28,Low,Not Certified,Papua New Guinea
+522,Glycine max,2020-10-05,24,None,Certified,Guernsey
+88,Oryza sativa,2023-12-30,22,None,Not Certified,Bolivia
+980,Triticum aestivum,2021-06-16,35,None,Certified,Bangladesh
+622,Oryza sativa,2022-03-04,42,High,Certified,Gambia
+59,Triticum aestivum,2023-08-22,37,Moderate,Not Certified,Guernsey
+567,Oryza sativa,2023-10-26,31,None,Not Certified,United Kingdom
+320,Oryza sativa,2020-07-26,16,High,Not Certified,Colombia
+460,Glycine max,2020-04-29,46,High,Certified,Jamaica
+708,Glycine max,2023-03-17,3,Low,Not Certified,United Kingdom
+210,Zea mays,2022-03-26,34,None,Not Certified,Guatemala
+336,Oryza sativa,2021-09-13,24,None,Certified,Barbados
+199,Triticum aestivum,2025-01-08,36,Moderate,Certified,Niger
+49,Zea mays,2023-03-27,39,Moderate,Not Certified,Niue
+760,Triticum aestivum,2023-10-26,39,Low,Certified,Canada
+750,Oryza sativa,2023-09-30,30,Moderate,Not Certified,Belgium
+987,Triticum aestivum,2024-07-29,10,High,Not Certified,Nicaragua
+847,Oryza sativa,2022-04-26,48,Moderate,Not Certified,Saint Barthelemy
+971,Oryza sativa,2021-06-02,37,None,Certified,Haiti
+492,Triticum aestivum,2021-01-24,12,Low,Certified,Myanmar
+10,Glycine max,2022-11-16,19,High,Not Certified,Dominica
+866,Triticum aestivum,2024-08-13,9,None,Not Certified,El Salvador
+414,Glycine max,2023-08-05,25,Moderate,Not Certified,Netherlands
+875,Glycine max,2022-11-10,15,None,Certified,Serbia
+87,Triticum aestivum,2021-12-17,36,High,Certified,Norway
+983,Oryza sativa,2023-01-25,3,Moderate,Not Certified,Swaziland
+197,Zea mays,2021-08-23,10,High,Not Certified,Bahamas
+720,Glycine max,2021-10-16,47,Moderate,Certified,Costa Rica
+284,Glycine max,2021-10-03,8,High,Certified,British Indian Ocean Territory (Chagos Archipelago)
+96,Oryza sativa,2022-09-07,5,None,Not Certified,Poland
+565,Glycine max,2022-03-14,28,Low,Not Certified,Estonia
+897,Oryza sativa,2024-12-25,29,Moderate,Not Certified,Guatemala
+827,Oryza sativa,2025-02-11,48,Low,Not Certified,Austria
+681,Zea mays,2020-07-29,42,High,Not Certified,Samoa
+944,Glycine max,2022-12-29,21,High,Not Certified,Grenada
+213,Glycine max,2021-07-25,38,Low,Not Certified,Netherlands Antilles
+803,Triticum aestivum,2023-10-16,28,None,Not Certified,Qatar
+982,Glycine max,2022-10-26,10,High,Not Certified,Syrian Arab Republic
+409,Oryza sativa,2023-03-29,9,High,Not Certified,Guam
+726,Zea mays,2022-03-14,2,Low,Certified,Djibouti
+708,Triticum aestivum,2021-07-23,36,Moderate,Not Certified,Sri Lanka
+486,Zea mays,2025-03-15,43,Moderate,Certified,Australia
+449,Oryza sativa,2025-03-04,9,High,Certified,Indonesia
+650,Triticum aestivum,2024-11-01,26,High,Not Certified,Liechtenstein
+855,Glycine max,2020-10-12,47,High,Not Certified,Palestinian Territory
+230,Glycine max,2020-06-22,15,None,Certified,Nigeria
+305,Triticum aestivum,2024-03-06,11,High,Certified,Iran
+479,Glycine max,2020-07-20,26,Low,Not Certified,Madagascar
+650,Oryza sativa,2021-08-29,3,None,Certified,Guinea-Bissau
+408,Triticum aestivum,2023-07-30,12,High,Not Certified,United States of America
+113,Triticum aestivum,2021-09-25,49,Low,Certified,Dominica
+333,Glycine max,2022-07-07,33,High,Not Certified,Chile
+75,Triticum aestivum,2021-07-06,29,Low,Not Certified,Zimbabwe
+236,Triticum aestivum,2021-06-14,39,High,Certified,Mauritania
+968,Glycine max,2023-06-23,13,Low,Certified,Serbia
+906,Triticum aestivum,2022-03-03,40,Moderate,Not Certified,Kazakhstan
+718,Glycine max,2021-06-08,38,Moderate,Certified,Slovenia
+757,Glycine max,2021-08-22,33,Moderate,Not Certified,Japan
+95,Oryza sativa,2021-05-16,22,High,Not Certified,Algeria
+316,Glycine max,2021-12-21,24,Moderate,Not Certified,Antigua and Barbuda
+13,Glycine max,2023-08-21,46,Low,Not Certified,Kiribati
+337,Zea mays,2024-04-18,31,None,Not Certified,Oman
+247,Zea mays,2023-12-17,2,Moderate,Not Certified,Georgia
+939,Zea mays,2021-06-10,2,High,Not Certified,Jamaica
+296,Oryza sativa,2022-12-16,38,Low,Not Certified,Christmas Island
+384,Triticum aestivum,2021-03-08,6,Low,Not Certified,Nicaragua
+194,Triticum aestivum,2022-08-06,23,Low,Not Certified,Papua New Guinea
+473,Glycine max,2022-07-22,43,None,Certified,Turks and Caicos Islands
+330,Triticum aestivum,2021-07-27,28,Low,Certified,Tanzania
+829,Zea mays,2020-08-06,14,Moderate,Certified,Argentina
+753,Glycine max,2023-02-16,46,Low,Not Certified,Madagascar
+997,Glycine max,2024-10-14,2,None,Certified,Martinique
+934,Zea mays,2024-12-18,15,None,Certified,Cote d'Ivoire
+813,Glycine max,2021-12-21,17,None,Certified,Cambodia
+484,Glycine max,2020-12-18,38,High,Certified,Ireland
+976,Zea mays,2021-03-07,20,None,Not Certified,Azerbaijan
+751,Triticum aestivum,2023-06-17,3,None,Certified,United States Virgin Islands
+542,Triticum aestivum,2021-09-26,31,Moderate,Certified,Ethiopia
+382,Oryza sativa,2020-10-22,43,None,Not Certified,Congo
+315,Oryza sativa,2022-09-24,11,High,Certified,Tunisia
+543,Oryza sativa,2021-08-12,13,Low,Not Certified,Pakistan
+171,Triticum aestivum,2022-06-26,20,Low,Certified,Iran
+917,Triticum aestivum,2023-10-29,12,Low,Certified,Iceland
+213,Oryza sativa,2022-09-09,25,Low,Certified,Papua New Guinea
+94,Oryza sativa,2024-07-03,20,None,Certified,Bahamas
+731,Triticum aestivum,2021-06-12,12,Moderate,Not Certified,El Salvador
+136,Triticum aestivum,2020-10-03,24,None,Not Certified,Panama
+487,Oryza sativa,2022-02-06,33,Moderate,Not Certified,Bhutan
+631,Glycine max,2024-10-09,25,Low,Certified,American Samoa
+830,Zea mays,2022-09-14,40,High,Certified,Equatorial Guinea
+456,Glycine max,2022-11-28,50,None,Certified,Belarus
+678,Triticum aestivum,2023-08-14,43,High,Not Certified,Canada
+701,Triticum aestivum,2024-03-07,25,None,Not Certified,Afghanistan
+710,Oryza sativa,2022-04-20,13,None,Certified,British Virgin Islands
+384,Zea mays,2023-12-18,32,Moderate,Certified,British Virgin Islands
+112,Glycine max,2023-11-25,48,Moderate,Certified,Cocos (Keeling) Islands
+10,Triticum aestivum,2025-03-04,14,High,Not Certified,Cook Islands
+296,Glycine max,2025-02-21,23,None,Not Certified,Saint Helena
+762,Oryza sativa,2024-06-30,31,High,Certified,Palestinian Territory
+226,Glycine max,2025-03-14,2,Moderate,Certified,Spain
+959,Glycine max,2022-01-08,10,Moderate,Not Certified,Bolivia
+849,Triticum aestivum,2023-02-03,21,Low,Not Certified,Ecuador
+618,Triticum aestivum,2020-07-14,17,High,Not Certified,French Polynesia
+74,Glycine max,2024-02-02,28,Low,Not Certified,Italy
+999,Zea mays,2023-12-16,34,Low,Certified,Zimbabwe
+335,Zea mays,2023-07-23,11,Moderate,Certified,Malaysia
+849,Oryza sativa,2020-10-19,27,Moderate,Certified,San Marino
+438,Oryza sativa,2023-01-29,28,Low,Certified,Cook Islands
+327,Triticum aestivum,2024-07-20,15,None,Certified,Falkland Islands (Malvinas)
+203,Glycine max,2021-08-10,47,None,Not Certified,Swaziland
+456,Zea mays,2022-07-02,30,Moderate,Not Certified,Honduras
+70,Oryza sativa,2022-05-08,36,None,Certified,South Africa
+917,Glycine max,2025-01-07,46,None,Certified,Saint Martin
+20,Glycine max,2024-03-16,35,None,Not Certified,Isle of Man
+786,Oryza sativa,2020-06-18,12,High,Not Certified,Togo
+792,Zea mays,2024-06-18,20,Moderate,Certified,Mexico
+743,Triticum aestivum,2022-10-10,23,High,Not Certified,France
+576,Oryza sativa,2024-07-11,19,None,Certified,Isle of Man
+922,Oryza sativa,2023-08-30,26,High,Certified,Colombia
+278,Zea mays,2022-01-24,13,None,Certified,Afghanistan
+105,Oryza sativa,2021-02-23,16,High,Certified,Cambodia
+518,Triticum aestivum,2020-11-09,35,Low,Not Certified,Heard Island and McDonald Islands
+611,Oryza sativa,2025-01-04,13,High,Not Certified,Indonesia
+27,Zea mays,2024-01-14,27,High,Certified,Thailand
+716,Triticum aestivum,2024-02-19,44,Moderate,Certified,Niger
+356,Oryza sativa,2023-06-20,35,Low,Certified,Jamaica
+928,Glycine max,2024-04-22,18,Moderate,Certified,Singapore
+479,Triticum aestivum,2022-06-19,7,Moderate,Not Certified,French Guiana
+302,Oryza sativa,2024-09-24,46,Moderate,Certified,Albania
+283,Glycine max,2020-06-17,14,Moderate,Certified,South Africa
+804,Oryza sativa,2023-07-27,32,High,Certified,Malta
+711,Triticum aestivum,2022-05-21,8,None,Certified,Germany
+837,Zea mays,2021-05-13,2,Moderate,Certified,Luxembourg
+207,Triticum aestivum,2023-12-25,31,Low,Not Certified,Libyan Arab Jamahiriya
+15,Zea mays,2024-10-19,24,None,Certified,Saint Barthelemy
+41,Zea mays,2024-03-07,25,High,Not Certified,Suriname
+887,Triticum aestivum,2021-08-31,17,High,Not Certified,Norfolk Island
+763,Oryza sativa,2024-05-01,40,None,Not Certified,Saint Kitts and Nevis
+335,Triticum aestivum,2024-03-11,49,Low,Certified,Belize
+998,Glycine max,2021-07-06,36,Low,Not Certified,Lithuania
+942,Oryza sativa,2023-11-15,6,None,Not Certified,United States of America
+390,Glycine max,2023-02-06,18,High,Certified,Bolivia
+889,Glycine max,2024-03-03,6,Moderate,Certified,Haiti
+863,Zea mays,2024-08-17,37,High,Not Certified,Kenya
+848,Triticum aestivum,2023-05-20,14,Moderate,Certified,Saint Pierre and Miquelon
+991,Glycine max,2024-08-02,22,Moderate,Not Certified,Croatia
+992,Triticum aestivum,2024-04-24,9,High,Not Certified,Cameroon
+344,Oryza sativa,2025-01-21,33,Low,Certified,Christmas Island
+527,Glycine max,2020-04-18,2,Moderate,Not Certified,Brunei Darussalam
+637,Oryza sativa,2022-01-12,46,High,Not Certified,Cuba
+526,Oryza sativa,2020-12-07,36,Low,Certified,Ecuador
+689,Glycine max,2024-05-07,2,None,Not Certified,Mali
+22,Triticum aestivum,2023-02-04,38,High,Certified,Finland
+883,Triticum aestivum,2023-01-19,16,High,Certified,El Salvador
+842,Oryza sativa,2021-11-21,49,Low,Certified,Isle of Man
+298,Oryza sativa,2021-09-05,5,High,Not Certified,Guadeloupe
+686,Oryza sativa,2020-09-13,24,None,Not Certified,Mozambique
+128,Oryza sativa,2023-12-04,49,High,Certified,Djibouti
+224,Oryza sativa,2022-12-15,33,Low,Not Certified,Croatia
+36,Zea mays,2024-11-01,20,High,Certified,Moldova
+107,Triticum aestivum,2021-04-12,4,Low,Certified,Trinidad and Tobago
+627,Zea mays,2021-11-07,8,None,Not Certified,Sri Lanka
+178,Oryza sativa,2020-10-28,39,None,Certified,New Caledonia
+22,Oryza sativa,2023-10-30,50,None,Not Certified,Gibraltar
+119,Glycine max,2023-10-18,45,Moderate,Not Certified,French Southern Territories
+296,Oryza sativa,2023-07-23,45,None,Not Certified,Holy See (Vatican City State)
+966,Zea mays,2024-04-07,8,High,Not Certified,Mexico
+662,Oryza sativa,2024-12-28,8,Moderate,Certified,Samoa
+513,Glycine max,2024-01-13,39,Moderate,Certified,Saint Pierre and Miquelon
+99,Oryza sativa,2020-04-15,8,Low,Not Certified,Ecuador
+289,Glycine max,2020-09-17,20,High,Not Certified,Micronesia
+208,Zea mays,2023-12-04,6,None,Certified,French Polynesia
+374,Triticum aestivum,2022-07-18,8,None,Not Certified,Luxembourg
+639,Zea mays,2024-02-10,38,None,Certified,Luxembourg
+923,Glycine max,2024-08-11,18,None,Not Certified,Austria
+768,Glycine max,2023-10-14,38,None,Not Certified,Senegal
+414,Triticum aestivum,2025-04-05,14,Moderate,Not Certified,Kazakhstan
+527,Glycine max,2022-09-26,28,Moderate,Certified,Heard Island and McDonald Islands
+623,Oryza sativa,2022-08-07,21,Low,Certified,Heard Island and McDonald Islands
+830,Triticum aestivum,2024-08-27,33,High,Not Certified,Lesotho
+218,Zea mays,2021-03-01,13,Low,Not Certified,Eritrea
+500,Oryza sativa,2020-10-02,18,Moderate,Certified,Paraguay
+101,Oryza sativa,2022-04-02,33,Low,Certified,Montenegro
+873,Oryza sativa,2023-03-22,7,High,Certified,Andorra
+247,Triticum aestivum,2023-03-18,29,High,Not Certified,Gibraltar
+433,Triticum aestivum,2024-01-29,27,High,Certified,Kenya
+821,Oryza sativa,2022-08-17,12,Low,Certified,Puerto Rico
+323,Oryza sativa,2024-04-29,7,None,Certified,Japan
+283,Glycine max,2021-05-30,44,Low,Not Certified,North Macedonia
+69,Oryza sativa,2020-04-15,31,High,Certified,Ireland
+591,Oryza sativa,2021-08-05,28,Low,Not Certified,Montenegro
+555,Oryza sativa,2020-10-04,47,Moderate,Not Certified,Saint Pierre and Miquelon
+956,Zea mays,2021-11-08,6,Moderate,Certified,Singapore
+613,Zea mays,2020-11-08,18,High,Certified,New Caledonia
+723,Triticum aestivum,2024-09-26,30,High,Not Certified,El Salvador
+802,Zea mays,2021-12-10,46,Low,Certified,Gibraltar
+192,Oryza sativa,2021-04-10,36,Low,Certified,Czech Republic
+901,Oryza sativa,2022-09-14,12,Moderate,Certified,Rwanda
+875,Oryza sativa,2024-12-07,39,High,Certified,Timor-Leste
+529,Zea mays,2022-05-09,25,None,Not Certified,Comoros
+973,Triticum aestivum,2021-07-11,13,High,Not Certified,Kiribati
+964,Oryza sativa,2024-09-07,5,Low,Certified,Greece
+94,Oryza sativa,2020-08-13,6,Moderate,Not Certified,Holy See (Vatican City State)
+296,Glycine max,2023-07-01,32,Moderate,Certified,Kenya
+695,Oryza sativa,2021-04-01,12,High,Not Certified,Norway
+929,Glycine max,2023-08-21,31,Moderate,Not Certified,Mauritius
+190,Glycine max,2022-05-13,50,Moderate,Not Certified,Jamaica
+623,Glycine max,2022-07-12,43,Low,Certified,Maldives
+329,Oryza sativa,2020-06-10,23,High,Not Certified,Oman
+803,Triticum aestivum,2025-04-10,3,Low,Not Certified,Tanzania
+180,Oryza sativa,2022-04-04,33,None,Certified,Suriname
+655,Oryza sativa,2024-06-23,9,Moderate,Not Certified,Dominican Republic
+624,Zea mays,2024-11-06,10,Moderate,Not Certified,Andorra
+512,Glycine max,2024-06-17,46,High,Not Certified,Saint Kitts and Nevis
+573,Oryza sativa,2024-08-01,36,Moderate,Not Certified,Trinidad and Tobago
+102,Oryza sativa,2022-09-05,26,High,Certified,El Salvador
+281,Zea mays,2022-05-31,4,Low,Certified,New Caledonia
+91,Triticum aestivum,2021-06-03,3,Moderate,Certified,Dominica
+923,Zea mays,2024-08-22,10,None,Certified,Hong Kong
+877,Glycine max,2021-07-21,19,High,Certified,Marshall Islands
+369,Zea mays,2021-03-21,10,Low,Certified,Djibouti
+910,Zea mays,2023-06-17,29,None,Certified,India
+840,Zea mays,2023-01-22,15,Moderate,Certified,Grenada
+993,Zea mays,2023-09-24,36,Low,Not Certified,Greece
+530,Zea mays,2020-05-08,19,None,Not Certified,Mauritius
+658,Oryza sativa,2024-12-23,3,Low,Certified,Peru
+69,Oryza sativa,2022-01-30,9,High,Certified,Malaysia
+603,Oryza sativa,2020-07-19,35,Moderate,Certified,Philippines
+774,Triticum aestivum,2025-03-13,27,Low,Not Certified,Bahrain
+773,Glycine max,2025-03-11,46,Moderate,Certified,Niger
+647,Zea mays,2022-09-24,30,Moderate,Not Certified,Trinidad and Tobago
+71,Oryza sativa,2022-03-20,18,High,Not Certified,France
+590,Triticum aestivum,2024-10-08,25,High,Certified,Maldives
+96,Triticum aestivum,2025-03-24,41,Low,Not Certified,Antarctica (the territory South of 60 deg S)
+430,Oryza sativa,2020-04-13,3,None,Not Certified,Burundi
+15,Triticum aestivum,2020-09-09,12,Low,Not Certified,Aruba
+891,Triticum aestivum,2024-12-28,6,Low,Certified,Thailand
+632,Triticum aestivum,2025-03-26,25,High,Certified,Tuvalu
+576,Triticum aestivum,2024-03-27,28,High,Certified,Sudan
+506,Zea mays,2023-07-29,24,Moderate,Certified,Cyprus
+732,Glycine max,2022-11-10,40,Moderate,Certified,Netherlands
+768,Glycine max,2023-01-22,47,None,Certified,Ecuador
+498,Triticum aestivum,2024-09-01,5,None,Certified,Bolivia
+997,Zea mays,2024-04-29,34,None,Not Certified,Bolivia
+881,Oryza sativa,2024-12-22,47,Moderate,Certified,Bulgaria
+859,Oryza sativa,2020-10-18,35,Low,Certified,Thailand
+310,Oryza sativa,2020-07-14,39,Moderate,Certified,Reunion
+657,Zea mays,2021-11-22,50,Low,Not Certified,Sri Lanka
+11,Zea mays,2020-12-12,10,None,Not Certified,Svalbard & Jan Mayen Islands
+165,Oryza sativa,2020-12-21,46,High,Certified,Kuwait
+327,Triticum aestivum,2025-03-20,19,High,Not Certified,Barbados
+818,Glycine max,2024-07-25,10,High,Not Certified,Latvia
+350,Zea mays,2024-09-10,42,Low,Not Certified,French Southern Territories
+422,Glycine max,2022-10-19,47,Moderate,Not Certified,Saudi Arabia
+908,Glycine max,2024-01-13,7,None,Certified,Portugal
+656,Zea mays,2021-09-28,23,None,Certified,Zambia
+48,Zea mays,2023-01-04,15,Moderate,Not Certified,Panama
+319,Glycine max,2022-11-17,22,Low,Not Certified,Belarus
+560,Glycine max,2023-07-06,32,High,Certified,Vietnam
+224,Glycine max,2024-06-20,13,None,Not Certified,Macao
+547,Oryza sativa,2023-01-03,13,Moderate,Not Certified,Guyana
+202,Glycine max,2020-08-16,14,None,Not Certified,United Kingdom
+613,Triticum aestivum,2023-08-23,32,Low,Certified,Vanuatu
+554,Zea mays,2022-07-21,45,Moderate,Not Certified,China
+784,Zea mays,2020-09-29,43,Moderate,Not Certified,Guadeloupe
+451,Glycine max,2024-10-19,10,Low,Not Certified,Haiti
+161,Oryza sativa,2025-01-20,12,Moderate,Not Certified,Martinique
+685,Glycine max,2023-09-04,13,Moderate,Not Certified,Bahrain
+56,Triticum aestivum,2023-05-13,36,High,Certified,Central African Republic
+192,Triticum aestivum,2020-04-19,38,None,Certified,Czech Republic
+961,Triticum aestivum,2022-01-01,15,High,Not Certified,Sudan
+978,Glycine max,2021-11-19,3,Moderate,Certified,Wallis and Futuna
+422,Glycine max,2024-10-25,46,High,Certified,Niue
+241,Glycine max,2023-10-29,21,Low,Certified,Nauru
+183,Glycine max,2021-07-10,23,Moderate,Certified,Zambia
+664,Triticum aestivum,2024-11-13,35,Low,Certified,Netherlands Antilles
+641,Glycine max,2024-11-07,36,Low,Certified,Lesotho
+123,Zea mays,2024-08-06,31,Moderate,Certified,Antigua and Barbuda
+420,Zea mays,2025-03-07,20,Moderate,Not Certified,Cote d'Ivoire
+218,Triticum aestivum,2024-07-27,26,High,Certified,Cook Islands
+141,Glycine max,2020-07-04,40,High,Certified,Somalia
+33,Triticum aestivum,2022-04-10,13,Moderate,Not Certified,French Guiana
+629,Glycine max,2020-11-20,22,High,Not Certified,Tunisia
+11,Glycine max,2022-11-22,3,Moderate,Certified,Nauru
+595,Oryza sativa,2020-06-08,45,Low,Certified,Svalbard & Jan Mayen Islands
+644,Zea mays,2021-01-02,12,High,Not Certified,Sri Lanka
+998,Triticum aestivum,2024-06-10,16,Moderate,Certified,Falkland Islands (Malvinas)
+188,Glycine max,2024-12-23,49,None,Not Certified,Jamaica
+361,Triticum aestivum,2022-07-03,22,None,Certified,Guam
+80,Zea mays,2022-07-03,3,None,Not Certified,Austria
+740,Triticum aestivum,2022-02-10,30,High,Certified,Romania
+295,Oryza sativa,2024-10-06,41,None,Certified,Taiwan
+358,Zea mays,2022-01-16,33,Moderate,Certified,Hong Kong
+948,Triticum aestivum,2021-04-18,48,None,Not Certified,Guernsey
+772,Zea mays,2021-02-25,2,High,Not Certified,Singapore
+327,Triticum aestivum,2021-07-23,48,High,Certified,Isle of Man
+123,Zea mays,2023-07-08,13,High,Not Certified,Libyan Arab Jamahiriya
+247,Zea mays,2024-02-06,7,Moderate,Certified,Saint Barthelemy
+966,Oryza sativa,2022-10-28,37,Low,Not Certified,Georgia
+147,Zea mays,2020-07-14,29,None,Certified,Dominican Republic
+163,Zea mays,2024-04-20,14,Moderate,Certified,Jordan
+475,Oryza sativa,2025-01-07,6,None,Certified,Montenegro
+246,Oryza sativa,2022-12-27,9,High,Not Certified,Switzerland
+689,Glycine max,2021-08-11,2,Moderate,Not Certified,Egypt
+141,Oryza sativa,2024-11-22,16,Low,Not Certified,Sweden
+983,Glycine max,2024-07-22,12,Moderate,Not Certified,Guyana
+649,Triticum aestivum,2023-07-01,3,Low,Certified,Benin
+636,Oryza sativa,2020-10-15,35,None,Certified,Tuvalu
+528,Zea mays,2021-10-13,4,None,Certified,Estonia
+735,Oryza sativa,2020-08-21,40,High,Not Certified,Niue
+621,Oryza sativa,2021-11-29,15,None,Certified,Estonia
+539,Triticum aestivum,2020-10-26,35,High,Not Certified,Czech Republic
+770,Zea mays,2020-10-13,48,Low,Certified,Lebanon
+769,Triticum aestivum,2024-07-18,46,High,Not Certified,United States Virgin Islands
+71,Triticum aestivum,2024-01-28,11,Low,Certified,Armenia
+623,Triticum aestivum,2024-06-18,19,High,Not Certified,Vietnam
+474,Glycine max,2021-06-16,15,Moderate,Certified,French Southern Territories
+308,Zea mays,2020-12-05,6,None,Not Certified,Bangladesh
+895,Zea mays,2020-07-04,42,Low,Not Certified,Mayotte
+255,Glycine max,2023-02-25,40,Moderate,Not Certified,Libyan Arab Jamahiriya
+21,Zea mays,2021-09-03,5,Low,Certified,Tunisia
+740,Zea mays,2023-02-21,16,High,Not Certified,Aruba
+550,Glycine max,2023-11-19,4,Moderate,Not Certified,Madagascar
+439,Oryza sativa,2024-07-27,12,Low,Not Certified,Jersey
+800,Glycine max,2021-02-27,23,Moderate,Certified,Christmas Island
+35,Triticum aestivum,2024-07-19,13,Moderate,Certified,Lao People's Democratic Republic
+912,Glycine max,2022-06-28,17,None,Not Certified,Uzbekistan
+431,Oryza sativa,2025-02-19,14,None,Not Certified,Ecuador
+242,Zea mays,2020-12-30,31,None,Not Certified,Swaziland
+82,Triticum aestivum,2024-02-20,44,None,Certified,Jamaica
+680,Oryza sativa,2020-09-03,10,Low,Certified,Faroe Islands
+804,Triticum aestivum,2023-11-24,38,High,Not Certified,Tuvalu
+989,Triticum aestivum,2023-08-22,40,Low,Certified,Morocco
+265,Glycine max,2023-01-14,27,Moderate,Certified,Tonga
+810,Oryza sativa,2024-09-26,23,Low,Certified,Samoa
+777,Triticum aestivum,2023-03-09,5,High,Not Certified,Jamaica
+794,Zea mays,2023-11-02,8,Moderate,Certified,Saint Martin
+87,Oryza sativa,2021-11-13,2,Moderate,Not Certified,United States Virgin Islands
+265,Glycine max,2020-12-15,2,Low,Not Certified,Holy See (Vatican City State)
+202,Triticum aestivum,2024-11-23,36,High,Not Certified,Turks and Caicos Islands
+416,Triticum aestivum,2021-04-19,16,High,Not Certified,Maldives
+750,Zea mays,2025-03-30,17,Moderate,Not Certified,Guernsey
+232,Zea mays,2023-01-02,3,Low,Not Certified,Costa Rica
+905,Triticum aestivum,2024-05-09,36,Low,Not Certified,Cyprus
+759,Glycine max,2023-08-08,38,None,Not Certified,Norfolk Island
+306,Glycine max,2021-07-25,36,High,Certified,Namibia
+339,Triticum aestivum,2022-01-20,16,None,Not Certified,Montserrat
+956,Zea mays,2023-03-20,5,High,Certified,Malawi
+337,Triticum aestivum,2020-05-17,28,High,Not Certified,Bhutan
+146,Oryza sativa,2023-01-29,11,Moderate,Certified,Mexico
+480,Triticum aestivum,2021-09-10,4,High,Certified,Gabon
+717,Triticum aestivum,2022-11-07,39,High,Not Certified,Cayman Islands
+184,Oryza sativa,2022-11-10,5,Low,Certified,Serbia
+561,Zea mays,2020-11-30,49,High,Not Certified,Cameroon
+181,Triticum aestivum,2020-09-05,10,Moderate,Not Certified,Guatemala
+656,Glycine max,2020-04-11,44,None,Not Certified,Brazil
+229,Triticum aestivum,2024-07-26,6,Moderate,Certified,Bhutan
+19,Glycine max,2024-01-28,44,Moderate,Certified,Paraguay
+117,Triticum aestivum,2022-03-20,9,None,Not Certified,Belarus
+32,Glycine max,2024-10-30,50,None,Not Certified,Azerbaijan
+446,Glycine max,2021-02-23,38,High,Certified,Cook Islands
+837,Oryza sativa,2022-06-15,31,Low,Certified,French Southern Territories
+926,Triticum aestivum,2022-04-06,26,High,Not Certified,Belarus
+929,Glycine max,2021-08-09,49,High,Certified,Portugal
+621,Triticum aestivum,2023-03-09,8,None,Certified,Guinea-Bissau
+563,Glycine max,2021-07-06,24,Low,Certified,Senegal
+745,Zea mays,2023-03-01,43,Moderate,Not Certified,Tunisia
+886,Zea mays,2020-11-04,17,High,Certified,Guinea
+526,Triticum aestivum,2022-12-18,3,Moderate,Certified,Haiti
+46,Zea mays,2021-01-05,20,High,Certified,Barbados
+74,Oryza sativa,2024-03-08,49,None,Certified,El Salvador
+12,Glycine max,2020-09-26,8,None,Not Certified,Hungary
+922,Oryza sativa,2022-12-29,24,Low,Certified,Malawi
+78,Glycine max,2023-02-26,44,Moderate,Certified,Cuba
+202,Zea mays,2022-01-12,45,High,Not Certified,British Indian Ocean Territory (Chagos Archipelago)
+700,Zea mays,2020-05-28,35,High,Not Certified,Micronesia
+328,Zea mays,2024-05-02,35,High,Not Certified,Pitcairn Islands
+254,Triticum aestivum,2024-04-16,28,Moderate,Not Certified,Guinea-Bissau
+328,Glycine max,2022-11-06,22,Moderate,Not Certified,Gabon
+610,Oryza sativa,2022-12-14,31,None,Not Certified,Tanzania
+234,Glycine max,2022-11-09,12,High,Not Certified,Slovakia (Slovak Republic)
+153,Oryza sativa,2021-10-02,4,High,Not Certified,Niue
+75,Zea mays,2024-02-09,36,None,Certified,Holy See (Vatican City State)
+403,Oryza sativa,2022-04-26,12,Moderate,Not Certified,Antigua and Barbuda
+255,Triticum aestivum,2022-07-28,6,High,Certified,Spain
+944,Glycine max,2022-06-25,4,High,Not Certified,Somalia
+495,Zea mays,2023-06-05,11,None,Certified,Mali
+712,Triticum aestivum,2024-10-13,38,Low,Not Certified,Zimbabwe
+681,Glycine max,2022-02-26,15,Low,Certified,Zambia
+73,Oryza sativa,2022-08-15,21,Low,Not Certified,Seychelles
+997,Zea mays,2020-11-19,32,Moderate,Certified,Norway
+305,Glycine max,2021-12-23,2,None,Not Certified,Philippines
+974,Triticum aestivum,2021-08-21,10,High,Certified,Cote d'Ivoire
+671,Oryza sativa,2023-01-18,49,Moderate,Not Certified,Puerto Rico
+770,Oryza sativa,2020-07-04,9,None,Not Certified,Ecuador
+247,Oryza sativa,2024-02-28,28,High,Certified,France
+947,Triticum aestivum,2021-04-08,22,Low,Not Certified,Sao Tome and Principe
+819,Zea mays,2020-12-16,11,Moderate,Certified,Zambia
+471,Triticum aestivum,2024-09-27,50,None,Not Certified,Angola
+51,Oryza sativa,2024-12-10,12,None,Certified,Palestinian Territory
+395,Glycine max,2024-07-16,48,Low,Not Certified,Syrian Arab Republic
+985,Oryza sativa,2020-10-28,15,Low,Not Certified,Israel
+138,Oryza sativa,2021-02-07,48,High,Not Certified,American Samoa
+17,Triticum aestivum,2020-12-29,46,Moderate,Not Certified,Nicaragua
+261,Triticum aestivum,2024-07-05,8,Low,Certified,Costa Rica
+556,Oryza sativa,2024-07-25,15,Low,Not Certified,Tunisia
+391,Oryza sativa,2021-11-23,4,Low,Not Certified,Bosnia and Herzegovina
+554,Triticum aestivum,2021-04-17,10,High,Certified,Syrian Arab Republic

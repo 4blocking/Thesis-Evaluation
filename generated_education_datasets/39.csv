@@ -1,0 +1,3001 @@
+assignments_avg,gpa,hours_studied_per_week,university,course_id,grade,nationality
+86.7,3.0,26,Nichols and Sons University,CSE358,A,Thailand
+79.7,3.9,30,Ward PLC University,CSE115,D,Hong Kong
+91.6,3.04,1,Reynolds-Walker University,CSE395,A,Zimbabwe
+91.4,3.25,20,Powers Group University,CSE292,C,Libyan Arab Jamahiriya
+56.0,3.08,11,Eaton-Espinoza University,CSE441,D,Guinea
+66.1,2.09,37,Owen LLC University,CSE379,F,Hong Kong
+97.4,2.35,27,Wall Group University,CSE353,C,Bahrain
+89.7,3.42,8,Davis PLC University,CSE286,C,Venezuela
+92.6,2.57,24,"Trujillo, Lewis and Anderson University",CSE358,A,Saint Lucia
+96.1,3.04,5,"Frey, Bean and Hurst University",CSE378,C,Iran
+62.9,2.02,33,Kennedy-Reyes University,CSE172,F,Seychelles
+85.9,2.55,31,Sanders and Sons University,CSE228,F,Malta
+63.6,2.7,5,Palmer Ltd University,CSE475,A,Lithuania
+95.7,2.86,11,Lozano LLC University,CSE361,B,El Salvador
+91.4,3.53,5,"Burgess, Jackson and Pierce University",CSE388,F,Peru
+86.7,2.59,26,Day-Lee University,CSE324,D,Norway
+52.5,2.42,33,"Moore, Santos and Lewis University",CSE180,B,Greenland
+99.4,3.28,4,Davis-Manning University,CSE329,A,North Macedonia
+75.2,3.92,1,"Quinn, Evans and Kelly University",CSE180,D,Cook Islands
+90.5,2.2,30,Copeland Group University,CSE441,C,Czech Republic
+61.7,2.8,11,"Mills, Holmes and Dominguez University",CSE260,B,Kazakhstan
+91.3,2.13,1,Lewis LLC University,CSE192,F,Brunei Darussalam
+60.0,2.66,20,Thompson-Braun University,CSE417,D,Guam
+78.4,2.55,22,"Taylor, Cherry and Roberts University",CSE387,A,United States of America
+96.4,2.68,23,"Henry, Martin and Murray University",CSE223,B,Togo
+68.5,3.89,15,Rush Group University,CSE236,D,Saint Vincent and the Grenadines
+86.9,3.65,2,Dunn and Sons University,CSE383,A,Reunion
+70.9,2.0,20,Johnson-Walker University,CSE103,C,Norway
+70.5,3.5,26,"Cole, Wright and Camacho University",CSE187,D,Tunisia
+91.8,2.19,32,"Wilson, Sanchez and Fox University",CSE170,C,Switzerland
+74.6,3.88,16,"Hall, Mccarthy and Fields University",CSE133,C,Iraq
+66.0,2.45,27,Johnson and Sons University,CSE281,A,Zambia
+98.1,2.34,14,Reid Ltd University,CSE206,A,Syrian Arab Republic
+90.3,3.09,38,Lucas-Ruiz University,CSE490,F,Syrian Arab Republic
+50.4,2.44,2,Savage and Sons University,CSE491,C,Turkmenistan
+55.7,3.06,23,Beck LLC University,CSE116,B,Vietnam
+73.0,3.53,25,Weiss-Mueller University,CSE153,A,Netherlands Antilles
+64.8,3.13,22,"Haynes, Coleman and Mcgee University",CSE342,A,Turkmenistan
+67.3,2.55,7,Hoover-Lawrence University,CSE431,F,Guadeloupe
+94.8,2.74,20,"Powell, Martin and Scott University",CSE113,D,Madagascar
+59.1,2.75,39,Murphy Ltd University,CSE414,C,Norfolk Island
+72.7,3.69,9,Jackson-Bates University,CSE179,A,Spain
+76.9,2.72,31,Bernard and Sons University,CSE459,C,Vanuatu
+62.5,3.55,0,"Ferguson, Williams and Taylor University",CSE112,D,Burkina Faso
+62.8,3.92,34,"Sullivan, Martin and Osborne University",CSE238,C,Guadeloupe
+86.5,3.67,32,"Russell, Berg and Cross University",CSE216,D,Croatia
+58.1,3.87,7,James-Roman University,CSE445,D,Malawi
+76.6,3.48,32,Flores-Martinez University,CSE221,B,Montenegro
+74.6,3.29,23,Robertson Ltd University,CSE143,F,Eritrea
+56.5,3.69,26,Flores LLC University,CSE208,C,Honduras
+64.0,2.4,30,"Campbell, Fox and Harvey University",CSE262,D,Mexico
+57.3,2.17,25,Sawyer-Walker University,CSE204,F,Tanzania
+99.7,3.26,23,Richardson-Jones University,CSE205,A,Lesotho
+88.6,3.08,3,Marquez-Long University,CSE480,A,Andorra
+66.1,3.82,7,Nolan-Perry University,CSE485,B,Tokelau
+76.2,2.44,20,"Caldwell, Palmer and Bates University",CSE163,A,Luxembourg
+65.2,3.66,39,Browning-Martinez University,CSE150,F,Djibouti
+85.9,2.12,1,Newton-Rhodes University,CSE451,C,Chile
+73.2,2.35,8,Maddox-Martinez University,CSE488,F,Kyrgyz Republic
+61.7,3.25,25,Gonzales-Bennett University,CSE180,B,Malaysia
+52.2,2.27,11,Howard-Miller University,CSE125,F,Aruba
+80.9,3.33,35,Clayton PLC University,CSE387,C,Azerbaijan
+74.5,3.14,37,Curtis-Baker University,CSE318,F,Angola
+98.5,3.55,11,"Malone, Jordan and Rubio University",CSE495,A,Guadeloupe
+61.5,2.85,30,"Cline, Stewart and James University",CSE336,B,Eritrea
+69.0,2.26,9,Murphy-Fuller University,CSE442,A,South Georgia and the South Sandwich Islands
+74.3,3.09,12,"Jones, Chapman and Garcia University",CSE208,B,Faroe Islands
+87.2,2.58,17,"Kennedy, Anderson and Kelley University",CSE167,C,American Samoa
+87.3,3.18,35,Martin-Matthews University,CSE316,A,Saudi Arabia
+65.0,2.58,26,Alvarez-Molina University,CSE368,F,Puerto Rico
+74.8,2.95,31,Anderson Inc University,CSE146,D,Ecuador
+98.6,3.22,27,Parsons-Strickland University,CSE129,D,Zambia
+85.3,3.08,35,"Mccoy, Summers and Wilkins University",CSE467,C,Algeria
+60.7,2.99,38,"Ross, Butler and Keller University",CSE281,D,Latvia
+82.4,3.98,34,Baker Ltd University,CSE284,B,Oman
+95.3,2.92,11,Davis-Cooke University,CSE298,B,Venezuela
+63.8,3.56,28,Rose-Martin University,CSE228,F,Tonga
+80.3,2.98,25,Wright and Sons University,CSE275,B,Burkina Faso
+83.1,2.14,31,Cox-White University,CSE233,D,Latvia
+67.4,2.78,24,"Anderson, Phillips and Webster University",CSE256,F,Rwanda
+92.9,3.38,30,Garcia Ltd University,CSE299,A,Paraguay
+87.8,3.48,14,Pope Group University,CSE487,B,Cape Verde
+50.8,3.62,24,"Vargas, Ramos and Montes University",CSE100,A,British Virgin Islands
+73.0,3.91,13,"Lane, Robinson and Davis University",CSE332,B,Japan
+77.1,2.94,14,"Jackson, Johnson and Robinson University",CSE446,D,Papua New Guinea
+55.5,3.36,16,Jennings-Solis University,CSE460,F,Denmark
+62.0,3.13,13,Davila-Morris University,CSE312,B,Andorra
+56.9,3.15,28,Moon LLC University,CSE239,B,Senegal
+51.9,3.33,16,Chavez Inc University,CSE419,D,Latvia
+64.0,3.92,14,Bailey Group University,CSE332,B,Singapore
+76.4,3.87,4,Thomas and Sons University,CSE254,C,Lebanon
+58.5,3.9,4,Garcia-Copeland University,CSE285,C,Latvia
+77.4,3.25,9,Williams Inc University,CSE217,D,Belize
+85.6,2.55,24,Frederick-Hill University,CSE447,B,Brunei Darussalam
+70.5,2.7,30,Robinson Ltd University,CSE478,C,Congo
+54.5,3.46,25,English-Jones University,CSE268,B,Timor-Leste
+60.1,3.08,6,"Bennett, Flores and Jenkins University",CSE395,B,Gabon
+59.6,3.46,23,Maldonado Inc University,CSE440,C,Guadeloupe
+75.3,2.23,3,Garrison-Shields University,CSE172,B,Germany
+60.0,2.83,27,Figueroa-Wright University,CSE167,B,Australia
+66.5,3.93,33,"Paul, Smith and Thomas University",CSE413,B,Heard Island and McDonald Islands
+82.1,2.97,27,Price-Hicks University,CSE430,A,Sudan
+78.8,2.21,3,Alvarez and Sons University,CSE313,C,Eritrea
+75.2,2.65,12,"Flores, Rivera and Travis University",CSE318,C,Guam
+76.9,2.94,9,"Morris, Patrick and Bartlett University",CSE441,C,Iran
+93.1,3.4,30,Perez-Arellano University,CSE408,D,Congo
+74.3,3.0,2,Sutton-Young University,CSE418,C,Cameroon
+64.7,2.73,0,"Clark, Lewis and Ortega University",CSE446,C,Isle of Man
+72.3,3.54,11,Clark-White University,CSE180,C,Honduras
+51.8,3.88,29,Bryant-Leon University,CSE145,D,American Samoa
+66.7,2.51,40,Matthews and Sons University,CSE306,B,Vietnam
+59.0,2.84,18,Sutton LLC University,CSE170,F,Anguilla
+92.7,2.32,14,Bailey-Baker University,CSE439,D,Togo
+75.9,2.97,2,Carter Group University,CSE226,F,Philippines
+74.1,2.72,11,Murphy Inc University,CSE195,A,Guinea-Bissau
+74.9,3.42,31,"Mullins, Elliott and Decker University",CSE183,F,Jersey
+62.7,3.92,38,Cohen Group University,CSE215,D,Guinea
+71.2,2.27,20,French Group University,CSE357,B,Suriname
+80.0,3.54,31,Smith Inc University,CSE474,B,Reunion
+90.9,3.15,30,Peterson-Daniels University,CSE469,F,Indonesia
+79.0,2.27,19,Price-Gutierrez University,CSE412,F,Saint Vincent and the Grenadines
+56.3,2.7,4,Cole-Ford University,CSE472,D,Argentina
+81.4,3.56,40,Perkins LLC University,CSE234,D,Philippines
+55.7,2.1,30,Moore-Mendez University,CSE320,B,Bulgaria
+96.9,2.73,32,"Martin, Kidd and Dudley University",CSE407,D,Greenland
+61.2,2.46,8,Waters Inc University,CSE454,D,Gabon
+53.5,2.42,17,"Davis, Hicks and Cooper University",CSE468,C,Sri Lanka
+84.7,2.74,32,"Friedman, Martinez and Perez University",CSE291,C,Jersey
+53.6,3.48,25,Chambers and Sons University,CSE348,C,Bosnia and Herzegovina
+65.7,3.52,1,"Newton, Farley and Stephenson University",CSE492,F,Svalbard & Jan Mayen Islands
+59.0,3.34,15,"Perez, Brooks and Bell University",CSE353,C,Israel
+69.1,3.21,17,"Gonzalez, Hernandez and Pineda University",CSE274,F,Palestinian Territory
+59.5,2.46,22,"Collins, Griffin and Bell University",CSE334,B,Svalbard & Jan Mayen Islands
+89.6,2.91,9,"Hanna, Taylor and Stark University",CSE237,F,Saint Lucia
+53.3,3.86,10,Thomas-Riddle University,CSE487,D,Trinidad and Tobago
+84.9,2.03,10,Wright-Kennedy University,CSE387,F,Western Sahara
+85.5,3.02,28,"Williams, Ramirez and Gomez University",CSE131,F,Korea
+59.0,3.74,13,Lawson Inc University,CSE119,C,Slovenia
+68.8,3.82,16,"Myers, Reed and Williams University",CSE353,B,Turkmenistan
+88.7,3.33,40,Cummings PLC University,CSE295,B,Bermuda
+73.3,3.42,19,"Glover, Norman and Jordan University",CSE167,D,Cook Islands
+51.5,2.93,40,Foster-Yang University,CSE436,B,Oman
+79.1,3.35,22,"Love, Fuentes and King University",CSE360,D,Guinea
+98.0,3.81,24,"Allen, Taylor and Campbell University",CSE245,B,Antarctica (the territory South of 60 deg S)
+59.1,3.64,33,"Daniel, Garcia and Singh University",CSE289,F,Cayman Islands
+96.2,2.48,40,Weaver PLC University,CSE469,F,Mali
+60.9,2.69,21,"Logan, Duncan and Robinson University",CSE215,F,Congo
+78.3,2.98,36,Byrd-Arnold University,CSE433,C,Bouvet Island (Bouvetoya)
+78.9,3.2,9,"Chandler, Cole and Oconnell University",CSE431,A,Germany
+85.7,3.39,37,"Moore, Cruz and Hill University",CSE139,A,Bahamas
+50.0,3.48,18,Elliott PLC University,CSE248,A,Sierra Leone
+94.2,2.89,28,Nixon LLC University,CSE431,F,Cambodia
+88.2,2.29,36,Moore PLC University,CSE115,B,Cook Islands
+55.1,3.95,1,Myers PLC University,CSE294,B,Mexico
+61.1,3.46,1,Beltran-Nicholson University,CSE419,D,Egypt
+79.2,2.55,32,"Vazquez, Fleming and Figueroa University",CSE345,B,Falkland Islands (Malvinas)
+66.3,2.12,3,Cameron Inc University,CSE208,C,Uganda
+84.5,2.95,37,"Tanner, Macias and Thompson University",CSE177,C,Slovenia
+61.0,3.3,4,"Lawrence, Davenport and Ray University",CSE123,C,Aruba
+76.4,3.69,11,Torres-Anderson University,CSE218,B,Guatemala
+92.8,2.09,22,Martin LLC University,CSE225,B,Uzbekistan
+81.6,2.2,15,"Ford, Martin and Campbell University",CSE261,A,Comoros
+73.8,2.35,35,Anderson-Silva University,CSE469,A,Cook Islands
+53.3,3.95,34,"Kelley, Greene and Snow University",CSE350,C,Malta
+60.4,2.12,29,Bradley-Hill University,CSE223,C,South Georgia and the South Sandwich Islands
+64.3,2.95,35,Guerra LLC University,CSE179,B,Lebanon
+91.4,4.0,25,Fernandez-Cooke University,CSE482,D,Zimbabwe
+91.8,3.79,1,Bender PLC University,CSE490,F,Aruba
+85.7,3.29,8,Mata-Hodge University,CSE429,A,Peru
+54.1,2.34,40,Blair-Frye University,CSE462,D,Angola
+93.7,3.2,33,Ramos Group University,CSE482,C,India
+95.7,3.73,26,Campbell and Sons University,CSE173,F,Turks and Caicos Islands
+60.3,2.37,4,"Green, Harris and Lawrence University",CSE112,D,Libyan Arab Jamahiriya
+97.8,2.76,11,Powers-French University,CSE268,C,Chad
+59.5,2.41,33,Johnson-Mcknight University,CSE163,D,Iran
+53.9,2.15,22,Jenkins and Sons University,CSE118,C,Madagascar
+96.8,2.86,9,Swanson and Sons University,CSE285,A,Tanzania
+60.9,2.1,30,"Harris, Johnson and Russell University",CSE313,B,Bulgaria
+51.8,2.57,38,Wise-Martinez University,CSE178,A,Iceland
+81.6,3.75,5,Bowers Inc University,CSE279,F,Cote d'Ivoire
+85.2,2.01,12,Hart PLC University,CSE271,B,Argentina
+92.8,3.31,15,"Williams, Reilly and Gardner University",CSE145,B,Benin
+75.6,3.25,15,Underwood Group University,CSE170,C,Cocos (Keeling) Islands
+63.4,3.87,31,Serrano Ltd University,CSE157,C,Kazakhstan
+66.0,2.92,8,Miller LLC University,CSE428,D,Indonesia
+61.5,2.97,39,Doyle and Sons University,CSE489,D,New Caledonia
+74.8,2.12,29,May-Jackson University,CSE231,C,Angola
+78.5,3.88,16,Anderson Ltd University,CSE375,D,Australia
+65.6,2.53,24,Harris and Sons University,CSE179,A,French Polynesia
+61.5,3.22,37,Harvey Group University,CSE147,C,Finland
+71.3,2.09,32,Johnson-Guerrero University,CSE455,B,Uganda
+79.6,2.51,22,King and Sons University,CSE354,F,Saudi Arabia
+95.7,2.78,29,"Barber, Logan and Garcia University",CSE242,B,Qatar
+93.1,2.73,34,"White, Ellis and Harris University",CSE445,C,Albania
+59.2,3.61,20,"Morris, Smith and Brown University",CSE414,C,New Zealand
+78.0,2.19,2,Howe Ltd University,CSE402,D,Slovenia
+77.7,2.04,27,"Barnes, Rivera and Richards University",CSE499,C,Uruguay
+78.2,3.59,1,Nelson-Valdez University,CSE268,D,Isle of Man
+51.7,2.14,16,Cortez LLC University,CSE218,D,Netherlands
+52.6,3.59,28,"Osborne, Harris and Evans University",CSE307,D,Turkmenistan
+69.6,3.27,4,Dixon Inc University,CSE163,A,Colombia
+68.6,2.77,28,Newton-Smith University,CSE336,A,Montserrat
+53.0,2.44,23,"Johnson, Johnston and Washington University",CSE448,B,British Indian Ocean Territory (Chagos Archipelago)
+61.8,2.45,40,"Rodriguez, Walsh and Walker University",CSE330,C,Norway
+59.6,3.82,9,Graves Group University,CSE294,A,Christmas Island
+91.5,3.95,21,"Miller, Bell and Peterson University",CSE105,A,Philippines
+90.0,2.34,9,"Carpenter, Jacobs and Garza University",CSE218,A,Northern Mariana Islands
+53.4,2.24,7,Heath LLC University,CSE177,F,Djibouti
+63.8,2.46,37,"Foster, Beasley and Lopez University",CSE236,A,Germany
+61.5,3.19,6,Turner-Jackson University,CSE237,B,Nepal
+80.9,3.3,5,"Ball, Curtis and Harris University",CSE476,B,Sierra Leone
+55.4,2.36,22,"Davis, Erickson and Hickman University",CSE431,F,France
+58.8,2.62,24,"Hoffman, Kirk and Walker University",CSE427,F,Colombia
+74.3,3.3,23,Arnold-Le University,CSE264,F,Botswana
+64.7,2.2,37,"Brown, Williams and Wolf University",CSE206,F,Libyan Arab Jamahiriya
+64.8,3.01,1,"Long, Rodriguez and Palmer University",CSE161,B,Vanuatu
+69.6,2.66,25,"Nunez, Carpenter and Garrett University",CSE169,C,Guyana
+64.1,3.47,5,"Hamilton, Huff and Morgan University",CSE346,A,Faroe Islands
+66.1,3.73,35,Johnson-Villanueva University,CSE480,B,Mauritania
+61.2,2.16,13,"Walker, Brown and Grimes University",CSE346,A,Nicaragua
+75.1,3.81,35,Foley LLC University,CSE361,F,Liberia
+93.6,3.87,11,Morgan Inc University,CSE499,D,Holy See (Vatican City State)
+87.8,2.57,16,"Fisher, Bray and Hicks University",CSE434,F,Heard Island and McDonald Islands
+67.2,2.31,18,Roman-Castillo University,CSE257,F,Svalbard & Jan Mayen Islands
+72.2,3.95,34,Taylor-Stephens University,CSE281,D,Aruba
+86.5,2.67,5,"Nelson, Hawkins and Turner University",CSE458,F,Western Sahara
+89.6,3.3,40,"Davis, Garcia and Anderson University",CSE418,F,Norfolk Island
+93.3,2.95,7,Whitney-Rodgers University,CSE174,F,Montserrat
+84.4,3.28,1,Barnett Ltd University,CSE452,C,French Guiana
+82.5,2.22,15,Freeman PLC University,CSE204,D,Sweden
+62.4,3.47,28,Mack-Delacruz University,CSE463,D,Tajikistan
+86.2,3.52,16,"Donovan, Fletcher and Carroll University",CSE139,B,Somalia
+91.2,3.65,19,Taylor-Ware University,CSE273,F,Senegal
+75.0,2.27,15,"Schmitt, Lambert and Fleming University",CSE269,A,Dominican Republic
+59.9,2.37,26,Rodriguez and Sons University,CSE346,A,Tokelau
+69.3,3.72,12,"Marshall, Johnson and Eaton University",CSE325,F,Papua New Guinea
+83.0,3.99,17,"Webb, Flowers and Rich University",CSE330,B,Lebanon
+87.9,2.29,11,Anderson LLC University,CSE114,F,Lebanon
+95.9,3.05,29,"Ramirez, Nelson and Martinez University",CSE449,D,Bangladesh
+54.3,3.93,16,Garcia and Sons University,CSE155,F,Taiwan
+51.5,2.08,34,Boyd Inc University,CSE188,C,Ethiopia
+87.4,2.18,0,"Bradley, Mullins and Smith University",CSE409,D,Anguilla
+64.5,3.75,38,Bradford-Thompson University,CSE451,A,Guinea-Bissau
+57.6,2.35,1,Smith Ltd University,CSE123,A,Tajikistan
+95.9,3.54,0,"Mcgrath, Walters and Taylor University",CSE428,C,Iraq
+92.8,3.43,14,Jones-Norris University,CSE450,F,Brazil
+74.2,3.23,8,Colon Ltd University,CSE353,F,Congo
+77.3,2.67,2,Baker-Roberts University,CSE396,F,Niger
+97.5,2.28,31,"Roy, Ponce and Ryan University",CSE376,F,Ghana
+83.4,2.05,14,Reid PLC University,CSE256,D,Brunei Darussalam
+98.3,2.85,19,"Franco, Dillon and Martinez University",CSE474,A,Poland
+63.7,2.79,29,Hanson PLC University,CSE358,B,Finland
+79.4,2.02,17,Scott LLC University,CSE410,D,Guyana
+76.7,3.82,13,Newman-Smith University,CSE151,C,French Southern Territories
+75.3,3.68,4,Bass Group University,CSE235,B,Canada
+92.4,3.32,11,Miller-Dennis University,CSE323,F,Croatia
+50.4,2.61,26,Myers-Levy University,CSE203,D,Aruba
+61.9,2.95,26,Ingram Group University,CSE368,D,Zambia
+85.4,2.03,20,Maxwell Inc University,CSE345,D,Senegal
+95.8,2.25,1,"Myers, Thompson and Parrish University",CSE152,A,Brunei Darussalam
+58.6,2.95,19,Robinson-Gonzalez University,CSE419,A,Maldives
+88.5,3.74,1,"Bender, Arnold and Hayes University",CSE250,C,Bulgaria
+70.9,3.89,32,"Garcia, Sellers and Taylor University",CSE404,D,Myanmar
+82.5,3.3,3,Johnston-Morgan University,CSE116,A,Eritrea
+54.9,2.34,26,Graves and Sons University,CSE448,A,Mali
+62.2,2.44,3,York Inc University,CSE493,D,Gabon
+74.3,2.66,6,"Harris, Herrera and Nelson University",CSE372,F,Seychelles
+66.9,2.84,16,"Dalton, Bishop and Solis University",CSE281,D,Bahrain
+63.6,2.58,23,Nguyen Group University,CSE376,F,Nigeria
+54.3,2.53,33,Trevino-Smith University,CSE472,F,Malaysia
+97.2,3.59,37,"Vargas, Cunningham and Davis University",CSE246,B,Ukraine
+62.1,3.76,35,Davis-Gonzalez University,CSE163,D,Syrian Arab Republic
+86.1,3.97,25,"Barrett, Jensen and Carson University",CSE271,D,Holy See (Vatican City State)
+51.9,2.59,40,"Davis, Thomas and Taylor University",CSE266,B,Venezuela
+93.0,2.23,26,Cordova-Butler University,CSE440,C,Paraguay
+83.7,2.51,31,Archer-Chandler University,CSE337,C,Heard Island and McDonald Islands
+75.9,3.85,33,Davila-Johns University,CSE480,C,Northern Mariana Islands
+52.7,2.96,3,"Hurst, Kim and Schwartz University",CSE187,A,Reunion
+57.5,2.26,35,"Crawford, Gallegos and Mullins University",CSE210,D,Barbados
+81.4,3.45,30,Taylor LLC University,CSE369,C,Spain
+92.2,2.13,34,Howe-Brown University,CSE492,D,Jamaica
+64.4,2.33,20,"Lee, Frye and Welch University",CSE405,D,Sao Tome and Principe
+81.2,2.79,2,Lewis-Hawkins University,CSE358,B,Pakistan
+88.6,2.6,21,Rodriguez-Kennedy University,CSE116,C,British Virgin Islands
+76.0,2.34,38,Dunn PLC University,CSE222,A,Peru
+62.5,4.0,20,Rose-Cunningham University,CSE387,B,Seychelles
+73.2,2.89,10,Escobar LLC University,CSE224,C,Qatar
+83.9,2.26,34,Chandler PLC University,CSE484,F,Mexico
+87.4,3.19,33,Schmidt LLC University,CSE343,C,Thailand
+75.9,3.27,29,"Espinoza, Taylor and Anderson University",CSE400,B,Isle of Man
+85.2,3.75,13,Valenzuela PLC University,CSE167,D,Namibia
+84.2,2.92,39,Walker and Sons University,CSE455,A,Argentina
+78.5,2.88,37,Quinn Inc University,CSE295,D,Netherlands Antilles
+63.5,2.0,5,Collins-Brooks University,CSE283,B,Spain
+82.4,3.68,21,"Leblanc, Williams and Mcdonald University",CSE134,F,United Arab Emirates
+82.3,2.15,3,"Bryant, Griffin and Jackson University",CSE105,C,Thailand
+63.9,2.08,26,Peterson Inc University,CSE311,D,Angola
+90.8,2.51,20,Ferguson-Ruiz University,CSE485,A,Pakistan
+74.8,3.8,35,Mullins-Torres University,CSE449,F,Canada
+69.7,3.86,3,Benitez-Nelson University,CSE199,A,Finland
+56.6,2.85,33,Love Inc University,CSE306,D,Croatia
+52.7,3.36,8,Allen PLC University,CSE458,C,Fiji
+72.6,2.09,40,Wilkins Group University,CSE402,C,Pitcairn Islands
+68.0,3.73,9,"Patel, Smith and Barron University",CSE403,F,United States of America
+61.8,2.54,4,Goodman Inc University,CSE307,A,Libyan Arab Jamahiriya
+74.3,3.92,6,Rice-Simmons University,CSE470,B,Suriname
+52.4,2.56,24,"Lee, Abbott and Johnson University",CSE452,F,Bouvet Island (Bouvetoya)
+53.3,3.21,9,Stewart-Williams University,CSE313,C,Aruba
+79.3,3.33,26,White-Hunt University,CSE333,D,Panama
+72.7,3.88,29,"Johnson, Hopkins and Pearson University",CSE315,A,Pakistan
+65.3,3.05,14,James-Johnson University,CSE348,D,Germany
+82.9,2.42,24,Martin-Bell University,CSE376,F,Nicaragua
+57.2,3.05,11,Ramirez-Gibson University,CSE253,C,United Kingdom
+89.1,3.91,31,Rivera-Gonzalez University,CSE215,F,Spain
+72.6,2.84,39,Yang and Sons University,CSE472,C,Cape Verde
+61.0,2.79,15,"Mills, Leach and Miles University",CSE498,C,Brazil
+52.8,2.49,1,Pham PLC University,CSE366,C,Slovakia (Slovak Republic)
+75.0,2.94,35,Winters LLC University,CSE480,D,Fiji
+80.2,2.38,32,Beltran Inc University,CSE214,B,Yemen
+96.8,3.45,37,"Conley, Alexander and Khan University",CSE110,A,Jamaica
+77.5,3.27,21,Thompson-Gomez University,CSE285,D,Dominica
+56.3,3.24,5,Mcdonald and Sons University,CSE180,C,Guinea
+51.1,2.19,5,Giles-Clements University,CSE345,B,Vanuatu
+83.6,2.63,3,Gonzales PLC University,CSE213,D,Guatemala
+62.6,2.36,14,"King, Smith and Huffman University",CSE266,B,Burundi
+73.3,2.16,1,Obrien LLC University,CSE459,B,Jordan
+92.0,3.99,22,Miller Inc University,CSE155,A,Nauru
+50.7,3.73,11,Thompson-Christian University,CSE411,D,Albania
+53.1,3.0,20,Thompson Ltd University,CSE220,D,French Southern Territories
+78.6,2.1,17,Jackson-Taylor University,CSE403,C,British Virgin Islands
+96.1,3.94,11,"Gray, Walker and Thomas University",CSE327,B,Cayman Islands
+76.6,2.39,28,Miller-Hill University,CSE338,C,Congo
+53.5,3.47,10,Henry-Trevino University,CSE368,A,Spain
+73.4,2.34,19,"Pace, Gutierrez and Cunningham University",CSE239,F,Timor-Leste
+98.3,3.09,24,Levy-Stephenson University,CSE450,F,Nicaragua
+81.3,2.15,1,Davidson-Crane University,CSE209,A,New Zealand
+83.9,3.58,36,Campbell Group University,CSE375,D,Netherlands Antilles
+53.0,3.1,17,Taylor PLC University,CSE371,C,Pitcairn Islands
+52.8,2.25,29,Murray-Barnes University,CSE354,B,Norfolk Island
+85.9,2.55,12,Ruiz-Williams University,CSE231,C,Iran
+87.0,3.32,20,Carpenter-Hanson University,CSE342,C,Benin
+88.9,2.1,19,Turner Ltd University,CSE326,F,Indonesia
+87.7,3.74,23,Jensen and Sons University,CSE460,F,Afghanistan
+58.6,3.22,3,"Johnson, Moody and Erickson University",CSE331,D,Brazil
+90.6,3.26,5,"Hampton, Smith and Garcia University",CSE374,B,Egypt
+57.9,3.09,39,Ochoa-Boone University,CSE431,C,Nepal
+82.0,2.92,38,Howard-Williams University,CSE231,C,Micronesia
+93.6,3.81,34,Nichols-Robertson University,CSE308,A,Martinique
+92.2,3.52,14,"Meza, Walker and Jefferson University",CSE259,D,Liechtenstein
+89.8,2.29,15,Kennedy-Gray University,CSE474,A,Bahrain
+73.6,3.05,18,Maldonado-Parker University,CSE450,C,Grenada
+80.3,3.33,35,Aguilar-Crawford University,CSE350,C,Honduras
+55.4,2.71,21,Murphy PLC University,CSE325,D,Greenland
+80.4,2.99,2,Miller Inc University,CSE458,C,Christmas Island
+96.0,3.38,7,Page-Carter University,CSE305,B,Zimbabwe
+93.9,2.46,10,Murphy LLC University,CSE384,B,Yemen
+69.2,2.97,8,Martinez-Duke University,CSE122,B,Brazil
+67.8,2.06,34,Wang-Meyers University,CSE425,C,Lebanon
+81.2,3.41,3,Owen PLC University,CSE440,D,Ghana
+65.8,2.89,27,Dixon LLC University,CSE210,A,Samoa
+84.0,2.03,0,Novak-Foster University,CSE108,C,Pakistan
+82.1,3.29,7,Jenkins-Rowe University,CSE154,D,Swaziland
+73.9,2.06,10,"West, Navarro and Boone University",CSE404,C,Ireland
+99.8,2.57,16,"Harrison, Martinez and Combs University",CSE273,D,Nepal
+67.0,2.72,20,Cook-Sellers University,CSE303,D,Cambodia
+94.1,3.3,30,Gordon Group University,CSE334,D,Tonga
+72.9,3.27,26,Fisher-Morgan University,CSE437,C,Netherlands
+55.2,3.29,9,"Medina, Lopez and Wilson University",CSE273,A,Heard Island and McDonald Islands
+94.2,2.74,27,Fletcher and Sons University,CSE266,D,Belize
+70.0,2.04,20,Smith Group University,CSE229,C,Afghanistan
+53.6,2.62,9,Brooks LLC University,CSE368,C,Syrian Arab Republic
+74.1,2.56,35,Martin-Gutierrez University,CSE202,D,Qatar
+85.0,2.22,3,"Greene, Patterson and Buck University",CSE187,D,Armenia
+82.4,3.34,21,"Walker, Smith and Stout University",CSE274,F,Tanzania
+69.7,3.87,33,Duncan and Sons University,CSE378,C,Kazakhstan
+68.2,2.48,18,Williams-Abbott University,CSE481,F,Singapore
+96.2,2.17,14,Bennett-Curry University,CSE493,C,Congo
+98.2,2.68,29,Black Group University,CSE125,B,Greece
+52.3,3.68,20,Zhang-Anderson University,CSE342,A,El Salvador
+82.3,2.01,25,Powell Group University,CSE295,D,Northern Mariana Islands
+81.1,3.06,13,Morton Inc University,CSE191,A,Svalbard & Jan Mayen Islands
+58.9,2.13,30,Mcguire Group University,CSE372,F,Cook Islands
+92.0,2.95,37,Cooper and Sons University,CSE447,D,Timor-Leste
+59.8,3.23,29,Scott-Carson University,CSE379,D,Aruba
+88.2,3.61,30,Smith Group University,CSE173,D,Lithuania
+52.8,2.49,21,Johnson-Sampson University,CSE401,D,Nigeria
+83.8,3.77,15,Hall LLC University,CSE167,B,Iraq
+80.7,3.87,30,"Smith, Patterson and Valenzuela University",CSE239,D,Bouvet Island (Bouvetoya)
+95.5,2.87,9,Waller-Weaver University,CSE331,B,Netherlands
+92.7,2.96,35,"Hall, Williams and Jenkins University",CSE474,C,Fiji
+76.9,2.44,20,Campbell Ltd University,CSE299,B,Zimbabwe
+74.7,3.1,10,Coleman PLC University,CSE110,D,Cameroon
+63.4,2.08,15,Long-Parsons University,CSE316,A,Ireland
+55.7,3.99,15,Gray-King University,CSE169,A,Sweden
+74.6,2.71,10,Flores-Soto University,CSE249,B,Singapore
+82.7,2.34,29,Cameron and Sons University,CSE183,B,Equatorial Guinea
+98.1,2.57,38,Perez and Sons University,CSE127,D,Italy
+53.2,2.74,34,"Williams, Gonzalez and Mclean University",CSE197,D,Cote d'Ivoire
+78.2,3.96,35,Nelson-Wilson University,CSE125,B,Austria
+63.9,3.65,11,"Hoffman, Wilson and Robinson University",CSE455,A,Liechtenstein
+62.7,2.1,28,"Holloway, Castillo and Wilson University",CSE256,B,Palestinian Territory
+59.2,2.86,34,"Schroeder, Gonzales and Smith University",CSE280,D,Burundi
+87.8,3.26,35,"Young, Ramirez and Perez University",CSE281,B,Comoros
+55.5,3.0,35,Sanchez and Sons University,CSE136,F,Guatemala
+65.0,3.03,7,Gibbs-Avila University,CSE498,B,Saint Helena
+86.3,2.79,4,"Clark, Vargas and Logan University",CSE113,C,Heard Island and McDonald Islands
+66.8,2.61,9,"Cruz, Lopez and Green University",CSE353,B,Lithuania
+71.7,2.13,11,Williams-Jackson University,CSE260,D,Isle of Man
+55.8,2.81,32,Sanchez Group University,CSE186,C,Sudan
+92.2,2.54,0,Thompson LLC University,CSE137,D,Romania
+59.9,3.14,10,Watson-Sullivan University,CSE471,B,Palau
+72.9,3.43,40,Ramos-Parker University,CSE406,C,Ireland
+64.7,2.61,19,Kent LLC University,CSE400,F,Bosnia and Herzegovina
+70.0,2.14,14,Riley LLC University,CSE291,C,Saint Barthelemy
+71.9,2.79,39,Chandler-Howard University,CSE377,B,Uzbekistan
+93.6,3.66,0,Maxwell-Harper University,CSE450,C,Lesotho
+57.0,2.15,5,"Richardson, Gomez and Watkins University",CSE252,D,Paraguay
+87.5,2.36,32,Turner PLC University,CSE332,D,Saudi Arabia
+87.6,3.57,16,"Roberts, Wilson and Barrett University",CSE206,D,Gabon
+67.2,3.75,38,Rogers Group University,CSE133,B,Antigua and Barbuda
+99.5,2.73,20,Frye PLC University,CSE272,C,Sweden
+86.7,3.03,10,"Foley, Hammond and Hunt University",CSE130,A,India
+98.1,2.77,39,"Hernandez, Davis and Simmons University",CSE424,F,Faroe Islands
+53.3,3.39,35,"Collins, Hubbard and Reyes University",CSE410,B,Cyprus
+91.5,3.61,40,"Brooks, Lucas and Lindsey University",CSE476,A,Ghana
+56.6,3.09,0,Hines-Spence University,CSE331,B,Paraguay
+90.6,2.29,20,Gray-Perez University,CSE194,C,Belize
+90.8,2.29,26,Alexander-Howard University,CSE488,A,Turks and Caicos Islands
+86.6,2.57,22,"Gonzalez, Cook and Roman University",CSE161,F,British Virgin Islands
+63.2,3.19,27,"Wiggins, Haas and Levy University",CSE360,B,Indonesia
+68.6,2.42,7,Adams PLC University,CSE292,D,Saint Martin
+69.0,3.1,40,"Hall, Gibson and Campbell University",CSE253,F,Madagascar
+84.6,2.14,36,"Hester, Myers and Chen University",CSE313,D,Argentina
+79.3,2.92,7,Mccoy-Thomas University,CSE151,A,French Polynesia
+69.5,2.52,34,"Brown, Atkins and King University",CSE436,B,Pakistan
+69.9,2.83,38,Johnson-Nicholson University,CSE260,A,Monaco
+80.9,3.29,39,"King, Hooper and Simmons University",CSE378,C,Malawi
+64.5,2.57,39,Clark LLC University,CSE443,A,Italy
+93.0,3.37,14,"Mendez, Martinez and Wilson University",CSE263,D,Kazakhstan
+79.3,3.56,5,"Collins, Davis and Rivera University",CSE105,F,China
+94.5,3.17,1,Roberts-King University,CSE117,F,Armenia
+50.0,2.61,30,Gomez and Sons University,CSE113,C,Monaco
+61.7,2.73,0,Barton Ltd University,CSE343,B,Sudan
+77.4,3.27,2,Washington-Anderson University,CSE158,A,Svalbard & Jan Mayen Islands
+97.6,3.54,21,Wolfe-Hernandez University,CSE162,C,India
+55.2,3.2,30,Bell LLC University,CSE171,F,Denmark
+53.8,2.41,10,Wallace-Patel University,CSE133,A,Marshall Islands
+55.1,2.97,12,Harrison-Smith University,CSE263,A,Russian Federation
+89.4,3.06,14,"Dickerson, Miller and Walsh University",CSE377,C,Solomon Islands
+84.6,2.38,19,"Heath, Scott and Shepherd University",CSE260,A,Bosnia and Herzegovina
+76.2,2.98,25,Martin-Anderson University,CSE289,C,Faroe Islands
+82.0,3.21,10,Wilson-Aguirre University,CSE278,C,Heard Island and McDonald Islands
+63.8,3.67,14,Thomas-Rios University,CSE455,F,Cuba
+72.9,3.56,27,"Davis, Smith and Duncan University",CSE364,C,Portugal
+51.7,3.99,5,"Davidson, Kim and Clark University",CSE299,C,Norway
+56.4,2.73,38,Davis Group University,CSE478,F,Paraguay
+64.1,3.26,29,"Fowler, Neal and Hutchinson University",CSE332,A,Libyan Arab Jamahiriya
+55.4,3.65,17,Vargas-Beck University,CSE152,B,Jersey
+95.8,3.88,13,Smith PLC University,CSE313,F,Guatemala
+65.0,2.22,38,"Obrien, Baker and Anderson University",CSE154,A,Liechtenstein
+54.2,2.77,39,Cook-Rodriguez University,CSE391,B,Pitcairn Islands
+80.9,3.67,34,"Ballard, Mcguire and Willis University",CSE306,B,Guam
+56.8,2.18,32,Ochoa LLC University,CSE272,C,Senegal
+52.5,2.35,5,"Smith, Nielsen and Nelson University",CSE378,A,Papua New Guinea
+96.7,2.13,25,Gentry Group University,CSE426,B,United Kingdom
+54.1,2.36,36,Webb Group University,CSE394,C,Zambia
+64.4,3.44,5,"Wolfe, Arias and Reese University",CSE381,F,Equatorial Guinea
+70.1,3.98,20,"Roach, Stewart and Ross University",CSE474,D,Aruba
+89.0,2.22,12,Perez Inc University,CSE211,F,Taiwan
+50.1,3.47,4,"Lewis, Coffey and Richardson University",CSE256,C,Norfolk Island
+87.2,3.18,32,Maldonado-Williams University,CSE415,F,Belarus
+72.4,3.42,34,Diaz Group University,CSE244,D,Angola
+75.6,3.04,28,"Stafford, Ramos and Olson University",CSE444,B,Fiji
+64.8,2.04,15,Dominguez-Rivera University,CSE317,B,New Zealand
+65.4,2.97,3,"Hunter, Peters and Taylor University",CSE447,D,Anguilla
+71.0,3.47,24,Fisher Ltd University,CSE386,F,Faroe Islands
+83.0,3.19,29,Mcdonald and Sons University,CSE277,C,Cyprus
+77.6,3.91,24,"Henderson, Gutierrez and Nelson University",CSE430,B,El Salvador
+82.2,3.17,9,"Wright, Colon and Rogers University",CSE352,C,Costa Rica
+61.9,2.79,2,"Brandt, Small and Sullivan University",CSE221,A,Lesotho
+78.4,2.63,9,Ortiz-Miles University,CSE279,F,Portugal
+87.6,3.45,24,Chavez-Turner University,CSE159,C,Angola
+66.9,3.19,10,Boyd Group University,CSE382,A,Ireland
+73.4,3.24,38,"Carroll, Mcknight and Stanley University",CSE192,B,Trinidad and Tobago
+87.5,2.73,1,Contreras-Harris University,CSE300,D,Niue
+58.7,2.22,21,"Henderson, Warren and Fox University",CSE352,C,Cuba
+63.7,2.97,12,Goodwin-Nielsen University,CSE204,D,Ukraine
+81.7,3.36,7,Brooks-Castaneda University,CSE426,B,Seychelles
+82.3,3.42,4,"Wright, Farmer and Kerr University",CSE183,D,Rwanda
+54.2,2.19,4,Torres Group University,CSE453,A,Faroe Islands
+55.5,3.39,27,Macdonald Inc University,CSE262,A,Paraguay
+68.9,3.62,17,"Myers, Carlson and Tucker University",CSE165,C,Belarus
+55.4,3.72,31,Anderson Group University,CSE283,B,Cyprus
+53.2,2.33,29,"Martin, Grant and Castillo University",CSE452,F,Finland
+75.2,2.72,21,Hendrix-Jenkins University,CSE127,B,Greece
+97.3,2.73,15,"Ortiz, Mills and Moses University",CSE326,C,Kyrgyz Republic
+90.8,2.22,30,"Thornton, Ferrell and Ramos University",CSE308,D,Kenya
+54.0,3.76,29,"Singleton, Blake and Fox University",CSE147,D,Wallis and Futuna
+72.1,3.98,1,"Parker, Ryan and Williams University",CSE484,A,Netherlands
+85.8,2.03,13,Sanchez Inc University,CSE334,D,Lao People's Democratic Republic
+51.4,2.87,2,"Daniel, White and Padilla University",CSE373,A,Estonia
+85.7,2.34,10,Morris-Simon University,CSE419,F,Turks and Caicos Islands
+73.6,2.04,40,Gomez Group University,CSE310,A,Palau
+93.7,2.8,11,"Owens, Carter and Porter University",CSE423,B,Belgium
+80.2,2.56,40,"Norman, Martin and Rogers University",CSE188,D,Western Sahara
+78.6,3.75,40,Stevens LLC University,CSE431,F,Palestinian Territory
+95.7,3.12,3,"Jackson, Jones and Green University",CSE383,B,Burkina Faso
+65.9,3.19,29,"Gonzalez, Rogers and Butler University",CSE217,B,Guam
+53.3,2.49,33,Soto Group University,CSE273,F,Moldova
+79.7,3.38,19,Thompson Ltd University,CSE143,F,Micronesia
+51.1,2.15,27,"King, Banks and Arnold University",CSE168,A,Guinea-Bissau
+80.6,3.54,12,Hill-Martinez University,CSE109,D,French Polynesia
+84.2,2.44,27,Thompson Inc University,CSE416,D,Luxembourg
+95.7,3.4,7,Boyd LLC University,CSE467,D,Comoros
+93.5,3.61,28,Johnson-Watkins University,CSE224,D,Guyana
+82.9,2.55,10,"Perry, Park and Howard University",CSE388,F,China
+71.0,3.15,19,Alvarez-Holmes University,CSE497,B,Turkey
+97.0,2.23,40,"Jensen, Strickland and Smith University",CSE143,C,Lithuania
+72.0,2.91,17,"Mcgee, Thomas and Booth University",CSE168,C,Armenia
+66.4,2.93,20,"Callahan, Jackson and Bautista University",CSE110,D,Venezuela
+77.7,2.76,33,Shepherd LLC University,CSE134,D,Ukraine
+88.0,2.94,29,Neal-Hughes University,CSE337,C,Antarctica (the territory South of 60 deg S)
+94.0,2.77,2,"Holland, Mckinney and Fletcher University",CSE166,D,Togo
+94.3,2.95,23,Wells Group University,CSE131,A,Guyana
+82.3,3.15,35,Lambert Inc University,CSE284,B,Ethiopia
+74.0,3.11,38,Powell-Jackson University,CSE360,D,Nepal
+51.7,2.09,10,Gilmore-Hines University,CSE140,F,Antarctica (the territory South of 60 deg S)
+53.4,3.07,22,Miller PLC University,CSE405,F,Kiribati
+73.9,3.97,32,Watson LLC University,CSE158,A,Ukraine
+69.8,2.62,2,"Bowers, Perkins and Richardson University",CSE452,B,Burundi
+85.6,2.9,15,Thompson Ltd University,CSE195,A,Marshall Islands
+55.5,3.23,3,"Patel, Robertson and Ashley University",CSE382,F,Andorra
+58.5,2.3,35,Fox and Sons University,CSE255,C,United States Minor Outlying Islands
+80.5,2.73,33,"Gutierrez, Gonzalez and Adams University",CSE433,F,Italy
+62.8,2.13,21,Taylor Ltd University,CSE147,A,Guadeloupe
+96.1,3.12,19,Anderson Inc University,CSE277,D,Lesotho
+90.9,2.92,22,"Harmon, Lang and Randall University",CSE247,F,Zimbabwe
+87.0,2.67,20,Douglas Group University,CSE117,C,Bahamas
+99.8,3.55,4,Peck-Wright University,CSE272,A,Thailand
+59.8,3.53,2,Diaz-Ramirez University,CSE367,C,Dominican Republic
+69.3,3.11,20,Martin LLC University,CSE261,D,Haiti
+67.8,3.51,8,"Hamilton, Carlson and Estrada University",CSE143,F,Andorra
+90.0,3.64,24,"Parsons, Pearson and Benitez University",CSE205,F,United States Minor Outlying Islands
+91.9,2.04,27,"Cameron, Ryan and Christensen University",CSE248,D,Ukraine
+79.5,2.18,24,Flores-Brown University,CSE224,D,Macao
+84.6,2.02,0,Schmitt LLC University,CSE455,B,Saint Lucia
+51.6,2.11,27,Nguyen-Beck University,CSE115,F,Northern Mariana Islands
+54.3,2.22,36,Gomez Inc University,CSE260,C,Gambia
+85.2,3.0,27,Arnold-Crane University,CSE374,D,Bouvet Island (Bouvetoya)
+58.0,3.61,38,"Newton, Jefferson and Dean University",CSE150,C,Mexico
+60.2,2.75,27,"Webster, Gibson and Rodgers University",CSE360,B,India
+69.2,3.38,16,"Lee, Ramos and Cook University",CSE140,F,United Kingdom
+79.9,2.58,4,"Roberson, Pearson and Morales University",CSE404,F,Jordan
+69.0,3.04,15,Watson-Miller University,CSE253,B,Seychelles
+74.8,2.93,40,"Miller, Brown and Gordon University",CSE276,C,Niue
+52.5,2.03,32,English LLC University,CSE474,A,Cocos (Keeling) Islands
+87.6,2.86,1,Anderson-Jordan University,CSE205,B,Haiti
+80.9,2.42,9,"Gay, Cummings and Ingram University",CSE385,C,Nepal
+91.9,3.84,4,Rivera PLC University,CSE385,C,Azerbaijan
+93.6,2.09,0,"Johnson, Norton and Banks University",CSE110,A,Serbia
+53.0,2.2,17,Novak Group University,CSE419,B,Mexico
+66.0,3.63,24,"Pierce, French and Humphrey University",CSE488,F,Mauritania
+71.5,2.98,36,Thomas-Haas University,CSE303,C,Greenland
+81.5,2.56,24,"Robbins, Alvarado and Sherman University",CSE334,C,Georgia
+60.6,3.98,35,"Gaines, Moore and Marshall University",CSE214,A,Egypt
+90.1,3.7,12,"Simmons, Powell and Duarte University",CSE362,D,Nicaragua
+67.0,2.19,33,"Patel, Rocha and Jordan University",CSE413,F,Uruguay
+94.7,3.48,34,"White, Juarez and Smith University",CSE376,B,Yemen
+56.9,3.9,27,Hughes Inc University,CSE361,D,French Guiana
+90.2,2.51,14,"Jensen, Bass and Lee University",CSE493,C,Jamaica
+53.3,2.34,13,"Grant, Sparks and Kim University",CSE422,A,Bhutan
+84.9,3.2,19,"Snyder, Best and Thompson University",CSE326,B,Algeria
+56.2,3.12,4,"Clarke, Skinner and Camacho University",CSE192,F,Lao People's Democratic Republic
+62.6,3.42,0,Vasquez Group University,CSE366,B,French Guiana
+94.6,2.31,10,"Moody, Avila and Mora University",CSE271,B,Bahrain
+81.0,2.77,23,Patton Ltd University,CSE481,C,Iraq
+91.4,3.65,35,Morrison and Sons University,CSE192,D,Mauritania
+59.5,2.17,34,"Daniels, Bryant and Smith University",CSE297,D,Georgia
+75.0,2.84,4,"Hall, Glover and Ford University",CSE249,C,Trinidad and Tobago
+82.2,3.21,37,Frederick and Sons University,CSE278,D,Vanuatu
+62.3,3.46,13,Hebert-Hoffman University,CSE247,D,Kiribati
+71.6,3.26,12,Simpson Inc University,CSE389,F,Lesotho
+81.4,2.71,34,"Roberts, Brown and Mcgee University",CSE223,D,Sao Tome and Principe
+64.2,2.02,6,Young-Stevens University,CSE430,B,Azerbaijan
+63.0,2.76,21,Allen Ltd University,CSE495,F,Italy
+91.5,3.07,1,Johnston Inc University,CSE169,A,Armenia
+52.6,3.16,12,Garrett and Sons University,CSE452,C,Tuvalu
+52.8,3.3,9,"Decker, Macias and Odom University",CSE418,F,South Africa
+97.3,2.46,39,"Jones, Moore and Ryan University",CSE380,A,Belize
+93.1,2.84,13,Carter-Schneider University,CSE446,D,Montenegro
+91.7,2.22,13,Leonard-Martin University,CSE261,C,Bhutan
+57.3,3.33,15,"Buchanan, Foley and Lee University",CSE212,B,Equatorial Guinea
+70.7,3.72,3,Watson Inc University,CSE410,D,Nigeria
+85.0,2.48,21,Jones-Jordan University,CSE391,D,Cape Verde
+53.8,2.72,3,Smith LLC University,CSE118,A,India
+92.3,3.51,23,Huber and Sons University,CSE461,F,Burundi
+72.0,3.42,7,"Owens, Gonzalez and Ford University",CSE485,D,Burundi
+61.4,3.62,37,Lewis-Thomas University,CSE382,B,Poland
+77.4,3.53,0,Gilbert-Watson University,CSE162,B,Paraguay
+89.3,3.57,30,Brooks Inc University,CSE327,A,Colombia
+73.3,3.75,19,"Mccall, Murphy and Moore University",CSE338,F,Guyana
+60.1,2.52,14,"Black, Mcintyre and Ingram University",CSE302,D,Hong Kong
+61.5,2.12,17,"Johnson, Avila and Miller University",CSE454,C,Serbia
+81.0,3.55,3,Brewer-Williams University,CSE360,A,Estonia
+86.1,2.18,39,"Peters, Henderson and Smith University",CSE474,B,Vietnam
+55.4,3.96,25,Benton Ltd University,CSE281,C,Solomon Islands
+59.4,2.17,1,Martinez-Haynes University,CSE462,B,Georgia
+67.4,3.93,39,"Ramirez, Padilla and Mitchell University",CSE190,B,Christmas Island
+94.4,2.6,38,Rodriguez Inc University,CSE384,A,Gibraltar
+68.0,2.63,9,"Russell, Hardin and Thomas University",CSE155,F,Montserrat
+59.7,3.29,22,Brewer LLC University,CSE462,B,Dominica
+72.3,2.92,22,Brown-Garrett University,CSE339,B,Turks and Caicos Islands
+86.7,2.43,21,Wood-Sanders University,CSE296,D,Ukraine
+63.6,3.0,25,Vaughn PLC University,CSE200,A,San Marino
+76.3,3.19,4,Garza LLC University,CSE465,D,Chile
+80.1,3.44,20,"Ruiz, Johnson and Manning University",CSE125,A,Saint Lucia
+79.2,3.64,29,Flowers-Garcia University,CSE316,A,Cook Islands
+71.0,3.39,11,Avery PLC University,CSE100,F,Nepal
+56.5,2.05,18,"Sanders, Moore and Taylor University",CSE246,A,Pitcairn Islands
+66.5,2.87,38,Hall-Lewis University,CSE479,D,Pakistan
+82.0,2.56,2,Harrington-Jackson University,CSE479,B,Turkey
+68.6,3.31,3,Knight Inc University,CSE172,A,San Marino
+63.4,3.02,10,"Perez, Turner and Martinez University",CSE277,F,Costa Rica
+73.0,3.42,23,Snyder-Ortiz University,CSE153,B,Ukraine
+81.0,3.02,37,Barnes Ltd University,CSE475,B,Hong Kong
+81.6,2.54,18,"Graves, Wood and Acosta University",CSE356,B,Benin
+90.3,3.72,0,Boyd Ltd University,CSE305,D,Andorra
+76.0,2.87,26,Bonilla and Sons University,CSE204,D,Northern Mariana Islands
+96.4,3.23,16,"Miller, Grant and David University",CSE419,C,Gabon
+96.1,2.12,31,Ferrell Inc University,CSE310,F,Argentina
+64.9,3.49,6,Berry-Maxwell University,CSE341,C,Armenia
+51.4,2.09,33,Brown-Harper University,CSE386,F,Egypt
+64.5,2.94,34,"Brown, Anderson and Herring University",CSE151,D,Panama
+63.7,2.31,36,"Evans, Davis and Nelson University",CSE148,C,Cape Verde
+51.7,2.05,7,Gomez Ltd University,CSE213,C,Switzerland
+92.2,3.17,0,"Krause, Martin and Sanchez University",CSE173,B,Netherlands
+85.2,3.04,21,Chandler-Martinez University,CSE331,D,Panama
+63.4,2.32,28,"Hale, Perez and Murray University",CSE197,B,Nigeria
+50.4,3.64,32,"Cox, Robinson and Fritz University",CSE471,C,Algeria
+70.9,3.2,2,Espinoza-Santos University,CSE259,A,Cayman Islands
+58.0,2.02,2,"Shepard, Washington and Li University",CSE366,D,Moldova
+81.6,3.46,5,"Schaefer, Martin and Parker University",CSE478,D,Estonia
+57.2,3.04,21,"Morgan, Barnes and Gonzalez University",CSE430,A,Cameroon
+88.4,3.03,8,Anderson-Reynolds University,CSE183,D,Fiji
+98.6,3.41,9,Hart Group University,CSE491,B,Somalia
+57.1,3.23,27,Harrison PLC University,CSE422,D,Pitcairn Islands
+96.2,3.02,33,"Martin, Robinson and Harrison University",CSE430,A,Denmark
+76.3,3.58,38,"Davis, Perez and Smith University",CSE368,A,Indonesia
+81.8,3.44,9,Watkins-Thompson University,CSE180,A,United Arab Emirates
+90.9,3.6,21,Stephens PLC University,CSE405,C,Congo
+99.6,3.18,14,Garrett-Cisneros University,CSE294,A,Estonia
+53.3,3.34,21,Kelley-Wade University,CSE257,D,Kyrgyz Republic
+71.9,3.51,40,Patterson Inc University,CSE218,B,Russian Federation
+50.7,3.15,28,Jefferson-Hunter University,CSE290,B,Togo
+50.9,2.13,13,Harvey-Bartlett University,CSE232,B,Somalia
+75.8,3.57,9,Martinez-Chandler University,CSE369,C,Afghanistan
+91.4,2.91,30,Perez PLC University,CSE315,A,Lesotho
+54.2,2.92,15,Jones-James University,CSE452,F,Philippines
+75.0,3.09,31,Carpenter-Diaz University,CSE479,A,Bahamas
+89.4,3.04,3,Robbins Inc University,CSE163,F,Libyan Arab Jamahiriya
+79.7,2.17,17,Franklin Group University,CSE304,B,Antarctica (the territory South of 60 deg S)
+83.7,3.23,21,Carroll-Ramirez University,CSE208,D,United States of America
+74.2,2.21,37,"Bond, Ibarra and Hayes University",CSE445,B,Chad
+89.3,2.71,10,"Cohen, Brandt and Waters University",CSE110,A,Svalbard & Jan Mayen Islands
+65.2,3.95,26,Silva-James University,CSE183,D,Niue
+95.7,3.28,5,Campbell Ltd University,CSE157,A,Hungary
+82.2,2.35,13,"Velez, Lucas and Galvan University",CSE435,A,Guatemala
+90.4,2.34,13,Hernandez Ltd University,CSE254,F,Bangladesh
+94.2,3.91,3,Green Ltd University,CSE483,C,Holy See (Vatican City State)
+92.0,2.9,8,Mcdonald Inc University,CSE115,D,Indonesia
+72.1,2.28,31,Black LLC University,CSE498,F,Liberia
+66.4,2.7,26,Taylor and Sons University,CSE363,B,Denmark
+84.5,2.05,27,"Anderson, Aguirre and Smith University",CSE269,F,Venezuela
+88.6,3.74,13,Evans-Strong University,CSE352,B,Germany
+64.9,2.5,5,May and Sons University,CSE230,C,Cuba
+83.1,3.03,26,Sanders LLC University,CSE377,D,Norway
+61.3,2.96,10,"Mitchell, Lopez and Hughes University",CSE418,B,Guinea
+74.7,3.69,22,"Davis, Howard and Webster University",CSE326,F,Philippines
+98.2,2.76,19,Brown-Koch University,CSE392,C,Cambodia
+85.6,2.8,35,"White, Davis and Martin University",CSE278,B,Tonga
+83.3,3.76,39,"Clayton, Hanson and Torres University",CSE298,B,Mexico
+60.3,2.01,16,Jackson-Torres University,CSE238,F,Azerbaijan
+89.4,2.7,38,"Brooks, Castro and Jones University",CSE397,F,Congo
+66.4,3.48,21,Hamilton LLC University,CSE269,D,Bosnia and Herzegovina
+80.1,3.54,26,"Miller, Lozano and Cummings University",CSE433,C,Swaziland
+84.4,2.08,20,Ramirez LLC University,CSE455,B,Saudi Arabia
+77.3,2.92,21,"Taylor, Stewart and Morgan University",CSE280,F,Malta
+95.1,2.75,3,"Mcbride, Ramirez and Clay University",CSE146,F,Greece
+93.8,2.5,5,Wolf LLC University,CSE288,D,Central African Republic
+65.7,2.2,33,"Newman, Simon and Clarke University",CSE323,A,Sri Lanka
+91.6,2.14,37,Reilly-Donovan University,CSE473,B,Qatar
+87.4,2.74,8,Delgado-Davis University,CSE101,F,Benin
+88.0,2.46,35,Moore Group University,CSE278,A,Suriname
+79.0,3.19,16,Castillo-Curry University,CSE376,F,Bosnia and Herzegovina
+67.1,3.94,20,"Warren, Martinez and Hunter University",CSE486,B,Sierra Leone
+98.3,2.53,21,Brown LLC University,CSE445,C,Iraq
+93.6,2.79,11,Nguyen Inc University,CSE147,B,Saint Lucia
+53.9,3.09,10,Yoder Inc University,CSE493,B,Honduras
+72.7,3.73,0,Mahoney-Montoya University,CSE221,B,Marshall Islands
+56.5,3.98,6,Scott Ltd University,CSE432,D,Honduras
+70.8,2.19,7,"Baker, Miller and Snyder University",CSE119,C,Qatar
+85.7,2.15,23,Middleton Group University,CSE158,D,Gibraltar
+99.0,3.18,19,"Cruz, Maxwell and Horn University",CSE170,F,Central African Republic
+91.5,3.63,34,Miller-Barnett University,CSE383,A,Senegal
+53.0,2.93,13,"Gonzalez, Conley and Franco University",CSE166,B,Brazil
+65.0,2.2,40,James Ltd University,CSE318,A,Belarus
+64.6,2.48,14,Morris-Watkins University,CSE285,A,Jordan
+76.9,2.45,37,Brandt LLC University,CSE448,D,Denmark
+97.1,2.33,17,"Anderson, Wyatt and Santiago University",CSE315,D,Chad
+88.1,3.7,32,Edwards PLC University,CSE273,B,Kiribati
+59.7,3.82,33,Cummings Ltd University,CSE229,D,Philippines
+57.5,3.29,14,"Brock, Grant and Richardson University",CSE356,D,Cuba
+78.8,3.57,28,Patrick-Hickman University,CSE429,C,Cuba
+57.2,2.85,17,"Stewart, Craig and Jones University",CSE280,F,Sweden
+71.0,2.3,10,Steele PLC University,CSE151,C,Korea
+95.4,2.54,9,Schwartz-Meyer University,CSE444,C,Australia
+81.3,2.52,7,Henson Group University,CSE317,B,Bahamas
+81.0,3.21,31,Kim Ltd University,CSE232,C,Netherlands Antilles
+91.4,2.53,8,West Inc University,CSE213,D,British Indian Ocean Territory (Chagos Archipelago)
+69.4,2.85,18,Hebert Ltd University,CSE470,D,Honduras
+58.0,3.42,25,Wall-Adams University,CSE393,A,Gambia
+83.8,2.41,4,"Johnson, Moore and Miranda University",CSE360,F,Madagascar
+77.5,2.04,26,Sullivan Inc University,CSE256,F,Andorra
+71.4,2.41,29,"Johnson, Henderson and Smith University",CSE183,F,Reunion
+57.2,2.81,13,Luna Inc University,CSE142,F,Hungary
+64.7,2.47,15,Cochran LLC University,CSE366,B,Christmas Island
+63.3,2.98,29,"English, Daugherty and Hull University",CSE408,C,Sierra Leone
+58.8,3.72,37,"Conner, Martinez and Smith University",CSE383,A,Greenland
+53.1,3.19,20,Howell-Anderson University,CSE261,F,Finland
+72.2,2.93,28,Phillips-Grimes University,CSE253,A,Cocos (Keeling) Islands
+76.6,2.62,37,Carter-Stout University,CSE475,A,Palau
+90.1,2.64,2,"Duran, Richardson and Galloway University",CSE210,F,Pakistan
+95.0,2.91,10,"Johnson, Ramsey and Nguyen University",CSE271,D,Botswana
+76.5,3.35,3,Knight-Taylor University,CSE363,D,Antarctica (the territory South of 60 deg S)
+51.3,3.53,32,Murphy-Phelps University,CSE422,D,Papua New Guinea
+68.3,3.84,35,Casey Group University,CSE273,F,Cyprus
+74.1,2.97,12,Hampton LLC University,CSE221,C,North Macedonia
+83.5,2.24,23,Jackson-Johnson University,CSE264,D,Bouvet Island (Bouvetoya)
+95.4,3.78,32,"Atkinson, Hester and Carpenter University",CSE272,F,Christmas Island
+66.0,2.26,8,Miller-Owen University,CSE105,D,Somalia
+52.5,2.97,9,Cummings Inc University,CSE174,A,Indonesia
+70.0,2.93,6,"Lee, Warner and Mitchell University",CSE499,A,Nigeria
+65.3,3.65,22,Fuller-Higgins University,CSE379,F,Saint Martin
+91.8,2.75,40,Steele LLC University,CSE471,D,Comoros
+95.7,3.4,2,"Mccoy, Baker and Lee University",CSE344,D,Antarctica (the territory South of 60 deg S)
+61.3,3.49,5,Crosby Ltd University,CSE316,B,Japan
+51.0,2.47,31,Peters PLC University,CSE397,B,Kuwait
+79.0,2.58,20,Wang Ltd University,CSE345,D,French Southern Territories
+67.3,3.13,37,Harris and Sons University,CSE359,D,Angola
+89.3,3.52,13,"Lee, Walters and Lopez University",CSE119,B,Angola
+80.2,2.09,28,Dennis-King University,CSE336,A,Qatar
+89.8,3.29,9,Blevins-Smith University,CSE252,F,Hong Kong
+54.0,3.86,37,Morgan-Barnes University,CSE406,B,Palestinian Territory
+87.4,2.87,16,Taylor and Sons University,CSE360,D,Bermuda
+57.0,3.49,38,"Campbell, Thomas and Wagner University",CSE340,A,Benin
+86.1,2.31,1,Becker LLC University,CSE489,B,Guinea
+96.3,3.19,5,"Hall, Hayes and Carroll University",CSE271,A,Cameroon
+87.9,3.68,14,"Kelly, Jefferson and Murphy University",CSE494,B,Finland
+51.7,2.27,9,Cox PLC University,CSE112,D,Kiribati
+88.3,3.05,22,Johnson-Howard University,CSE384,F,Tanzania
+94.2,3.67,23,Velazquez-Lopez University,CSE187,F,Hong Kong
+82.2,3.54,1,Peterson PLC University,CSE425,D,Monaco
+54.7,2.2,40,Rivas and Sons University,CSE213,C,Austria
+62.0,3.16,17,"Taylor, Barnett and Kelley University",CSE353,C,Serbia
+50.3,3.6,8,Bennett Inc University,CSE257,B,Hong Kong
+88.4,2.94,31,"Wilkins, Kelley and Cook University",CSE350,D,British Virgin Islands
+77.7,3.78,28,Benson Inc University,CSE147,B,Mauritius
+90.9,2.19,28,Solomon-Elliott University,CSE226,B,Norfolk Island
+91.4,3.16,16,Torres-Brown University,CSE106,C,Isle of Man
+56.0,2.96,30,"Donovan, Cannon and Smith University",CSE395,B,Palau
+70.3,3.74,30,Miller Ltd University,CSE413,C,Burundi
+89.9,2.7,39,King-Freeman University,CSE471,B,Cape Verde
+92.2,2.34,15,Newton-Brown University,CSE129,D,Saint Barthelemy
+80.3,3.96,17,Roy LLC University,CSE156,C,United Kingdom
+55.1,2.5,27,Lee and Sons University,CSE337,B,Vanuatu
+80.5,3.84,7,"Sanchez, Patterson and Ryan University",CSE212,F,Ireland
+75.2,3.67,0,"Johnston, Thomas and Peterson University",CSE245,A,Cook Islands
+58.0,2.11,12,Olsen-Brown University,CSE367,C,Benin
+82.1,3.11,0,Fletcher Ltd University,CSE238,F,Bangladesh
+60.4,3.74,27,Clark PLC University,CSE276,F,Benin
+53.9,2.77,5,"Edwards, Thomas and Wade University",CSE348,B,Sierra Leone
+81.7,3.06,17,Taylor-Hutchinson University,CSE113,D,Monaco
+73.1,3.59,16,Arnold PLC University,CSE307,A,San Marino
+67.2,2.44,10,"Mendez, Higgins and Burke University",CSE219,B,Luxembourg
+61.7,3.75,25,Robinson PLC University,CSE293,D,Sweden
+50.1,3.72,1,"Moreno, Ray and Kelley University",CSE402,F,Jersey
+57.3,3.49,12,Reilly Ltd University,CSE298,F,Argentina
+51.2,2.41,32,Leach Inc University,CSE142,A,Algeria
+67.9,3.12,12,Diaz-Watson University,CSE364,F,Djibouti
+75.3,3.44,23,Gonzalez and Sons University,CSE185,F,Burundi
+53.9,3.48,19,Wood-Myers University,CSE186,D,New Caledonia
+95.0,2.12,31,Roberts LLC University,CSE252,A,Bahamas
+59.7,3.69,12,"Mueller, Crawford and Thompson University",CSE380,D,Saint Helena
+85.6,3.14,0,Smith Inc University,CSE315,D,Russian Federation
+69.2,3.97,21,Rodriguez PLC University,CSE255,C,Venezuela
+88.7,2.59,14,Hernandez Group University,CSE116,C,Lao People's Democratic Republic
+72.6,2.06,8,"Delgado, Owen and Turner University",CSE499,A,Antigua and Barbuda
+91.4,2.28,29,Lee Group University,CSE248,B,Tokelau
+73.7,2.6,31,"Arnold, Castro and Torres University",CSE463,B,Iceland
+98.7,3.98,39,Fisher Group University,CSE361,F,Papua New Guinea
+75.0,2.13,16,Mays-Phillips University,CSE219,D,Andorra
+87.2,3.71,15,Cooper-Grant University,CSE154,F,Sierra Leone
+72.5,2.2,0,"Sherman, Stanley and Brown University",CSE324,A,Croatia
+78.4,3.63,31,Herrera-Gomez University,CSE135,B,Niue
+81.1,3.46,18,Arellano-Allen University,CSE106,A,Norway
+76.0,2.89,39,Palmer-Lee University,CSE497,C,Uzbekistan
+61.6,3.53,27,Carrillo Group University,CSE254,C,Anguilla
+82.6,3.37,38,"Howell, Riley and Holt University",CSE141,A,Grenada
+56.4,3.85,20,Singleton Inc University,CSE231,D,Ghana
+58.8,3.31,32,Smith PLC University,CSE426,F,Georgia
+77.6,3.01,39,Mccoy Inc University,CSE386,F,Qatar
+52.6,2.6,11,Baker and Sons University,CSE251,A,Iraq
+65.6,2.45,0,Escobar-Williams University,CSE225,C,Liberia
+77.8,3.7,34,Olson-Mullen University,CSE445,D,New Caledonia
+60.2,2.16,13,Perez-Murphy University,CSE195,C,Benin
+60.8,3.21,7,Kennedy Ltd University,CSE454,D,Algeria
+87.0,2.48,7,Cook Ltd University,CSE151,F,Bosnia and Herzegovina
+62.1,3.05,17,Chandler PLC University,CSE408,C,New Zealand
+53.3,2.24,34,"Hobbs, Gray and Lyons University",CSE368,C,Moldova
+58.5,3.64,33,Cruz and Sons University,CSE284,F,Dominica
+97.8,3.04,15,Smith LLC University,CSE100,C,Denmark
+90.3,2.57,33,"Johnson, Giles and Kelly University",CSE377,B,Nauru
+74.6,2.62,16,"Perez, Hancock and Mitchell University",CSE141,F,Niue
+87.1,3.92,31,Terry-Daniel University,CSE356,F,Sao Tome and Principe
+65.6,2.11,0,"Jacobs, Thompson and Gill University",CSE312,B,South Africa
+51.3,2.58,14,Hatfield LLC University,CSE254,C,Swaziland
+54.9,3.94,15,Martinez Ltd University,CSE477,D,Tanzania
+72.2,2.3,26,King-Murray University,CSE310,B,Panama
+60.9,2.1,39,Byrd Inc University,CSE275,F,Estonia
+73.6,2.99,12,"Watkins, Tucker and James University",CSE135,C,Cyprus
+84.5,3.8,6,Brown LLC University,CSE234,F,Antigua and Barbuda
+66.1,2.32,11,"Krause, Montgomery and Summers University",CSE224,A,Somalia
+75.9,2.41,38,"Gordon, Rice and Wagner University",CSE209,A,Malta
+95.6,2.06,31,"Mccarty, Washington and Carlson University",CSE264,D,Benin
+89.3,2.39,35,Nelson Ltd University,CSE291,F,Seychelles
+87.0,2.31,12,Jackson Inc University,CSE345,A,Dominica
+53.1,3.57,1,"Salazar, Salas and Mckenzie University",CSE377,A,Czech Republic
+98.7,2.58,14,"Harrison, Ryan and Nelson University",CSE305,C,Turks and Caicos Islands
+71.0,2.21,30,"Santiago, Stewart and James University",CSE136,B,Cape Verde
+92.8,2.2,35,Adams Inc University,CSE277,A,Western Sahara
+77.1,3.62,6,"Vaughn, Cunningham and Smith University",CSE238,C,Spain
+77.9,2.66,29,"Smith, Reed and Knight University",CSE136,D,Czech Republic
+85.8,3.0,13,Zimmerman-Adams University,CSE154,A,Tokelau
+98.1,3.75,8,Brown Inc University,CSE376,B,Armenia
+99.3,3.47,4,Scott-Alvarez University,CSE248,A,Puerto Rico
+65.9,2.82,9,Hubbard-Hill University,CSE308,D,Uruguay
+79.0,2.67,18,Long-Wright University,CSE300,D,South Georgia and the South Sandwich Islands
+95.1,2.05,20,"Saunders, Fletcher and Gutierrez University",CSE119,C,Costa Rica
+85.3,3.48,10,Olsen Group University,CSE257,B,Svalbard & Jan Mayen Islands
+94.9,3.49,30,Rollins Inc University,CSE162,A,Philippines
+50.1,3.26,38,"Dawson, Ramsey and Bradley University",CSE196,F,Panama
+92.2,3.21,21,Phillips Inc University,CSE436,A,Thailand
+60.5,3.69,17,"Miller, Thomas and Oconnell University",CSE175,C,Norway
+79.8,2.73,16,Sims Group University,CSE280,C,Cocos (Keeling) Islands
+71.8,2.26,40,"Taylor, Cervantes and Small University",CSE123,D,Kiribati
+83.6,2.59,28,Burnett-Rodriguez University,CSE447,D,Solomon Islands
+57.0,2.7,27,Jackson-Figueroa University,CSE133,C,Palestinian Territory
+56.5,3.63,30,Campbell-Miller University,CSE164,F,Faroe Islands
+84.2,3.23,16,Gonzalez-Friedman University,CSE407,C,Spain
+58.0,3.68,0,"Maxwell, Kidd and Lynch University",CSE182,A,Slovakia (Slovak Republic)
+86.2,2.06,17,Williams Ltd University,CSE428,A,South Africa
+88.9,3.73,12,Brown Inc University,CSE397,B,Faroe Islands
+52.3,3.6,14,Landry-Cox University,CSE327,C,Guinea
+99.5,3.39,35,Moore-Anderson University,CSE105,B,Falkland Islands (Malvinas)
+95.5,3.75,5,Henderson-Wilcox University,CSE170,D,Bangladesh
+66.7,3.99,24,Perez-King University,CSE442,C,Namibia
+94.3,3.37,24,Collins-Salazar University,CSE144,D,Lithuania
+59.1,2.4,6,"Haynes, Moore and Taylor University",CSE445,A,Greece
+68.0,2.15,18,Burns Inc University,CSE105,B,Portugal
+96.3,3.12,23,"Romero, Campos and Lawson University",CSE490,F,British Virgin Islands
+72.5,3.35,19,"Russell, Walker and Carter University",CSE201,D,Vanuatu
+91.8,3.56,33,Pennington-Griffin University,CSE299,D,Holy See (Vatican City State)
+67.9,3.22,11,"Watson, Robinson and Nunez University",CSE469,D,Iraq
+57.2,2.68,14,"Prince, Strickland and Thomas University",CSE395,F,Montserrat
+65.9,2.11,26,"Mueller, Estrada and Velasquez University",CSE390,F,New Caledonia
+60.2,3.63,1,"Burgess, Mcdonald and Chung University",CSE219,B,Aruba
+51.5,3.01,24,"Hernandez, Allen and Barr University",CSE448,C,Vanuatu
+66.9,2.78,7,"Peterson, Terry and Michael University",CSE258,F,Chad
+70.3,2.89,4,Lewis-Jones University,CSE401,A,Saint Martin
+94.2,2.94,22,Davis-Mullins University,CSE417,D,Kyrgyz Republic
+93.4,3.23,40,"Cox, Farrell and Villa University",CSE390,D,Korea
+79.1,3.7,34,"Dalton, Martin and Montgomery University",CSE123,A,Slovenia
+84.1,3.48,13,Stevens-Wilson University,CSE199,F,Hungary
+69.8,3.59,12,Chan-Miller University,CSE265,F,Namibia
+99.9,3.21,38,"Ochoa, Cooper and Williams University",CSE305,A,Bulgaria
+54.7,2.44,1,Jensen-Lopez University,CSE472,F,Uruguay
+64.9,2.37,36,Brown-Daugherty University,CSE273,A,French Guiana
+52.6,3.9,36,"Rose, Lara and Dominguez University",CSE306,F,Seychelles
+90.6,2.48,23,Yang-Page University,CSE464,B,Mexico
+51.9,2.13,14,Adams Ltd University,CSE267,C,French Southern Territories
+57.4,3.99,12,Haas-Hurley University,CSE400,F,Namibia
+50.2,2.01,33,Hopkins Inc University,CSE413,F,Greenland
+76.7,2.0,31,Young-Ellis University,CSE221,F,Thailand
+58.4,2.53,19,West-Smith University,CSE303,B,Peru
+83.2,4.0,26,Hawkins-Petty University,CSE290,F,Saint Lucia
+79.6,2.92,39,Lee LLC University,CSE294,F,Honduras
+73.3,3.36,23,Campbell Inc University,CSE443,D,Haiti
+70.3,3.91,38,Hawkins-Gibbs University,CSE326,A,Guadeloupe
+97.3,3.77,2,"Howard, Long and Warren University",CSE344,A,Guam
+56.8,2.87,15,Huber Group University,CSE436,C,India
+63.6,2.93,25,Walls-Cole University,CSE170,D,Denmark
+64.7,2.54,22,"Fernandez, Jacobs and Koch University",CSE201,D,Gibraltar
+50.1,2.27,38,"Wells, Pitts and Ellis University",CSE442,B,Croatia
+84.6,2.93,14,Perez PLC University,CSE306,B,Falkland Islands (Malvinas)
+69.7,2.55,0,"Carter, Marks and Lawson University",CSE168,C,Botswana
+96.4,2.46,19,Allison-Griffin University,CSE411,A,Mexico
+65.1,2.49,25,"Gibson, Petersen and Anderson University",CSE244,B,Mexico
+82.2,2.9,30,Galloway-Long University,CSE264,D,Norway
+59.5,2.92,9,Navarro-Nelson University,CSE292,B,Tunisia
+65.9,2.04,38,"Rodriguez, Gibson and Snyder University",CSE110,D,Italy
+83.8,3.69,14,"Wright, Hall and Davis University",CSE385,C,Turks and Caicos Islands
+56.0,3.48,31,"Webb, Sutton and Mendez University",CSE367,B,Bahamas
+66.8,3.87,9,Farley-Bishop University,CSE153,A,Lao People's Democratic Republic
+85.9,3.38,20,Clarke Inc University,CSE196,A,Paraguay
+73.7,2.63,20,"Oliver, Jordan and Harrison University",CSE388,F,Korea
+71.1,3.32,23,Keller-Wilcox University,CSE351,D,United States of America
+94.8,2.2,31,Randolph PLC University,CSE452,A,Timor-Leste
+79.1,2.85,7,Murphy-Diaz University,CSE443,B,United Kingdom
+88.7,3.2,21,Cardenas Ltd University,CSE171,D,Macao
+72.1,2.01,11,Elliott-Jimenez University,CSE438,A,Ghana
+98.8,3.47,16,Jackson Ltd University,CSE318,B,China
+81.9,3.19,13,Garcia-Tanner University,CSE479,C,Lesotho
+81.0,3.77,16,"Robertson, Bryan and Graham University",CSE216,B,Iran
+50.6,2.72,13,"Brown, Snyder and Barker University",CSE462,B,Burkina Faso
+62.9,2.1,33,Contreras-Martinez University,CSE208,D,Swaziland
+96.3,2.68,9,Parks Ltd University,CSE176,C,Norway
+56.1,3.48,26,"Johnson, Shaffer and Curry University",CSE349,B,Austria
+59.2,2.45,39,Martin and Sons University,CSE451,A,Panama
+86.0,2.78,9,Miranda-Fitzgerald University,CSE222,B,Guam
+55.3,3.74,28,"Frank, Smith and Davis University",CSE258,D,Belgium
+69.4,2.76,18,Lewis and Sons University,CSE223,B,American Samoa
+77.6,2.72,37,Carroll LLC University,CSE290,A,Myanmar
+61.1,3.12,21,Williams-Allen University,CSE326,C,Martinique
+95.8,3.67,18,Johnson-Young University,CSE467,D,Switzerland
+95.8,3.62,2,Fitzpatrick-Payne University,CSE218,C,Poland
+87.6,3.76,6,"Simmons, Casey and Hernandez University",CSE108,F,Madagascar
+73.1,3.9,20,Haas Inc University,CSE223,B,Uruguay
+74.3,3.65,22,Garcia-Hooper University,CSE429,B,Greece
+84.2,3.38,4,Lee-Thompson University,CSE218,B,Malawi
+89.3,3.04,15,"Walker, Carroll and Stein University",CSE310,D,Jamaica
+64.1,3.51,39,Reed-Nelson University,CSE192,A,Serbia
+79.2,3.94,21,"Hall, Myers and Hunt University",CSE243,F,Kyrgyz Republic
+59.4,2.47,25,Rogers Group University,CSE131,A,French Southern Territories
+89.4,3.23,18,Brown PLC University,CSE351,A,Algeria
+69.3,2.29,13,Camacho-Curry University,CSE456,D,Syrian Arab Republic
+60.0,2.96,40,Avila-Riley University,CSE306,C,Saint Lucia
+70.6,3.89,11,Lynch-Hoffman University,CSE391,A,Austria
+56.0,2.76,33,Norris Inc University,CSE138,A,Syrian Arab Republic
+72.4,3.1,24,Edwards Inc University,CSE266,F,Belize
+91.2,3.54,11,"Hendricks, Reyes and Welch University",CSE244,B,Martinique
+98.6,2.13,32,"Butler, Fox and Sanchez University",CSE126,C,El Salvador
+72.5,2.02,29,Richard and Sons University,CSE127,D,Romania
+52.7,3.98,32,Brown-Lee University,CSE384,D,Sao Tome and Principe
+60.7,3.72,22,Mullen-Garza University,CSE166,B,Austria
+96.5,2.75,15,Greer PLC University,CSE358,A,Saint Kitts and Nevis
+80.6,2.73,33,Padilla LLC University,CSE208,B,Bolivia
+72.2,3.66,26,Gaines Inc University,CSE206,F,Antarctica (the territory South of 60 deg S)
+87.8,2.72,19,Hoover Group University,CSE117,F,Kyrgyz Republic
+72.4,2.14,33,Wheeler-Deleon University,CSE210,D,New Caledonia
+68.4,2.69,10,Parks Group University,CSE199,B,Zambia
+52.7,3.06,16,Pratt PLC University,CSE151,D,Nepal
+57.3,2.66,23,Powers-Ramirez University,CSE442,F,Brunei Darussalam
+79.8,2.35,1,Beltran Ltd University,CSE451,F,British Indian Ocean Territory (Chagos Archipelago)
+93.7,2.23,18,Thomas Ltd University,CSE272,C,Macao
+78.3,3.96,27,Sandoval-Miller University,CSE334,F,Argentina
+52.5,2.74,4,Robinson-Thompson University,CSE177,C,Denmark
+81.9,3.59,31,"Garcia, Schneider and Thomas University",CSE488,C,Mauritius
+76.7,3.36,29,"Wheeler, Hawkins and Mcguire University",CSE307,A,Saint Helena
+67.8,2.0,38,"Walters, Barrera and Gray University",CSE314,B,Venezuela
+91.9,3.18,29,Diaz-Garcia University,CSE196,B,Wallis and Futuna
+80.8,3.79,7,Ryan LLC University,CSE419,F,Andorra
+64.0,3.91,2,Lowe-Thompson University,CSE111,C,Burundi
+88.7,3.88,28,Payne Group University,CSE205,F,Marshall Islands
+85.2,2.9,1,Kemp-Watts University,CSE374,F,Bangladesh
+58.9,3.14,0,"Malone, Johnson and Bruce University",CSE131,A,Anguilla
+54.8,2.15,28,"Riley, Gonzales and Moore University",CSE318,D,Solomon Islands
+54.3,3.41,14,Williams-Olson University,CSE192,F,Zimbabwe
+68.1,2.49,33,"White, Young and Vazquez University",CSE434,B,Djibouti
+75.7,2.09,9,Hamilton and Sons University,CSE209,F,Saint Lucia
+55.4,2.58,32,"Rodriguez, Webb and Williams University",CSE210,F,Ukraine
+93.6,3.96,13,"Hoffman, Sweeney and Madden University",CSE322,F,Gabon
+71.1,3.26,40,Rogers-Collins University,CSE215,D,Taiwan
+52.8,3.06,29,Taylor-Garrett University,CSE488,C,Saint Lucia
+75.9,2.44,38,Barnes Group University,CSE379,F,Montserrat
+50.3,3.3,9,Hurley-Brown University,CSE146,A,Mozambique
+95.5,3.72,15,"Fisher, Williams and Hansen University",CSE247,D,Liechtenstein
+53.7,3.1,20,"Hutchinson, Morgan and Solis University",CSE152,F,New Caledonia
+56.3,3.64,40,Phillips-Barrera University,CSE237,D,Palestinian Territory
+58.9,2.99,21,"Jones, Gay and Thomas University",CSE161,B,Dominica
+67.8,2.42,30,Bishop-Tanner University,CSE440,F,France
+90.3,2.08,19,"Banks, Frank and Kerr University",CSE466,F,Micronesia
+69.2,2.1,1,"Robinson, Bradford and Moore University",CSE459,C,India
+91.7,2.03,33,"Williams, Martin and Burns University",CSE231,D,Burundi
+71.9,2.48,39,"Hudson, Moss and Baker University",CSE464,B,Saint Pierre and Miquelon
+68.1,2.11,31,"Turner, Howard and White University",CSE179,F,Iran
+54.7,2.47,8,Howard-Walters University,CSE422,D,Cambodia
+56.5,3.66,35,"Hatfield, Carter and Andrews University",CSE333,C,Azerbaijan
+77.6,2.35,1,"Patel, Fowler and Myers University",CSE410,C,Cocos (Keeling) Islands
+94.7,3.68,12,Webster-Soto University,CSE348,B,Angola
+84.0,3.18,8,Alexander LLC University,CSE404,B,Ukraine
+78.2,2.61,10,Dennis Group University,CSE136,F,Bahamas
+74.4,2.92,35,Taylor-Perez University,CSE430,F,Guam
+90.9,3.62,25,Patterson-Conley University,CSE153,D,Myanmar
+65.8,3.51,25,Porter PLC University,CSE422,D,Norfolk Island
+73.2,2.15,4,Tapia-Mclaughlin University,CSE358,C,United States Virgin Islands
+64.3,2.69,36,Foster-Carroll University,CSE173,B,Kazakhstan
+89.9,2.53,28,Murphy PLC University,CSE319,C,Faroe Islands
+83.9,3.47,33,"Parker, Hendricks and Adkins University",CSE341,B,Cambodia
+67.6,2.25,23,Allen Inc University,CSE431,F,Norway
+61.4,2.58,28,Peterson and Sons University,CSE292,D,Kazakhstan
+77.3,2.51,39,"Park, Le and Farmer University",CSE351,F,Portugal
+54.1,3.75,15,Frederick-Hickman University,CSE457,B,Uruguay
+97.1,2.44,8,Jackson-Beard University,CSE146,B,Lebanon
+87.3,3.73,32,Lozano-James University,CSE324,C,Cayman Islands
+72.4,2.71,15,"Stewart, Huff and Jensen University",CSE200,B,New Caledonia
+85.9,3.34,12,"Singleton, Bartlett and Costa University",CSE468,A,Tunisia
+91.8,2.06,22,Perry LLC University,CSE174,A,Saint Helena
+63.4,3.48,9,Smith-York University,CSE142,D,Indonesia
+82.5,2.27,29,Brown-Meyer University,CSE421,F,Samoa
+99.6,3.0,40,"Scott, Hebert and Andrews University",CSE400,D,Saint Vincent and the Grenadines
+96.8,2.36,23,Valencia-Terry University,CSE265,C,Mauritius
+68.7,2.81,17,"Abbott, Gonzalez and Hart University",CSE196,B,United States Minor Outlying Islands
+92.1,3.46,7,Chandler-King University,CSE494,C,Poland
+96.1,3.74,9,"Lopez, Meyer and Bennett University",CSE236,D,Botswana
+52.9,3.62,20,"Vaughn, Lee and Mooney University",CSE214,D,Timor-Leste
+53.6,3.33,26,James Inc University,CSE345,B,Saudi Arabia
+76.9,2.44,5,Wise and Sons University,CSE489,F,United States Minor Outlying Islands
+87.0,3.96,12,Rivera PLC University,CSE483,F,Tanzania
+97.0,3.64,3,"Mcdaniel, Brown and Perez University",CSE316,D,Austria
+88.0,2.58,3,Cunningham-Miller University,CSE201,C,Mexico
+55.2,3.32,12,Perez-Powers University,CSE372,B,Korea
+68.5,3.82,17,Keller-Fleming University,CSE208,D,Ghana
+78.8,3.33,10,"Smith, Campos and Clayton University",CSE408,B,Netherlands Antilles
+90.1,2.19,13,Harris Inc University,CSE202,C,China
+95.2,2.47,6,Molina-Berg University,CSE358,F,Bulgaria
+61.4,3.09,32,Ward-Stone University,CSE134,D,Papua New Guinea
+86.4,2.27,37,"Wong, Johnson and Smith University",CSE241,C,Chad
+97.0,3.4,27,Martin Group University,CSE333,A,Bosnia and Herzegovina
+63.7,2.81,7,Martin-Delacruz University,CSE271,C,Sudan
+89.3,3.67,32,Banks-Walters University,CSE419,B,Argentina
+71.7,3.47,0,Pitts and Sons University,CSE181,D,Venezuela
+61.9,3.62,24,Murphy PLC University,CSE369,F,Tuvalu
+64.0,2.76,0,Nielsen-Riley University,CSE397,B,Vietnam
+50.8,3.19,23,Rogers-Dunlap University,CSE387,B,Indonesia
+80.9,3.22,34,"Murillo, Bennett and Smith University",CSE288,F,Iceland
+79.7,2.09,4,Bolton-Wood University,CSE424,A,Norway
+92.2,3.6,40,Ingram Ltd University,CSE103,A,South Africa
+61.6,3.77,10,Stone-Nash University,CSE150,F,Hong Kong
+84.5,3.95,34,Davis-Wallace University,CSE357,D,Fiji
+82.6,3.93,13,Martinez Inc University,CSE189,F,Nepal
+59.5,3.83,38,Dean and Sons University,CSE495,A,Lithuania
+99.9,2.54,28,Henry-Hall University,CSE210,A,Guyana
+53.1,2.7,24,Morgan-Jackson University,CSE485,A,New Caledonia
+72.3,3.81,31,Nicholson-Mora University,CSE370,A,France
+66.5,3.44,9,"Gray, Harris and Roberson University",CSE137,C,Iceland
+93.2,2.06,12,Jacobs-Peterson University,CSE459,B,United Kingdom
+60.4,2.6,25,"Thompson, Williams and Blake University",CSE420,B,Uruguay
+98.1,2.61,10,Smith-Gordon University,CSE119,D,South Georgia and the South Sandwich Islands
+86.8,2.51,9,Clark-Walker University,CSE495,B,Tuvalu
+60.5,3.17,28,Lloyd LLC University,CSE413,C,Pitcairn Islands
+81.9,2.34,8,Herman Inc University,CSE334,C,Tanzania
+56.4,3.1,14,"Mann, Pham and Morgan University",CSE375,C,Timor-Leste
+89.9,3.32,3,Buchanan Group University,CSE478,F,Chile
+84.2,2.17,17,Hughes Inc University,CSE416,F,Tokelau
+82.9,2.22,20,Holmes Inc University,CSE292,B,Andorra
+77.3,2.25,0,Ali-Williams University,CSE254,F,Guernsey
+73.4,3.85,14,Smith-Miller University,CSE208,F,Pakistan
+81.5,3.63,21,Andrews-Medina University,CSE465,F,United States Virgin Islands
+68.6,3.75,26,Rivera and Sons University,CSE108,F,Bahrain
+64.1,3.36,1,"Smith, Hunter and Becker University",CSE247,A,Seychelles
+54.9,2.8,17,Payne PLC University,CSE430,A,Macao
+92.2,2.62,5,Haynes-Adams University,CSE414,A,Singapore
+67.4,3.1,5,Williams-Parsons University,CSE427,C,Chad
+91.1,2.45,18,Shaffer LLC University,CSE173,C,Taiwan
+84.9,3.66,31,Santos-Jackson University,CSE472,F,Kenya
+91.9,2.76,34,Barker LLC University,CSE321,C,Turkey
+75.5,3.88,31,Williams PLC University,CSE381,D,Saint Vincent and the Grenadines
+86.0,2.56,24,Griffith PLC University,CSE206,B,United States Virgin Islands
+71.3,3.52,9,Goodman-Moreno University,CSE175,D,Cyprus
+79.6,3.13,7,"Warren, Garner and Shannon University",CSE235,F,Peru
+84.2,3.24,13,"Green, Taylor and Gordon University",CSE231,C,Turkey
+72.0,3.24,33,Holmes-Tucker University,CSE112,F,Lao People's Democratic Republic
+70.4,3.39,21,Reynolds Group University,CSE292,F,Anguilla
+51.5,3.38,24,Pruitt Inc University,CSE262,B,Egypt
+99.4,3.27,31,"Dillon, Carter and Kirk University",CSE196,C,Nepal
+76.0,2.06,4,"Moody, Wallace and Smith University",CSE103,F,Philippines
+60.8,3.26,33,Armstrong-Cole University,CSE394,A,Bosnia and Herzegovina
+81.1,2.02,17,"Henderson, Smith and Collins University",CSE163,C,Ethiopia
+61.3,2.47,34,Schneider-Mayo University,CSE234,C,Zambia
+50.1,2.61,15,Salas-Henry University,CSE323,A,Japan
+71.9,2.65,6,"Brennan, Gutierrez and Dominguez University",CSE137,C,United Arab Emirates
+52.5,2.03,14,"Chen, Flores and Smith University",CSE202,A,Israel
+96.4,2.98,37,"Jensen, Riley and Jackson University",CSE103,F,Yemen
+76.0,3.07,33,"Chase, Fisher and Snyder University",CSE436,F,Maldives
+50.8,2.56,0,"Wise, Davis and Davis University",CSE488,D,Zimbabwe
+75.4,2.48,18,"Vasquez, Rose and Wang University",CSE312,B,Iceland
+74.5,3.31,26,Diaz Group University,CSE493,A,Australia
+93.1,3.81,29,"Graves, Fox and Romero University",CSE113,C,Cook Islands
+99.1,3.08,30,"Scott, Schneider and Bennett University",CSE455,C,Anguilla
+67.4,3.89,15,Moody and Sons University,CSE414,B,Argentina
+74.2,2.34,17,Smith Inc University,CSE325,F,Belize
+65.5,3.16,20,"Little, Hendrix and Cox University",CSE482,C,Lebanon
+52.5,2.35,25,Kaiser Inc University,CSE325,B,Haiti
+58.5,3.18,40,Simon-Porter University,CSE245,D,Nicaragua
+53.3,2.41,0,Mendez LLC University,CSE289,A,Hong Kong
+94.4,2.05,14,"Zimmerman, Thomas and Buckley University",CSE475,C,Bhutan
+56.9,2.24,22,Diaz-Wall University,CSE457,C,French Southern Territories
+68.2,2.97,8,Mooney Group University,CSE141,F,South Africa
+75.8,3.38,7,"Miranda, Thompson and Glass University",CSE433,A,Gabon
+70.2,3.13,20,Bentley PLC University,CSE207,F,Saint Pierre and Miquelon
+82.7,2.27,15,Cameron-Boyle University,CSE180,A,Latvia
+86.2,2.79,27,Tanner Inc University,CSE220,D,Qatar
+95.1,2.51,28,Turner-Small University,CSE201,B,Norfolk Island
+81.9,2.05,3,"Schmitt, Rosales and Avila University",CSE195,B,Burkina Faso
+56.9,3.05,28,"Mitchell, Reid and Fischer University",CSE387,C,Pitcairn Islands
+90.5,3.92,25,"Rivera, Clark and Duran University",CSE398,B,French Southern Territories
+77.0,2.91,30,"Cobb, Guerrero and Morse University",CSE481,A,Taiwan
+99.9,3.89,22,Hart PLC University,CSE267,B,Latvia
+90.7,2.3,29,"Weiss, Williams and Hamilton University",CSE366,A,Bahrain
+70.6,2.74,11,Petersen-Bennett University,CSE388,F,Palau
+63.6,2.35,5,Moore and Sons University,CSE144,D,Svalbard & Jan Mayen Islands
+87.3,2.47,6,Mckay-Duncan University,CSE167,A,Malaysia
+88.6,2.99,9,Mendoza PLC University,CSE136,D,Canada
+63.6,2.27,19,"Adams, Howard and Wright University",CSE414,B,Saint Lucia
+61.9,3.53,6,"Hernandez, Mora and Clark University",CSE300,A,Reunion
+72.0,2.81,21,Little-Campbell University,CSE440,D,Anguilla
+81.6,2.76,34,"Ayers, Gordon and Lee University",CSE246,D,Ecuador
+50.8,4.0,3,Joseph Ltd University,CSE346,D,Macao
+96.6,2.62,2,"Rice, Hernandez and Novak University",CSE480,C,Bulgaria
+97.5,3.56,8,"Hernandez, Brown and Patel University",CSE268,C,Thailand
+61.3,3.73,22,"Villa, Roberts and Bryan University",CSE378,F,Brazil
+79.3,2.04,22,Jennings Inc University,CSE387,A,Albania
+91.3,2.75,17,Stanley-Brooks University,CSE483,A,Pitcairn Islands
+68.7,3.46,9,Hall LLC University,CSE424,C,Romania
+99.2,2.06,4,Wright-Morales University,CSE251,D,Chile
+96.3,2.59,40,Baldwin Ltd University,CSE299,A,Kazakhstan
+80.0,3.86,16,"Marks, Vazquez and Salas University",CSE284,C,Cameroon
+61.0,2.4,34,Pierce PLC University,CSE473,B,Ethiopia
+80.4,3.78,2,"Harris, Welch and Harper University",CSE474,D,Qatar
+89.6,3.09,0,Alvarez Group University,CSE234,D,San Marino
+90.9,3.79,37,Tucker-Ryan University,CSE276,F,Palau
+50.5,3.01,14,"Whitney, Smith and Thompson University",CSE174,A,Benin
+98.6,2.63,24,"Coleman, Sanders and Mercer University",CSE384,F,Saint Pierre and Miquelon
+93.8,3.6,37,Johnson Group University,CSE320,F,Zimbabwe
+94.5,2.86,33,Peters PLC University,CSE292,C,Paraguay
+79.7,2.34,15,Nelson Ltd University,CSE221,C,Tokelau
+56.9,2.81,17,Cooper and Sons University,CSE349,F,France
+66.0,2.91,40,"Johnson, Paul and Smith University",CSE372,D,Qatar
+57.0,2.52,12,Morales LLC University,CSE408,D,Zimbabwe
+74.2,3.02,9,"Goodman, Smith and Stein University",CSE143,A,Cape Verde
+72.9,3.74,8,Love LLC University,CSE375,B,Bhutan
+90.1,3.49,7,Moore-Thomas University,CSE221,A,Barbados
+91.6,2.14,23,Herrera and Sons University,CSE429,A,Ecuador
+74.6,2.28,36,"Brown, Blackwell and Stone University",CSE371,A,Portugal
+75.5,3.31,32,Fox-Tucker University,CSE176,F,British Indian Ocean Territory (Chagos Archipelago)
+51.0,2.41,19,Thompson LLC University,CSE264,A,United States of America
+75.2,3.06,11,Howell-Kelley University,CSE140,B,Indonesia
+53.1,2.31,1,Carrillo-Mack University,CSE137,B,Guatemala
+67.4,2.84,9,"Price, Smith and Jackson University",CSE160,F,Falkland Islands (Malvinas)
+96.0,2.58,2,Fleming-Douglas University,CSE403,B,Lao People's Democratic Republic
+60.2,3.4,24,Nielsen Ltd University,CSE219,A,Greenland
+67.3,2.76,15,Valentine-White University,CSE254,F,Congo
+87.1,3.24,26,Russell PLC University,CSE290,A,Solomon Islands
+87.9,2.52,35,Gomez Inc University,CSE132,D,Panama
+58.6,3.89,9,Wang and Sons University,CSE438,F,Malta
+85.5,3.62,7,Singh PLC University,CSE354,D,Cote d'Ivoire
+56.1,2.45,1,Cox PLC University,CSE411,F,Romania
+68.6,3.37,30,Stafford-Evans University,CSE389,F,Botswana
+53.8,2.65,15,Sharp-Graves University,CSE111,F,Saint Lucia
+53.9,3.91,24,Adams LLC University,CSE317,B,Ireland
+77.5,2.83,2,Thomas and Sons University,CSE416,F,Trinidad and Tobago
+50.2,3.43,28,Hensley PLC University,CSE209,C,Montenegro
+91.8,2.3,7,"Willis, Franco and Rodriguez University",CSE363,B,Armenia
+99.9,3.55,10,Gentry Ltd University,CSE133,A,Iran
+88.6,2.52,12,"Blevins, Hicks and Compton University",CSE405,B,Aruba
+63.8,3.91,22,Alexander-Ramirez University,CSE499,F,Turks and Caicos Islands
+65.2,3.8,32,Potter-Delgado University,CSE389,B,Mali
+94.0,2.59,5,Stewart-Snyder University,CSE135,F,Monaco
+59.0,2.92,19,Giles-Robinson University,CSE268,F,Burundi
+98.3,2.76,2,"York, Costa and Williams University",CSE273,D,Libyan Arab Jamahiriya
+79.2,2.53,26,Parker Ltd University,CSE178,B,Maldives
+97.8,2.44,12,Henderson-Duran University,CSE407,B,Niger
+54.6,3.46,37,Thomas-Duran University,CSE376,C,Ukraine
+60.4,2.51,7,Moreno PLC University,CSE309,A,Antarctica (the territory South of 60 deg S)
+76.8,3.67,5,Turner and Sons University,CSE121,F,Djibouti
+99.4,3.59,10,Day-Griffin University,CSE354,C,Albania
+51.1,2.04,14,"Suarez, Hall and Chapman University",CSE186,B,Cocos (Keeling) Islands
+97.6,3.98,22,Williamson-Thompson University,CSE321,B,Sudan
+85.7,3.47,15,Alvarez and Sons University,CSE345,B,Ecuador
+76.6,2.24,32,Bishop-Lin University,CSE222,A,Cayman Islands
+70.8,3.98,36,Robinson Ltd University,CSE257,D,Puerto Rico
+82.7,2.74,40,White-Cole University,CSE132,B,Bosnia and Herzegovina
+94.9,2.95,8,Brown and Sons University,CSE167,D,Belarus
+50.4,3.37,0,Allen-Rivera University,CSE144,C,Aruba
+75.6,3.16,14,Lee-Bridges University,CSE437,C,Brazil
+83.1,3.76,40,"Williams, Beck and Gibson University",CSE392,A,Antarctica (the territory South of 60 deg S)
+92.1,3.07,9,"Johnson, Mendoza and Edwards University",CSE155,D,Equatorial Guinea
+71.4,2.11,29,Morrow PLC University,CSE359,B,Monaco
+97.6,2.69,35,"Lam, Garcia and Lawrence University",CSE216,C,Montenegro
+67.3,2.79,23,Lee LLC University,CSE350,C,Marshall Islands
+72.4,2.98,37,"Powers, Grimes and Allen University",CSE129,F,Haiti
+84.2,3.83,26,"Patton, Lopez and Skinner University",CSE135,B,Lebanon
+55.3,3.8,1,"Alvarez, Chung and Jones University",CSE460,C,Estonia
+76.1,3.55,28,Whitaker-Miller University,CSE184,F,Senegal
+99.7,3.98,30,Sanford PLC University,CSE284,A,Saint Vincent and the Grenadines
+89.8,3.31,12,Gonzalez-Carter University,CSE133,A,Belgium
+98.7,3.13,11,Jordan LLC University,CSE110,B,United Kingdom
+81.1,2.94,28,"Valenzuela, Smith and Duncan University",CSE139,A,Dominica
+85.7,2.45,15,"Schwartz, Lee and Marshall University",CSE229,B,French Polynesia
+55.3,2.33,35,Colon-Sandoval University,CSE226,A,Netherlands Antilles
+96.1,2.4,2,"Cruz, Nelson and Roberts University",CSE465,A,Korea
+80.9,3.86,12,Hernandez Inc University,CSE209,B,Northern Mariana Islands
+73.3,3.48,21,"Jones, Weaver and Chavez University",CSE401,A,Suriname
+75.6,2.06,2,"Moore, Barrett and Myers University",CSE108,A,Hong Kong
+79.8,2.15,10,Griffith-Stevenson University,CSE453,A,Malawi
+76.1,3.97,7,Snyder Ltd University,CSE289,A,Bahrain
+55.5,3.73,17,"Horne, Navarro and Vega University",CSE373,C,Afghanistan
+69.0,3.2,34,"Ponce, Ho and Heath University",CSE492,C,Saint Kitts and Nevis
+62.2,3.72,11,Matthews Inc University,CSE103,B,Belize
+78.9,3.2,20,Erickson-Dominguez University,CSE118,A,Guinea-Bissau
+85.0,2.92,24,Walsh-Nichols University,CSE376,A,Cyprus
+75.0,3.65,31,Cruz-Anderson University,CSE136,A,Benin
+52.8,2.62,13,"Hebert, Fry and Mitchell University",CSE224,A,Czech Republic
+86.2,2.25,32,Cook-Rollins University,CSE254,C,Libyan Arab Jamahiriya
+71.6,2.91,19,"Kline, Russell and Simon University",CSE489,F,Falkland Islands (Malvinas)
+95.5,3.76,37,Carlson-Bennett University,CSE379,B,Hong Kong
+90.9,2.76,13,Mcfarland-Mooney University,CSE433,F,Chile
+50.1,3.09,0,Oconnell-Johnson University,CSE446,A,Falkland Islands (Malvinas)
+65.8,3.22,31,Shannon-Keith University,CSE417,F,Andorra
+96.2,3.93,38,"Santos, Johnson and Long University",CSE474,D,Marshall Islands
+62.3,3.49,40,Arias-Arnold University,CSE263,B,Romania
+57.5,2.6,15,Torres and Sons University,CSE440,A,Aruba
+64.1,2.24,28,Coffey Group University,CSE231,B,Tuvalu
+55.9,2.64,19,"Anderson, Gay and Hensley University",CSE366,C,Montserrat
+72.7,3.65,25,"Evans, Scott and Mccoy University",CSE476,B,Cyprus
+59.3,3.28,2,Mcknight Inc University,CSE435,C,Libyan Arab Jamahiriya
+70.6,2.2,32,"Waters, Fuller and Reynolds University",CSE144,A,Austria
+52.0,2.17,6,Taylor-Jones University,CSE116,B,France
+86.2,2.26,33,"Mason, Davis and Rodriguez University",CSE245,B,Cyprus
+72.5,3.0,27,Gutierrez-Harris University,CSE343,B,Dominica
+56.8,2.9,20,Martin-Pearson University,CSE170,A,Benin
+50.3,2.39,17,Glover-Jackson University,CSE415,A,Singapore
+88.8,3.48,11,Long PLC University,CSE446,D,Belgium
+63.7,3.4,23,Bradshaw-Hernandez University,CSE371,F,India
+78.2,2.08,14,Holloway-Kline University,CSE324,B,Liberia
+97.2,3.75,16,Morales-Hines University,CSE157,D,United States Minor Outlying Islands
+52.4,3.7,12,Fuentes-Lee University,CSE177,D,Guam
+97.8,2.81,8,Gay LLC University,CSE208,C,Egypt
+50.9,2.84,32,"Porter, Kaufman and Miller University",CSE459,D,Ireland
+75.0,2.84,8,"Lamb, Cunningham and Cook University",CSE384,F,Mali
+73.3,2.72,11,Lopez PLC University,CSE167,B,El Salvador
+69.8,2.5,3,Alvarez-Poole University,CSE288,B,Latvia
+86.3,3.81,10,Lynch-Stanley University,CSE257,C,Isle of Man
+58.1,3.07,13,Ware PLC University,CSE359,A,Gambia
+53.3,2.85,5,"Moore, Russell and Hill University",CSE242,D,Papua New Guinea
+72.4,3.25,17,Smith-Welch University,CSE232,F,Cayman Islands
+86.5,3.3,7,Mora-Morris University,CSE470,B,Azerbaijan
+70.0,2.45,5,Howell Inc University,CSE439,C,Switzerland
+85.6,3.24,11,"Knight, Palmer and Hahn University",CSE270,F,Reunion
+87.7,2.3,22,Baker Ltd University,CSE121,F,Peru
+76.5,2.08,35,Perry PLC University,CSE455,B,Puerto Rico
+98.0,2.29,13,"Martinez, Harris and Edwards University",CSE163,C,Vanuatu
+75.7,3.03,8,Mills and Sons University,CSE485,C,Cook Islands
+85.3,2.98,7,Marquez PLC University,CSE212,C,Italy
+66.6,3.24,16,Rollins Ltd University,CSE292,C,Papua New Guinea
+93.4,3.64,22,Miller and Sons University,CSE426,B,Sierra Leone
+85.2,3.86,6,Valdez-Coleman University,CSE165,C,Taiwan
+89.6,3.39,11,Sullivan PLC University,CSE133,F,United States of America
+95.0,2.93,29,"Robinson, Sullivan and Bennett University",CSE135,C,Austria
+71.4,2.2,22,Hoover-Williams University,CSE240,A,Denmark
+86.8,2.04,24,"Martinez, Rodriguez and Reed University",CSE149,B,Malawi
+88.5,3.03,35,Martinez-Hernandez University,CSE396,A,Grenada
+50.0,2.06,17,Jensen and Sons University,CSE129,B,South Georgia and the South Sandwich Islands
+53.0,3.94,40,Heath PLC University,CSE416,A,Isle of Man
+88.8,2.65,9,"Smith, Armstrong and Hill University",CSE445,B,Australia
+94.5,2.16,27,Cruz LLC University,CSE260,A,Equatorial Guinea
+65.5,2.03,5,Perez LLC University,CSE261,D,Cocos (Keeling) Islands
+82.6,3.02,28,Hale-Collins University,CSE372,D,Estonia
+54.3,4.0,39,Guerrero-Ellis University,CSE137,C,Afghanistan
+61.0,3.61,32,Bailey Ltd University,CSE329,A,Mongolia
+67.4,3.73,6,"Mcclure, Wright and Cook University",CSE250,F,Palestinian Territory
+83.2,2.82,14,Lopez and Sons University,CSE234,B,Cyprus
+90.4,3.64,18,Delacruz PLC University,CSE267,D,Mali
+68.1,3.73,12,"Cline, Burton and Foley University",CSE169,B,United States of America
+59.2,2.94,13,Jones-Dillon University,CSE142,D,Lebanon
+92.7,2.18,35,Tran-Castro University,CSE474,D,Bosnia and Herzegovina
+52.3,2.99,40,Smith-Franklin University,CSE126,D,Turkmenistan
+84.6,3.36,15,Hogan-Kramer University,CSE490,A,Israel
+66.8,3.15,21,"Sweeney, Alvarado and Gonzalez University",CSE463,C,Qatar
+98.8,3.15,25,"Rivera, Harris and Thompson University",CSE435,D,Cyprus
+55.8,2.52,31,"Weber, Diaz and Molina University",CSE130,D,Swaziland
+50.5,3.37,34,Moss-Aguirre University,CSE391,F,Afghanistan
+81.8,2.39,39,"Snyder, Yoder and White University",CSE190,F,Samoa
+77.7,3.74,17,"Frost, Paul and Hall University",CSE440,F,Mali
+65.9,3.13,15,Flores-Kirk University,CSE196,C,Faroe Islands
+72.6,3.97,0,Smith LLC University,CSE291,C,Iraq
+66.1,3.81,31,"Robinson, Olsen and Adams University",CSE215,C,Niue
+67.3,3.25,30,Hicks-Martin University,CSE104,F,Afghanistan
+77.5,3.34,38,Alvarez Group University,CSE309,B,Uruguay
+65.1,3.89,22,Walls and Sons University,CSE192,C,Russian Federation
+60.3,2.76,35,Newman-Kelly University,CSE198,C,Iraq
+73.0,3.43,13,"Parsons, Bennett and Johnson University",CSE188,F,Sri Lanka
+97.5,3.65,31,Griffin-Ramirez University,CSE425,A,Austria
+85.0,3.2,4,Neal Inc University,CSE118,C,British Indian Ocean Territory (Chagos Archipelago)
+62.2,3.22,20,"Park, Brennan and Fox University",CSE378,B,Iran
+85.6,2.16,12,Rojas-Diaz University,CSE385,F,Fiji
+59.4,3.36,5,Calderon-Johnson University,CSE388,C,Mongolia
+80.4,3.47,14,Morris-Zuniga University,CSE357,B,Saudi Arabia
+57.8,3.77,8,Goodman-Miller University,CSE212,D,Fiji
+77.6,3.56,13,"Johnson, Sloan and Davis University",CSE231,C,Comoros
+63.1,3.36,0,"Santos, Chandler and Faulkner University",CSE411,A,Iraq
+97.6,2.91,39,Mclaughlin-Parker University,CSE410,F,Latvia
+70.1,3.78,32,Boyd-Reeves University,CSE356,B,South Georgia and the South Sandwich Islands
+73.8,3.28,26,"Ramirez, Johnson and Campbell University",CSE479,C,Afghanistan
+60.0,3.05,26,Wang PLC University,CSE207,D,Belize
+57.8,3.29,13,"Harris, Carpenter and Hamilton University",CSE391,A,Botswana
+75.1,2.98,28,"Stewart, Molina and Beck University",CSE456,F,Albania
+65.7,3.69,31,"Adams, Flores and Novak University",CSE270,D,Albania
+72.5,3.87,24,"Harvey, Valencia and Hoffman University",CSE323,C,Uzbekistan
+70.9,3.49,15,Rivera LLC University,CSE169,A,Saint Martin
+76.8,3.93,35,Shannon Inc University,CSE116,A,Taiwan
+67.0,3.53,36,"Ford, Galvan and Garrison University",CSE363,C,Somalia
+60.9,2.24,18,Sellers and Sons University,CSE179,C,Kuwait
+65.2,2.13,29,Kirk-Ryan University,CSE357,D,Cape Verde
+98.0,3.13,17,"Watkins, Allen and Howell University",CSE457,B,New Caledonia
+78.5,2.64,35,Martin and Sons University,CSE380,D,Niger
+61.2,2.55,7,Perkins-Anderson University,CSE182,D,Thailand
+88.4,3.67,28,Moore-Dunn University,CSE290,A,Monaco
+54.7,3.93,5,Maldonado-Clark University,CSE484,F,Suriname
+53.2,2.07,9,Ruiz LLC University,CSE414,B,Guernsey
+61.1,3.41,33,"Sheppard, Nguyen and Ferguson University",CSE108,F,Costa Rica
+59.6,2.35,23,"Baker, Johnson and Roberts University",CSE428,D,Guinea
+85.4,2.23,28,Perez-Taylor University,CSE157,C,Northern Mariana Islands
+52.5,2.29,10,Gordon-Hendricks University,CSE291,D,Sweden
+51.8,3.27,19,Pearson PLC University,CSE292,B,Monaco
+75.9,2.03,10,"Hunt, Williams and Moore University",CSE438,A,Sri Lanka
+76.8,2.66,17,"Brown, Camacho and Boone University",CSE194,C,Austria
+69.6,3.59,27,Dominguez LLC University,CSE242,D,Czech Republic
+78.0,3.44,32,Ramos-Martin University,CSE310,D,Ireland
+76.6,2.98,29,Townsend Ltd University,CSE348,C,Pakistan
+99.4,2.14,32,Donovan LLC University,CSE486,D,Antarctica (the territory South of 60 deg S)
+66.0,3.75,11,Berry-Grant University,CSE167,A,Heard Island and McDonald Islands
+65.6,2.78,28,Gonzalez and Sons University,CSE290,C,French Polynesia
+95.1,3.49,19,Ryan PLC University,CSE197,B,Indonesia
+65.4,3.16,9,"Brooks, Soto and Wilson University",CSE201,F,Saudi Arabia
+55.3,2.83,14,Thompson-Bailey University,CSE153,F,Nepal
+92.5,3.57,5,Thomas and Sons University,CSE240,F,Togo
+70.1,3.12,12,Barnes-Roberson University,CSE186,A,Marshall Islands
+92.5,3.83,4,Martin-Stewart University,CSE264,B,Japan
+95.8,3.12,28,Horn LLC University,CSE106,F,Dominica
+69.2,3.11,3,Cardenas-Smith University,CSE269,F,Western Sahara
+79.0,3.25,1,Ball and Sons University,CSE300,B,Philippines
+67.5,2.02,19,Reeves and Sons University,CSE270,D,Eritrea
+93.3,3.72,21,"Montes, Mccullough and Thompson University",CSE162,C,Wallis and Futuna
+73.2,3.17,11,Smith-Rogers University,CSE380,B,Jamaica
+66.4,2.17,13,"Carter, Tucker and Ferrell University",CSE451,A,Nigeria
+60.1,3.43,5,Garrett-Coleman University,CSE403,B,Vanuatu
+53.5,2.73,39,Heath-Hall University,CSE492,A,Norway
+51.0,2.99,14,"Melton, Barnes and Jackson University",CSE211,B,Samoa
+52.6,3.98,5,Butler-Collins University,CSE384,C,Belgium
+75.7,2.22,12,Smith-Simpson University,CSE402,B,Mongolia
+57.6,3.7,7,"Olson, Blanchard and Dalton University",CSE232,A,Suriname
+95.5,3.87,34,Bailey-Martin University,CSE352,C,Antigua and Barbuda
+96.2,3.2,2,Patrick PLC University,CSE323,B,Djibouti
+81.6,3.03,13,"Kane, Nunez and Jacobson University",CSE156,D,Philippines
+68.1,3.24,40,"Henderson, Stevens and Silva University",CSE240,B,Samoa
+83.1,2.91,8,"Sherman, Nelson and Robinson University",CSE471,A,Honduras
+78.9,3.48,38,Rojas Ltd University,CSE463,D,Latvia
+92.8,2.95,11,Marquez PLC University,CSE182,F,Philippines
+97.2,3.26,1,Freeman-Rodriguez University,CSE288,B,Argentina
+96.3,2.95,5,Carlson-Gould University,CSE124,C,Canada
+99.0,3.63,28,Porter-Dickerson University,CSE102,A,Kiribati
+57.3,3.95,12,Taylor-Jackson University,CSE254,D,Cook Islands
+61.9,3.39,40,Ruiz LLC University,CSE233,F,Lebanon
+69.2,3.97,10,"Ruiz, Brown and Porter University",CSE474,B,Uzbekistan
+56.8,2.37,31,Wong-Alvarez University,CSE328,C,Korea
+72.9,2.58,40,"Jefferson, Hernandez and Nichols University",CSE470,C,Latvia
+52.1,3.47,15,Ewing Group University,CSE327,B,Maldives
+50.3,2.63,14,"Murphy, Nguyen and Gonzales University",CSE114,D,Timor-Leste
+92.7,2.13,39,Frank PLC University,CSE173,A,China
+64.3,2.77,27,Johnson Inc University,CSE473,F,Austria
+85.5,3.49,5,"Campbell, Combs and Joseph University",CSE492,C,United Arab Emirates
+66.5,3.37,24,Hernandez PLC University,CSE262,B,Tonga
+82.4,3.69,4,Mckenzie-Allison University,CSE455,C,Saint Pierre and Miquelon
+85.5,2.09,26,"Campos, Lewis and Montgomery University",CSE288,B,Marshall Islands
+71.4,3.09,35,Tyler-Jones University,CSE222,B,Bermuda
+98.2,2.83,0,Myers LLC University,CSE431,D,British Virgin Islands
+89.1,2.85,22,Brown and Sons University,CSE164,D,Barbados
+99.6,3.87,21,Rivera-Collins University,CSE139,B,Kenya
+80.5,3.25,25,"Gaines, Perez and Henry University",CSE226,D,United States Minor Outlying Islands
+66.7,3.7,12,Hill LLC University,CSE440,D,Cayman Islands
+93.3,3.55,19,Ball-Ford University,CSE257,C,Isle of Man
+84.6,2.69,13,"Jordan, Jones and Smith University",CSE347,D,Zimbabwe
+54.0,2.58,31,Long Ltd University,CSE362,C,Sudan
+98.6,3.51,37,Weber Group University,CSE123,B,Cyprus
+85.9,2.75,7,Fisher-Haley University,CSE195,B,Rwanda
+58.9,2.69,7,Matthews-Johnson University,CSE128,B,Bosnia and Herzegovina
+57.5,3.01,7,"Herman, Smith and Smith University",CSE412,B,Burkina Faso
+92.4,2.91,10,Richardson-Flynn University,CSE137,A,Aruba
+51.8,2.5,23,Merritt-Mann University,CSE259,B,North Macedonia
+75.6,2.59,40,Shaw-Aguilar University,CSE247,A,British Virgin Islands
+78.0,2.29,25,"Simmons, Spence and Anderson University",CSE127,C,Trinidad and Tobago
+60.5,2.87,40,Adkins LLC University,CSE306,B,Australia
+81.3,2.96,34,"Hall, Berry and Parker University",CSE247,C,Zimbabwe
+58.9,2.89,24,Reyes-Moore University,CSE452,C,Sri Lanka
+94.6,2.99,28,Fox-Nielsen University,CSE297,C,Denmark
+66.7,2.73,9,Jones LLC University,CSE287,D,Kazakhstan
+89.4,2.92,28,Johnson-Herring University,CSE463,C,Lithuania
+95.0,2.02,19,Harris-Reed University,CSE278,D,Anguilla
+93.9,3.05,2,Stark-Daniels University,CSE402,D,Botswana
+68.5,3.03,12,"Nichols, Ellison and Woods University",CSE272,B,Yemen
+57.4,2.84,36,Jones-Maxwell University,CSE373,F,Burkina Faso
+63.3,3.23,40,Pearson-Reed University,CSE468,D,Mexico
+63.1,3.04,35,"Garcia, Arias and Mann University",CSE345,F,United Kingdom
+56.4,3.47,22,"Reyes, Adams and Cannon University",CSE457,A,Palestinian Territory
+68.3,3.74,32,Snow-Woods University,CSE377,B,Moldova
+94.9,2.63,40,Herrera PLC University,CSE488,A,Eritrea
+70.6,3.82,33,"Coleman, Cruz and Brown University",CSE366,B,Solomon Islands
+89.3,3.1,2,Trevino LLC University,CSE402,B,Saint Lucia
+69.9,2.54,29,Robertson Group University,CSE464,C,Namibia
+62.6,2.82,3,"Smith, Rogers and Garcia University",CSE245,A,Togo
+65.7,2.3,8,"Thomas, Daniels and Henderson University",CSE320,F,Mozambique
+51.0,3.28,7,Johnson PLC University,CSE303,D,Isle of Man
+63.6,3.92,12,Klein LLC University,CSE426,A,Saint Barthelemy
+61.3,2.25,5,Scott Inc University,CSE189,A,Svalbard & Jan Mayen Islands
+85.9,3.01,38,Cook-Spencer University,CSE447,C,Thailand
+62.8,3.45,27,Rivera and Sons University,CSE237,A,Finland
+76.0,3.62,32,"Pena, Willis and Rivera University",CSE226,A,Bermuda
+76.9,3.18,1,"Barber, Flowers and Ellison University",CSE362,A,Nigeria
+92.8,2.21,9,Ramos PLC University,CSE230,A,Marshall Islands
+69.4,3.23,37,Griffin-Barnes University,CSE240,B,Ethiopia
+93.3,2.58,38,"Conley, Hernandez and Trevino University",CSE436,D,United Arab Emirates
+88.5,2.18,24,Turner-Webster University,CSE381,C,Saint Martin
+72.6,2.42,30,Walker-Hess University,CSE185,F,Papua New Guinea
+60.7,2.32,2,"Dean, Thompson and Peterson University",CSE376,D,Monaco
+58.6,3.17,23,Ramirez Group University,CSE257,C,Mexico
+94.4,3.11,2,"Allen, Garcia and Rowe University",CSE151,D,Cameroon
+50.3,3.0,5,Holt-Hartman University,CSE301,B,United States Virgin Islands
+75.5,2.07,40,"Cordova, Ortiz and Clark University",CSE134,F,Somalia
+50.6,3.14,16,"Rodriguez, Mcdaniel and Mendoza University",CSE407,D,Netherlands Antilles
+87.7,3.03,9,Frazier Inc University,CSE277,B,Tunisia
+60.3,2.42,11,Roy-Dominguez University,CSE459,F,Kuwait
+67.0,2.91,6,Morrison LLC University,CSE431,B,Bangladesh
+96.1,2.74,17,Odonnell-Macdonald University,CSE314,C,French Southern Territories
+66.7,2.21,26,"Hebert, Hill and Garrett University",CSE190,C,French Polynesia
+89.9,3.71,10,"Moore, Jacobson and Barnes University",CSE470,A,Kazakhstan
+51.0,2.35,13,Fischer PLC University,CSE332,B,Niger
+71.5,2.86,10,Rojas Group University,CSE101,D,Sudan
+69.3,3.99,35,Smith and Sons University,CSE358,D,Ireland
+67.7,3.96,31,Bennett Inc University,CSE403,A,Guam
+73.0,2.03,6,"Bishop, Collins and Watkins University",CSE363,A,Burkina Faso
+73.0,2.71,36,"Long, Yang and Hodges University",CSE124,B,Hungary
+66.9,3.63,14,Mcclain Group University,CSE262,A,Pitcairn Islands
+55.3,2.04,1,Martin-Randolph University,CSE383,D,Ethiopia
+77.0,3.04,12,Henderson Ltd University,CSE220,C,Kiribati
+58.0,3.55,37,"Reed, Diaz and Reed University",CSE305,A,Wallis and Futuna
+71.2,3.58,24,Carroll and Sons University,CSE312,A,Kuwait
+65.7,2.85,31,Potter-Brooks University,CSE494,B,Tokelau
+57.5,2.6,16,Palmer-Downs University,CSE467,F,Bermuda
+52.5,2.54,12,Duran-Rivas University,CSE337,A,Cocos (Keeling) Islands
+53.4,3.53,15,"Patton, Wallace and Arias University",CSE323,D,Seychelles
+97.7,2.53,19,Bryan-Johnston University,CSE129,F,Brunei Darussalam
+52.3,2.85,32,Combs-Walter University,CSE485,C,Malawi
+74.0,3.09,20,"Marshall, Cook and Freeman University",CSE483,F,Ecuador
+84.9,2.56,20,Wilson-Perez University,CSE422,F,Timor-Leste
+76.6,3.79,14,"Aguirre, Rodriguez and Graham University",CSE379,C,French Guiana
+68.2,3.8,19,Davis and Sons University,CSE306,C,Ghana
+85.8,2.63,14,"Rose, Phillips and Alvarez University",CSE383,D,Nauru
+78.6,2.84,14,Nelson-Gomez University,CSE418,C,Papua New Guinea
+90.9,3.51,33,Green-Cruz University,CSE256,A,Gibraltar
+64.1,3.38,3,Freeman Ltd University,CSE389,C,Maldives
+91.0,2.62,35,"Stewart, Calhoun and Jones University",CSE105,A,United Arab Emirates
+97.3,2.11,32,Miller LLC University,CSE407,F,Isle of Man
+91.6,3.8,32,"Martinez, Luna and Kaiser University",CSE452,C,Australia
+80.8,3.73,7,Baker-Jensen University,CSE315,A,Holy See (Vatican City State)
+52.9,3.88,1,Zimmerman-Prince University,CSE413,C,Korea
+81.3,3.22,25,Graves-Whitehead University,CSE184,F,Jordan
+92.8,3.7,25,Tucker PLC University,CSE178,C,Cote d'Ivoire
+98.0,3.24,40,Parker-Martinez University,CSE395,C,Marshall Islands
+58.7,3.06,15,Terry-Turner University,CSE391,D,India
+58.6,3.53,13,"Knight, Foley and Marks University",CSE450,C,Greece
+65.6,3.9,16,Heath-Harvey University,CSE377,B,Jersey
+63.1,3.4,6,"Jackson, Collins and Davis University",CSE443,B,South Africa
+63.4,2.95,37,Bolton-Martin University,CSE356,B,Hong Kong
+74.7,3.61,26,Hicks Inc University,CSE428,F,United States Minor Outlying Islands
+81.2,3.66,9,Hoover Group University,CSE388,D,Heard Island and McDonald Islands
+72.9,3.15,13,Williams-Morgan University,CSE241,B,Isle of Man
+83.4,3.81,33,Watson and Sons University,CSE469,D,Andorra
+56.4,2.81,0,Williams Group University,CSE326,C,Canada
+75.9,2.27,12,"Beasley, Stokes and Brooks University",CSE211,A,New Zealand
+53.9,2.91,36,"Haney, Horton and Anderson University",CSE260,A,Chile
+87.3,3.05,33,"Blair, Wheeler and Patterson University",CSE242,B,Qatar
+57.7,3.48,32,"Strickland, Gibbs and Perez University",CSE286,F,Algeria
+55.9,3.59,8,"Atkins, Johnson and Mills University",CSE367,D,Hong Kong
+98.6,2.19,8,Porter-Cook University,CSE482,B,Ghana
+81.0,2.49,37,"Garza, Morris and Johnson University",CSE168,A,Israel
+78.5,2.83,4,Edwards LLC University,CSE350,D,Senegal
+99.1,2.49,27,Nash Ltd University,CSE476,B,Bosnia and Herzegovina
+54.7,3.27,31,"Chan, Warner and Fitzpatrick University",CSE122,D,Cyprus
+67.5,2.03,36,Jones Group University,CSE121,D,Ethiopia
+57.4,3.73,33,"Price, Hebert and Gonzales University",CSE331,C,Norway
+78.1,2.84,16,"Haas, Simon and Dickson University",CSE322,D,Palau
+95.0,2.35,15,Rodriguez-Jones University,CSE262,F,Estonia
+77.2,3.08,40,Miller-Becker University,CSE330,A,British Virgin Islands
+72.5,2.93,11,Williams-Lopez University,CSE425,C,Italy
+54.3,3.96,29,Woods-Le University,CSE241,F,Saudi Arabia
+54.4,4.0,7,"Gallegos, Gomez and Perry University",CSE282,A,Lesotho
+62.1,2.01,3,"Evans, Mclaughlin and Scott University",CSE284,F,Eritrea
+56.2,2.54,35,Patterson-Wright University,CSE223,B,Guernsey
+57.0,3.32,10,"Martinez, Webb and Mitchell University",CSE480,A,Switzerland
+69.4,2.98,0,Daniels-Harris University,CSE396,A,Tokelau
+50.4,2.29,24,Anderson Group University,CSE346,C,Saint Vincent and the Grenadines
+56.5,3.34,6,Dixon Inc University,CSE339,C,Turkey
+78.4,2.6,24,Bennett PLC University,CSE176,D,Reunion
+67.7,2.7,34,Patrick-Fitzgerald University,CSE222,A,Korea
+67.5,3.18,5,Stafford Group University,CSE235,A,French Polynesia
+99.9,3.46,35,Oliver LLC University,CSE338,B,Romania
+64.0,3.15,37,Bass-Nicholson University,CSE347,A,United States Minor Outlying Islands
+63.3,3.55,3,"Duran, Daniels and Everett University",CSE470,B,Sri Lanka
+55.2,3.41,7,Hull-Jones University,CSE202,D,Russian Federation
+98.2,3.25,38,Higgins Ltd University,CSE399,D,North Macedonia
+52.4,3.89,3,Gallagher Ltd University,CSE213,C,Cameroon
+94.7,3.01,23,Johnson and Sons University,CSE421,B,Indonesia
+86.7,3.94,26,Wilson-Prince University,CSE135,D,Cocos (Keeling) Islands
+75.9,3.41,10,Johnson Ltd University,CSE147,C,Cote d'Ivoire
+95.7,2.68,8,Long LLC University,CSE220,D,Turkey
+70.4,2.69,2,"Griffin, Hardin and Roberts University",CSE366,B,Tanzania
+71.8,3.99,40,Blair-Haynes University,CSE241,F,Guadeloupe
+88.3,3.08,29,Duran PLC University,CSE497,F,Sudan
+52.9,3.44,33,Montgomery-Hall University,CSE385,C,Panama
+76.7,3.8,14,Palmer-Zamora University,CSE164,A,Taiwan
+86.4,2.88,7,Esparza Group University,CSE117,B,Cayman Islands
+84.4,3.72,19,Hayes LLC University,CSE229,C,Gibraltar
+91.9,3.67,40,Stewart PLC University,CSE127,D,Armenia
+93.0,3.07,35,Perry Inc University,CSE103,F,Congo
+92.0,3.4,6,Doyle-Chandler University,CSE174,C,Armenia
+53.9,2.05,7,"White, Robinson and Butler University",CSE125,C,Palau
+63.1,2.66,27,Stephens Ltd University,CSE448,D,Solomon Islands
+85.0,3.53,20,"Garcia, Jones and Owens University",CSE437,B,Saint Helena
+92.6,2.7,12,Francis-Rodriguez University,CSE451,C,Thailand
+63.0,2.47,30,"Leon, Nichols and Cortez University",CSE245,D,Mongolia
+55.2,3.07,36,Young-Sharp University,CSE318,D,Japan
+71.9,3.38,9,"Montgomery, Walsh and Robinson University",CSE187,F,Malta
+87.9,3.59,6,Marshall and Sons University,CSE259,F,Guyana
+67.5,3.01,23,Martinez Ltd University,CSE412,A,Lebanon
+61.0,3.18,26,Larsen-Campbell University,CSE465,F,Montserrat
+92.6,2.08,9,Sullivan and Sons University,CSE392,F,Tokelau
+71.8,2.06,8,"Kramer, Thornton and Wang University",CSE288,B,North Macedonia
+81.2,2.03,7,"Jones, Perkins and Cisneros University",CSE186,C,Azerbaijan
+68.7,2.55,35,Ramos and Sons University,CSE358,C,Heard Island and McDonald Islands
+60.3,2.69,19,Smith Ltd University,CSE243,D,Haiti
+62.0,3.72,13,"Tapia, Schmidt and Baker University",CSE212,A,Kiribati
+79.7,3.56,39,"Miles, Phelps and Wilson University",CSE277,B,Central African Republic
+93.9,3.87,9,"Hill, Ramirez and Reese University",CSE291,B,Venezuela
+52.9,3.34,26,Duncan and Sons University,CSE420,A,South Africa
+51.8,3.27,25,"Love, Medina and Ruiz University",CSE180,B,Micronesia
+80.1,3.72,13,Newman-Serrano University,CSE485,C,Tajikistan
+52.0,3.74,18,"Smith, Gomez and Walker University",CSE407,F,Ethiopia
+54.6,2.94,14,"Garcia, Rodriguez and Rodriguez University",CSE174,C,Bouvet Island (Bouvetoya)
+87.1,3.75,31,"Bird, Wilkins and Velasquez University",CSE304,F,Brazil
+79.5,2.94,3,Kelly and Sons University,CSE118,C,Jersey
+51.7,2.16,35,Anderson Inc University,CSE391,B,Antigua and Barbuda
+87.1,3.7,38,"Barnes, Gonzales and Dudley University",CSE236,D,Kenya
+60.2,2.33,2,Swanson Group University,CSE221,F,Burkina Faso
+94.4,2.57,14,"Hicks, Allison and Torres University",CSE402,D,Kazakhstan
+85.7,3.67,8,Mckay-Massey University,CSE329,B,Luxembourg
+88.0,2.29,1,Morgan Ltd University,CSE315,D,Portugal
+83.7,3.44,19,Paul-Holloway University,CSE335,A,Oman
+89.9,3.16,35,Mccormick and Sons University,CSE387,D,Bahamas
+71.4,2.06,37,Wilson PLC University,CSE132,C,Netherlands Antilles
+98.8,2.07,2,Tran-Robinson University,CSE178,A,Switzerland
+70.5,2.17,26,Mckay Inc University,CSE432,C,Brazil
+50.2,3.28,31,Hubbard-Richards University,CSE420,A,Timor-Leste
+52.2,3.21,1,Rhodes Inc University,CSE244,D,Timor-Leste
+62.8,3.24,10,"Leonard, Santana and House University",CSE320,B,Central African Republic
+63.7,3.51,14,"Martinez, Schultz and Gordon University",CSE182,C,Malaysia
+63.5,3.81,36,Williams-Kaufman University,CSE429,B,Slovakia (Slovak Republic)
+57.2,3.55,7,Moore PLC University,CSE120,F,Egypt
+97.7,2.46,1,Ramos-Barajas University,CSE341,C,Nauru
+81.8,3.19,9,Williams LLC University,CSE261,D,Guatemala
+94.4,2.79,26,Fuentes-Scott University,CSE130,F,Tokelau
+92.8,2.6,20,Burke-Petersen University,CSE405,F,Gibraltar
+86.5,2.36,4,Cox-Mercado University,CSE357,D,Korea
+75.8,3.0,23,"George, Anderson and Baker University",CSE223,D,Cape Verde
+89.3,2.68,6,Day-Garrett University,CSE261,A,Mali
+90.3,2.45,21,Diaz-Petersen University,CSE420,D,Cyprus
+63.8,2.87,40,Peterson-Brown University,CSE347,C,Mongolia
+78.1,2.42,16,"Alexander, Mitchell and Gallegos University",CSE273,A,Tunisia
+79.1,2.5,13,"Chen, Miller and Moore University",CSE346,D,Belarus
+87.4,2.7,11,Nelson Inc University,CSE419,F,Russian Federation
+97.2,2.92,19,"Hudson, Molina and Love University",CSE490,F,Bangladesh
+65.1,3.01,36,"Glenn, Burgess and Mcmillan University",CSE223,D,Canada
+65.1,3.87,15,Harper-Stewart University,CSE428,C,Liechtenstein
+72.1,2.7,27,Oneal PLC University,CSE222,B,Aruba
+77.6,3.32,8,Hudson-Tate University,CSE405,F,Bouvet Island (Bouvetoya)
+92.7,2.0,35,"Walsh, Wu and Burton University",CSE278,F,Korea
+75.8,2.94,33,Day Inc University,CSE254,C,Belgium
+79.0,3.29,10,"Peters, Mills and Hicks University",CSE212,C,Pitcairn Islands
+50.9,2.14,13,Graham and Sons University,CSE458,C,Panama
+65.1,2.96,30,Castillo-Farmer University,CSE321,D,Georgia
+51.5,3.08,26,Bryan-Hall University,CSE269,F,Mexico
+71.2,2.8,1,"Anderson, Kim and Bowman University",CSE109,C,Libyan Arab Jamahiriya
+86.3,2.57,37,Reynolds-Frank University,CSE455,A,Italy
+66.1,3.58,5,Mejia-Gibson University,CSE339,B,Denmark
+61.2,2.31,6,Torres-George University,CSE216,A,Mauritius
+69.7,3.2,20,Hurst-Johnson University,CSE271,A,Swaziland
+82.7,3.65,5,"Harrison, Martin and Mendoza University",CSE328,A,Gabon
+53.3,2.32,28,"King, Flores and Gross University",CSE272,C,Armenia
+77.5,3.0,8,Morgan-Leon University,CSE318,D,Solomon Islands
+56.1,2.48,33,Fowler PLC University,CSE480,F,Germany
+70.2,2.3,18,Mccoy-Morgan University,CSE437,C,North Macedonia
+81.8,3.84,10,"Morgan, Brady and Smith University",CSE272,F,Lesotho
+86.7,3.23,7,Stein Inc University,CSE320,C,Dominican Republic
+89.7,2.09,20,Garner PLC University,CSE304,B,Congo
+81.8,2.23,16,Smith-Hubbard University,CSE395,B,Lao People's Democratic Republic
+78.5,2.13,25,Evans-Gould University,CSE320,F,Antarctica (the territory South of 60 deg S)
+73.0,2.16,7,Castro and Sons University,CSE150,D,Barbados
+97.8,2.72,15,Nelson Inc University,CSE314,F,Sweden
+94.9,3.02,25,"Rice, Graham and Watson University",CSE161,D,Saint Vincent and the Grenadines
+56.2,3.21,24,Wolf-Maynard University,CSE493,D,United States Minor Outlying Islands
+96.0,2.64,18,Thomas LLC University,CSE457,A,Portugal
+97.0,2.02,7,Rodriguez and Sons University,CSE484,C,Christmas Island
+55.5,2.93,17,"Juarez, Zimmerman and Villa University",CSE223,D,Montenegro
+88.2,2.46,7,White LLC University,CSE379,B,Chad
+78.8,3.23,26,Herrera Ltd University,CSE163,B,Kuwait
+73.7,2.85,3,"Cook, Watts and Vasquez University",CSE206,F,South Georgia and the South Sandwich Islands
+93.8,3.27,36,"Mendoza, Hall and Wright University",CSE254,A,Thailand
+67.2,3.31,18,Zavala-White University,CSE201,C,French Polynesia
+92.6,3.14,23,Cooper and Sons University,CSE274,D,Syrian Arab Republic
+66.9,2.31,12,Mullins-Graham University,CSE199,D,South Africa
+99.3,3.08,38,Carrillo-Kim University,CSE300,D,Oman
+67.6,2.35,24,Green-Clark University,CSE254,C,Cambodia
+95.8,2.15,17,Barnes-Thomas University,CSE189,D,Monaco
+55.9,3.92,18,King-Peterson University,CSE293,D,Togo
+88.7,2.85,0,Johnson Ltd University,CSE273,A,Wallis and Futuna
+73.9,3.07,38,Pena-Nelson University,CSE110,B,Kazakhstan
+67.9,2.37,23,Davis-Hancock University,CSE195,F,Georgia
+51.6,2.64,19,"Kim, Garcia and Curtis University",CSE391,D,United Kingdom
+76.3,3.15,28,Dixon-Hodges University,CSE398,F,French Guiana
+63.4,3.21,17,Avila Inc University,CSE457,D,Belarus
+62.8,2.15,1,Gardner-Allen University,CSE369,C,Thailand
+87.3,2.94,20,Watson and Sons University,CSE259,F,Senegal
+75.1,2.67,22,Evans LLC University,CSE347,B,India
+90.1,2.34,27,Ferrell Inc University,CSE214,D,Sudan
+63.8,2.51,37,Calderon-Hoffman University,CSE172,B,Nicaragua
+57.1,3.99,23,Long-Meza University,CSE335,C,San Marino
+88.8,3.14,38,King PLC University,CSE402,C,Antarctica (the territory South of 60 deg S)
+94.0,3.85,30,Smith-Campbell University,CSE144,B,Pakistan
+79.0,2.22,19,Kennedy-Chase University,CSE314,B,Armenia
+56.8,2.72,33,Lee and Sons University,CSE145,B,Ghana
+59.5,3.42,15,"Perez, Wood and Grant University",CSE447,D,Peru
+91.4,2.86,9,"Meyers, Harvey and Fletcher University",CSE319,A,Saint Martin
+64.3,2.35,8,Meyers-Gordon University,CSE460,C,Kiribati
+50.2,2.57,2,Greene and Sons University,CSE411,B,Bulgaria
+90.7,3.32,21,"Jones, Santos and Willis University",CSE203,B,Burkina Faso
+66.6,2.83,31,"Ward, Johnson and Kelley University",CSE220,D,Jordan
+59.1,2.01,5,Cole Group University,CSE221,C,Uganda
+70.0,2.28,18,"Harrison, Grant and English University",CSE348,D,Korea
+72.6,2.8,27,Johnson-Parsons University,CSE487,C,Burkina Faso
+87.7,3.46,12,"Robles, Gardner and Wright University",CSE406,F,Malta
+50.2,3.96,18,"Clark, Sullivan and Mccoy University",CSE358,F,Tajikistan
+68.5,2.0,7,"Long, Gonzales and Cantu University",CSE308,C,Hong Kong
+84.3,3.1,4,Romero-Kerr University,CSE190,A,Sri Lanka
+86.2,3.82,31,Rodriguez-Hamilton University,CSE490,A,Korea
+73.8,3.94,13,Vaughn-Vargas University,CSE344,A,Mozambique
+98.6,2.73,35,"Ortiz, Blackburn and Jones University",CSE422,D,Mali
+61.2,3.64,21,Morales-Guzman University,CSE114,C,Suriname
+69.1,3.06,0,Lambert Inc University,CSE116,F,Pakistan
+64.4,2.61,30,"Jones, Ward and Black University",CSE386,C,South Africa
+69.2,2.0,4,Freeman LLC University,CSE189,F,Thailand
+57.9,3.99,9,Taylor-Garcia University,CSE381,D,Portugal
+99.6,2.5,37,Rose-Stevens University,CSE369,F,Northern Mariana Islands
+88.9,2.48,34,"Herrera, Byrd and Walker University",CSE126,B,Lebanon
+90.6,3.16,5,"Robinson, Middleton and Miller University",CSE261,A,Lesotho
+81.6,3.03,21,Cantu PLC University,CSE404,A,Montenegro
+79.5,3.39,0,Perez Group University,CSE255,C,Tanzania
+58.5,3.17,1,"Wells, Mills and Munoz University",CSE365,F,Chile
+85.6,3.07,0,Casey LLC University,CSE391,B,Switzerland
+52.5,3.78,5,Hicks-Jones University,CSE428,A,Norway
+51.1,3.98,0,Prince PLC University,CSE399,B,Chile
+56.4,2.88,16,Chang-French University,CSE493,B,Sri Lanka
+94.2,2.42,33,"King, Romero and Huffman University",CSE366,F,Korea
+52.8,3.29,5,Klein LLC University,CSE260,C,Ukraine
+62.8,3.75,15,Bright-Wheeler University,CSE102,D,Iceland
+54.2,3.88,6,Brown and Sons University,CSE444,D,Dominican Republic
+81.1,4.0,4,Clarke-Francis University,CSE303,A,Estonia
+54.5,2.9,25,Flynn and Sons University,CSE178,D,Pitcairn Islands
+85.2,3.79,21,Rogers PLC University,CSE268,A,South Africa
+66.9,2.54,29,"Gonzalez, Thomas and Whitehead University",CSE459,F,Qatar
+63.4,3.61,37,Brown-Preston University,CSE263,D,Cocos (Keeling) Islands
+90.2,2.01,16,Morales-Clayton University,CSE398,A,Nigeria
+92.7,3.22,23,Mccoy Ltd University,CSE445,C,Costa Rica
+55.3,3.22,37,"Rocha, Peterson and Adams University",CSE121,D,Zimbabwe
+94.4,2.74,30,Miller LLC University,CSE376,D,Poland
+94.7,2.07,2,"Marshall, Adams and Sanchez University",CSE251,F,Peru
+73.5,2.71,3,Webb-Oliver University,CSE255,A,Christmas Island
+88.8,2.7,3,"Hardy, Parker and Miller University",CSE323,B,Poland
+63.3,3.25,5,"Frazier, Green and Martin University",CSE478,C,Heard Island and McDonald Islands
+85.3,2.31,34,Nelson LLC University,CSE156,F,Montenegro
+60.1,2.7,26,Smith PLC University,CSE116,D,Antigua and Barbuda
+93.9,3.84,14,Smith-Joyce University,CSE104,A,United States of America
+72.9,3.56,20,Schneider-Davis University,CSE333,C,Saint Vincent and the Grenadines
+95.6,2.85,17,Bennett Inc University,CSE204,D,Monaco
+75.4,3.9,6,"Rivera, Graham and Williams University",CSE405,A,Cameroon
+97.0,3.79,30,Kaiser-Navarro University,CSE361,F,Nigeria
+93.3,3.56,13,Wang Group University,CSE429,F,Albania
+64.8,3.28,20,Marquez-Romero University,CSE175,B,Romania
+93.6,3.96,2,Yang Ltd University,CSE412,C,Japan
+85.4,2.14,9,"Anderson, Klein and Cooper University",CSE401,D,Turkey
+84.1,2.84,11,Rivera-Hanna University,CSE246,D,Gibraltar
+73.7,3.8,15,"Rodriguez, Perez and Rose University",CSE248,C,Cambodia
+63.4,2.74,9,Francis Ltd University,CSE248,D,Northern Mariana Islands
+62.7,3.75,34,"Park, Cruz and Johnston University",CSE188,D,Wallis and Futuna
+53.0,2.13,38,Irwin-Roman University,CSE201,C,Lesotho
+75.1,2.62,11,George-Hill University,CSE355,B,Yemen
+61.3,3.86,2,"Morgan, Montoya and Huang University",CSE344,B,Suriname
+73.8,3.73,10,Williams-Wilson University,CSE345,C,Suriname
+63.8,3.88,26,Allen-Valencia University,CSE308,C,Reunion
+68.9,2.77,37,"Gross, Ochoa and Becker University",CSE134,F,French Polynesia
+64.5,2.16,4,Todd Group University,CSE317,D,Costa Rica
+75.6,2.02,25,Harding LLC University,CSE143,A,Uganda
+71.0,2.74,3,"Johnson, Pitts and Saunders University",CSE442,F,Oman
+63.2,3.28,21,"Taylor, Johnson and Cummings University",CSE429,D,Andorra
+68.1,3.2,30,Brooks Group University,CSE236,A,Peru
+92.2,2.68,12,"Huff, Bradley and Romero University",CSE374,C,Mexico
+81.5,3.27,9,Torres and Sons University,CSE334,B,Aruba
+59.3,3.45,34,Nichols Ltd University,CSE283,F,Guadeloupe
+82.4,2.23,21,Cook Ltd University,CSE254,D,Japan
+67.4,3.35,31,"Dyer, Castillo and Torres University",CSE301,C,India
+81.3,2.74,39,Jimenez-Reid University,CSE200,B,Barbados
+93.0,3.06,39,Flowers-Morgan University,CSE187,A,Luxembourg
+85.0,2.5,16,"Wallace, Edwards and Thompson University",CSE452,B,Tuvalu
+92.7,2.45,25,"Moore, Peters and Bryant University",CSE309,C,Suriname
+90.7,3.23,10,"Snyder, Edwards and Mcbride University",CSE150,B,Georgia
+98.9,2.95,2,Salazar Inc University,CSE426,C,Reunion
+68.7,2.9,3,Woodward-Stewart University,CSE123,F,Bahrain
+63.5,2.34,11,Ingram-Jones University,CSE384,D,Morocco
+81.5,2.29,19,"Hutchinson, Cruz and Brown University",CSE496,A,Paraguay
+88.5,2.87,27,Bauer-Andrews University,CSE302,C,Thailand
+63.4,3.54,18,Mason Inc University,CSE109,B,Mayotte
+96.5,3.4,32,Taylor-Webster University,CSE367,D,Djibouti
+85.7,3.53,25,"Sandoval, Cisneros and Miller University",CSE454,D,Reunion
+87.6,3.9,34,"Nelson, Krause and Carter University",CSE409,D,Korea
+89.1,2.08,40,Oconnor Ltd University,CSE493,D,Netherlands Antilles
+61.1,2.24,32,Rice-Turner University,CSE294,A,Turkey
+83.5,2.29,9,"Williams, Anderson and Bennett University",CSE119,A,Bosnia and Herzegovina
+68.9,3.42,19,"Hughes, Reed and Hanson University",CSE401,D,Heard Island and McDonald Islands
+79.1,2.13,6,Perez-Ramirez University,CSE301,A,Antigua and Barbuda
+89.7,2.05,21,Forbes Inc University,CSE275,D,Congo
+72.2,2.88,21,Savage-Reynolds University,CSE117,F,Tunisia
+74.9,3.62,16,Mcintyre-Arnold University,CSE279,C,British Virgin Islands
+95.4,3.67,15,Johnson Inc University,CSE441,D,Nigeria
+88.3,2.48,15,Pearson-Peterson University,CSE320,A,Argentina
+57.0,2.5,27,Cross-Clark University,CSE118,D,Liechtenstein
+93.3,3.23,1,"Rivera, English and Hamilton University",CSE153,F,Jordan
+54.8,3.37,36,Wallace-Ramirez University,CSE284,F,Belize
+54.9,3.82,40,Jordan-Ramos University,CSE227,C,Guyana
+62.8,2.43,11,"Davis, Martin and Gutierrez University",CSE296,C,Turkey
+86.5,2.86,22,Moore Group University,CSE183,C,Equatorial Guinea
+53.7,3.26,15,Harris and Sons University,CSE211,A,Martinique
+79.6,2.57,28,Goodman-Smith University,CSE414,B,China
+68.5,2.12,7,"Oneill, Wallace and Gonzales University",CSE293,B,Netherlands
+66.3,2.36,10,Turner LLC University,CSE220,B,Pitcairn Islands
+87.5,3.4,20,Watson-Garcia University,CSE250,B,Equatorial Guinea
+68.8,3.64,6,Lewis-Mann University,CSE400,F,Romania
+52.7,2.76,15,"Gray, Baxter and Stanley University",CSE197,B,Honduras
+57.1,3.3,30,Higgins-Cain University,CSE332,C,Sweden
+67.0,3.29,14,"Esparza, Johnson and Sexton University",CSE139,A,Samoa
+63.6,2.54,33,Young-Wright University,CSE384,A,Montenegro
+81.8,2.75,4,"Fuller, Farmer and Clark University",CSE485,B,Samoa
+67.9,3.35,33,Underwood PLC University,CSE138,B,Georgia
+71.3,2.29,6,Poole-Gilmore University,CSE433,A,Anguilla
+97.0,2.44,30,Macdonald-Stone University,CSE315,A,Maldives
+59.2,2.3,11,Watson Inc University,CSE348,B,Benin
+73.2,2.2,38,Thompson-Huff University,CSE228,B,Kiribati
+91.2,3.18,12,Morales Group University,CSE414,F,Bouvet Island (Bouvetoya)
+90.0,3.23,32,Hall-Johnson University,CSE212,C,Bermuda
+92.0,2.64,10,Baldwin-Decker University,CSE424,A,Egypt
+98.8,3.6,18,Baker Ltd University,CSE301,D,Croatia
+51.7,2.53,0,Harper LLC University,CSE185,F,Swaziland
+69.3,3.43,16,Stanley PLC University,CSE321,A,Ecuador
+87.3,3.01,10,Rose LLC University,CSE114,A,Monaco
+99.8,2.11,26,"Woods, Roberts and Rivera University",CSE375,F,Papua New Guinea
+79.3,3.89,11,Graves and Sons University,CSE436,F,Ghana
+50.5,2.14,19,"Edwards, Smith and Harrison University",CSE497,A,Sao Tome and Principe
+73.0,2.39,37,Davis Ltd University,CSE388,F,Colombia
+96.6,3.1,27,"Thompson, Duffy and Tucker University",CSE435,D,Namibia
+82.6,2.71,27,Walton Group University,CSE326,A,Libyan Arab Jamahiriya
+79.7,3.74,32,Williams Ltd University,CSE471,A,Malawi
+74.6,3.58,38,Sawyer Inc University,CSE191,B,Malta
+99.2,3.14,10,Rodriguez Group University,CSE221,A,Sao Tome and Principe
+76.1,2.22,40,Baker-Butler University,CSE310,D,Greenland
+63.5,3.51,1,Gross-Perez University,CSE137,A,Guam
+62.2,3.76,13,Dean-Steele University,CSE286,C,Ecuador
+99.8,3.9,23,Burns-Watts University,CSE141,A,Kiribati
+81.7,3.7,27,"Patel, Suarez and Henderson University",CSE425,C,Sudan
+93.3,2.69,6,Lopez PLC University,CSE148,D,Japan
+95.9,2.12,35,"Baker, Miller and Turner University",CSE391,B,Montenegro
+85.4,3.12,36,Bradshaw-Johnson University,CSE429,B,Canada
+88.9,3.29,25,Roberts and Sons University,CSE340,A,Kenya
+72.5,3.47,27,Krueger Inc University,CSE155,F,American Samoa
+86.1,3.02,6,"Martinez, Arellano and Harris University",CSE337,D,Peru
+62.0,2.07,31,"Phelps, Wilson and Mckenzie University",CSE222,A,Canada
+76.0,2.25,14,Franco-Singh University,CSE323,F,Benin
+97.6,2.53,24,"Simmons, Duffy and Cohen University",CSE379,C,Syrian Arab Republic
+73.4,3.02,19,Reed-Russo University,CSE226,A,Bhutan
+62.3,3.32,15,"Beasley, Carter and Lozano University",CSE307,C,Bangladesh
+63.2,3.66,0,Black-West University,CSE239,D,Iceland
+82.7,3.71,4,"Adams, Huang and Garcia University",CSE436,F,Sweden
+90.5,2.74,9,Bennett-Martin University,CSE300,C,Moldova
+54.5,3.0,0,Serrano-Hernandez University,CSE354,D,Saint Pierre and Miquelon
+55.3,2.57,6,Nunez and Sons University,CSE415,D,Montenegro
+79.0,2.79,0,Hernandez-Webster University,CSE407,C,Togo
+84.7,2.57,35,"Fletcher, Wall and Franklin University",CSE286,C,Nauru
+73.4,2.58,39,Stevens PLC University,CSE498,C,Trinidad and Tobago
+61.8,2.47,28,"Brown, Diaz and Fisher University",CSE142,F,Italy
+79.5,3.23,9,"Castillo, Stewart and Booth University",CSE102,F,Palau
+63.5,2.9,22,"Mitchell, Ali and Steele University",CSE480,D,Saudi Arabia
+56.1,2.93,4,Morgan-Hernandez University,CSE321,A,Madagascar
+70.8,3.32,19,Lewis Inc University,CSE297,A,Afghanistan
+71.6,3.49,20,Edwards PLC University,CSE339,B,Colombia
+81.9,3.65,34,Flynn PLC University,CSE424,D,Kenya
+95.5,2.85,14,Stanton Inc University,CSE296,A,French Southern Territories
+75.0,3.26,24,"Robertson, Hatfield and Gill University",CSE390,B,Saint Martin
+59.3,2.87,14,Ortiz Ltd University,CSE369,B,French Guiana
+57.4,3.23,5,Ramirez Group University,CSE479,B,Turkey
+65.8,3.44,1,Ferguson-Ruiz University,CSE245,B,Romania
+61.6,2.54,34,Thornton-Russell University,CSE407,C,Anguilla
+61.2,2.52,9,"White, Grant and Thompson University",CSE357,D,Guyana
+91.3,2.08,28,"Hays, Brown and Torres University",CSE153,C,United States of America
+70.7,3.44,20,"Shepard, Huber and Rodriguez University",CSE154,D,Zimbabwe
+82.7,2.96,10,Lewis and Sons University,CSE343,A,Vietnam
+50.5,2.35,8,Morris and Sons University,CSE420,A,Qatar
+58.2,3.67,40,Hall and Sons University,CSE115,B,Martinique
+88.2,3.04,14,Hall-Anderson University,CSE192,B,Vietnam
+54.8,2.29,39,Oneal and Sons University,CSE153,C,Brazil
+69.3,3.65,1,"Tyler, Spears and Cook University",CSE301,A,Indonesia
+94.4,2.52,3,Fitzpatrick LLC University,CSE395,D,Sao Tome and Principe
+78.9,3.69,33,"Goodman, Dennis and Mercado University",CSE263,A,Namibia
+81.1,3.98,35,Coleman-Miller University,CSE422,C,Philippines
+89.2,3.62,20,Burton-Jenkins University,CSE116,B,Korea
+53.9,2.87,12,Nielsen-Walters University,CSE355,B,Guatemala
+87.1,2.37,38,Stewart-Ford University,CSE295,C,Wallis and Futuna
+72.2,2.05,10,Fitzgerald-Murray University,CSE113,D,Cape Verde
+62.1,3.83,31,Wilson-Hardy University,CSE405,C,Georgia
+98.3,3.56,12,Mcdaniel Group University,CSE293,D,United Arab Emirates
+66.7,3.76,21,"Graves, Keller and Davidson University",CSE134,D,Greenland
+59.0,3.71,17,Butler-Davis University,CSE461,A,Jamaica
+67.2,2.08,33,"Lee, Herman and Anderson University",CSE435,D,Panama
+73.7,2.74,21,Shields and Sons University,CSE338,A,Saint Pierre and Miquelon
+54.3,2.82,7,Hart-Johnson University,CSE142,B,India
+77.7,2.47,2,"Escobar, Dean and Saunders University",CSE365,D,Switzerland
+78.4,2.52,40,Mooney Ltd University,CSE391,A,Portugal
+94.5,3.3,16,Romero-Garrison University,CSE230,F,Saint Martin
+67.9,2.46,34,"Nelson, Nguyen and Callahan University",CSE295,D,Heard Island and McDonald Islands
+72.1,3.73,34,"Johnson, Shaw and Walker University",CSE188,C,Paraguay
+97.0,3.34,5,Brown-Robinson University,CSE121,B,Cameroon
+94.5,3.13,9,Smith Group University,CSE205,F,San Marino
+85.6,2.13,20,"Lewis, Campbell and Friedman University",CSE216,B,Bahrain
+50.1,3.11,26,Henry-Cooper University,CSE405,B,Saudi Arabia
+96.8,3.27,20,Wood-Scott University,CSE351,C,Mongolia
+68.1,3.17,16,"Graves, Montoya and Saunders University",CSE409,F,Bermuda
+67.0,2.71,22,Downs-Huff University,CSE311,C,Greenland
+58.7,2.69,32,Ross-Barton University,CSE144,D,Gibraltar
+93.7,2.52,20,Howard Group University,CSE191,C,Ireland
+79.3,3.92,37,"Figueroa, Gomez and Robinson University",CSE125,F,Saint Kitts and Nevis
+74.4,2.72,33,Johnson Group University,CSE487,D,Timor-Leste
+55.9,2.7,36,Cunningham-Daniel University,CSE273,C,Lebanon
+67.4,2.87,14,Bennett Ltd University,CSE476,B,Libyan Arab Jamahiriya
+69.3,3.5,27,Rivera PLC University,CSE187,D,Palau
+51.7,2.68,17,Spencer-Thompson University,CSE217,B,Samoa
+64.3,2.95,35,Stafford-Johnson University,CSE410,B,Gabon
+67.1,2.75,14,Morgan and Sons University,CSE397,A,Moldova
+53.2,3.3,7,Moore-Clark University,CSE462,A,Djibouti
+75.8,3.45,5,Rodriguez-Murphy University,CSE204,F,New Zealand
+65.1,3.03,14,"Mills, Shaw and Williams University",CSE298,D,Chad
+63.9,3.33,1,Robinson PLC University,CSE166,A,Finland
+62.1,3.47,6,Hernandez-Lewis University,CSE475,B,China
+62.6,2.85,34,Copeland LLC University,CSE456,A,Guam
+86.5,2.81,16,Miller LLC University,CSE351,A,Saint Kitts and Nevis
+63.7,2.38,8,Peterson LLC University,CSE255,F,Fiji
+63.7,3.27,12,Gonzalez and Sons University,CSE393,A,Brunei Darussalam
+65.0,2.75,32,Henry Ltd University,CSE215,B,Suriname
+83.8,2.85,5,Evans-Morales University,CSE294,D,Bangladesh
+66.5,3.17,24,Owens Group University,CSE188,D,Mauritius
+61.0,3.43,34,Daniel-Graves University,CSE185,C,Somalia
+57.4,3.61,22,Steele-Curtis University,CSE393,D,Mongolia
+75.9,3.29,20,Welch Inc University,CSE251,C,Haiti
+75.2,3.32,25,"Bishop, Reynolds and Stone University",CSE184,F,Canada
+63.1,2.62,30,"Davies, White and Odom University",CSE252,B,Palau
+63.1,3.7,33,"White, Donovan and Pugh University",CSE315,D,New Zealand
+94.1,2.66,35,Weber and Sons University,CSE391,C,Denmark
+72.4,2.84,35,Allen-Ingram University,CSE303,C,Western Sahara
+87.3,3.34,29,Henson and Sons University,CSE361,B,Kazakhstan
+54.7,2.71,0,Combs-Perry University,CSE221,C,Brazil
+55.2,3.48,40,"Nolan, Smith and Craig University",CSE324,C,Belize
+94.2,3.62,34,"Baker, Wallace and Anderson University",CSE191,F,Burkina Faso
+86.2,2.41,7,Williams and Sons University,CSE284,C,Jordan
+81.0,2.93,30,"Tanner, Galloway and Brown University",CSE445,A,Niger
+83.5,3.88,36,Nguyen LLC University,CSE253,D,Uzbekistan
+99.1,3.45,6,Jordan LLC University,CSE402,C,Canada
+84.2,2.89,36,Lang-Brewer University,CSE227,A,Bhutan
+84.1,3.35,30,Hansen Ltd University,CSE118,D,Bangladesh
+63.3,3.01,27,Russell Group University,CSE438,B,Argentina
+78.6,3.73,16,Carpenter-Palmer University,CSE292,D,Armenia
+62.3,3.6,20,Green Inc University,CSE309,A,Gambia
+80.8,2.64,17,Brown-Sandoval University,CSE294,F,Israel
+71.0,3.73,27,"Myers, Johnson and Robinson University",CSE302,D,Equatorial Guinea
+93.2,3.25,0,Wood-Jones University,CSE443,B,Ghana
+87.0,2.79,13,"Gray, Thomas and Pena University",CSE260,A,Tokelau
+86.0,3.48,27,"Smith, Morgan and Carter University",CSE472,B,Holy See (Vatican City State)
+81.7,2.58,3,Bowen Ltd University,CSE237,D,Falkland Islands (Malvinas)
+89.6,3.41,2,"Perkins, Bailey and Sanders University",CSE315,C,Anguilla
+74.3,2.89,1,Espinoza-Gutierrez University,CSE375,B,Bangladesh
+92.0,2.37,35,Weber Ltd University,CSE236,C,Portugal
+86.5,3.02,16,Benitez-Wood University,CSE189,A,Lebanon
+78.7,3.74,22,Foster-James University,CSE407,A,United States of America
+68.3,3.06,6,Boyd PLC University,CSE212,F,Senegal
+61.4,2.47,29,Adams-Rice University,CSE191,C,Guernsey
+53.2,2.54,38,Peterson-Dennis University,CSE449,B,Falkland Islands (Malvinas)
+52.0,3.57,16,"Scott, Bradford and Smith University",CSE125,C,Marshall Islands
+62.4,2.19,2,"Williams, Wise and Harrison University",CSE255,F,Lebanon
+57.8,3.08,20,Williams PLC University,CSE417,A,Lithuania
+99.4,2.06,37,Johnson-Leon University,CSE387,F,Saint Pierre and Miquelon
+67.9,3.91,34,Moreno LLC University,CSE187,B,Liberia
+88.7,2.67,18,Dixon-Jones University,CSE454,B,Honduras
+96.1,3.66,2,Carpenter-Stevens University,CSE223,D,Hong Kong
+68.0,2.98,30,Sims-Williams University,CSE335,A,Holy See (Vatican City State)
+92.1,3.15,26,"Mcgee, Campos and Mills University",CSE226,A,Fiji
+50.0,2.31,37,Carson LLC University,CSE449,A,Uruguay
+99.9,3.11,11,Wilson-Trevino University,CSE330,A,Gibraltar
+90.1,2.53,14,Lee LLC University,CSE283,B,Burundi
+66.2,2.96,27,Valencia-Davis University,CSE359,C,Guyana
+76.1,3.1,0,Guzman-Blanchard University,CSE315,C,Panama
+74.4,3.61,38,Camacho-White University,CSE423,D,Sierra Leone
+68.9,3.16,20,"Poole, Greene and Lutz University",CSE444,C,Georgia
+95.3,2.85,7,Frank-Harper University,CSE256,B,Pitcairn Islands
+50.0,3.81,3,Hernandez Group University,CSE367,F,Uzbekistan
+74.6,3.25,14,Bennett Ltd University,CSE210,F,Ecuador
+69.2,2.78,24,Lynch Group University,CSE215,C,Dominican Republic
+97.8,3.47,31,Bradford-Horn University,CSE296,F,Belize
+79.9,2.09,14,"Park, Lowery and Morse University",CSE477,F,Timor-Leste
+96.5,3.81,12,Elliott Ltd University,CSE442,F,Sri Lanka
+94.7,2.92,3,Sanchez PLC University,CSE152,B,Niue
+97.3,2.38,27,"Cabrera, Harper and Peterson University",CSE359,D,Saint Helena
+68.7,3.65,31,Cruz Group University,CSE155,A,Greenland
+88.0,2.46,35,Hodges-Rowland University,CSE170,D,Czech Republic
+52.9,2.79,29,Cherry-Hardy University,CSE454,B,Iceland
+97.2,3.27,14,"Lang, Thomas and Joseph University",CSE345,C,French Polynesia
+89.5,2.87,6,Taylor PLC University,CSE456,C,Uzbekistan
+90.5,3.99,17,Jones-Doyle University,CSE197,A,American Samoa
+99.4,2.89,7,"Levine, Brown and Reese University",CSE323,D,Tanzania
+90.3,3.87,14,"Navarro, Mcdonald and Conley University",CSE437,D,Nepal
+67.0,2.76,25,Murphy PLC University,CSE480,B,Niue
+57.7,3.67,39,"Murray, Beck and Young University",CSE349,D,Vanuatu
+52.4,3.03,24,Stewart and Sons University,CSE213,B,Mongolia
+57.6,3.06,26,Olsen-Singh University,CSE434,D,Poland
+98.2,3.97,25,Lynch PLC University,CSE172,F,Netherlands Antilles
+90.3,2.91,38,Walker PLC University,CSE383,A,Togo
+92.0,3.58,27,Rodriguez LLC University,CSE471,D,Israel
+68.4,3.79,0,Johnson Ltd University,CSE218,A,Antarctica (the territory South of 60 deg S)
+63.2,2.39,16,Olson LLC University,CSE138,B,Cook Islands
+98.4,2.71,5,"Larson, Rodriguez and Nelson University",CSE114,A,Bhutan
+92.6,3.46,10,"Williams, Johnson and Shaw University",CSE150,A,Monaco
+51.0,2.23,7,Nelson-Hammond University,CSE435,B,Tokelau
+89.3,2.18,4,Zamora PLC University,CSE260,C,United Arab Emirates
+56.1,3.41,3,Watkins LLC University,CSE277,B,Norway
+80.7,2.81,15,Walters Ltd University,CSE376,D,Togo
+76.7,3.68,23,Rich-Andrade University,CSE131,D,Guernsey
+94.6,3.89,39,Middleton and Sons University,CSE203,B,French Polynesia
+98.6,3.99,32,Crosby-Williams University,CSE467,D,Malta
+78.9,2.06,0,Goodman LLC University,CSE159,F,Armenia
+97.5,2.22,12,Newman Ltd University,CSE445,A,Malawi
+62.4,3.58,35,Hill Group University,CSE420,A,Haiti
+95.7,2.21,19,Gonzalez PLC University,CSE357,A,Zimbabwe
+56.3,2.2,18,Bullock LLC University,CSE430,F,Pitcairn Islands
+92.0,2.04,4,"Drake, Phillips and Smith University",CSE328,C,Palau
+96.9,3.98,0,Flores-Nunez University,CSE266,A,Guam
+91.5,2.78,13,"Thompson, Berry and Weaver University",CSE193,C,Hungary
+61.4,3.65,11,"Brown, Wilkerson and Burns University",CSE265,F,Somalia
+63.0,3.64,39,Kidd Group University,CSE449,F,Netherlands Antilles
+66.2,3.26,27,"Joyce, Kelly and Brooks University",CSE499,D,Yemen
+85.8,2.48,1,Hammond and Sons University,CSE263,D,Vanuatu
+79.4,2.48,7,Williams PLC University,CSE302,D,Micronesia
+86.3,2.19,6,Holmes PLC University,CSE277,D,Wallis and Futuna
+84.5,2.06,3,Riley-Graham University,CSE162,F,Syrian Arab Republic
+69.2,3.74,5,"Martin, Miles and Hinton University",CSE127,B,Cocos (Keeling) Islands
+50.9,2.42,2,Lara-Gutierrez University,CSE310,D,Sweden
+97.3,2.42,27,Burns Ltd University,CSE342,F,American Samoa
+74.5,2.68,20,"Herring, Webb and Gibson University",CSE110,F,Jamaica
+60.8,2.01,1,"Rice, Lyons and Miller University",CSE123,B,Finland
+96.0,3.77,23,Williams-Mitchell University,CSE162,F,Venezuela
+97.3,3.87,25,Evans-Reyes University,CSE449,F,France
+71.1,3.05,17,"Salazar, Barron and Davenport University",CSE402,B,Ukraine
+87.9,2.61,27,"Gonzalez, Young and Nichols University",CSE193,A,Mauritania
+59.1,3.61,6,Kim PLC University,CSE479,B,Croatia
+68.1,3.46,32,"Hughes, Cook and Pearson University",CSE156,D,Peru
+64.2,2.27,36,Crane-Sawyer University,CSE397,B,Kiribati
+64.0,3.75,26,Hoffman-Owen University,CSE434,A,Wallis and Futuna
+64.8,3.96,25,Roy-Pratt University,CSE264,B,Iraq
+97.8,3.16,11,Grimes and Sons University,CSE309,F,Netherlands
+82.5,2.26,32,Duarte PLC University,CSE221,A,Morocco
+50.3,2.32,7,"Copeland, Williams and Smith University",CSE461,B,Guernsey
+72.6,3.06,36,"Richmond, Mendoza and Sherman University",CSE218,A,Malaysia
+78.3,3.37,12,"Sullivan, Tyler and Rosales University",CSE227,B,United States Virgin Islands
+68.1,2.64,5,"Mcknight, Hoffman and Sanchez University",CSE380,C,Kiribati
+52.7,3.08,38,"Harrison, Weber and Nelson University",CSE330,A,Nicaragua
+98.2,2.41,19,"Pennington, Davis and Harper University",CSE289,B,Papua New Guinea
+92.6,2.43,16,Cole-Powers University,CSE159,F,Suriname
+67.2,2.54,34,"Meyers, Santos and Mcintyre University",CSE467,D,Bahamas
+77.4,2.7,11,Ross PLC University,CSE236,B,Cook Islands
+68.1,3.91,37,"Salinas, Owens and Snyder University",CSE479,F,Cuba
+79.6,3.51,27,"Gray, Smith and Ochoa University",CSE298,C,Trinidad and Tobago
+71.3,3.85,23,Grant Ltd University,CSE471,A,Haiti
+69.0,3.12,38,Tanner Ltd University,CSE354,C,Niger
+59.2,2.66,1,Smith LLC University,CSE454,F,Peru
+84.3,3.61,38,"Bowers, Pham and King University",CSE261,C,Guernsey
+98.1,2.04,3,Johnston Inc University,CSE341,C,Maldives
+78.5,2.07,6,"Ibarra, Howard and Miller University",CSE151,F,Indonesia
+74.5,3.61,11,Hernandez Inc University,CSE356,B,American Samoa
+86.4,3.36,5,Wood Inc University,CSE127,F,Senegal
+99.8,2.7,6,Johnson-Franco University,CSE429,A,Swaziland
+59.2,2.37,32,Pearson and Sons University,CSE212,A,Poland
+80.0,2.18,37,Hill Inc University,CSE459,D,Ireland
+96.7,3.24,9,"Hebert, Bradley and Allen University",CSE139,B,Kuwait
+87.2,3.76,29,Graham-Vincent University,CSE472,C,Indonesia
+65.6,3.48,2,"Johnson, Harrell and Campbell University",CSE273,F,Lao People's Democratic Republic
+50.3,3.86,11,Gamble-Gonzalez University,CSE495,A,Denmark
+50.9,3.05,37,"Pierce, Thomas and Jones University",CSE493,C,Ukraine
+88.6,2.42,5,Andrews-Gonzalez University,CSE282,A,Somalia
+82.4,2.69,7,Cain Group University,CSE475,C,Maldives
+97.9,2.05,30,Diaz-Harrison University,CSE192,B,Seychelles
+54.7,3.24,6,Kennedy-Kelly University,CSE403,C,Macao
+70.4,2.81,11,Young LLC University,CSE134,D,Marshall Islands
+69.5,2.98,1,"Ewing, Johnson and Lee University",CSE196,D,Congo
+51.6,3.78,6,Howell-Hoover University,CSE233,D,Antarctica (the territory South of 60 deg S)
+71.2,3.95,14,Boone and Sons University,CSE126,B,Gibraltar
+64.2,2.92,6,Howell Inc University,CSE297,B,Faroe Islands
+53.7,2.47,15,"Glass, Miller and Woodard University",CSE159,F,Hong Kong
+64.2,2.92,30,Anderson-Chavez University,CSE470,A,Pakistan
+87.7,2.64,10,Pratt LLC University,CSE315,A,Philippines
+93.6,3.81,13,Campbell LLC University,CSE334,D,Lebanon
+64.8,3.76,30,"Michael, Armstrong and Stewart University",CSE455,C,Togo
+61.8,2.68,31,Kim Group University,CSE139,C,Bouvet Island (Bouvetoya)
+78.4,2.34,13,"Martinez, Cruz and Moody University",CSE249,D,Mongolia
+95.4,2.95,6,"Harrington, Adams and Graham University",CSE383,B,Guinea
+55.5,2.81,36,"Hartman, Nelson and Lewis University",CSE134,A,Armenia
+88.1,2.17,24,Harris Group University,CSE308,B,Bulgaria
+61.7,2.98,0,Griffin Group University,CSE329,F,Czech Republic
+71.3,2.84,24,"Clark, Reed and Jennings University",CSE171,A,Tunisia
+81.7,3.32,26,Hall-Lara University,CSE408,D,Japan
+83.4,3.63,36,"Serrano, Jones and Tucker University",CSE127,D,Rwanda
+79.5,2.94,18,"Harding, Nicholson and Smith University",CSE466,F,Libyan Arab Jamahiriya
+70.7,2.29,10,Jones-Kelly University,CSE350,B,Cayman Islands
+77.0,2.35,3,"Alexander, Farmer and Orr University",CSE286,F,Uganda
+60.3,3.79,25,"Hughes, Dawson and Sosa University",CSE251,F,Bhutan
+79.3,3.55,14,Taylor-Ramirez University,CSE308,A,Israel
+66.5,3.79,9,Walker-Mitchell University,CSE464,B,Montserrat
+72.6,2.21,19,"Paul, Nelson and Cross University",CSE363,D,New Zealand
+67.3,3.93,6,"Tucker, Rasmussen and Gonzales University",CSE435,D,Libyan Arab Jamahiriya
+75.8,3.1,17,Porter and Sons University,CSE117,C,Gabon
+92.6,2.88,1,Hernandez Group University,CSE496,A,Rwanda
+91.9,3.79,40,"Smith, Berry and Howard University",CSE392,F,Czech Republic
+95.5,2.15,4,"Fitzgerald, Martinez and Nelson University",CSE482,D,Kyrgyz Republic
+72.4,2.35,33,"Gardner, Bennett and Hamilton University",CSE106,C,Ukraine
+89.3,3.69,21,"Lane, Lee and Johnston University",CSE230,F,Monaco
+53.5,3.05,7,"Summers, Smith and Morgan University",CSE102,F,Saint Lucia
+54.8,3.83,17,Rodriguez-Dennis University,CSE150,D,France
+84.1,2.24,13,Welch and Sons University,CSE290,F,Jordan
+85.2,3.12,34,Stanton-Cole University,CSE288,D,Niue
+95.9,3.9,24,Phillips-Anderson University,CSE393,D,Comoros
+58.6,3.18,1,Perez and Sons University,CSE382,B,Albania
+90.0,2.87,11,Grant Group University,CSE349,F,North Macedonia
+57.0,2.05,29,Newton-Smith University,CSE228,A,Bolivia
+90.3,2.81,21,Black and Sons University,CSE493,F,Oman
+70.7,2.13,9,"Jenkins, Jackson and Hall University",CSE155,B,Cyprus
+90.3,2.46,36,"Fritz, Bush and Lopez University",CSE196,F,Bulgaria
+78.3,3.6,14,Gonzalez and Sons University,CSE315,F,Mozambique
+73.8,3.59,38,Brooks LLC University,CSE467,C,Peru
+75.4,3.64,7,Patterson Ltd University,CSE255,A,Nigeria
+72.1,2.09,23,Mcgrath Group University,CSE498,C,New Zealand
+80.5,3.02,39,Walker-Randolph University,CSE114,F,Anguilla
+51.9,3.74,37,Brown LLC University,CSE240,C,Pakistan
+69.6,2.02,19,Duran LLC University,CSE334,B,Saint Barthelemy
+74.4,2.61,0,Abbott and Sons University,CSE408,A,Bangladesh
+73.5,2.68,8,Roman-Parsons University,CSE410,D,Palestinian Territory
+64.4,3.5,20,Perkins PLC University,CSE228,B,Sri Lanka
+60.4,2.36,2,Farrell Ltd University,CSE495,C,Kuwait
+89.8,2.17,29,Edwards Group University,CSE361,F,Falkland Islands (Malvinas)
+73.4,2.67,1,Sanford-Bell University,CSE166,C,Japan
+98.4,2.31,2,Sims LLC University,CSE465,B,Greece
+93.8,3.0,14,Miller-York University,CSE404,F,Indonesia
+95.9,3.64,40,Roach-Mcmahon University,CSE445,A,Antarctica (the territory South of 60 deg S)
+53.1,2.32,18,Williams PLC University,CSE402,D,Canada
+58.3,2.24,10,Yang and Sons University,CSE499,B,Netherlands Antilles
+70.3,2.37,1,Orr-Sherman University,CSE370,F,Nepal
+88.4,2.55,35,"Powell, Duncan and Ryan University",CSE415,D,Rwanda
+72.5,3.49,36,"Gonzales, Li and Guerra University",CSE160,A,Peru
+91.6,3.74,28,"Carr, Glover and Powers University",CSE172,D,Liberia
+53.7,2.38,19,Arroyo-Riddle University,CSE429,C,Marshall Islands
+80.1,3.94,3,Fitzpatrick-Bates University,CSE387,D,Falkland Islands (Malvinas)
+63.1,3.95,7,Arnold LLC University,CSE388,D,Singapore
+61.0,2.98,8,Wilson LLC University,CSE116,D,Togo
+52.2,2.77,10,Smith-Ross University,CSE452,F,Turks and Caicos Islands
+60.6,2.43,10,Baker-Peterson University,CSE195,C,Palestinian Territory
+61.9,2.75,9,"Cross, Dean and Small University",CSE493,A,Belgium
+82.8,2.91,8,Garza-Vasquez University,CSE237,B,Aruba
+58.7,2.75,9,Williams-Campbell University,CSE328,F,Cuba
+83.2,3.04,22,Spence LLC University,CSE461,B,Saint Martin
+88.8,3.7,18,"Swanson, Thompson and Gonzalez University",CSE173,A,Guinea-Bissau
+86.0,3.66,34,"Dyer, Hernandez and Reynolds University",CSE288,A,South Africa
+65.7,3.64,0,Mccall-Barrett University,CSE498,A,Marshall Islands
+82.0,2.53,31,Holt-Baker University,CSE273,F,Lao People's Democratic Republic
+57.3,3.3,22,"Walker, Lee and Baldwin University",CSE139,A,Mauritania
+68.3,2.8,17,"Robinson, Mayer and Jacobson University",CSE498,A,Swaziland
+93.6,3.12,16,Russell-Garrett University,CSE447,D,Congo
+95.1,2.28,10,Long and Sons University,CSE150,A,Peru
+88.2,2.82,24,Watson-Benson University,CSE369,B,Liberia
+95.5,3.95,1,Wilson-Murphy University,CSE170,C,Peru
+69.3,2.19,5,"Ferguson, Hudson and Sullivan University",CSE148,C,Equatorial Guinea
+73.1,3.44,33,"Fletcher, Perry and Hughes University",CSE182,B,Jersey
+86.7,3.94,30,Sullivan and Sons University,CSE159,A,Russian Federation
+51.4,2.05,16,Curry-Petty University,CSE265,D,Cyprus
+66.4,2.38,37,Haney-Campbell University,CSE309,A,Guam
+72.6,2.22,12,Taylor Group University,CSE450,B,Tokelau
+59.2,2.65,35,"Cole, Walker and Wilson University",CSE387,A,Gambia
+93.1,2.44,26,Hall-Simon University,CSE290,C,Bahamas
+95.1,2.95,1,Clark-Greene University,CSE299,C,Mauritania
+50.8,3.6,29,Henry LLC University,CSE164,A,Bahrain
+64.6,3.16,34,White-Perez University,CSE420,B,Martinique
+88.1,3.41,10,Edwards Inc University,CSE116,B,Panama
+51.7,2.97,16,"Washington, Mullins and Austin University",CSE487,A,Tanzania
+52.0,2.05,20,"Cummings, Jones and Brock University",CSE454,D,Jersey
+83.3,3.92,14,Thomas-Gray University,CSE493,A,Cameroon
+55.8,2.84,16,Smith-Curtis University,CSE399,F,Bermuda
+86.4,3.75,9,"Jimenez, Wade and King University",CSE136,A,Svalbard & Jan Mayen Islands
+99.1,3.54,9,Henry-Fox University,CSE213,A,Faroe Islands
+88.7,2.45,8,"Tran, Richards and Newman University",CSE443,D,Dominica
+53.6,3.96,15,Jenkins Inc University,CSE437,C,Austria
+55.8,3.91,36,Gardner Inc University,CSE403,B,Sudan
+63.3,2.96,12,Ford-Morrow University,CSE440,B,Vietnam
+70.9,2.83,40,"Hill, Peterson and Griffith University",CSE419,F,Turkmenistan
+96.6,3.58,17,"Stevens, Rios and Gonzalez University",CSE434,B,Bolivia
+80.5,3.97,14,Mayer-Esparza University,CSE280,A,Saint Vincent and the Grenadines
+55.0,3.21,3,Wood Group University,CSE226,C,Liberia
+59.3,3.94,36,Clarke-Banks University,CSE301,C,Germany
+55.9,3.68,10,Pena Group University,CSE443,C,Norfolk Island
+92.7,3.45,23,"Schmidt, Alvarez and Gomez University",CSE404,C,Afghanistan
+74.1,2.81,23,Livingston Inc University,CSE334,B,Germany
+84.8,2.14,32,Sanders LLC University,CSE337,D,Lao People's Democratic Republic
+83.7,2.37,2,Diaz-Jenkins University,CSE463,D,Guinea
+61.9,2.68,12,"Hicks, Jacobs and Hansen University",CSE441,F,Pitcairn Islands
+79.0,2.27,15,Phillips Ltd University,CSE324,C,Djibouti
+63.4,3.55,0,Pennington and Sons University,CSE495,A,Sierra Leone
+99.7,3.41,32,Davenport Inc University,CSE423,C,Malawi
+56.2,3.12,37,"Haley, Baker and King University",CSE141,F,Liechtenstein
+99.6,3.94,11,Jones-Randolph University,CSE338,D,Germany
+57.2,2.47,1,"Gonzalez, Smith and Griffin University",CSE418,F,Holy See (Vatican City State)
+84.5,2.39,10,Burton PLC University,CSE196,D,Israel
+65.1,2.67,24,"Smith, Holmes and Sparks University",CSE180,F,French Southern Territories
+60.0,2.4,9,"Morales, Hansen and Smith University",CSE438,B,Jordan
+97.7,3.03,11,Rose Inc University,CSE189,A,Nigeria
+89.3,2.15,26,"Dean, Miller and Smith University",CSE284,B,Equatorial Guinea
+50.2,3.98,25,Juarez and Sons University,CSE165,B,Tonga
+95.2,3.68,6,"Parker, Leonard and Allen University",CSE186,D,Timor-Leste
+50.3,2.68,22,"Watkins, Brown and Patrick University",CSE252,B,Christmas Island
+55.4,3.13,37,Chase PLC University,CSE104,C,Antarctica (the territory South of 60 deg S)
+65.8,3.88,28,Jackson-Fry University,CSE336,C,Tonga
+95.8,2.55,34,Thompson and Sons University,CSE434,B,Kyrgyz Republic
+58.5,2.66,36,"Martinez, Jefferson and Johnson University",CSE337,B,Egypt
+54.9,3.2,25,Decker and Sons University,CSE103,B,Gabon
+60.8,2.41,2,"Woods, Hampton and Jackson University",CSE326,D,Belgium
+91.2,3.26,36,Martin Ltd University,CSE148,D,Somalia
+72.9,2.12,21,Sweeney-Cole University,CSE300,C,Philippines
+87.5,3.8,22,Young LLC University,CSE469,B,Belize
+54.9,2.18,23,Bruce-Thomas University,CSE136,A,Equatorial Guinea
+51.9,2.67,35,Combs-Martinez University,CSE436,C,Botswana
+70.4,2.94,13,Wolfe Group University,CSE441,D,Guam
+79.3,2.4,23,Higgins-Brown University,CSE310,B,Barbados
+52.0,3.49,37,Pope-Green University,CSE197,C,Tuvalu
+94.3,3.52,11,"Vaughan, Hudson and Bernard University",CSE230,B,France
+90.4,2.79,7,Moran-Forbes University,CSE346,D,Cuba
+64.9,2.64,31,"Smith, Espinoza and Kirby University",CSE170,D,Mali
+70.7,3.51,26,Hernandez-Harris University,CSE345,C,Cocos (Keeling) Islands
+56.9,2.72,27,Ramos-Short University,CSE303,F,Iceland
+96.0,2.04,11,"Lee, Martin and Irwin University",CSE291,B,Suriname
+88.9,2.46,14,Watts-Perez University,CSE463,A,Slovenia
+83.5,3.57,0,Roy-Houston University,CSE324,C,Niue
+74.9,3.71,19,Williamson-Schneider University,CSE267,A,Palau
+54.4,3.05,20,Dillon-Fernandez University,CSE273,D,Luxembourg
+72.8,3.35,24,Sawyer PLC University,CSE356,B,Panama
+71.8,2.01,31,Pennington Ltd University,CSE300,D,Tunisia
+92.1,3.11,38,"Fowler, Chaney and White University",CSE374,A,Iraq
+74.7,2.79,30,Palmer-Hall University,CSE354,D,Marshall Islands
+79.4,3.86,1,Ortiz-Chapman University,CSE119,D,Monaco
+94.5,3.27,10,Marsh Ltd University,CSE136,D,Latvia
+61.1,2.21,10,"Woodward, Pearson and Brown University",CSE478,C,French Guiana
+91.7,3.22,26,Massey PLC University,CSE142,A,Uganda
+52.8,2.6,21,Castro and Sons University,CSE260,A,Christmas Island
+59.1,3.58,34,"Wilkinson, Acosta and Mendoza University",CSE418,F,Antarctica (the territory South of 60 deg S)
+83.6,3.15,8,Palmer and Sons University,CSE255,F,Mongolia
+80.9,3.37,31,Cross-Rosales University,CSE345,A,Saint Lucia
+77.4,4.0,1,Rosales-Allen University,CSE374,F,Vietnam
+62.2,3.4,30,King Inc University,CSE263,D,Mexico
+94.7,2.95,1,Robinson Group University,CSE344,A,Sri Lanka
+61.3,3.14,36,Martinez Ltd University,CSE493,A,Peru
+74.5,3.55,21,Hood-Ortiz University,CSE355,F,Korea
+60.8,3.4,13,Christensen-Garza University,CSE123,F,French Polynesia
+67.8,2.01,13,"Brown, Davis and Ellis University",CSE492,B,Bouvet Island (Bouvetoya)
+55.3,2.21,13,Pena Group University,CSE410,C,Puerto Rico
+52.7,3.13,28,Mcdaniel-Baker University,CSE357,B,Senegal
+92.2,2.9,14,"Smith, Cochran and Gentry University",CSE314,C,United Arab Emirates
+53.9,3.25,19,Davis-Davenport University,CSE279,D,Trinidad and Tobago
+60.3,2.78,33,"Henderson, Rogers and Norton University",CSE229,D,Poland
+64.8,2.28,1,Williams-Washington University,CSE322,D,Cambodia
+87.0,3.23,38,"Williams, Davila and Johnston University",CSE332,A,Isle of Man
+93.8,3.65,17,Vargas and Sons University,CSE497,F,Finland
+66.1,3.65,11,Paul-Johnson University,CSE433,B,Puerto Rico
+61.2,3.74,14,Case-Rivera University,CSE207,F,Costa Rica
+58.5,3.56,21,"Smith, Kane and Williams University",CSE146,C,Germany
+91.5,3.62,29,"Smith, Snyder and Long University",CSE224,F,Peru
+77.4,2.83,11,"Bond, Cook and Merritt University",CSE255,B,Swaziland
+62.6,3.1,12,Chen Group University,CSE389,D,Finland
+62.5,3.34,25,"Erickson, Gregory and Smith University",CSE186,F,United Kingdom
+57.4,3.54,32,"Weaver, Day and Davis University",CSE436,B,Serbia
+98.4,3.02,39,Mendoza-Grant University,CSE225,A,Palestinian Territory
+55.1,3.97,2,"Boyd, Wright and Morgan University",CSE143,C,British Indian Ocean Territory (Chagos Archipelago)
+73.5,3.72,15,"Crawford, Wilson and Burnett University",CSE118,A,Somalia
+66.6,3.25,30,Sanchez-Armstrong University,CSE245,B,India
+74.3,3.66,19,Johnson-Guerrero University,CSE282,B,Kuwait
+69.7,2.7,38,Lawrence-Aguirre University,CSE484,D,Israel
+98.3,2.76,10,Reilly-Andrews University,CSE150,D,Puerto Rico
+81.7,2.56,21,Johnson and Sons University,CSE463,C,Chile
+90.6,3.69,40,Roth-Brown University,CSE239,D,Korea
+87.7,3.34,23,Gomez LLC University,CSE211,D,Niger
+73.8,3.2,28,Johnson LLC University,CSE283,C,Madagascar
+72.2,2.07,37,Bentley Group University,CSE221,C,Jordan
+82.1,2.56,40,Gomez-Lewis University,CSE442,B,Kenya
+65.8,3.12,28,Hall-Maldonado University,CSE183,B,United States Minor Outlying Islands
+77.0,3.92,26,Johnson Ltd University,CSE318,C,Korea
+83.3,2.56,10,"Ross, Thomas and Gonzalez University",CSE124,C,Estonia
+58.7,2.62,33,Davis Ltd University,CSE444,A,Antarctica (the territory South of 60 deg S)
+76.7,2.76,13,"Lee, Gonzalez and Clark University",CSE454,C,Kuwait
+66.6,2.02,22,"Rogers, Solis and Frederick University",CSE177,C,Barbados
+53.7,2.57,13,Jarvis-Shepard University,CSE162,D,French Southern Territories
+77.2,3.93,19,Hartman-Wells University,CSE481,F,Iran
+91.8,2.31,4,"Mendez, Hall and Roberts University",CSE205,B,Croatia
+91.7,3.42,35,"Galloway, Burch and Lozano University",CSE165,D,North Macedonia
+89.1,3.79,22,"Morrison, Rose and Roberts University",CSE318,D,Mauritius
+54.4,3.09,15,"Hendricks, Petersen and Fuentes University",CSE264,D,Guernsey
+72.4,3.65,25,"Marks, Dixon and James University",CSE116,B,Comoros
+84.1,3.77,17,"Owens, George and Brown University",CSE152,F,Martinique
+89.9,2.45,16,Harris-Rios University,CSE204,D,Kuwait
+82.2,3.8,6,Lewis-Perez University,CSE482,F,Marshall Islands
+98.1,3.51,25,"Brown, Perez and Fitzpatrick University",CSE417,C,France
+82.7,2.9,7,Scott Group University,CSE127,F,New Caledonia
+75.1,3.44,27,Hayes Ltd University,CSE358,F,Qatar
+51.2,3.0,39,Cook-Ramirez University,CSE187,D,Korea
+81.7,3.39,35,"Arroyo, Brooks and Haley University",CSE223,D,Malawi
+87.9,2.45,35,Watts-Perry University,CSE111,F,Mayotte
+86.8,2.69,9,"Mendez, Cooper and Bryant University",CSE313,D,Norfolk Island
+68.2,3.9,29,Chapman-Cortez University,CSE165,D,Finland
+98.8,3.49,29,Espinoza-Porter University,CSE450,A,Iceland
+52.1,3.47,4,Bell-Singleton University,CSE392,A,Saint Helena
+52.8,3.5,11,"Green, Medina and Smith University",CSE397,F,Greece
+96.3,2.49,40,"Mcknight, Calderon and Williams University",CSE120,B,United States Virgin Islands
+97.3,2.96,27,Boyd LLC University,CSE226,A,Saint Martin
+93.1,3.74,2,Thompson-Zimmerman University,CSE371,D,Wallis and Futuna
+57.4,3.14,8,Parker-Cross University,CSE115,F,Gabon
+66.2,3.39,29,Wood-Smith University,CSE388,F,Ethiopia
+57.9,3.46,20,Hancock and Sons University,CSE177,C,Slovenia
+55.3,2.05,13,Richardson-Douglas University,CSE421,F,Falkland Islands (Malvinas)
+97.9,2.33,1,Jackson-Bryant University,CSE252,F,Uruguay
+62.8,2.76,32,"Sims, Lee and Phillips University",CSE393,B,Central African Republic
+82.3,3.65,35,"Maldonado, Miller and Mccormick University",CSE398,C,Oman
+60.1,3.08,35,Smith PLC University,CSE448,B,Cameroon
+94.2,3.49,17,Boyle Ltd University,CSE283,C,Senegal
+93.7,3.65,26,"Becker, Brennan and Jones University",CSE338,B,Cameroon
+74.9,2.15,5,Obrien-Robinson University,CSE288,C,French Southern Territories
+67.8,3.86,22,Wall-Carpenter University,CSE420,C,Samoa
+96.7,3.75,22,"Brown, Harris and Lane University",CSE245,C,Denmark
+88.8,2.75,21,Noble-Allen University,CSE302,A,Indonesia
+93.8,2.5,8,"Caldwell, Bowman and Bauer University",CSE406,D,Zambia
+70.1,2.26,7,Dunn and Sons University,CSE207,F,Malawi
+77.2,2.15,2,"Webster, Williams and Kelley University",CSE212,C,Lesotho
+95.8,2.01,34,"Harris, Martinez and Tyler University",CSE212,C,Faroe Islands
+66.9,2.51,32,"Marsh, Dawson and Perry University",CSE461,C,Benin
+58.7,3.68,34,Wiggins Inc University,CSE169,B,Ghana
+88.9,2.91,33,Smith Group University,CSE432,D,Somalia
+81.5,3.02,33,Campbell Inc University,CSE181,A,South Georgia and the South Sandwich Islands
+74.1,3.21,7,Robinson Group University,CSE461,A,Austria
+74.9,3.64,40,Salinas-Martin University,CSE145,F,Norway
+99.0,3.53,31,Gordon-Dalton University,CSE310,B,Guyana
+92.2,2.85,22,"Lewis, Bass and Spencer University",CSE101,A,San Marino
+97.1,2.83,40,Jenkins-Waters University,CSE257,C,Costa Rica
+56.8,3.52,40,Stephenson-Rocha University,CSE286,A,Cayman Islands
+98.6,2.66,34,"Green, Campbell and Reynolds University",CSE231,D,Guadeloupe
+83.1,2.03,32,Johnson-Jackson University,CSE176,B,Honduras
+86.8,3.91,16,"Todd, Blankenship and Mosley University",CSE408,A,France
+54.6,2.46,5,Allen Group University,CSE351,A,Brazil
+65.1,2.43,38,Delgado-Chang University,CSE206,D,Papua New Guinea
+60.0,3.88,24,"Jennings, Wilkins and Armstrong University",CSE223,F,Western Sahara
+97.6,2.5,21,"Jenkins, Cruz and Davidson University",CSE207,C,Norfolk Island
+54.5,3.4,19,"Lee, Dalton and Lewis University",CSE204,B,Egypt
+63.7,2.76,34,Lopez-Ryan University,CSE332,D,Guinea-Bissau
+62.0,2.7,22,Young Inc University,CSE392,C,Guadeloupe
+92.4,2.96,2,Navarro-Dean University,CSE408,D,Martinique
+96.1,3.74,17,Francis LLC University,CSE241,C,India
+60.1,2.21,16,Williams and Sons University,CSE441,A,Honduras
+88.5,3.05,10,Mueller Inc University,CSE320,C,Dominican Republic
+98.6,2.32,3,Sanders PLC University,CSE335,D,Morocco
+60.3,2.53,30,Castro LLC University,CSE220,F,Guinea
+89.5,2.29,39,Lewis-Hayes University,CSE396,D,Saint Vincent and the Grenadines
+79.0,3.88,29,Hanson-Garcia University,CSE403,B,Saint Vincent and the Grenadines
+95.3,2.5,19,Villanueva and Sons University,CSE292,C,Namibia
+69.1,3.69,8,Campbell LLC University,CSE411,C,Cuba
+97.6,3.09,36,"Stewart, Benjamin and Kerr University",CSE224,B,Botswana
+76.3,3.85,32,Moreno-Butler University,CSE471,D,Turkmenistan
+96.6,2.43,32,"Bell, Dean and Frazier University",CSE283,B,Maldives
+64.9,2.03,39,Mcdowell LLC University,CSE375,A,Cook Islands
+51.6,2.95,28,Bailey Ltd University,CSE196,F,Mauritania
+70.8,3.03,9,"Hawkins, Ward and Wolf University",CSE107,D,British Indian Ocean Territory (Chagos Archipelago)
+88.3,2.53,39,Glass PLC University,CSE497,F,Cyprus
+97.7,2.21,4,"Brown, Jones and Lara University",CSE210,C,United States Virgin Islands
+51.4,3.79,10,"Jones, Lester and Martinez University",CSE389,B,Aruba
+66.6,2.27,39,Thomas-Wheeler University,CSE160,D,Costa Rica
+58.7,3.34,25,Morrison Inc University,CSE245,D,Uganda
+83.9,3.76,2,Brown-Smith University,CSE419,D,Malaysia
+70.2,2.44,30,Valdez and Sons University,CSE343,D,Palestinian Territory
+90.8,2.63,30,Morrow-Abbott University,CSE233,B,Guernsey
+99.4,3.27,21,White-Castillo University,CSE213,A,Saint Pierre and Miquelon
+98.9,2.99,27,"Henderson, Ryan and Lambert University",CSE340,C,Grenada
+61.3,3.64,27,"Johnson, Watkins and Parrish University",CSE243,D,Colombia
+53.8,3.38,30,"Branch, Martinez and Prince University",CSE370,D,Bolivia
+95.4,3.8,4,Clark-King University,CSE319,C,Croatia
+95.1,2.77,15,Mason LLC University,CSE308,F,Switzerland
+56.9,3.06,22,"Rivas, Montoya and Powell University",CSE162,A,Burkina Faso
+81.1,3.12,22,Lawson-Jacobs University,CSE287,D,Paraguay
+57.9,2.87,13,"Brown, Hicks and Swanson University",CSE291,C,Colombia
+90.0,3.11,16,Schmitt-Harmon University,CSE364,C,Dominican Republic
+70.6,2.97,1,"Johnson, Thornton and Carroll University",CSE346,B,Sierra Leone
+54.7,2.38,0,Watson-Dunn University,CSE452,F,Christmas Island
+86.1,3.5,18,Kennedy-Turner University,CSE137,F,Togo
+81.6,3.33,7,Smith-Wright University,CSE455,B,Libyan Arab Jamahiriya
+65.4,3.66,30,Blanchard LLC University,CSE481,D,Saint Kitts and Nevis
+55.8,2.82,7,Lester-Beck University,CSE229,C,Czech Republic
+95.3,2.9,4,Parker Ltd University,CSE252,D,Cocos (Keeling) Islands
+78.5,2.39,2,Rhodes-Lopez University,CSE441,B,Slovenia
+53.8,3.08,19,Dickson-Shaw University,CSE460,A,Hungary
+97.8,3.88,28,Wilson-Owens University,CSE255,F,Comoros
+63.2,3.99,9,Brady Inc University,CSE284,F,Cuba
+81.9,2.06,4,Nichols-Mccormick University,CSE427,A,Australia
+66.4,3.89,39,Fields PLC University,CSE412,B,Belgium
+69.8,2.95,13,Brewer-Cook University,CSE182,F,Turkey
+91.6,3.12,7,"West, Miller and Burke University",CSE175,D,Montenegro
+57.3,3.12,5,Fuentes and Sons University,CSE100,A,Swaziland
+55.7,3.26,36,"Hines, Hill and Howard University",CSE332,A,Wallis and Futuna
+56.2,3.24,30,Huff Inc University,CSE178,C,Belize
+80.2,2.84,40,Strickland-Jones University,CSE477,B,Korea
+66.6,2.27,40,Knight Group University,CSE369,A,Afghanistan
+77.6,3.99,27,"Ross, Liu and Foley University",CSE438,A,Hungary
+66.1,3.16,21,Benson and Sons University,CSE352,F,Turkmenistan
+84.4,2.86,28,"Browning, Woods and Fitzgerald University",CSE307,D,Costa Rica
+86.4,3.66,35,Perry-Schultz University,CSE195,B,Micronesia
+73.7,3.0,40,"Hopkins, Hudson and Cantu University",CSE468,C,Micronesia
+69.6,3.14,27,Tanner Inc University,CSE124,F,Sri Lanka
+83.4,3.76,26,Miles-Hess University,CSE488,A,Syrian Arab Republic
+95.7,2.77,22,Rice Inc University,CSE131,C,Equatorial Guinea
+51.9,3.32,35,"Berger, Walker and Rodriguez University",CSE170,D,Guinea-Bissau
+87.8,2.4,2,Hamilton Inc University,CSE352,A,Cote d'Ivoire
+82.0,3.55,10,"Allen, Carter and Blanchard University",CSE305,C,United States of America
+61.5,2.93,31,Schwartz-Smith University,CSE397,A,Micronesia
+73.3,3.95,9,"Burnett, Roberts and Bryan University",CSE446,F,Poland
+76.0,3.19,7,Frazier-Stephenson University,CSE165,A,Senegal
+65.0,2.15,3,"Jones, Lawrence and Ibarra University",CSE207,F,Bouvet Island (Bouvetoya)
+59.2,2.55,29,Wise-Murphy University,CSE280,A,French Guiana
+95.2,3.67,27,Sullivan-Costa University,CSE399,B,Seychelles
+72.8,3.72,31,Hall Ltd University,CSE389,C,Saint Pierre and Miquelon
+55.0,2.59,19,Nichols Group University,CSE340,F,Indonesia
+87.8,2.58,26,"Weeks, Nelson and Case University",CSE212,C,Saint Barthelemy
+61.4,3.13,17,Andrews Inc University,CSE309,F,Thailand
+93.0,2.22,11,"Mcdonald, Brown and Kelley University",CSE374,F,Timor-Leste
+58.3,2.4,14,"Padilla, Brown and Williams University",CSE490,F,Madagascar
+60.3,3.38,21,Hanna Group University,CSE210,A,Slovakia (Slovak Republic)
+54.5,2.08,7,"Byrd, Bailey and Wilson University",CSE222,F,Guinea-Bissau
+93.6,3.09,27,Hill Ltd University,CSE388,F,Liberia
+86.5,2.98,31,Garcia and Sons University,CSE440,F,Antigua and Barbuda
+77.3,2.97,12,"Kelly, Black and Clark University",CSE117,F,Venezuela
+80.2,3.53,30,Gallegos-Ferguson University,CSE267,A,Tokelau
+50.6,2.28,6,Eaton Inc University,CSE489,F,Lithuania
+81.6,3.65,40,"Harris, Pacheco and Aguilar University",CSE339,F,Heard Island and McDonald Islands
+68.3,2.29,16,Hartman-Hawkins University,CSE390,A,New Caledonia
+79.5,3.66,25,Crawford Ltd University,CSE465,B,Sao Tome and Principe
+64.3,3.36,8,Russell-Reynolds University,CSE289,F,Rwanda
+92.1,3.89,25,Holmes-Holt University,CSE409,B,Spain
+73.5,2.77,4,Martin and Sons University,CSE442,F,United States Virgin Islands
+51.4,3.38,38,Miles-Shea University,CSE362,A,Moldova
+51.8,3.42,33,Clarke-Durham University,CSE491,C,Pitcairn Islands
+73.5,3.54,11,Perez-Adams University,CSE423,A,Kyrgyz Republic
+92.2,2.59,28,Nixon-Richardson University,CSE103,B,Croatia
+50.1,2.06,0,Berg-Johnson University,CSE216,B,Bhutan
+67.2,3.69,10,Christensen PLC University,CSE112,A,Holy See (Vatican City State)
+73.6,2.65,39,Bishop Inc University,CSE247,D,Afghanistan
+77.1,3.45,8,Dixon-Ferrell University,CSE184,C,Botswana
+81.7,3.47,29,"Murphy, Williams and Hernandez University",CSE299,A,Sao Tome and Principe
+74.9,2.34,12,"Diaz, Peck and Yates University",CSE364,F,Madagascar
+85.8,2.33,36,"Cook, Aguilar and Johnson University",CSE479,B,Kyrgyz Republic
+73.1,2.19,38,Spencer Group University,CSE354,F,Tuvalu
+59.3,2.99,17,Shea and Sons University,CSE185,D,Guyana
+58.3,2.35,38,"Randall, Mcdonald and Jones University",CSE238,D,Guyana
+50.0,2.28,37,Brown Inc University,CSE432,C,Guam
+84.3,2.34,32,Estrada Group University,CSE402,C,Jordan
+97.3,3.3,21,"Oconnor, Morgan and Keller University",CSE421,A,Canada
+93.2,2.02,15,Jackson PLC University,CSE211,C,Ireland
+97.4,2.25,23,"Smith, Montgomery and Cummings University",CSE170,D,Philippines
+78.5,3.19,12,Murray-Holland University,CSE153,A,Afghanistan
+79.0,2.33,32,Johnson-Martinez University,CSE458,D,Barbados
+85.3,2.89,33,"Jordan, Horn and Turner University",CSE428,F,Australia
+91.7,2.64,14,Wade-Hanna University,CSE193,B,Jersey
+85.2,3.38,25,"Cole, Lyons and Mendez University",CSE330,D,Dominican Republic
+89.4,2.36,11,Williams Ltd University,CSE360,F,Reunion
+55.8,3.34,4,"Taylor, Clark and Wheeler University",CSE429,F,Dominica
+99.7,3.72,20,Meyers-Harper University,CSE461,A,Grenada
+50.8,3.77,36,Preston-Robinson University,CSE167,C,Zambia
+59.5,2.28,40,Gonzalez-Arnold University,CSE181,D,Fiji
+98.5,2.66,24,Cochran-Stewart University,CSE316,C,Kuwait
+52.5,3.74,25,"Johnson, Lamb and Long University",CSE490,F,Bouvet Island (Bouvetoya)
+72.6,2.98,25,Norman-White University,CSE150,F,Ireland
+54.9,3.48,19,Henson Ltd University,CSE194,B,Bahrain
+50.1,3.56,31,Higgins-Kent University,CSE313,F,Ireland
+54.9,3.88,8,"Kelley, Pugh and Bonilla University",CSE205,A,Nepal
+84.8,2.21,36,"Palmer, Gaines and Woodward University",CSE405,B,Kuwait
+58.2,3.71,13,Chavez LLC University,CSE426,F,Guernsey
+72.1,3.32,29,Clark-Anderson University,CSE221,C,Aruba
+76.5,2.34,33,Lucas-King University,CSE120,F,Malaysia
+54.5,3.76,28,"Cardenas, Lawson and Brewer University",CSE276,B,Albania
+86.0,2.33,14,"Fisher, Ball and Coleman University",CSE427,B,Ghana
+53.6,2.72,26,Long-Green University,CSE431,A,Denmark
+50.7,2.58,4,Brown-Peterson University,CSE308,C,Paraguay
+80.8,2.36,29,"Horne, Pacheco and Torres University",CSE229,C,Paraguay
+64.4,3.98,2,Thompson-Blair University,CSE286,D,Estonia
+75.2,2.06,2,Harvey Ltd University,CSE100,D,Cuba
+97.5,2.92,40,"Pierce, Sims and Williams University",CSE491,B,Guatemala
+76.1,3.2,40,"Roberts, Mays and Curry University",CSE247,B,Zimbabwe
+78.6,3.91,38,"Ford, West and Roberts University",CSE425,A,Madagascar
+86.4,2.64,12,Bass-Bowman University,CSE472,A,Mauritania
+93.7,2.51,33,"Brown, Cole and Serrano University",CSE472,B,Micronesia
+64.1,3.27,9,"Rivas, Thomas and Nixon University",CSE277,F,Nauru
+75.9,3.84,22,Luna-Horton University,CSE130,D,Heard Island and McDonald Islands
+90.0,2.53,9,Reed Ltd University,CSE119,F,Montserrat
+77.5,2.75,33,Woods-Howard University,CSE112,F,Guadeloupe
+71.8,2.37,19,Hoffman LLC University,CSE195,C,Pitcairn Islands
+89.9,2.77,11,"Pope, Webb and Bishop University",CSE130,C,Kazakhstan
+66.0,2.4,28,Vargas Inc University,CSE155,C,Slovakia (Slovak Republic)
+60.4,3.7,29,Munoz-Lee University,CSE107,A,Belize
+55.1,2.13,32,Morrison LLC University,CSE388,B,Sudan
+97.1,2.33,30,Bradshaw-Wolf University,CSE121,D,Sri Lanka
+69.1,3.29,13,Monroe Group University,CSE192,D,Papua New Guinea
+75.0,3.15,10,Guerra-Gibbs University,CSE245,A,Cocos (Keeling) Islands
+58.7,3.66,6,Newman-Collins University,CSE128,C,China
+60.4,3.48,3,"Watson, Lopez and Thompson University",CSE420,C,Poland
+72.3,3.01,3,Long Inc University,CSE126,A,Ukraine
+54.5,3.73,13,"Madden, Cole and West University",CSE291,C,Christmas Island
+97.9,3.68,7,"Nguyen, Allen and Aguilar University",CSE172,A,Central African Republic
+63.9,2.2,24,"Smith, Parker and Thomas University",CSE434,D,Cameroon
+63.3,3.44,4,Vazquez and Sons University,CSE279,B,Albania
+67.2,2.49,12,Riggs-Mcguire University,CSE253,D,Lebanon
+65.8,2.27,28,Neal Inc University,CSE248,D,Egypt
+52.2,2.92,26,Wilson PLC University,CSE252,B,Cocos (Keeling) Islands
+61.7,2.21,35,Phillips Group University,CSE115,F,Peru
+98.6,3.69,16,"Anderson, Fisher and Shelton University",CSE428,F,Ethiopia
+96.8,2.11,26,"Li, Diaz and Tucker University",CSE468,B,American Samoa
+96.7,2.11,19,Huff Group University,CSE144,B,Sao Tome and Principe
+77.7,3.43,8,Martinez-Sanchez University,CSE152,C,Mayotte
+95.7,2.8,26,Harris-Perkins University,CSE277,F,Mozambique
+71.2,3.77,19,Thomas-Clark University,CSE172,A,Swaziland
+81.9,2.65,12,Ruiz and Sons University,CSE435,F,Mali
+79.3,2.36,10,Stanley Ltd University,CSE312,F,Malta
+81.5,3.3,22,Martin-Smith University,CSE174,C,Congo
+78.8,2.82,38,Hickman Inc University,CSE198,C,South Africa
+74.8,3.19,38,Ramsey-Everett University,CSE234,A,Hong Kong
+70.8,3.95,38,Martinez Group University,CSE162,A,Tuvalu
+61.4,3.54,37,Perry LLC University,CSE474,B,Austria
+96.8,2.13,25,Spencer Group University,CSE497,B,Guatemala
+56.1,3.9,7,"Hicks, Hoffman and Simmons University",CSE122,D,Kazakhstan
+74.7,3.33,25,"Hart, Knight and Johnson University",CSE165,D,Reunion
+74.7,2.83,26,Ortiz Ltd University,CSE204,F,Korea
+54.1,2.96,29,"Jones, Figueroa and Brown University",CSE176,D,Georgia
+72.4,2.45,13,Martin-Baxter University,CSE219,C,Romania
+71.6,3.17,2,"Rose, Walker and Phillips University",CSE399,C,Albania
+63.9,3.09,0,Wilson LLC University,CSE329,D,Mauritius
+53.9,3.05,34,Fox PLC University,CSE285,B,Portugal
+89.0,2.54,2,"Schmidt, Nolan and Smith University",CSE323,F,Myanmar
+61.2,3.64,32,Snyder LLC University,CSE262,B,Christmas Island
+81.1,3.12,25,"Flores, Hernandez and Harris University",CSE175,A,Burundi
+92.1,2.87,38,Jones-Odom University,CSE212,C,Denmark
+89.9,2.77,6,Cross LLC University,CSE419,B,Chad
+96.3,2.71,35,"Flowers, Wilson and Smith University",CSE150,D,Hungary
+50.9,2.35,35,Bishop-Bishop University,CSE385,B,Sweden
+92.7,3.34,29,Powell-Watson University,CSE327,C,Tunisia
+91.1,2.69,14,"Phelps, Prince and Davis University",CSE247,F,New Zealand
+75.8,2.9,4,"Garcia, Jones and Smith University",CSE112,B,Turkmenistan
+63.5,2.59,26,"Arnold, Brewer and Jones University",CSE466,B,Russian Federation
+90.4,3.59,38,Richardson-Hudson University,CSE207,A,Hong Kong
+83.9,2.28,6,Berry-Boone University,CSE103,F,Canada
+93.6,3.52,14,Williams-Lewis University,CSE268,F,Chad
+50.2,2.57,33,Turner-Miller University,CSE374,F,Nicaragua
+98.5,3.83,29,Ingram-Nelson University,CSE324,C,Kenya
+64.2,3.2,0,Holt-Peterson University,CSE274,B,Monaco
+59.2,2.23,7,Fowler and Sons University,CSE326,B,Slovakia (Slovak Republic)
+71.9,2.53,3,Ware Group University,CSE215,F,Ireland
+82.5,3.48,3,"Rice, Long and Tran University",CSE275,D,Taiwan
+63.6,3.98,14,Smith-Brown University,CSE179,A,South Georgia and the South Sandwich Islands
+72.0,2.92,34,Graham-Carter University,CSE154,A,Jamaica
+53.5,2.79,9,"Phillips, Hunt and Ramos University",CSE237,F,Greenland
+64.7,3.63,17,Hurst-Hunter University,CSE448,D,Singapore
+53.2,3.85,37,Griffin-Anderson University,CSE254,D,Lebanon
+69.6,2.16,13,Dunn and Sons University,CSE156,C,Indonesia
+57.4,3.86,5,Hernandez PLC University,CSE356,A,Afghanistan
+62.1,3.16,15,"Spencer, Keith and Sanchez University",CSE289,D,Madagascar
+95.6,3.68,29,"Gardner, Patterson and Wong University",CSE353,B,Dominican Republic
+65.7,3.3,14,"Rollins, Anderson and Williams University",CSE497,C,Saint Martin
+61.2,2.02,8,Bush Inc University,CSE419,C,Sierra Leone
+91.9,3.92,11,"Phillips, Reeves and Miller University",CSE423,A,Greenland
+53.7,2.64,17,Medina-Frank University,CSE488,F,China
+69.7,2.61,27,"Johnson, Hurley and Weiss University",CSE367,B,Bolivia
+94.4,2.65,24,"King, Evans and Sosa University",CSE122,B,Burkina Faso
+56.8,2.29,2,"Davis, Gentry and White University",CSE314,C,Brazil
+97.0,3.89,39,"Gutierrez, Thomas and Green University",CSE296,B,Nicaragua
+72.9,3.48,14,"Holmes, Leach and Casey University",CSE177,F,Tanzania
+66.6,3.46,25,"Carter, Williams and King University",CSE263,D,Trinidad and Tobago
+66.8,3.81,40,Henderson-Green University,CSE213,B,Syrian Arab Republic
+98.2,3.43,2,Morrow-Meza University,CSE289,A,Moldova
+78.8,2.64,2,Hughes Inc University,CSE127,C,Cuba
+84.3,3.99,28,Yu and Sons University,CSE462,B,Haiti
+55.4,3.1,11,Cortez-Campbell University,CSE394,D,Malaysia
+79.5,2.8,19,"Phelps, Jenkins and Johnston University",CSE487,C,Kazakhstan
+91.5,2.57,21,Price-Foster University,CSE222,B,Congo
+96.8,2.82,29,Davenport-Davis University,CSE488,D,Colombia
+76.2,2.39,26,"Gallagher, Aguilar and Williams University",CSE282,F,Russian Federation
+83.5,3.39,12,Washington and Sons University,CSE209,F,Austria
+65.6,3.39,18,Turner-Smith University,CSE249,B,Bulgaria
+88.8,3.35,26,Ford-Robinson University,CSE236,A,Indonesia
+67.1,2.86,34,"Brown, Hess and Russell University",CSE264,D,Cocos (Keeling) Islands
+66.3,3.39,27,Cruz PLC University,CSE126,F,Benin
+58.6,3.84,20,Jones-Wilkinson University,CSE338,C,Benin
+67.7,2.87,7,Moses LLC University,CSE177,F,Heard Island and McDonald Islands
+73.9,2.31,38,Martin-Sandoval University,CSE477,A,Kiribati
+65.2,3.99,1,Cole-Ballard University,CSE433,F,Cape Verde
+73.6,3.4,2,Bryant-Anderson University,CSE152,B,Svalbard & Jan Mayen Islands
+50.6,3.0,19,Bush-Smith University,CSE127,C,Serbia
+69.2,2.5,20,Mitchell-Martin University,CSE260,C,Israel
+64.1,2.83,2,Thomas LLC University,CSE193,B,Nicaragua
+60.7,2.97,35,Coleman Group University,CSE476,F,Holy See (Vatican City State)
+57.0,2.88,3,"Moore, Miller and Snyder University",CSE465,F,Angola
+67.7,3.36,5,Bowman Inc University,CSE331,D,Belize
+87.1,2.12,30,Larson Ltd University,CSE352,B,Martinique
+85.1,2.43,35,Santiago-Chavez University,CSE295,D,Azerbaijan
+82.8,2.17,36,"Walker, Knight and Garcia University",CSE242,A,Moldova
+80.7,3.43,14,"Cross, Nguyen and Perry University",CSE242,A,Tajikistan
+81.0,3.28,17,Williams-Mendoza University,CSE356,F,Congo
+97.4,2.23,5,Torres Group University,CSE146,C,Fiji
+62.9,3.18,31,Ross Ltd University,CSE328,A,United Kingdom
+79.6,3.57,28,"Holt, Richardson and Lopez University",CSE408,D,Romania
+62.8,3.93,14,Johnson PLC University,CSE170,D,Saint Barthelemy
+50.3,2.88,29,Meadows Group University,CSE124,B,Cape Verde
+82.4,3.6,29,Schultz Inc University,CSE216,C,Bulgaria
+59.1,2.29,34,Parks Inc University,CSE447,B,Western Sahara
+97.9,2.71,20,Cortez-Boyd University,CSE210,A,Guadeloupe
+67.0,3.01,19,Stewart Inc University,CSE180,A,Montenegro
+66.3,3.53,28,Gillespie Inc University,CSE293,A,Uganda
+70.0,3.41,38,Daniels-Ortiz University,CSE246,C,Estonia
+61.4,3.27,36,Morris-Campbell University,CSE115,A,Mali
+67.2,3.97,18,Moody-Cruz University,CSE426,F,Maldives
+81.1,2.96,16,"Young, Smith and Stephens University",CSE135,C,Paraguay
+83.8,2.29,31,Miller and Sons University,CSE421,D,Niue
+74.1,2.06,39,Smith Inc University,CSE299,A,Sweden
+71.3,2.37,10,Smith-Oneal University,CSE281,A,Cape Verde
+79.6,2.1,6,Chavez PLC University,CSE409,F,Equatorial Guinea
+77.5,2.88,10,"Andrews, Rivera and Crawford University",CSE197,B,Trinidad and Tobago
+79.0,3.12,1,Anthony-Ortiz University,CSE447,B,Belgium
+75.5,3.33,19,Garcia Inc University,CSE150,B,Nepal
+65.6,2.59,27,Tate-Williams University,CSE222,D,Puerto Rico
+51.0,3.07,3,Hinton-Barrera University,CSE237,C,Cape Verde
+56.9,4.0,0,"Thompson, Knox and Costa University",CSE151,A,Bahrain
+71.4,2.02,3,"Gonzalez, Jennings and Davis University",CSE321,F,Somalia
+60.6,2.2,20,"Williams, Wise and Pena University",CSE310,A,Ukraine
+74.7,2.03,16,Beard Group University,CSE137,D,Netherlands Antilles
+82.5,2.69,36,"Smith, Grant and Anderson University",CSE113,A,Uzbekistan
+64.3,2.61,27,Leblanc-Black University,CSE194,B,Tokelau
+98.6,2.66,24,Rhodes Inc University,CSE246,A,Poland
+97.2,3.55,30,"Peters, Wood and Ward University",CSE284,A,Somalia
+86.9,2.73,15,Morris Ltd University,CSE345,D,Niue
+63.7,3.66,5,Walters Group University,CSE274,B,Cote d'Ivoire
+53.0,2.34,39,Santos-Reed University,CSE177,A,Tokelau
+55.4,2.79,25,"Joseph, Mora and Wallace University",CSE122,A,Singapore
+54.6,3.2,35,"Gutierrez, Jackson and Freeman University",CSE241,C,New Zealand
+74.7,2.94,17,Vargas Ltd University,CSE390,B,Vietnam
+64.7,3.59,15,Brock Group University,CSE307,C,Croatia
+95.7,3.93,6,Roman Ltd University,CSE116,F,Yemen
+73.9,2.5,34,"Green, Bird and Hamilton University",CSE338,F,Nepal
+100.0,3.56,23,"Williams, Johnson and Rose University",CSE471,A,Uzbekistan
+65.7,3.25,32,Spencer-Cooper University,CSE302,F,Belarus
+99.6,3.04,27,"Hopkins, Shelton and Kirk University",CSE360,B,Bahrain
+98.4,2.32,27,"Chavez, Donovan and Lewis University",CSE323,B,Pakistan
+64.8,3.24,9,Nichols PLC University,CSE440,C,Mongolia
+68.0,2.26,29,Wilson Ltd University,CSE373,B,Cuba
+61.5,2.29,36,Thomas Ltd University,CSE465,C,Ecuador
+50.3,3.15,35,"Anderson, Washington and Gonzalez University",CSE498,C,Bermuda
+58.2,3.19,8,Macias Group University,CSE237,B,Belgium
+80.8,3.34,23,Medina-Hoffman University,CSE394,B,Tuvalu
+66.3,3.43,9,Calderon Ltd University,CSE234,F,Morocco
+54.4,3.93,24,"Gordon, Garza and Hall University",CSE154,D,Tuvalu
+61.5,3.56,14,"Willis, Nelson and Lewis University",CSE312,F,Tonga
+86.7,3.46,9,"Johnson, Rush and Kelley University",CSE426,D,Bahrain
+79.8,2.21,13,Harris-Martinez University,CSE223,C,Switzerland
+69.8,3.86,2,Russo-Holmes University,CSE414,C,Namibia
+93.8,3.03,33,Stone Group University,CSE228,A,Yemen
+54.5,3.07,22,Nelson-Welch University,CSE455,D,Guernsey
+65.6,3.85,6,"Phillips, Salazar and Rodriguez University",CSE171,A,Togo
+61.1,2.76,2,Hunt Group University,CSE318,F,Malawi
+64.8,4.0,10,Hurley Ltd University,CSE177,D,United States Virgin Islands
+87.9,2.11,4,"Moreno, Sawyer and Hughes University",CSE333,B,United Kingdom
+81.7,3.03,13,Murphy-Lee University,CSE189,D,Lithuania
+75.4,2.83,12,King-Huber University,CSE378,D,Lesotho
+93.5,3.73,37,"Stein, Johnson and Mendez University",CSE241,A,Saudi Arabia
+58.2,2.4,3,"Fritz, Lane and Hooper University",CSE145,D,Bolivia
+71.7,2.03,0,"Alexander, Lowery and Hamilton University",CSE476,A,Italy
+71.5,3.36,19,Weeks PLC University,CSE200,D,Spain
+51.7,3.36,34,Taylor LLC University,CSE485,C,Argentina
+94.9,3.5,17,Brown PLC University,CSE105,D,Liechtenstein
+92.1,2.91,4,Moss-Wagner University,CSE496,F,Sweden
+54.3,2.25,20,Jimenez Inc University,CSE201,B,Brunei Darussalam
+74.6,2.49,39,Williams and Sons University,CSE232,F,Dominican Republic
+67.5,2.41,19,Porter-Boyd University,CSE350,B,Svalbard & Jan Mayen Islands
+95.4,3.85,40,"Garrett, Collins and Keith University",CSE296,A,Mozambique
+51.6,3.35,4,"Williams, Higgins and Robertson University",CSE364,F,Turkmenistan
+70.3,2.75,14,"Miller, Gross and Colon University",CSE303,C,Solomon Islands
+65.8,3.84,1,"Lucas, Watson and Sanders University",CSE477,F,Norway
+57.2,2.35,36,Cruz Inc University,CSE383,C,United States of America
+86.6,3.56,33,"Ross, Grant and Hays University",CSE432,B,Bangladesh
+93.3,3.39,34,Conner Inc University,CSE353,B,Senegal
+61.1,2.35,13,Scott Group University,CSE424,C,United Arab Emirates
+78.8,2.35,24,James LLC University,CSE324,A,Lesotho
+65.1,3.49,5,"Armstrong, Davis and Perez University",CSE212,A,Russian Federation
+81.3,2.36,34,"Wall, Gonzales and Gibson University",CSE344,B,Palestinian Territory
+93.9,3.17,1,"Little, Shepherd and Lyons University",CSE124,D,Cyprus
+64.7,3.65,7,Williams Inc University,CSE181,C,Suriname
+63.1,2.58,19,Green-Mathews University,CSE260,F,Poland
+50.3,2.55,3,"Reyes, Johnson and Garcia University",CSE141,D,Kyrgyz Republic
+64.9,3.15,36,"Mcpherson, Harvey and Warren University",CSE493,C,Mali
+65.4,2.68,39,Smith-Santiago University,CSE472,D,Saint Martin
+88.1,2.78,39,Green-Graves University,CSE172,A,French Polynesia
+73.2,3.34,19,"Russell, Smith and Baker University",CSE453,A,Northern Mariana Islands
+84.3,2.51,34,Williams Group University,CSE168,B,Montenegro
+74.2,3.85,29,Chapman LLC University,CSE128,C,Malaysia
+55.5,3.67,39,Johnson LLC University,CSE119,B,Christmas Island
+94.3,3.93,35,Rodriguez and Sons University,CSE381,D,San Marino
+76.5,3.91,2,White Inc University,CSE238,C,Pakistan
+82.2,3.46,35,George LLC University,CSE280,A,Seychelles
+81.3,3.0,25,"Welch, Juarez and Johnson University",CSE215,B,Isle of Man
+52.0,2.53,11,"Pierce, Anderson and Martin University",CSE151,A,Guam
+69.3,3.75,26,Reynolds-Wong University,CSE188,D,Croatia
+90.6,3.89,34,Navarro-Dorsey University,CSE480,F,Latvia
+98.0,2.01,23,Newman-Lawrence University,CSE135,D,Namibia
+62.4,3.08,39,Moore-Randall University,CSE494,F,Taiwan
+75.9,2.4,13,"Wilson, Booth and Gomez University",CSE116,B,Martinique
+64.0,2.46,16,"Kelley, Barber and Morgan University",CSE177,B,Argentina
+60.5,3.34,7,"Evans, Gallagher and Christensen University",CSE431,A,Solomon Islands
+70.9,3.33,23,Rogers-Green University,CSE281,C,Zimbabwe
+62.8,2.75,8,Guerrero PLC University,CSE470,A,Belgium
+91.8,3.33,1,Nunez LLC University,CSE168,C,Nauru
+93.8,2.05,2,Bray-Ryan University,CSE192,B,Libyan Arab Jamahiriya
+64.8,3.06,11,Jordan-Smith University,CSE341,D,Kyrgyz Republic
+56.2,2.19,23,"Murray, Taylor and Mccarthy University",CSE283,D,Saint Barthelemy
+77.4,3.11,8,"Sutton, Johnson and Gould University",CSE260,F,Trinidad and Tobago
+80.3,3.27,12,Page-Alexander University,CSE280,D,Kazakhstan
+77.0,2.88,39,Frazier Inc University,CSE335,F,Seychelles
+51.0,3.39,12,"Harris, Kidd and Gardner University",CSE176,F,Angola
+69.2,3.21,34,Hawkins-Dominguez University,CSE162,C,Montenegro
+91.1,2.81,14,Levy LLC University,CSE196,B,Guernsey
+90.4,2.17,21,Williams Inc University,CSE187,D,China
+64.4,3.67,9,Martinez-Vargas University,CSE323,F,Slovakia (Slovak Republic)
+58.3,2.3,16,Davis LLC University,CSE120,B,Honduras
+59.9,2.22,20,"Johnston, Moore and Pope University",CSE225,F,Pakistan
+55.4,3.22,19,"Alvarado, Michael and Carrillo University",CSE137,D,Iran
+85.8,3.71,31,"Kelley, Williams and Mueller University",CSE248,F,Tajikistan
+74.0,3.72,37,"Ayala, Patel and Lopez University",CSE420,F,Mozambique
+98.1,3.39,26,Lewis-Martin University,CSE175,A,Aruba
+98.5,2.72,21,Travis PLC University,CSE255,A,Heard Island and McDonald Islands
+68.5,2.9,23,Miller-Chan University,CSE280,B,Afghanistan
+84.7,2.68,37,"Vargas, Zuniga and Keller University",CSE329,B,Peru
+64.9,2.69,9,"Powell, Price and Hernandez University",CSE443,A,Ghana
+94.4,3.92,18,"Porter, Lawson and Ortega University",CSE339,C,Bosnia and Herzegovina
+69.9,3.2,22,"Zuniga, Wright and Montes University",CSE377,F,Western Sahara
+68.9,2.4,26,"Cruz, Brock and Thornton University",CSE203,C,Nicaragua
+53.5,2.17,19,"Hughes, Brown and Perez University",CSE189,A,Bosnia and Herzegovina
+88.1,2.71,3,Mcbride PLC University,CSE466,B,El Salvador
+63.7,3.93,37,"Carter, Adams and Johnson University",CSE239,C,Puerto Rico
+57.2,2.04,4,Higgins LLC University,CSE330,C,Malawi
+94.7,3.02,13,"Gallegos, Morris and Robertson University",CSE447,A,New Caledonia
+84.4,2.65,20,"Garcia, Peterson and Alvarado University",CSE185,D,Vanuatu
+57.8,3.69,40,"Cohen, Weaver and Evans University",CSE304,C,Brazil
+70.5,3.81,19,Henderson Inc University,CSE140,A,Costa Rica
+55.7,2.4,2,"Rojas, Aguilar and Smith University",CSE348,B,British Virgin Islands
+60.7,3.52,19,"Jimenez, Hughes and Simpson University",CSE291,F,North Macedonia
+58.4,3.07,20,"Montgomery, Mata and Espinoza University",CSE327,C,Bahamas
+87.1,2.16,4,Johnson-Kirk University,CSE265,D,Saudi Arabia
+80.3,3.25,17,Wilson and Sons University,CSE355,B,Papua New Guinea
+83.2,3.86,4,Martinez-Bowen University,CSE235,B,United Kingdom
+72.4,2.64,21,"Walker, Gonzalez and Hernandez University",CSE329,C,Turkey
+62.7,3.59,27,Torres-Mcdowell University,CSE484,C,Cote d'Ivoire
+53.5,3.01,9,Key-Taylor University,CSE257,D,Niue
+79.7,2.64,32,"Bryant, Garcia and Meyer University",CSE383,C,Sri Lanka
+52.1,2.31,14,Zhang LLC University,CSE251,B,Madagascar
+50.6,2.34,18,Morgan-Harrington University,CSE476,A,Grenada
+85.9,3.95,15,"Phillips, Cooke and Shaw University",CSE124,D,South Africa
+55.0,3.84,13,"Hatfield, Chan and Harris University",CSE237,D,Oman
+80.4,3.27,34,Garcia Ltd University,CSE101,C,Kazakhstan
+59.9,3.43,40,Miller Inc University,CSE247,F,Angola
+92.5,3.33,17,"Mccarthy, Green and Kim University",CSE296,C,Rwanda
+67.5,3.46,7,Perez Inc University,CSE410,F,British Indian Ocean Territory (Chagos Archipelago)
+97.0,3.82,40,Heath-Mitchell University,CSE359,B,Maldives
+79.1,3.02,2,Hutchinson-Chandler University,CSE150,D,Aruba
+66.9,2.51,3,Herrera and Sons University,CSE248,A,Jamaica
+91.4,2.22,14,Schwartz Group University,CSE266,A,Belize
+96.9,2.19,30,Moore-Owens University,CSE117,D,Fiji
+58.9,3.61,34,"Davis, Madden and Tucker University",CSE233,A,Dominican Republic
+70.7,3.31,9,Smith-Cruz University,CSE456,C,Hong Kong
+94.3,3.7,17,"Woods, Rogers and Nguyen University",CSE229,B,Samoa
+69.9,2.47,29,"Franco, Callahan and Stone University",CSE340,D,Paraguay
+62.8,3.34,18,Reid-Dixon University,CSE136,A,Suriname
+75.3,2.65,16,Ellison and Sons University,CSE474,F,Greece
+84.3,2.88,23,"Torres, Parker and Jensen University",CSE315,F,Djibouti
+55.7,3.71,37,Rios PLC University,CSE491,A,Norway
+83.2,3.21,20,Payne-Mann University,CSE460,C,Lithuania
+58.3,3.86,32,Snyder Group University,CSE412,D,Colombia
+61.9,2.7,23,"Preston, Gallagher and Williams University",CSE135,D,Kenya
+61.3,3.1,0,Perez Group University,CSE385,B,Honduras
+78.0,3.69,37,"Larson, Wilson and Hill University",CSE261,C,Nepal
+70.4,2.56,18,Peterson Inc University,CSE294,D,Montenegro
+60.5,2.67,17,Little PLC University,CSE295,D,Jersey
+85.9,2.63,17,Velasquez-Olsen University,CSE340,B,Madagascar
+73.0,3.69,35,Sawyer-Johnson University,CSE159,D,Guam
+51.0,3.35,6,"Wright, Gray and Cooper University",CSE162,D,Hong Kong
+60.2,3.1,13,Martinez and Sons University,CSE204,C,Lebanon
+89.0,3.76,28,Meyer and Sons University,CSE242,F,French Polynesia
+51.9,3.52,14,Black PLC University,CSE172,C,Vanuatu
+69.7,2.83,34,Wheeler and Sons University,CSE227,D,Finland
+86.4,3.14,31,Dorsey-Clark University,CSE270,D,Svalbard & Jan Mayen Islands
+73.5,3.89,5,Schultz and Sons University,CSE341,F,Uganda
+54.2,2.82,7,Freeman-Anderson University,CSE290,B,Saint Helena
+82.3,3.61,13,Luna and Sons University,CSE417,D,Venezuela
+57.0,2.89,36,Ellis LLC University,CSE441,A,Mauritius
+65.1,2.69,31,"Chen, Acevedo and Caldwell University",CSE429,D,Bangladesh
+55.6,2.17,29,Anderson LLC University,CSE230,D,Portugal
+72.4,3.0,10,Madden-Mata University,CSE256,F,Mongolia
+93.9,2.81,20,"Cordova, Barrett and Johnson University",CSE144,C,United Kingdom
+89.9,2.95,18,"Espinoza, Clark and Owens University",CSE422,B,Nepal
+86.3,2.69,33,Myers-Miller University,CSE492,F,Cameroon
+77.2,2.15,31,"Wilson, Grimes and Galvan University",CSE454,A,Timor-Leste
+73.0,2.33,25,Byrd Group University,CSE139,C,Japan
+91.0,2.83,8,Conner LLC University,CSE493,A,United Arab Emirates
+58.5,2.83,40,Oneal LLC University,CSE228,F,Nauru
+81.5,3.37,25,Walker and Sons University,CSE463,C,Lesotho
+67.1,2.17,40,"Garrett, Oconnor and White University",CSE329,F,Bosnia and Herzegovina
+78.0,3.62,33,"Garcia, Marks and Aguirre University",CSE139,A,Canada
+72.4,3.81,8,"Duncan, Carpenter and Sims University",CSE226,B,Denmark
+74.1,2.41,18,Craig-Evans University,CSE245,B,Antigua and Barbuda
+96.0,3.23,38,Reilly LLC University,CSE334,B,French Southern Territories
+89.7,2.06,33,Harper LLC University,CSE375,A,Romania
+79.1,2.09,31,Martin-Hayes University,CSE345,A,Saint Martin
+89.0,3.13,27,Jackson-Boyd University,CSE282,C,Benin
+75.3,2.21,20,Wallace Ltd University,CSE471,F,Burundi
+99.8,2.07,28,"Doyle, Anderson and Washington University",CSE162,A,Falkland Islands (Malvinas)
+83.1,3.4,38,"Sanchez, Smith and Hall University",CSE418,B,Swaziland
+75.5,3.8,26,Rivera and Sons University,CSE244,D,Madagascar
+52.7,3.36,36,Nichols-Blair University,CSE205,B,Guyana
+99.2,2.25,16,"Erickson, Wright and Jones University",CSE147,A,Northern Mariana Islands
+87.4,2.29,15,Swanson-Mccarthy University,CSE156,D,Philippines
+61.5,2.73,6,Martinez and Sons University,CSE234,C,Myanmar
+77.5,3.63,18,"Booth, Mendoza and Duncan University",CSE437,B,American Samoa
+57.4,3.98,21,Richardson-Glenn University,CSE344,C,Wallis and Futuna
+53.4,3.89,4,"Bullock, Davis and Smith University",CSE166,B,British Virgin Islands
+62.5,2.01,19,Jones-Anderson University,CSE246,D,Northern Mariana Islands
+59.3,2.78,24,"Trujillo, Aguilar and Huber University",CSE480,A,French Southern Territories
+89.7,3.96,34,Mack Inc University,CSE215,B,Fiji
+71.1,2.21,39,"Carpenter, Carlson and Oneal University",CSE204,C,Germany
+97.0,2.6,27,Lopez-Smith University,CSE197,D,Guatemala
+90.0,2.62,22,Taylor-Nunez University,CSE145,A,Cyprus
+68.0,2.82,8,"Sullivan, Scott and Martin University",CSE441,B,Poland
+80.1,3.11,10,Garrett Inc University,CSE187,B,Western Sahara
+84.5,2.11,20,"Oconnell, Strickland and Barrett University",CSE472,D,Angola
+77.9,2.3,25,Perez LLC University,CSE150,D,Samoa
+58.7,2.53,12,"Alexander, Byrd and Donaldson University",CSE425,C,Poland
+89.1,2.51,39,"Davis, Hogan and Lozano University",CSE398,C,Brazil
+98.0,3.77,8,"Brooks, Baird and Walker University",CSE366,C,British Virgin Islands
+62.9,2.63,4,Jefferson-Johnston University,CSE381,F,Swaziland
+99.8,2.9,10,Scott-Vargas University,CSE418,C,Singapore
+83.2,3.25,15,Davis-Crawford University,CSE410,C,Holy See (Vatican City State)
+70.4,2.56,37,Bell Inc University,CSE353,B,Cameroon
+63.9,3.95,26,Berg PLC University,CSE432,F,Czech Republic
+54.7,2.45,23,"Barrera, Arnold and Garcia University",CSE219,C,Micronesia
+50.8,2.38,22,"Sanchez, Bailey and Moore University",CSE214,F,Sierra Leone
+92.7,3.98,10,Fowler and Sons University,CSE363,F,Brazil
+88.2,3.14,17,"Mills, Price and Becker University",CSE484,B,Hungary
+70.5,2.63,33,Oconnor Ltd University,CSE109,F,Marshall Islands
+54.6,2.01,27,Roth Ltd University,CSE135,F,Trinidad and Tobago
+62.7,2.6,6,Bentley-Flores University,CSE293,A,Guinea
+53.7,2.58,4,Malone-Watts University,CSE163,C,Sweden
+98.9,3.38,31,"Williams, Brown and Le University",CSE121,B,Cambodia
+79.4,2.63,31,Mccullough-Underwood University,CSE497,B,Denmark
+57.2,3.98,31,Webb Inc University,CSE479,F,Slovakia (Slovak Republic)
+52.5,3.75,23,"Kelley, Graves and White University",CSE375,F,Russian Federation
+52.5,2.0,27,Jimenez Group University,CSE112,C,Moldova
+95.8,3.9,11,Wood-Anderson University,CSE465,B,Nepal
+54.1,3.04,16,"Lambert, Lee and Oconnell University",CSE229,C,Hong Kong
+97.7,2.66,11,"Benson, Williams and Anderson University",CSE365,D,Eritrea
+89.3,2.27,2,Andrews-Lopez University,CSE178,D,Saint Vincent and the Grenadines
+54.1,2.7,0,"Miller, Frazier and Woods University",CSE185,D,Angola
+84.3,3.83,10,Harrison-Rice University,CSE395,C,Korea
+57.1,2.82,37,Davis Ltd University,CSE216,C,Dominican Republic
+56.1,2.6,34,Roach and Sons University,CSE313,C,Panama
+71.5,3.57,15,Romero Ltd University,CSE173,C,New Caledonia
+71.8,3.15,16,Reed-Mosley University,CSE101,C,Norway
+78.9,3.94,24,"Schmidt, Carrillo and Stone University",CSE325,C,Bosnia and Herzegovina
+80.6,3.29,38,"Brown, Hawkins and Miller University",CSE492,B,Syrian Arab Republic
+66.1,3.66,0,"Watson, Dunn and Hart University",CSE374,D,Guadeloupe
+68.1,2.25,8,Howell-Miles University,CSE114,D,Fiji
+59.4,2.77,2,Thompson PLC University,CSE342,A,Philippines
+74.0,2.37,33,Holmes PLC University,CSE474,D,Greenland
+97.4,3.06,1,Lamb-Malone University,CSE184,C,Sierra Leone
+74.4,2.05,39,Taylor-Rodriguez University,CSE291,B,Nepal
+76.6,3.4,18,"Griffin, Mendoza and Wilson University",CSE270,B,United States Minor Outlying Islands
+69.0,2.14,36,Alexander LLC University,CSE292,A,Italy
+74.6,3.53,5,Brown Inc University,CSE185,C,Tokelau
+94.4,2.31,2,"Evans, Lowery and Brown University",CSE456,C,Western Sahara
+80.9,3.6,4,"Rogers, Gonzalez and Gonzalez University",CSE404,A,Czech Republic
+56.3,2.68,11,Garcia LLC University,CSE144,F,Armenia
+88.6,2.76,25,Foley-Curtis University,CSE249,B,Jamaica
+55.5,3.46,32,"Townsend, Walters and Carlson University",CSE389,A,Panama
+83.5,2.74,9,Cohen-Smith University,CSE409,B,Saint Kitts and Nevis
+59.2,3.48,32,Robinson PLC University,CSE489,D,Ecuador
+62.9,3.16,36,"Ortega, Patel and Alexander University",CSE129,A,Senegal
+54.3,2.89,25,Kelly LLC University,CSE415,D,Bolivia
+50.3,2.49,5,"Henry, Parker and Fisher University",CSE272,B,Montserrat
+85.9,3.28,16,Fisher-English University,CSE495,C,Guinea-Bissau
+53.2,2.5,6,Gomez-Robinson University,CSE201,B,Malaysia
+95.0,2.85,3,"Tyler, White and George University",CSE268,B,Cote d'Ivoire
+81.6,3.2,2,Smith LLC University,CSE193,B,Armenia
+78.2,3.19,20,Montgomery-Turner University,CSE218,F,Bahrain
+54.3,2.57,1,"Dixon, Murray and Cochran University",CSE144,C,United States Minor Outlying Islands
+68.1,3.68,33,"Gomez, Jones and Williams University",CSE361,C,Sudan
+93.1,3.52,1,Barber-Pitts University,CSE371,C,Indonesia
+58.6,2.73,9,Galvan Ltd University,CSE166,B,Sao Tome and Principe
+94.3,2.83,7,Wilson Group University,CSE315,B,Panama
+65.3,3.34,9,Barnes Ltd University,CSE115,D,Algeria
+64.9,2.09,3,"Campbell, Sutton and Dunn University",CSE210,B,Bolivia
+90.4,3.17,37,Daugherty and Sons University,CSE154,D,Niue
+54.1,2.15,7,"Blake, Duke and Fields University",CSE348,F,Iraq
+71.3,3.17,26,"Thompson, Aguilar and Norris University",CSE308,A,Dominican Republic
+94.5,2.69,16,Moss Group University,CSE237,C,Iran
+81.0,2.2,32,Howard-Stevenson University,CSE258,D,Liberia
+83.6,2.36,18,"Johnson, Webb and Higgins University",CSE350,B,Brunei Darussalam
+57.8,3.54,1,"Bowman, Diaz and Walsh University",CSE469,B,Philippines
+66.7,3.39,16,Stone Group University,CSE460,A,Turkey
+55.6,2.47,22,"Kelly, Vazquez and Hanson University",CSE221,F,Guadeloupe
+69.1,3.95,25,Lane Ltd University,CSE208,A,Tuvalu
+79.2,2.6,29,Gardner Inc University,CSE167,A,Congo
+98.4,2.15,23,"Garcia, Holt and Ramirez University",CSE207,F,Australia
+82.3,3.76,17,"Johnson, Jones and Miller University",CSE300,D,Martinique
+86.2,3.13,19,Duffy LLC University,CSE250,B,Azerbaijan
+72.1,3.49,7,Morris LLC University,CSE343,F,Saint Kitts and Nevis
+95.5,3.62,20,"Sanders, Thompson and Williams University",CSE472,C,Malta
+86.0,3.12,25,Jenkins LLC University,CSE359,A,Russian Federation
+66.4,2.25,27,"Tran, Kirby and Perez University",CSE368,F,Dominican Republic
+61.1,2.64,22,Hamilton-Anthony University,CSE384,B,Bermuda
+96.7,3.17,40,"Anderson, Travis and Andersen University",CSE290,F,Antigua and Barbuda
+86.6,3.8,20,"Thomas, Stewart and Davidson University",CSE182,A,Solomon Islands
+84.7,3.77,30,Morse Group University,CSE273,D,Switzerland
+69.4,2.65,0,"Moore, Smith and Cohen University",CSE475,A,North Macedonia
+70.1,2.81,4,"Kennedy, Mclaughlin and Rogers University",CSE328,D,Dominican Republic
+69.0,2.38,18,Murillo and Sons University,CSE185,C,Central African Republic
+66.1,2.7,2,"Bean, Delgado and Hernandez University",CSE324,D,United Kingdom
+63.3,2.83,31,Hobbs-Rivas University,CSE299,C,Burkina Faso
+57.5,3.58,17,Bridges LLC University,CSE312,B,Bermuda
+64.7,2.3,13,"Ashley, Cisneros and Wright University",CSE417,D,Moldova
+84.5,2.68,20,Rivera and Sons University,CSE182,A,Austria
+99.9,3.83,37,Thomas-Williams University,CSE372,F,Belarus
+79.2,2.5,17,Sutton and Sons University,CSE156,A,Bhutan
+67.9,2.18,1,"Mitchell, Young and Turner University",CSE261,B,Heard Island and McDonald Islands
+72.6,3.45,20,Henderson-Stout University,CSE176,D,Spain
+82.6,3.53,15,Williams PLC University,CSE126,B,New Zealand
+52.3,3.51,40,Vasquez LLC University,CSE271,A,Saint Vincent and the Grenadines
+54.9,3.94,34,Delgado and Sons University,CSE260,A,Egypt
+70.7,3.47,36,"Farrell, Mckee and Johnson University",CSE161,B,New Zealand
+96.6,2.57,14,Walker-Hunt University,CSE365,D,Denmark
+67.7,2.52,5,Archer PLC University,CSE141,B,Fiji
+97.3,2.32,39,"Edwards, Freeman and Pruitt University",CSE338,B,Sierra Leone
+71.3,2.85,19,Lawrence Ltd University,CSE486,F,Wallis and Futuna
+95.1,2.85,27,"Vazquez, Johnson and Avery University",CSE443,B,French Polynesia
+96.2,3.11,22,"Williams, Blair and Lewis University",CSE152,C,United Arab Emirates
+84.8,3.49,10,"Baker, Collins and Gonzalez University",CSE444,F,Hungary
+78.5,2.17,31,"Pittman, Bryan and Marsh University",CSE471,B,Cambodia
+82.0,3.71,35,Haney Group University,CSE479,C,Thailand
+62.8,2.07,9,Gilbert-Doyle University,CSE103,F,Tuvalu
+87.6,2.2,10,"Bradley, Goodwin and Johnson University",CSE108,C,Guam
+85.3,3.2,22,Pace-Browning University,CSE409,A,Palestinian Territory
+70.2,3.5,21,"Bates, Williams and Vega University",CSE399,B,Kyrgyz Republic
+91.3,2.51,16,Spencer-Owen University,CSE406,F,Qatar
+68.0,2.67,26,"Washington, Carroll and James University",CSE440,F,Indonesia
+60.0,3.25,23,"Kennedy, Ramirez and Roberson University",CSE378,C,India
+80.0,2.21,36,Terry and Sons University,CSE282,B,Bolivia
+69.6,3.07,29,"Riddle, Alexander and Li University",CSE486,D,Argentina
+66.2,3.85,34,"Moore, King and Edwards University",CSE153,A,British Virgin Islands
+84.0,2.84,24,Monroe-White University,CSE385,F,Andorra
+52.3,3.14,34,"Kemp, Campbell and Blankenship University",CSE462,B,Malta
+82.0,3.07,28,"Davis, Gonzalez and Lynch University",CSE193,B,Austria
+55.2,2.73,40,Wells Inc University,CSE150,B,Norfolk Island
+93.1,2.98,28,Hernandez-Rogers University,CSE347,A,Timor-Leste
+97.6,2.07,13,Harmon-Evans University,CSE230,D,Seychelles
+57.4,3.01,23,Herrera Ltd University,CSE406,B,Austria
+89.3,3.03,21,Thompson-Travis University,CSE464,B,Isle of Man
+74.5,3.3,2,Crosby-Bryan University,CSE317,B,Ethiopia
+56.2,3.97,16,Diaz and Sons University,CSE106,B,Iraq
+60.9,2.58,6,Oliver-Santos University,CSE384,B,Cook Islands
+70.7,2.16,15,Wallace Inc University,CSE249,A,Netherlands Antilles
+84.9,3.31,14,"Benson, Farley and Short University",CSE179,F,Somalia
+67.9,2.52,31,Davis-Brown University,CSE266,C,Moldova
+80.4,3.8,14,Huynh-Byrd University,CSE268,C,China
+50.1,3.72,39,Jones Ltd University,CSE359,C,Reunion
+54.8,3.01,37,Howell LLC University,CSE246,C,Bosnia and Herzegovina
+63.4,3.47,27,"Reid, Jimenez and Jones University",CSE236,F,Montenegro
+99.5,2.47,23,Moore Group University,CSE119,D,New Caledonia
+65.5,3.92,29,Edwards Inc University,CSE364,C,Mayotte
+78.7,2.93,0,Armstrong-Ware University,CSE341,B,Saudi Arabia
+51.7,2.02,20,Terry Ltd University,CSE446,C,Slovenia
+72.7,3.15,7,Morgan-Davidson University,CSE169,F,Guam
+88.6,2.26,38,Turner-Harris University,CSE354,C,Palau
+70.1,2.68,15,"Bowers, Davis and Franklin University",CSE472,D,Northern Mariana Islands
+93.1,3.98,2,Phillips-Welch University,CSE102,D,Libyan Arab Jamahiriya
+65.3,2.82,25,Cole-Gillespie University,CSE414,C,Luxembourg
+70.7,3.16,31,"Leonard, Rose and Rice University",CSE204,A,Cambodia
+83.1,3.15,28,"Ramirez, Lamb and Rojas University",CSE458,B,Argentina
+70.1,2.13,11,Lambert-Parks University,CSE221,D,Kyrgyz Republic
+82.9,3.64,13,"Love, Mccall and Taylor University",CSE279,F,Tanzania
+60.9,2.58,28,Marks and Sons University,CSE417,F,Dominica
+69.3,2.69,14,"Rice, Gillespie and Norman University",CSE363,A,Vanuatu
+59.0,2.3,13,"Glover, Williams and Garrison University",CSE299,B,Korea
+83.7,3.82,11,"Robinson, Sweeney and Adams University",CSE280,C,Dominican Republic
+50.0,3.42,21,Barrera-Cox University,CSE368,D,Slovenia
+76.1,3.17,9,"Hendricks, Fowler and Gordon University",CSE118,C,Palau
+53.0,3.18,15,"Dixon, Garcia and Villegas University",CSE430,C,Belize
+95.0,3.9,25,Hamilton PLC University,CSE201,B,Russian Federation
+96.8,2.19,13,"Murphy, Fuller and Mcgrath University",CSE285,B,Bhutan
+74.6,3.31,16,Powers-King University,CSE328,C,Vanuatu
+97.6,3.61,23,Gallagher-Bates University,CSE344,C,Guernsey
+78.5,2.54,9,Armstrong-Lee University,CSE138,F,Uganda
+70.1,3.91,34,"Wade, Dean and Sanchez University",CSE497,B,Nauru
+72.3,2.62,32,Shannon Ltd University,CSE339,A,Seychelles
+86.4,2.71,17,Garcia-Martin University,CSE357,C,United States of America
+74.0,3.54,13,Molina and Sons University,CSE377,C,Indonesia
+53.0,3.97,7,Mcmillan LLC University,CSE218,C,Macao
+78.4,2.09,4,Li-Reeves University,CSE231,F,Falkland Islands (Malvinas)
+69.6,3.37,26,Parker and Sons University,CSE311,B,American Samoa
+53.0,2.84,23,Campbell-Martinez University,CSE245,D,India
+51.3,2.01,38,Thompson-Wong University,CSE129,D,Uganda
+70.5,3.52,40,Armstrong-Reed University,CSE225,B,Cook Islands
+56.1,2.88,24,Oliver Group University,CSE407,F,Morocco
+88.4,3.86,15,Thompson-Johnson University,CSE454,B,Sao Tome and Principe
+63.8,2.99,12,"Schroeder, Bradford and Henry University",CSE421,F,Fiji
+99.0,2.89,18,"Kennedy, Wallace and Shaw University",CSE355,F,Greenland
+78.8,3.43,14,"Stewart, Herrera and Martin University",CSE377,A,Burkina Faso
+71.1,2.06,34,"Berry, Meyer and Gross University",CSE128,C,Burundi
+99.3,2.5,30,Fowler-Stevens University,CSE193,D,Niue
+67.6,2.36,20,Morris-Mcclure University,CSE436,A,Trinidad and Tobago
+60.5,3.7,32,Moore LLC University,CSE214,F,India
+91.6,3.87,28,Gutierrez-Reed University,CSE242,D,Zambia
+71.7,3.53,38,"Freeman, Rollins and Crawford University",CSE159,F,Micronesia
+87.2,2.55,24,"Davenport, Carlson and Liu University",CSE184,F,Lebanon
+54.6,3.53,38,"Vega, Dixon and Lewis University",CSE487,D,Burundi
+72.8,2.11,16,Guzman-Thomas University,CSE456,B,Faroe Islands
+83.2,2.83,18,Mitchell PLC University,CSE469,D,Cocos (Keeling) Islands
+63.5,2.86,32,Holland Group University,CSE387,D,Norfolk Island
+99.3,3.61,32,"Martinez, Oliver and Galvan University",CSE223,A,Antigua and Barbuda
+89.1,2.83,30,"Jackson, Harrington and Black University",CSE147,F,Andorra
+54.8,3.99,7,Smith-Green University,CSE447,C,North Macedonia
+77.9,3.47,20,Mcdaniel-Hunt University,CSE308,B,South Georgia and the South Sandwich Islands
+76.4,2.82,13,White Ltd University,CSE488,D,Solomon Islands
+59.9,3.22,36,Henderson-Owen University,CSE327,A,Syrian Arab Republic
+81.1,3.88,18,Ward-Walsh University,CSE127,B,Korea
+74.5,2.67,1,"Odonnell, Rodriguez and Miller University",CSE376,B,Svalbard & Jan Mayen Islands
+78.9,3.15,5,Orr-Smith University,CSE453,F,Dominican Republic
+74.4,2.54,2,"Meyer, Moore and Pierce University",CSE132,C,Nepal
+85.2,3.38,13,Gomez Inc University,CSE363,B,Lao People's Democratic Republic
+93.0,3.43,10,Pittman-Russell University,CSE334,B,Maldives
+93.8,2.0,21,Newton PLC University,CSE325,B,Solomon Islands
+89.3,3.96,10,Gray-Ray University,CSE327,D,Colombia
+59.5,3.52,33,Thomas PLC University,CSE335,D,Bahrain
+93.5,2.68,9,Taylor Inc University,CSE279,D,Russian Federation

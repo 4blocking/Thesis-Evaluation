@@ -1,0 +1,134 @@
+{
+  "query_1": {
+    "query": "fetch data sources related to economics sector",
+    "datasets": ["4.csv"]
+  },
+  "query_2": {
+    "query": "fetch data sources related to trading sector",
+    "datasets": ["3.csv"]
+  },
+  "query_3": {
+    "query": "fetch data sources about stock market or trading",
+    "datasets": ["3.csv"]
+  },
+  "query_4": {
+    "query": "fetch data sources related to economy and/or trading sectors",
+    "datasets": ["3.csv","4.csv"]
+  },
+  "query_5": {
+    "query": "fetch data sources related to real estate sector",
+    "datasets": ["1.csv"]
+  },
+  "query_6": {
+    "query": "fetch data sources related to automotive sector",
+    "datasets": ["2.csv"]
+  },
+  "query_7": {
+    "query": "fetch data sources related to sales of any kind",
+    "datasets": ["1.csv","8.csv","2.csv"]
+  },
+  "query_8": {
+    "query": "fetch data sources related to biology",
+    "datasets": ["6.json"]
+  },
+  "query_9": {
+    "query": "fetch data sources related to healthcare sector",
+    "datasets": ["7.csv"]
+  },
+  "query_10": {
+    "query": "fetch data sources related to tech industry sector",
+    "datasets": ["10.csv"]
+  },
+  "query_11": {
+    "query": "fetch data sources related to E-commerce sector",
+    "datasets": ["8.csv"]
+  },
+  "query_12": {
+    "query": "fetch data sources related to retail sector",
+    "datasets": ["8.csv","2.csv"]
+  },
+  "query_13": {
+    "query": "fetch data sources related to space or environmental sector",
+    "datasets": ["5.csv"]
+  },
+  "query_14": {
+    "query": "fetch data sources related to economy and healthcare",
+    "datasets": ["7.csv","4.csv"]
+  },
+  "query_15": {
+    "query": "fetch data sources related to automotive and tech industry",
+    "datasets": ["2.csv","10.csv"]
+  },
+  "query_16": {
+    "query": "show data related to real estate and inflation trends",
+    "datasets": ["1.csv","4.csv"]
+  },
+  "query_17": {
+    "query": "which data sources relate to public health and education",
+    "datasets": ["7.csv","9.json"]
+  },
+  "query_18": {
+    "query": "get data on vehicle information",
+    "datasets": ["2.csv"]
+  },
+  "query_19": {
+    "query": "data on pandemic or virus outbreaks",
+    "datasets": ["7.csv"]
+  },
+  "query_20": {
+    "query": "show datasets with student performance",
+    "datasets": ["9.json"]
+  },
+  "query_21": {
+    "query": "retrieve product ranking or sales popularity",
+    "datasets": ["8.csv"]
+  },
+  "query_22": {
+    "query": "sources about environmental hazards",
+    "datasets": ["5.csv"]
+  },
+  "query_23": {
+    "query": "any files related to nature or plants",
+    "datasets": ["6.json"]
+  },
+  "query_24": {
+    "query": "sources with job or salary information",
+    "datasets": ["10.csv"]
+  },
+  "query_25": {
+    "query": "data on consumer preferences",
+    "datasets": ["8.csv"]
+  },
+  "query_26": {
+    "query": "fetch data sources about ocean biodiversity",
+    "datasets": []
+  },
+  "query_27": {
+    "query": "any datasets on cryptocurrency mining",
+    "datasets": []
+  },
+  "query_28": {
+    "query": "show data about fashion trends",
+    "datasets": []
+  },
+  "query_29": {
+    "query": "fetch sources related to plumbing",
+    "datasets": []
+  },
+  "query_30": {
+    "query": "fetch data sources related to consumer behavior and online shopping",
+    "datasets": ["8.csv"]
+  },
+  "query_31": {
+    "query": "fetch sources related to environmental hazards or public health",
+    "datasets": ["5.csv", "7.csv"]
+  },
+  "query_32": {
+    "query": "fetch economic and/or technological sector datasets",
+    "datasets": ["4.csv", "10.csv"]
+  },
+  "query_33": {
+    "query": "get data sources with indicators on education and/or consumer preferences",
+    "datasets": ["9.json", "8.csv"]
+  }
+}

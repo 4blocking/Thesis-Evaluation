@@ -1,0 +1,3001 @@
+pesticide_use,region,plant_height_cm,soil_ph,species,soil_type,crop_rotation,canopy_cover_percent
+Moderate,Japan,162.3,6.26,Glycine max,Peat,No,20.3
+High,Luxembourg,208.0,5.53,Glycine max,Peat,No,89.5
+Moderate,Gambia,173.5,7.46,Zea mays,Silt,Yes,75.4
+High,Mauritius,201.0,7.12,Zea mays,Clay,No,11.5
+None,Lesotho,229.9,5.21,Glycine max,Peat,Yes,6.6
+Low,Norfolk Island,94.0,7.56,Oryza sativa,Sand,No,86.0
+Low,Martinique,81.5,5.4,Oryza sativa,Peat,No,78.1
+Moderate,Estonia,141.3,5.27,Oryza sativa,Sand,Yes,20.6
+Low,Fiji,215.7,8.16,Oryza sativa,Loam,No,11.6
+None,Belgium,235.5,8.03,Oryza sativa,Silt,Yes,48.5
+None,Greenland,237.2,4.51,Glycine max,Clay,No,22.0
+Low,Syrian Arab Republic,49.0,7.19,Zea mays,Loam,No,91.0
+None,Liberia,103.9,7.13,Zea mays,Sand,No,87.5
+None,Tonga,177.9,5.7,Glycine max,Loam,No,79.3
+High,Finland,100.1,6.4,Zea mays,Sand,Yes,2.4
+High,Luxembourg,73.4,6.99,Triticum aestivum,Sand,Yes,85.1
+Moderate,Monaco,105.3,5.94,Zea mays,Peat,Yes,15.7
+Moderate,Tuvalu,161.9,5.71,Glycine max,Sand,No,85.8
+None,Andorra,95.2,5.42,Glycine max,Loam,No,33.2
+Low,United Arab Emirates,94.5,8.28,Glycine max,Loam,No,80.6
+Low,Saudi Arabia,237.9,6.45,Oryza sativa,Sand,No,71.5
+Moderate,Saint Martin,41.2,5.68,Zea mays,Clay,Yes,61.4
+High,Armenia,26.6,5.16,Triticum aestivum,Loam,Yes,24.7
+Moderate,Ukraine,121.5,6.87,Oryza sativa,Loam,Yes,7.3
+Moderate,Norfolk Island,191.9,6.2,Zea mays,Peat,No,94.7
+None,French Guiana,91.2,5.3,Oryza sativa,Silt,Yes,15.3
+Moderate,Luxembourg,12.3,7.96,Triticum aestivum,Loam,Yes,48.5
+Low,Swaziland,240.9,6.63,Oryza sativa,Clay,Yes,80.5
+Moderate,Malaysia,99.0,5.51,Glycine max,Silt,No,10.5
+High,Saint Martin,215.0,4.84,Glycine max,Sand,Yes,72.8
+Low,Ethiopia,203.1,4.84,Triticum aestivum,Sand,No,40.0
+None,Norfolk Island,47.0,7.07,Glycine max,Clay,No,18.7
+Moderate,Syrian Arab Republic,73.3,7.86,Triticum aestivum,Peat,Yes,46.1
+None,Armenia,139.8,8.38,Glycine max,Clay,Yes,39.4
+None,Philippines,36.7,7.98,Zea mays,Silt,Yes,87.0
+None,Moldova,211.5,5.95,Oryza sativa,Clay,No,26.2
+High,Qatar,34.2,5.91,Oryza sativa,Clay,Yes,44.1
+High,Tajikistan,201.7,5.42,Oryza sativa,Clay,Yes,12.3
+Low,Suriname,172.0,6.44,Oryza sativa,Silt,Yes,18.3
+High,Montserrat,29.6,4.72,Zea mays,Silt,No,80.2
+High,Portugal,137.4,4.69,Glycine max,Clay,Yes,23.7
+High,China,23.9,7.24,Glycine max,Peat,Yes,5.1
+High,Saint Pierre and Miquelon,211.0,5.49,Triticum aestivum,Sand,Yes,73.1
+Moderate,Maldives,17.1,5.68,Glycine max,Peat,No,10.3
+High,Faroe Islands,24.0,5.15,Zea mays,Loam,No,11.4
+Low,American Samoa,143.1,7.26,Glycine max,Peat,Yes,95.2
+Low,Mauritius,170.2,4.93,Glycine max,Sand,No,62.3
+Low,Slovakia (Slovak Republic),84.5,5.11,Oryza sativa,Silt,Yes,4.9
+Low,Gibraltar,174.6,5.3,Zea mays,Sand,No,87.8
+Moderate,Belgium,178.3,7.17,Glycine max,Silt,No,77.9
+Low,Bosnia and Herzegovina,171.6,5.57,Triticum aestivum,Loam,Yes,80.7
+Moderate,Jordan,247.9,5.59,Triticum aestivum,Sand,No,66.0
+Low,Costa Rica,228.4,6.45,Zea mays,Loam,No,28.4
+Low,Cambodia,185.1,8.34,Zea mays,Sand,No,71.3
+High,Iceland,40.0,5.58,Glycine max,Sand,No,63.3
+Moderate,Austria,147.0,5.48,Glycine max,Sand,No,84.4
+High,North Macedonia,59.8,4.52,Zea mays,Peat,No,29.5
+Low,Congo,203.5,6.06,Oryza sativa,Silt,No,75.3
+High,Finland,233.5,5.48,Glycine max,Sand,Yes,12.4
+Moderate,Ecuador,27.6,5.14,Zea mays,Peat,Yes,69.0
+None,Palestinian Territory,45.2,5.19,Triticum aestivum,Clay,Yes,3.6
+Moderate,Sri Lanka,225.5,6.01,Zea mays,Silt,Yes,13.6
+High,Saint Lucia,231.4,7.65,Triticum aestivum,Peat,No,86.0
+Moderate,Brunei Darussalam,73.1,5.66,Triticum aestivum,Peat,No,1.2
+High,Niue,142.6,7.2,Oryza sativa,Peat,Yes,59.2
+Low,Myanmar,115.7,8.4,Triticum aestivum,Sand,No,48.0
+None,Georgia,49.8,7.06,Zea mays,Sand,Yes,12.9
+Low,Pakistan,16.1,5.03,Triticum aestivum,Silt,Yes,72.0
+Moderate,Poland,19.0,5.37,Triticum aestivum,Loam,No,73.3
+Moderate,Guinea,204.7,7.77,Triticum aestivum,Peat,Yes,20.6
+High,Saint Vincent and the Grenadines,45.4,5.87,Zea mays,Clay,No,52.1
+Moderate,Ecuador,157.8,6.83,Triticum aestivum,Peat,Yes,69.7
+Moderate,India,202.7,5.55,Zea mays,Loam,Yes,22.4
+High,Mexico,169.7,7.66,Oryza sativa,Peat,No,21.0
+Moderate,Togo,156.8,4.6,Triticum aestivum,Silt,No,76.6
+Moderate,Jamaica,191.8,7.24,Glycine max,Peat,No,77.6
+None,Uganda,51.3,6.53,Oryza sativa,Clay,Yes,29.3
+Moderate,Nicaragua,81.7,5.73,Oryza sativa,Sand,Yes,34.7
+None,Honduras,126.1,6.3,Oryza sativa,Peat,No,99.2
+None,Palestinian Territory,157.8,6.01,Glycine max,Silt,No,38.4
+Low,Spain,102.2,6.69,Oryza sativa,Loam,No,40.0
+Low,Liberia,53.2,7.96,Triticum aestivum,Silt,No,53.3
+Low,Guadeloupe,62.7,7.21,Triticum aestivum,Silt,Yes,90.0
+None,Saint Lucia,135.5,6.52,Glycine max,Peat,Yes,69.5
+None,Gabon,127.6,6.9,Oryza sativa,Sand,Yes,63.6
+None,Mozambique,195.7,6.06,Glycine max,Silt,Yes,91.7
+High,Belarus,164.4,6.44,Triticum aestivum,Silt,Yes,3.1
+Low,American Samoa,213.9,4.9,Oryza sativa,Loam,Yes,13.4
+High,Montserrat,214.8,8.29,Oryza sativa,Loam,No,93.2
+None,Bhutan,172.8,4.58,Glycine max,Clay,No,40.2
+None,French Polynesia,143.9,6.36,Triticum aestivum,Silt,Yes,50.8
+Low,Falkland Islands (Malvinas),51.9,6.89,Zea mays,Loam,No,63.6
+Low,South Africa,58.9,7.66,Glycine max,Peat,Yes,94.2
+High,Netherlands Antilles,76.6,7.34,Glycine max,Peat,Yes,85.0
+Low,Aruba,172.2,7.32,Oryza sativa,Silt,No,46.8
+High,French Guiana,67.7,6.62,Zea mays,Clay,Yes,22.8
+High,Lithuania,148.9,5.79,Triticum aestivum,Silt,Yes,4.4
+Low,Gibraltar,121.4,7.24,Oryza sativa,Peat,Yes,40.1
+None,Luxembourg,111.8,5.45,Zea mays,Clay,Yes,76.1
+High,American Samoa,158.5,7.5,Oryza sativa,Sand,Yes,11.0
+Low,United Kingdom,206.3,8.4,Zea mays,Sand,Yes,84.0
+High,Ghana,37.5,6.47,Oryza sativa,Sand,Yes,79.9
+High,Yemen,230.7,4.77,Oryza sativa,Peat,No,70.7
+Low,Liberia,151.8,4.79,Triticum aestivum,Sand,Yes,30.7
+High,Nigeria,175.0,4.6,Triticum aestivum,Peat,Yes,98.9
+None,Iraq,61.4,5.38,Triticum aestivum,Silt,Yes,4.7
+None,Mali,111.8,7.0,Oryza sativa,Silt,Yes,78.6
+High,United States Virgin Islands,76.9,8.34,Glycine max,Loam,No,77.8
+High,Malawi,27.4,8.12,Zea mays,Loam,No,76.8
+Low,Malta,120.8,5.91,Oryza sativa,Sand,No,42.1
+Moderate,Korea,28.8,6.4,Triticum aestivum,Peat,No,25.2
+Moderate,Trinidad and Tobago,179.2,7.98,Oryza sativa,Loam,Yes,81.8
+Moderate,Romania,167.1,7.94,Zea mays,Clay,No,45.5
+Moderate,India,28.9,7.06,Oryza sativa,Peat,No,27.0
+Low,Bolivia,72.6,7.31,Glycine max,Sand,Yes,86.1
+None,Cambodia,183.0,6.86,Oryza sativa,Peat,No,56.0
+Moderate,Norway,53.7,5.19,Zea mays,Loam,No,59.4
+Low,Saint Helena,91.8,8.37,Zea mays,Loam,Yes,11.2
+None,Russian Federation,174.6,6.68,Oryza sativa,Sand,Yes,24.3
+Low,Heard Island and McDonald Islands,14.6,7.01,Triticum aestivum,Clay,No,74.6
+None,Iceland,131.8,4.85,Glycine max,Silt,No,67.1
+Moderate,India,157.7,6.23,Oryza sativa,Clay,No,28.8
+High,Cote d'Ivoire,164.1,7.58,Oryza sativa,Silt,Yes,86.6
+None,Congo,43.1,5.6,Triticum aestivum,Silt,Yes,80.2
+High,Kyrgyz Republic,176.6,5.97,Oryza sativa,Loam,No,34.0
+Low,Jordan,87.1,5.52,Zea mays,Loam,No,30.0
+High,Tunisia,52.8,6.55,Triticum aestivum,Clay,Yes,43.0
+Low,Paraguay,31.3,8.09,Glycine max,Sand,No,58.2
+None,Russian Federation,178.0,5.2,Glycine max,Silt,No,18.1
+Moderate,Equatorial Guinea,235.3,7.43,Glycine max,Peat,Yes,0.8
+Moderate,Guyana,75.3,5.66,Glycine max,Peat,Yes,91.1
+Low,United Kingdom,125.6,7.75,Triticum aestivum,Silt,Yes,42.3
+Low,South Africa,113.5,7.27,Triticum aestivum,Silt,No,57.6
+Moderate,Serbia,17.5,7.37,Zea mays,Silt,Yes,17.4
+None,Finland,15.8,5.02,Zea mays,Silt,No,18.8
+Low,Cocos (Keeling) Islands,99.2,8.01,Glycine max,Silt,Yes,12.4
+None,Colombia,106.2,4.72,Oryza sativa,Clay,Yes,56.9
+None,Madagascar,202.3,7.12,Oryza sativa,Clay,Yes,12.7
+None,Croatia,85.1,7.41,Triticum aestivum,Loam,Yes,54.7
+None,San Marino,41.5,4.6,Zea mays,Sand,Yes,48.4
+Moderate,Monaco,44.1,8.22,Zea mays,Clay,Yes,28.5
+Low,Panama,117.9,8.09,Zea mays,Loam,No,66.3
+Moderate,North Macedonia,121.6,5.64,Triticum aestivum,Silt,Yes,91.3
+Moderate,Belgium,90.4,5.85,Zea mays,Clay,No,8.8
+High,Western Sahara,143.7,8.35,Triticum aestivum,Sand,No,6.5
+High,Sweden,104.0,5.8,Glycine max,Silt,Yes,7.9
+Low,Christmas Island,189.4,6.7,Triticum aestivum,Sand,Yes,6.5
+High,Saint Barthelemy,81.0,8.12,Glycine max,Peat,Yes,81.1
+Low,Mexico,233.1,8.36,Oryza sativa,Loam,Yes,95.5
+Moderate,Croatia,38.4,8.08,Oryza sativa,Silt,Yes,27.7
+Low,Korea,70.2,5.12,Oryza sativa,Loam,Yes,56.0
+High,Hungary,17.7,4.67,Triticum aestivum,Sand,Yes,13.6
+Moderate,Czech Republic,33.7,4.59,Triticum aestivum,Sand,No,41.6
+Low,Switzerland,243.4,6.6,Glycine max,Clay,No,61.3
+Moderate,Brazil,159.3,7.54,Glycine max,Peat,Yes,87.6
+Low,Luxembourg,54.6,4.53,Oryza sativa,Loam,Yes,30.8
+High,New Caledonia,102.1,6.19,Glycine max,Silt,No,12.7
+None,Western Sahara,141.5,5.86,Glycine max,Loam,Yes,95.1
+Moderate,Mozambique,39.4,5.13,Oryza sativa,Peat,Yes,48.5
+Low,Kiribati,243.6,4.76,Glycine max,Silt,Yes,99.8
+Low,India,134.3,5.77,Triticum aestivum,Silt,Yes,39.1
+High,British Virgin Islands,204.7,5.05,Triticum aestivum,Sand,Yes,85.1
+None,Algeria,72.9,4.81,Zea mays,Silt,No,2.9
+High,Mali,73.0,5.74,Zea mays,Loam,No,85.5
+High,Netherlands Antilles,65.2,6.41,Zea mays,Sand,Yes,49.3
+High,Dominican Republic,38.8,8.28,Triticum aestivum,Silt,No,98.4
+Low,Philippines,220.8,7.15,Zea mays,Clay,No,15.0
+High,Germany,155.9,5.74,Oryza sativa,Sand,No,57.8
+Moderate,Reunion,157.4,5.1,Glycine max,Clay,Yes,3.9
+None,Iran,100.1,5.1,Oryza sativa,Silt,Yes,49.3
+None,Tokelau,194.9,7.05,Oryza sativa,Sand,Yes,5.8
+None,San Marino,58.8,5.52,Triticum aestivum,Clay,No,28.3
+High,Papua New Guinea,112.3,6.69,Zea mays,Loam,Yes,58.4
+Moderate,Tanzania,116.3,8.06,Glycine max,Peat,Yes,70.1
+High,Mexico,14.6,7.96,Triticum aestivum,Sand,No,93.2
+Moderate,Uruguay,96.6,7.41,Oryza sativa,Peat,Yes,37.5
+Moderate,Micronesia,17.5,6.18,Zea mays,Silt,Yes,49.1
+Moderate,Russian Federation,173.7,4.9,Oryza sativa,Silt,No,1.8
+Moderate,Afghanistan,116.9,7.57,Oryza sativa,Peat,Yes,72.1
+Moderate,Congo,208.6,4.92,Glycine max,Sand,No,25.0
+High,Saint Pierre and Miquelon,210.5,5.86,Glycine max,Silt,Yes,93.6
+Low,Vietnam,217.0,5.83,Triticum aestivum,Peat,Yes,53.0
+None,Japan,96.8,6.09,Triticum aestivum,Loam,No,29.0
+High,Hong Kong,190.5,6.71,Glycine max,Sand,Yes,69.9
+Moderate,Wallis and Futuna,206.7,5.08,Oryza sativa,Loam,No,64.7
+None,India,30.9,7.67,Glycine max,Clay,Yes,97.3
+High,Yemen,174.0,7.37,Glycine max,Clay,Yes,39.7
+Moderate,Faroe Islands,124.5,6.35,Triticum aestivum,Sand,No,53.7
+Low,Haiti,217.9,7.94,Oryza sativa,Silt,No,54.8
+Moderate,Congo,232.8,8.28,Oryza sativa,Loam,Yes,80.2
+Low,Angola,156.6,6.67,Triticum aestivum,Peat,No,88.2
+Moderate,Montserrat,101.5,6.92,Zea mays,Sand,Yes,26.3
+Low,Western Sahara,220.9,7.89,Oryza sativa,Silt,No,10.9
+None,Zimbabwe,40.5,6.52,Triticum aestivum,Peat,Yes,81.6
+High,San Marino,11.3,5.11,Triticum aestivum,Clay,Yes,56.7
+Moderate,Guyana,225.4,5.11,Zea mays,Peat,No,66.2
+None,Montenegro,168.8,8.07,Zea mays,Silt,No,37.4
+High,Malta,243.7,5.47,Glycine max,Clay,Yes,92.9
+Low,Liberia,194.4,6.79,Oryza sativa,Loam,No,90.7
+None,Iran,90.4,7.08,Oryza sativa,Sand,Yes,18.7
+Low,Latvia,148.5,5.2,Glycine max,Sand,Yes,77.7
+None,Lithuania,234.8,5.09,Zea mays,Peat,No,97.0
+Moderate,Israel,102.7,7.68,Glycine max,Sand,No,51.1
+Moderate,Saint Pierre and Miquelon,180.5,4.71,Triticum aestivum,Peat,Yes,28.2
+High,Zambia,84.5,5.59,Oryza sativa,Silt,Yes,58.9
+None,Israel,28.3,7.98,Glycine max,Loam,No,28.9
+Moderate,Cocos (Keeling) Islands,95.2,6.96,Triticum aestivum,Peat,Yes,61.0
+None,Pakistan,125.4,4.65,Oryza sativa,Sand,No,79.4
+Low,Kazakhstan,27.4,5.24,Zea mays,Loam,Yes,33.5
+High,Antigua and Barbuda,92.1,7.86,Glycine max,Loam,Yes,33.8
+High,Eritrea,120.4,6.76,Triticum aestivum,Clay,Yes,15.4
+High,Dominican Republic,137.7,7.78,Glycine max,Sand,Yes,90.6
+None,Afghanistan,39.6,6.74,Oryza sativa,Silt,Yes,13.6
+Moderate,Iceland,51.1,7.05,Glycine max,Sand,Yes,6.4
+None,Egypt,94.1,6.04,Oryza sativa,Silt,No,25.4
+High,Bahamas,86.8,4.75,Triticum aestivum,Sand,Yes,89.8
+Moderate,Cameroon,137.6,6.38,Zea mays,Peat,No,68.8
+None,Cocos (Keeling) Islands,182.0,8.1,Triticum aestivum,Peat,Yes,0.8
+Low,Palestinian Territory,44.3,7.95,Oryza sativa,Clay,No,0.3
+Low,United Arab Emirates,99.4,8.49,Oryza sativa,Peat,No,9.1
+Moderate,Russian Federation,106.3,4.74,Triticum aestivum,Loam,Yes,40.2
+High,El Salvador,14.6,6.39,Zea mays,Clay,Yes,69.0
+Moderate,British Indian Ocean Territory (Chagos Archipelago),98.2,6.49,Triticum aestivum,Clay,Yes,54.7
+None,Haiti,67.9,7.27,Glycine max,Sand,Yes,55.1
+Moderate,Comoros,104.2,6.88,Oryza sativa,Clay,Yes,12.7
+Low,Bolivia,180.7,8.02,Glycine max,Sand,Yes,23.2
+High,Iceland,211.0,7.84,Triticum aestivum,Peat,Yes,10.5
+High,Cameroon,100.0,4.7,Oryza sativa,Clay,No,0.1
+None,Niger,111.6,6.5,Triticum aestivum,Clay,Yes,26.9
+None,British Virgin Islands,138.7,4.87,Glycine max,Clay,No,54.6
+Moderate,Dominica,132.9,4.7,Triticum aestivum,Loam,No,35.9
+Moderate,Jordan,17.4,6.59,Oryza sativa,Peat,No,11.0
+Low,Jersey,225.3,6.28,Oryza sativa,Loam,Yes,80.6
+Moderate,Micronesia,18.2,4.51,Glycine max,Clay,Yes,80.5
+High,Denmark,67.6,6.42,Triticum aestivum,Silt,No,28.7
+None,Marshall Islands,125.2,7.01,Triticum aestivum,Peat,Yes,55.0
+Low,Russian Federation,115.2,8.34,Zea mays,Loam,No,91.4
+None,Marshall Islands,37.6,4.96,Triticum aestivum,Peat,No,93.1
+None,Kazakhstan,202.2,5.38,Triticum aestivum,Sand,Yes,50.1
+None,Egypt,216.9,4.72,Oryza sativa,Loam,No,16.5
+Low,Sierra Leone,11.5,6.11,Oryza sativa,Loam,Yes,10.8
+High,Guadeloupe,11.7,7.41,Zea mays,Silt,Yes,74.2
+None,Tonga,218.4,5.87,Oryza sativa,Sand,Yes,18.3
+Low,Vietnam,104.7,5.4,Zea mays,Loam,No,16.0
+Moderate,Korea,61.8,4.54,Zea mays,Sand,No,49.4
+Moderate,Venezuela,20.9,4.97,Zea mays,Silt,No,20.3
+High,Bahrain,53.0,7.87,Oryza sativa,Peat,Yes,40.4
+Low,Saint Kitts and Nevis,237.4,5.72,Triticum aestivum,Sand,Yes,14.0
+High,Gibraltar,175.9,6.02,Triticum aestivum,Silt,Yes,85.2
+High,Barbados,59.0,5.72,Zea mays,Silt,Yes,72.8
+High,Slovakia (Slovak Republic),53.2,6.01,Glycine max,Clay,No,33.7
+Moderate,Netherlands,246.9,4.96,Zea mays,Silt,No,79.4
+High,Chad,15.0,5.38,Oryza sativa,Silt,No,85.0
+High,Central African Republic,63.2,8.49,Glycine max,Silt,No,22.4
+None,Egypt,159.0,5.77,Glycine max,Peat,No,28.5
+None,New Caledonia,14.2,5.16,Triticum aestivum,Loam,Yes,22.8
+Moderate,Sri Lanka,41.9,6.69,Glycine max,Clay,No,92.5
+Moderate,Anguilla,43.9,7.84,Glycine max,Silt,No,22.1
+High,Bhutan,97.1,5.9,Zea mays,Clay,Yes,87.7
+Low,Belarus,54.3,6.8,Glycine max,Silt,No,35.1
+Moderate,Tajikistan,23.4,5.75,Oryza sativa,Silt,No,56.1
+Moderate,Canada,159.0,5.52,Triticum aestivum,Peat,Yes,24.1
+Low,Canada,239.1,5.24,Triticum aestivum,Peat,Yes,57.0
+High,Oman,35.7,5.71,Glycine max,Peat,Yes,53.3
+High,Tonga,174.2,6.17,Oryza sativa,Peat,Yes,68.7
+Low,Taiwan,92.9,8.05,Zea mays,Peat,No,37.8
+High,Barbados,138.4,6.12,Glycine max,Peat,No,8.8
+None,Lesotho,30.5,8.26,Glycine max,Sand,Yes,18.1
+High,Denmark,248.9,6.95,Glycine max,Clay,Yes,70.0
+High,Uzbekistan,37.5,7.23,Triticum aestivum,Silt,Yes,79.7
+Low,Bangladesh,30.6,5.43,Zea mays,Sand,Yes,42.3
+Low,Cayman Islands,236.9,6.63,Triticum aestivum,Clay,No,72.5
+Moderate,Australia,135.3,7.35,Oryza sativa,Silt,No,31.2
+Moderate,Cameroon,245.3,8.16,Triticum aestivum,Loam,No,8.9
+Moderate,Libyan Arab Jamahiriya,108.6,4.97,Glycine max,Loam,Yes,49.4
+Moderate,Guatemala,159.9,5.62,Zea mays,Sand,Yes,21.2
+Low,Canada,111.9,8.22,Zea mays,Silt,Yes,63.0
+Low,French Guiana,55.2,4.94,Glycine max,Loam,No,65.2
+Moderate,Saudi Arabia,140.0,7.75,Zea mays,Sand,Yes,11.0
+Low,Fiji,237.8,4.72,Glycine max,Loam,Yes,20.3
+Low,Saudi Arabia,122.0,8.02,Glycine max,Clay,Yes,10.5
+Moderate,Antarctica (the territory South of 60 deg S),228.8,6.86,Zea mays,Loam,No,38.0
+Low,Palau,238.4,6.48,Glycine max,Clay,No,13.9
+None,Belarus,207.8,5.68,Zea mays,Loam,Yes,75.8
+Low,Denmark,169.0,6.37,Triticum aestivum,Sand,Yes,41.1
+Moderate,Fiji,89.9,8.12,Triticum aestivum,Clay,No,7.0
+Moderate,Jamaica,239.7,7.98,Glycine max,Loam,No,27.9
+None,Martinique,58.0,8.42,Oryza sativa,Clay,Yes,88.4
+Moderate,Bouvet Island (Bouvetoya),234.5,6.5,Triticum aestivum,Clay,No,7.8
+Low,Spain,143.5,6.71,Oryza sativa,Peat,Yes,28.5
+Moderate,Iraq,158.8,7.58,Glycine max,Sand,No,95.6
+Low,Nigeria,241.1,7.45,Triticum aestivum,Loam,No,58.2
+Low,Maldives,137.1,5.62,Triticum aestivum,Peat,Yes,55.5
+None,Zimbabwe,189.4,6.84,Glycine max,Loam,No,81.5
+None,Niue,76.7,5.52,Zea mays,Loam,Yes,19.4
+Moderate,Faroe Islands,140.1,8.04,Oryza sativa,Loam,No,29.5
+High,Uruguay,196.6,5.06,Glycine max,Peat,Yes,39.1
+None,Iceland,244.0,4.52,Oryza sativa,Clay,No,28.5
+Moderate,Timor-Leste,244.9,5.92,Triticum aestivum,Sand,No,17.0
+Low,Korea,123.4,7.25,Triticum aestivum,Peat,Yes,91.4
+Low,Argentina,131.8,5.46,Oryza sativa,Silt,Yes,64.5
+Low,Bolivia,162.9,5.73,Triticum aestivum,Silt,No,33.4
+Moderate,Czech Republic,248.3,6.13,Oryza sativa,Loam,No,73.9
+Low,Micronesia,36.0,5.5,Oryza sativa,Sand,No,32.5
+Low,Uruguay,85.9,4.78,Oryza sativa,Peat,Yes,9.7
+None,Maldives,145.1,7.16,Oryza sativa,Peat,No,37.0
+High,Indonesia,91.9,4.82,Oryza sativa,Silt,Yes,14.7
+None,Marshall Islands,17.2,7.53,Triticum aestivum,Clay,No,73.8
+Low,Tajikistan,220.7,5.94,Oryza sativa,Clay,No,99.7
+None,Iran,173.9,4.81,Triticum aestivum,Silt,Yes,19.7
+Low,Russian Federation,174.7,7.09,Zea mays,Sand,No,55.1
+High,Bouvet Island (Bouvetoya),132.5,7.25,Glycine max,Loam,No,11.7
+Moderate,El Salvador,156.9,4.77,Oryza sativa,Silt,Yes,60.1
+None,Turkey,88.3,7.78,Glycine max,Sand,No,64.8
+None,Chad,164.4,4.75,Oryza sativa,Clay,No,52.0
+None,Papua New Guinea,126.6,8.14,Zea mays,Loam,No,87.5
+High,Spain,131.7,6.73,Glycine max,Peat,No,85.7
+None,South Africa,114.1,7.72,Glycine max,Peat,No,67.1
+Low,Serbia,55.1,8.13,Oryza sativa,Peat,Yes,15.0
+None,Gambia,42.5,7.38,Oryza sativa,Silt,Yes,36.9
+High,Ecuador,109.2,7.4,Oryza sativa,Clay,No,61.9
+None,Cocos (Keeling) Islands,63.0,5.56,Zea mays,Loam,No,38.5
+Moderate,Bahrain,175.5,8.11,Triticum aestivum,Clay,Yes,44.5
+Moderate,Tajikistan,28.1,6.92,Oryza sativa,Peat,Yes,21.0
+High,Pitcairn Islands,190.9,6.43,Oryza sativa,Loam,No,39.5
+Low,Saudi Arabia,80.5,5.72,Zea mays,Clay,Yes,53.3
+High,El Salvador,20.5,4.58,Glycine max,Loam,No,32.6
+High,Malaysia,132.1,8.06,Zea mays,Peat,Yes,12.9
+None,Guadeloupe,238.5,7.08,Triticum aestivum,Peat,No,61.6
+Moderate,Oman,21.8,7.51,Triticum aestivum,Loam,No,85.0
+Moderate,Vietnam,219.6,8.17,Oryza sativa,Clay,No,41.8
+Moderate,Timor-Leste,212.5,5.57,Glycine max,Silt,Yes,45.9
+None,Falkland Islands (Malvinas),45.2,4.69,Triticum aestivum,Sand,No,90.0
+High,Andorra,185.0,6.49,Glycine max,Sand,No,68.5
+Moderate,Ethiopia,212.8,7.59,Glycine max,Silt,No,0.9
+None,Taiwan,97.2,4.72,Zea mays,Loam,Yes,83.0
+Moderate,United Kingdom,25.1,7.56,Oryza sativa,Clay,No,83.5
+Low,Heard Island and McDonald Islands,230.2,7.72,Triticum aestivum,Peat,No,67.6
+None,Central African Republic,208.5,8.27,Triticum aestivum,Sand,No,17.0
+Moderate,Belize,190.0,6.26,Triticum aestivum,Silt,No,70.0
+None,Uzbekistan,72.8,6.53,Oryza sativa,Loam,Yes,93.4
+Low,Zambia,60.5,6.11,Glycine max,Clay,No,46.9
+High,Netherlands,215.1,5.48,Glycine max,Peat,No,87.8
+High,Korea,114.2,6.71,Triticum aestivum,Peat,Yes,0.3
+Moderate,El Salvador,70.7,5.72,Zea mays,Sand,No,47.0
+None,Nigeria,41.4,8.36,Oryza sativa,Clay,No,79.4
+Moderate,Kiribati,101.3,5.34,Triticum aestivum,Sand,No,14.9
+None,Dominica,198.1,6.39,Glycine max,Loam,No,90.2
+None,Denmark,71.1,6.25,Glycine max,Silt,Yes,85.0
+Low,Thailand,60.8,5.89,Oryza sativa,Clay,No,43.6
+Moderate,Guinea-Bissau,147.1,5.14,Glycine max,Clay,No,12.2
+None,Ghana,113.0,6.91,Glycine max,Peat,No,35.6
+None,South Africa,231.2,5.55,Oryza sativa,Sand,Yes,30.0
+High,Bulgaria,14.4,4.62,Zea mays,Clay,No,1.0
+None,Gibraltar,103.0,8.04,Glycine max,Loam,Yes,79.0
+Moderate,Belgium,18.6,4.75,Triticum aestivum,Silt,No,48.8
+High,United States Minor Outlying Islands,117.4,5.45,Triticum aestivum,Sand,Yes,97.1
+Moderate,Mayotte,125.4,4.69,Zea mays,Loam,Yes,31.5
+None,Cyprus,140.2,7.41,Glycine max,Silt,Yes,30.9
+Moderate,Reunion,82.2,6.59,Glycine max,Silt,No,60.7
+None,Mexico,165.8,5.03,Zea mays,Peat,No,49.9
+High,North Macedonia,141.8,5.41,Triticum aestivum,Silt,No,82.1
+Low,Pitcairn Islands,39.0,4.63,Triticum aestivum,Silt,No,6.2
+High,Cuba,224.4,7.65,Zea mays,Silt,No,96.3
+Moderate,Mexico,112.4,7.28,Triticum aestivum,Peat,Yes,6.7
+Moderate,Austria,55.5,6.02,Oryza sativa,Silt,Yes,20.7
+None,Maldives,183.2,6.17,Triticum aestivum,Silt,No,51.7
+Low,Uzbekistan,85.0,4.9,Triticum aestivum,Sand,Yes,91.5
+Low,British Indian Ocean Territory (Chagos Archipelago),112.9,5.63,Glycine max,Loam,No,5.9
+Low,Uganda,120.4,6.76,Zea mays,Clay,No,53.9
+None,Germany,100.3,5.27,Glycine max,Peat,No,13.3
+Moderate,Guinea,76.9,7.54,Triticum aestivum,Loam,No,28.3
+High,United States Virgin Islands,152.6,5.13,Glycine max,Loam,Yes,49.9
+Moderate,Belgium,220.9,6.33,Zea mays,Sand,No,70.2
+High,Moldova,185.4,4.91,Glycine max,Silt,Yes,54.5
+Moderate,Brazil,161.8,6.38,Triticum aestivum,Peat,No,18.9
+Moderate,Grenada,48.9,4.92,Zea mays,Peat,Yes,55.3
+High,Algeria,20.2,5.6,Glycine max,Sand,Yes,41.1
+Low,Mauritius,237.5,7.21,Zea mays,Sand,No,88.8
+None,French Polynesia,215.1,5.03,Triticum aestivum,Silt,Yes,66.7
+High,Djibouti,137.0,6.6,Glycine max,Loam,Yes,52.2
+Moderate,Turkmenistan,105.6,5.01,Glycine max,Sand,No,37.2
+None,Cayman Islands,233.7,8.12,Zea mays,Peat,No,24.6
+Moderate,Bhutan,164.5,5.97,Glycine max,Sand,No,8.3
+None,United States Virgin Islands,86.3,7.09,Zea mays,Peat,Yes,3.0
+None,Taiwan,139.6,6.42,Oryza sativa,Clay,Yes,20.1
+Moderate,Greenland,241.6,5.9,Zea mays,Loam,No,96.3
+None,Estonia,79.7,6.4,Glycine max,Clay,Yes,25.0
+Low,South Georgia and the South Sandwich Islands,135.7,7.26,Zea mays,Silt,No,74.4
+None,Falkland Islands (Malvinas),216.8,5.94,Zea mays,Peat,No,54.1
+High,Antigua and Barbuda,120.1,5.31,Glycine max,Peat,Yes,35.2
+Moderate,Lesotho,82.5,4.95,Glycine max,Sand,Yes,71.6
+Moderate,Kiribati,127.2,4.67,Triticum aestivum,Clay,No,80.1
+None,Macao,159.4,7.55,Triticum aestivum,Clay,Yes,93.2
+Moderate,Guinea,201.5,5.64,Zea mays,Peat,No,71.8
+High,Trinidad and Tobago,249.7,7.81,Glycine max,Sand,Yes,39.7
+Moderate,Kiribati,81.6,6.29,Zea mays,Sand,No,6.6
+None,Mali,44.7,8.43,Glycine max,Clay,No,43.9
+Moderate,Bangladesh,107.4,7.43,Zea mays,Peat,Yes,49.9
+None,Fiji,237.2,5.82,Triticum aestivum,Loam,Yes,83.4
+None,Dominica,29.8,5.5,Oryza sativa,Sand,No,83.9
+None,Latvia,235.5,4.96,Oryza sativa,Clay,No,74.2
+None,Spain,79.4,8.22,Oryza sativa,Sand,No,77.0
+None,Bulgaria,141.3,5.66,Triticum aestivum,Clay,Yes,99.1
+Low,Turks and Caicos Islands,193.8,5.47,Zea mays,Silt,No,98.5
+Low,Anguilla,166.3,5.28,Zea mays,Clay,No,9.3
+Low,Heard Island and McDonald Islands,87.7,8.43,Oryza sativa,Loam,No,61.1
+Low,Lithuania,161.7,4.94,Triticum aestivum,Loam,Yes,17.9
+None,Germany,77.6,4.93,Oryza sativa,Clay,No,77.9
+Moderate,French Southern Territories,85.5,6.02,Triticum aestivum,Silt,No,71.7
+High,Myanmar,141.6,4.93,Zea mays,Sand,Yes,1.5
+Moderate,Belize,128.5,4.92,Oryza sativa,Peat,Yes,34.4
+Low,Pitcairn Islands,134.1,5.65,Zea mays,Peat,Yes,77.3
+None,Ireland,145.5,4.52,Oryza sativa,Silt,No,56.0
+None,Spain,31.6,4.87,Triticum aestivum,Peat,No,54.7
+High,Azerbaijan,26.1,6.84,Oryza sativa,Sand,Yes,36.0
+High,Antarctica (the territory South of 60 deg S),127.9,6.57,Triticum aestivum,Clay,Yes,70.4
+None,Iceland,48.4,7.31,Oryza sativa,Clay,No,53.9
+Low,Christmas Island,155.9,7.39,Oryza sativa,Silt,Yes,65.4
+Moderate,Ecuador,99.7,5.0,Oryza sativa,Loam,No,95.1
+None,Bhutan,214.4,6.79,Glycine max,Loam,No,87.4
+Low,Lebanon,161.5,7.84,Glycine max,Silt,Yes,62.2
+None,Lithuania,36.9,6.79,Zea mays,Silt,No,68.6
+Low,Barbados,194.1,7.07,Glycine max,Clay,No,19.6
+None,Ethiopia,207.1,7.6,Oryza sativa,Sand,No,95.0
+Moderate,Egypt,74.6,5.63,Oryza sativa,Loam,No,63.8
+None,New Caledonia,221.2,7.3,Oryza sativa,Clay,No,50.3
+Moderate,Burkina Faso,11.5,7.11,Zea mays,Clay,No,77.4
+Low,Senegal,103.6,5.83,Glycine max,Silt,Yes,69.5
+None,Swaziland,70.3,6.62,Triticum aestivum,Silt,Yes,82.3
+None,Anguilla,94.3,4.75,Triticum aestivum,Peat,Yes,44.3
+High,India,223.1,6.24,Triticum aestivum,Peat,No,94.3
+Moderate,Belgium,89.2,4.87,Zea mays,Silt,Yes,92.7
+Moderate,Aruba,125.7,7.03,Oryza sativa,Sand,No,30.3
+Moderate,Ireland,117.4,5.68,Triticum aestivum,Clay,Yes,16.2
+High,Algeria,80.7,6.75,Glycine max,Silt,No,17.4
+Low,Paraguay,134.5,7.54,Glycine max,Clay,No,37.6
+Moderate,Cameroon,16.5,7.29,Zea mays,Sand,No,47.4
+None,Sudan,72.5,6.94,Triticum aestivum,Sand,No,25.0
+Low,Sudan,83.6,7.23,Oryza sativa,Sand,Yes,63.3
+None,Slovakia (Slovak Republic),74.6,8.43,Glycine max,Silt,Yes,35.3
+Moderate,Mauritius,148.1,7.65,Oryza sativa,Sand,Yes,71.5
+None,Latvia,118.9,7.46,Zea mays,Peat,Yes,28.6
+High,Spain,118.7,8.4,Triticum aestivum,Clay,Yes,88.0
+Low,Brazil,123.2,6.85,Glycine max,Sand,No,49.4
+High,Cape Verde,22.9,7.14,Triticum aestivum,Silt,No,88.7
+High,United States Virgin Islands,126.6,7.15,Triticum aestivum,Sand,Yes,62.6
+Low,Papua New Guinea,63.0,5.51,Oryza sativa,Sand,No,56.3
+High,Burkina Faso,57.6,5.17,Glycine max,Loam,No,13.4
+Low,Mayotte,204.0,8.44,Oryza sativa,Clay,Yes,81.7
+None,Slovakia (Slovak Republic),216.6,5.83,Glycine max,Peat,No,32.2
+High,Maldives,48.8,5.6,Oryza sativa,Peat,Yes,73.5
+High,Albania,144.1,7.58,Zea mays,Silt,Yes,39.7
+None,Tuvalu,151.7,7.06,Glycine max,Loam,No,79.6
+Moderate,Equatorial Guinea,127.0,4.89,Glycine max,Peat,Yes,6.0
+None,Pitcairn Islands,103.2,5.19,Zea mays,Sand,No,12.1
+High,Armenia,205.5,8.28,Oryza sativa,Silt,Yes,42.7
+Moderate,Czech Republic,17.8,5.77,Glycine max,Loam,No,15.2
+Low,Chad,232.7,6.62,Glycine max,Loam,No,15.3
+High,Costa Rica,246.5,5.52,Oryza sativa,Sand,Yes,50.1
+None,Lao People's Democratic Republic,172.4,8.4,Glycine max,Sand,No,85.9
+Moderate,China,222.3,5.19,Triticum aestivum,Peat,Yes,55.7
+Moderate,Chad,156.6,6.82,Triticum aestivum,Peat,No,37.1
+Moderate,Falkland Islands (Malvinas),230.6,7.57,Zea mays,Sand,No,8.5
+Low,Cape Verde,28.9,6.78,Zea mays,Loam,Yes,89.9
+None,Saint Pierre and Miquelon,181.0,7.91,Zea mays,Sand,Yes,39.8
+High,British Indian Ocean Territory (Chagos Archipelago),140.9,5.64,Oryza sativa,Silt,Yes,52.0
+None,Congo,246.2,6.15,Oryza sativa,Loam,No,97.3
+Low,Denmark,49.9,7.9,Glycine max,Silt,Yes,36.0
+Moderate,United States Minor Outlying Islands,188.5,7.97,Oryza sativa,Peat,No,72.3
+Low,Chile,94.3,5.68,Triticum aestivum,Peat,Yes,7.4
+None,Nicaragua,156.4,6.26,Glycine max,Silt,Yes,26.7
+High,Singapore,193.3,6.22,Oryza sativa,Sand,No,19.3
+High,Sweden,69.1,7.53,Zea mays,Sand,Yes,36.2
+High,Seychelles,133.7,6.34,Zea mays,Sand,Yes,3.7
+Low,Timor-Leste,52.4,5.17,Zea mays,Sand,No,5.3
+Low,Equatorial Guinea,190.1,8.2,Oryza sativa,Loam,No,3.3
+High,Sierra Leone,87.4,7.27,Glycine max,Loam,No,26.6
+None,Gibraltar,53.3,8.36,Glycine max,Loam,No,16.9
+Low,American Samoa,248.3,5.57,Zea mays,Clay,No,4.6
+None,South Georgia and the South Sandwich Islands,192.6,6.49,Zea mays,Loam,Yes,47.4
+Moderate,Bouvet Island (Bouvetoya),186.8,8.11,Triticum aestivum,Clay,No,24.6
+Moderate,Qatar,206.2,8.11,Oryza sativa,Sand,Yes,65.5
+High,Iraq,21.6,5.07,Zea mays,Loam,No,65.7
+High,Antarctica (the territory South of 60 deg S),80.3,5.69,Glycine max,Peat,No,85.3
+None,Vanuatu,137.1,4.81,Oryza sativa,Peat,No,28.7
+Low,Reunion,241.9,7.01,Glycine max,Sand,Yes,68.4
+High,Venezuela,51.5,8.07,Zea mays,Peat,Yes,61.0
+High,Belarus,97.6,5.77,Oryza sativa,Peat,No,78.4
+Moderate,Angola,57.2,7.23,Zea mays,Sand,No,86.8
+None,Liberia,135.7,8.0,Triticum aestivum,Loam,No,26.2
+None,Kazakhstan,74.4,7.02,Triticum aestivum,Silt,Yes,43.4
+Moderate,Tuvalu,214.0,7.63,Oryza sativa,Sand,No,40.2
+Low,United Kingdom,69.9,8.36,Glycine max,Clay,Yes,12.6
+Moderate,Albania,199.2,7.49,Glycine max,Sand,Yes,52.8
+High,Wallis and Futuna,56.0,7.93,Triticum aestivum,Silt,Yes,37.0
+Moderate,Afghanistan,178.0,6.22,Oryza sativa,Sand,Yes,39.8
+None,Tuvalu,81.5,6.06,Zea mays,Clay,No,69.0
+High,Sri Lanka,220.2,6.33,Zea mays,Loam,No,48.9
+Moderate,Egypt,80.5,5.82,Zea mays,Peat,Yes,8.1
+High,Andorra,21.6,6.09,Triticum aestivum,Loam,No,94.9
+Moderate,Libyan Arab Jamahiriya,223.2,8.46,Glycine max,Sand,Yes,54.9
+Moderate,Guyana,83.7,8.27,Triticum aestivum,Sand,No,63.6
+Low,Zimbabwe,160.9,8.42,Oryza sativa,Sand,Yes,31.3
+Low,Saudi Arabia,10.8,6.79,Triticum aestivum,Peat,Yes,80.1
+None,Somalia,90.3,7.54,Triticum aestivum,Peat,No,45.6
+Low,Bolivia,212.4,7.5,Zea mays,Peat,Yes,43.2
+Moderate,Guernsey,104.3,5.66,Zea mays,Peat,No,37.3
+Low,Iraq,30.6,8.17,Triticum aestivum,Loam,No,44.1
+High,Kenya,224.2,7.56,Triticum aestivum,Peat,Yes,84.6
+Low,Heard Island and McDonald Islands,180.9,6.0,Oryza sativa,Loam,Yes,0.7
+Low,Anguilla,126.3,8.47,Triticum aestivum,Clay,No,24.4
+Moderate,Cayman Islands,209.7,8.33,Triticum aestivum,Sand,Yes,61.8
+High,Reunion,35.0,5.05,Zea mays,Clay,No,82.5
+Low,Ethiopia,216.0,8.38,Oryza sativa,Sand,Yes,3.4
+Moderate,Pitcairn Islands,151.8,6.09,Glycine max,Loam,Yes,32.5
+Low,Tunisia,196.7,7.01,Zea mays,Sand,Yes,89.9
+Moderate,Albania,139.6,6.39,Zea mays,Loam,No,26.0
+Moderate,Solomon Islands,47.2,7.09,Glycine max,Peat,No,34.0
+Low,El Salvador,12.0,6.36,Triticum aestivum,Clay,Yes,37.8
+Low,Lebanon,187.8,6.54,Triticum aestivum,Loam,Yes,21.8
+None,Kuwait,32.0,5.79,Triticum aestivum,Silt,Yes,39.2
+Moderate,Iran,94.1,5.39,Glycine max,Clay,Yes,54.3
+None,Armenia,75.5,7.35,Glycine max,Loam,No,67.7
+Low,British Virgin Islands,152.6,7.95,Triticum aestivum,Peat,Yes,36.4
+Moderate,Australia,158.8,8.42,Zea mays,Silt,Yes,51.4
+None,Lesotho,133.9,8.0,Zea mays,Peat,Yes,84.1
+Moderate,Solomon Islands,53.8,7.33,Triticum aestivum,Sand,No,11.8
+None,Costa Rica,77.4,8.04,Zea mays,Peat,Yes,61.6
+None,Martinique,99.3,4.92,Triticum aestivum,Sand,No,45.8
+Low,Yemen,166.8,7.63,Zea mays,Loam,Yes,70.7
+None,Uganda,158.1,6.68,Zea mays,Loam,Yes,56.4
+High,Mexico,196.5,4.52,Triticum aestivum,Silt,No,76.3
+High,Iraq,135.9,6.9,Triticum aestivum,Peat,Yes,64.7
+Moderate,Cyprus,25.5,6.65,Oryza sativa,Peat,Yes,6.7
+Low,Panama,94.8,4.65,Oryza sativa,Silt,Yes,61.1
+Moderate,Congo,216.1,8.28,Zea mays,Peat,Yes,89.5
+High,Tanzania,49.0,5.06,Zea mays,Silt,No,71.4
+None,Uganda,166.4,5.1,Glycine max,Silt,Yes,49.6
+High,Montenegro,98.4,5.14,Oryza sativa,Loam,No,52.4
+None,Trinidad and Tobago,73.4,6.35,Zea mays,Sand,No,58.6
+Moderate,Bosnia and Herzegovina,206.3,7.43,Glycine max,Loam,No,68.1
+High,Bosnia and Herzegovina,67.2,7.22,Zea mays,Sand,Yes,66.6
+Low,Austria,178.7,6.0,Zea mays,Silt,No,68.6
+Moderate,Estonia,35.0,6.28,Triticum aestivum,Loam,No,73.1
+Moderate,Bouvet Island (Bouvetoya),242.9,6.99,Glycine max,Peat,No,75.3
+Moderate,Saint Kitts and Nevis,45.1,8.32,Zea mays,Clay,Yes,88.9
+None,Mayotte,18.6,5.92,Oryza sativa,Sand,Yes,77.0
+High,Qatar,194.0,6.82,Glycine max,Peat,No,96.0
+None,Argentina,126.7,6.09,Oryza sativa,Clay,No,83.8
+None,Paraguay,184.3,4.56,Zea mays,Clay,Yes,13.8
+None,Zimbabwe,49.5,8.14,Oryza sativa,Peat,Yes,49.6
+High,Sudan,40.8,7.8,Zea mays,Peat,No,54.5
+Moderate,Swaziland,72.8,7.32,Glycine max,Sand,No,73.2
+High,Ecuador,166.7,7.7,Glycine max,Sand,Yes,51.6
+None,Luxembourg,131.7,7.71,Oryza sativa,Sand,No,84.9
+None,Timor-Leste,70.8,5.33,Glycine max,Loam,Yes,70.8
+High,Belize,156.0,4.73,Zea mays,Loam,No,87.3
+Low,Guam,166.6,6.66,Oryza sativa,Silt,Yes,13.5
+Low,Mali,156.2,7.04,Zea mays,Silt,No,17.7
+None,Spain,123.7,6.38,Oryza sativa,Clay,No,93.6
+High,Yemen,94.9,6.99,Oryza sativa,Sand,Yes,35.9
+Moderate,Congo,80.3,4.67,Oryza sativa,Loam,Yes,40.8
+Low,Sao Tome and Principe,78.7,7.14,Glycine max,Sand,Yes,71.9
+Moderate,Macao,180.3,8.27,Oryza sativa,Sand,Yes,81.7
+High,Canada,237.2,6.73,Oryza sativa,Silt,No,78.5
+Low,Romania,139.1,6.31,Zea mays,Silt,No,42.3
+Moderate,Vanuatu,120.7,6.53,Oryza sativa,Loam,Yes,43.2
+Moderate,Sweden,208.3,6.03,Zea mays,Silt,Yes,34.8
+High,Belgium,45.5,4.93,Triticum aestivum,Silt,Yes,97.3
+Low,Brazil,222.7,5.06,Zea mays,Sand,No,6.4
+Moderate,French Polynesia,16.0,6.08,Triticum aestivum,Loam,Yes,5.9
+Moderate,Lebanon,120.3,7.32,Triticum aestivum,Clay,Yes,56.6
+None,Gibraltar,174.5,6.59,Zea mays,Silt,No,78.6
+Moderate,Greenland,124.8,7.96,Zea mays,Sand,No,25.7
+High,Turks and Caicos Islands,248.4,4.8,Glycine max,Clay,Yes,38.2
+High,Kazakhstan,165.4,6.21,Triticum aestivum,Sand,No,61.1
+Low,Palau,215.0,7.15,Oryza sativa,Peat,No,14.8
+High,United States of America,247.0,5.72,Triticum aestivum,Silt,Yes,2.4
+Low,Panama,186.0,5.45,Oryza sativa,Silt,No,43.3
+None,Austria,131.4,4.89,Oryza sativa,Clay,No,36.8
+Moderate,Zambia,134.7,6.02,Glycine max,Silt,Yes,95.3
+Low,New Caledonia,183.2,5.42,Glycine max,Loam,Yes,98.7
+High,Cameroon,226.6,5.39,Glycine max,Silt,No,60.2
+Moderate,Marshall Islands,180.3,4.71,Oryza sativa,Clay,No,19.8
+None,Egypt,89.0,6.94,Glycine max,Loam,Yes,39.1
+Moderate,New Caledonia,142.6,6.93,Zea mays,Peat,Yes,30.6
+Low,Togo,189.5,4.94,Triticum aestivum,Loam,Yes,71.4
+High,Kazakhstan,184.7,8.39,Triticum aestivum,Sand,No,69.6
+Moderate,Kyrgyz Republic,111.6,4.58,Oryza sativa,Sand,Yes,77.7
+None,El Salvador,181.4,7.7,Triticum aestivum,Sand,Yes,61.3
+None,Puerto Rico,115.2,7.97,Glycine max,Peat,Yes,16.0
+Moderate,Burundi,62.6,4.75,Oryza sativa,Silt,No,62.8
+None,Pakistan,99.0,7.82,Triticum aestivum,Silt,No,41.3
+Low,Angola,49.9,6.18,Zea mays,Sand,No,90.6
+Low,Panama,165.0,7.81,Zea mays,Loam,No,30.1
+Low,Marshall Islands,128.9,4.54,Zea mays,Clay,Yes,70.4
+None,Grenada,83.0,7.7,Glycine max,Loam,Yes,59.0
+None,Western Sahara,64.1,4.61,Triticum aestivum,Clay,Yes,14.5
+None,China,198.7,6.98,Zea mays,Sand,No,80.6
+None,Guinea-Bissau,103.3,4.88,Triticum aestivum,Peat,No,65.5
+Moderate,Dominica,237.3,5.86,Oryza sativa,Clay,Yes,0.2
+None,Netherlands,51.0,5.96,Zea mays,Sand,No,18.6
+Moderate,Eritrea,135.4,6.87,Triticum aestivum,Loam,Yes,93.5
+High,Turkey,112.8,6.78,Glycine max,Peat,No,3.4
+Moderate,Honduras,162.6,7.12,Triticum aestivum,Sand,No,82.6
+Low,Luxembourg,209.3,4.97,Triticum aestivum,Clay,Yes,35.8
+Moderate,Qatar,242.3,7.02,Triticum aestivum,Clay,No,39.4
+Low,Belgium,113.3,4.9,Triticum aestivum,Silt,No,55.1
+Low,Monaco,39.0,5.39,Oryza sativa,Loam,Yes,63.1
+Moderate,Cameroon,213.0,6.42,Triticum aestivum,Sand,Yes,91.4
+High,Peru,205.6,8.37,Zea mays,Silt,No,63.4
+Low,Korea,242.7,6.45,Triticum aestivum,Clay,Yes,5.7
+High,Paraguay,176.1,6.14,Zea mays,Sand,No,28.2
+Low,Sudan,94.1,5.32,Zea mays,Clay,No,90.1
+Moderate,Saint Vincent and the Grenadines,157.0,5.37,Zea mays,Sand,Yes,89.5
+Low,Kenya,78.3,5.7,Triticum aestivum,Sand,Yes,7.1
+Moderate,Ireland,87.8,6.41,Glycine max,Peat,Yes,14.4
+Moderate,Peru,83.4,7.06,Oryza sativa,Sand,No,97.0
+Low,Bermuda,27.6,6.2,Zea mays,Sand,Yes,6.1
+Moderate,Christmas Island,91.0,6.65,Zea mays,Silt,Yes,58.7
+High,Belgium,212.2,7.11,Triticum aestivum,Sand,No,55.3
+Low,Tanzania,159.8,6.57,Glycine max,Loam,No,98.7
+None,Congo,236.3,7.88,Oryza sativa,Silt,Yes,92.5
+Low,Czech Republic,140.6,4.89,Oryza sativa,Silt,Yes,70.9
+Low,Morocco,110.8,7.73,Oryza sativa,Loam,Yes,52.0
+High,Brunei Darussalam,31.8,6.31,Triticum aestivum,Loam,No,12.1
+High,Finland,153.6,5.35,Zea mays,Silt,Yes,40.4
+None,Somalia,10.6,6.23,Triticum aestivum,Sand,Yes,46.5
+None,British Indian Ocean Territory (Chagos Archipelago),244.6,6.21,Triticum aestivum,Loam,No,22.8
+High,Latvia,194.8,6.07,Zea mays,Silt,Yes,32.7
+Low,Greenland,59.4,5.72,Zea mays,Loam,Yes,96.7
+Low,Netherlands,130.4,7.53,Oryza sativa,Clay,No,54.6
+High,Kenya,160.5,7.77,Triticum aestivum,Clay,Yes,28.9
+Low,Papua New Guinea,217.9,4.63,Oryza sativa,Peat,Yes,68.6
+Moderate,Equatorial Guinea,78.4,7.42,Zea mays,Loam,Yes,65.9
+High,Thailand,146.4,5.37,Zea mays,Peat,Yes,93.7
+None,American Samoa,79.1,6.14,Oryza sativa,Loam,Yes,77.2
+Low,Angola,202.3,5.57,Zea mays,Loam,Yes,97.0
+Moderate,Chad,166.0,4.55,Oryza sativa,Peat,No,7.1
+None,Mongolia,187.0,5.09,Glycine max,Sand,Yes,80.9
+None,Mozambique,231.2,7.41,Oryza sativa,Peat,No,6.2
+High,Liechtenstein,27.1,5.65,Glycine max,Sand,No,21.2
+Moderate,United States Virgin Islands,222.6,6.83,Triticum aestivum,Sand,Yes,50.4
+None,Bosnia and Herzegovina,92.2,6.21,Oryza sativa,Peat,Yes,2.9
+Low,Ecuador,169.5,7.14,Glycine max,Loam,Yes,64.0
+None,Guinea-Bissau,199.4,7.99,Oryza sativa,Peat,Yes,34.3
+High,Liberia,193.8,5.92,Triticum aestivum,Sand,Yes,92.1
+High,Grenada,90.3,8.2,Glycine max,Peat,Yes,39.0
+None,Christmas Island,54.5,4.56,Oryza sativa,Silt,Yes,98.9
+High,Saint Helena,215.7,7.78,Zea mays,Sand,Yes,15.7
+Low,Russian Federation,180.1,5.68,Glycine max,Silt,Yes,43.5
+High,Sao Tome and Principe,239.4,4.81,Zea mays,Silt,Yes,75.9
+High,Gambia,225.2,6.95,Zea mays,Clay,No,54.6
+None,Eritrea,191.3,5.84,Zea mays,Sand,No,13.4
+Moderate,Germany,228.3,6.27,Triticum aestivum,Sand,No,20.1
+Moderate,Mozambique,244.4,5.31,Zea mays,Sand,Yes,82.6
+Low,Algeria,13.2,5.79,Triticum aestivum,Silt,Yes,37.8
+High,Guadeloupe,37.4,7.76,Oryza sativa,Sand,No,74.5
+High,Haiti,141.6,6.77,Zea mays,Clay,Yes,66.3
+High,Sierra Leone,85.5,4.95,Glycine max,Sand,No,35.3
+Moderate,Ethiopia,197.1,8.09,Glycine max,Loam,Yes,17.9
+None,Syrian Arab Republic,59.8,7.08,Triticum aestivum,Peat,Yes,3.9
+High,Saint Pierre and Miquelon,13.5,6.81,Triticum aestivum,Peat,No,54.0
+High,Korea,151.3,5.92,Zea mays,Silt,No,98.7
+None,Panama,86.3,7.97,Glycine max,Silt,Yes,84.8
+Low,Georgia,124.7,7.23,Oryza sativa,Peat,Yes,65.1
+None,Turkey,46.9,6.9,Oryza sativa,Silt,Yes,37.1
+None,Singapore,203.1,7.52,Glycine max,Peat,No,86.1
+Low,Heard Island and McDonald Islands,35.3,5.32,Glycine max,Loam,No,6.2
+Low,Hong Kong,39.0,8.36,Triticum aestivum,Clay,Yes,55.3
+High,Hong Kong,232.7,5.02,Glycine max,Sand,Yes,51.9
+None,Cameroon,10.5,5.64,Glycine max,Sand,Yes,22.8
+None,Sudan,211.8,6.94,Triticum aestivum,Loam,Yes,22.7
+None,Estonia,42.0,5.17,Zea mays,Clay,Yes,94.1
+Moderate,Turkmenistan,98.8,5.28,Zea mays,Silt,No,64.4
+Low,Dominica,152.7,6.01,Glycine max,Peat,No,57.6
+None,Iran,37.9,5.94,Oryza sativa,Sand,Yes,27.4
+High,Guinea,195.6,4.62,Zea mays,Peat,No,35.0
+Moderate,Tokelau,37.1,5.4,Triticum aestivum,Peat,Yes,22.2
+High,Italy,108.6,4.51,Triticum aestivum,Peat,No,45.9
+None,Marshall Islands,101.9,7.48,Zea mays,Silt,No,29.7
+None,Saint Vincent and the Grenadines,161.8,4.69,Zea mays,Clay,No,54.3
+Low,Antigua and Barbuda,99.1,8.24,Zea mays,Clay,Yes,96.2
+Moderate,Peru,215.9,7.59,Zea mays,Loam,No,82.6
+Moderate,Korea,133.0,8.48,Oryza sativa,Sand,No,45.3
+Low,Uzbekistan,144.7,6.23,Triticum aestivum,Sand,Yes,21.7
+Low,Hungary,100.0,7.06,Glycine max,Peat,Yes,74.6
+High,Cuba,40.5,8.42,Oryza sativa,Sand,Yes,69.9
+None,Estonia,231.8,5.39,Glycine max,Loam,No,82.0
+Low,Saint Vincent and the Grenadines,121.1,6.39,Oryza sativa,Peat,No,51.0
+None,Romania,127.5,6.94,Zea mays,Sand,Yes,27.7
+Moderate,Hong Kong,131.0,4.59,Oryza sativa,Clay,No,96.2
+Low,Korea,165.2,5.8,Oryza sativa,Loam,Yes,45.2
+None,Hong Kong,189.0,6.47,Triticum aestivum,Loam,Yes,64.3
+Low,Saint Lucia,14.1,7.32,Zea mays,Silt,Yes,96.1
+High,French Guiana,203.9,5.46,Glycine max,Clay,No,86.1
+Low,Kenya,38.9,6.47,Glycine max,Silt,No,47.3
+None,Sweden,28.0,8.36,Triticum aestivum,Loam,Yes,45.4
+Moderate,Guadeloupe,83.2,7.73,Oryza sativa,Peat,No,75.3
+High,Bahrain,12.3,5.62,Triticum aestivum,Clay,Yes,98.1
+None,Brazil,38.4,7.88,Triticum aestivum,Silt,No,69.1
+Low,Bahrain,209.0,5.68,Oryza sativa,Peat,Yes,26.3
+None,Costa Rica,210.4,8.27,Glycine max,Peat,Yes,34.7
+Low,Tajikistan,68.8,7.02,Zea mays,Clay,Yes,24.4
+Low,China,153.9,8.4,Glycine max,Silt,Yes,12.0
+Low,Iraq,26.0,5.7,Triticum aestivum,Sand,Yes,25.2
+Low,Sri Lanka,178.4,6.18,Triticum aestivum,Silt,Yes,38.5
+High,Malaysia,179.3,7.53,Glycine max,Peat,Yes,84.0
+Low,Micronesia,102.3,5.94,Glycine max,Peat,No,63.4
+Moderate,Qatar,167.8,7.6,Glycine max,Peat,Yes,52.8
+Low,Greece,230.4,5.95,Oryza sativa,Sand,Yes,82.0
+Low,Tuvalu,240.0,8.18,Oryza sativa,Loam,Yes,78.4
+Moderate,Malta,39.9,4.73,Zea mays,Sand,No,36.9
+High,Montserrat,73.1,6.35,Triticum aestivum,Clay,No,18.0
+High,Saint Lucia,169.2,6.63,Zea mays,Silt,No,78.2
+Low,Gabon,121.9,5.73,Oryza sativa,Sand,No,8.4
+Low,Timor-Leste,143.6,6.84,Zea mays,Sand,No,90.6
+Moderate,Israel,142.8,5.85,Zea mays,Clay,No,44.7
+None,Burundi,229.8,5.08,Zea mays,Loam,Yes,6.0
+High,Papua New Guinea,82.8,5.29,Zea mays,Sand,Yes,85.1
+None,Costa Rica,131.7,5.83,Triticum aestivum,Sand,No,11.4
+High,Switzerland,167.1,6.78,Zea mays,Clay,Yes,20.5
+None,Slovakia (Slovak Republic),245.9,6.76,Glycine max,Peat,No,25.3
+None,Chad,22.9,8.03,Oryza sativa,Clay,No,51.3
+None,Tajikistan,141.2,6.11,Glycine max,Silt,Yes,58.9
+Moderate,Ecuador,13.4,6.98,Zea mays,Sand,No,27.1
+High,Senegal,16.6,7.45,Zea mays,Silt,Yes,87.8
+High,Falkland Islands (Malvinas),152.2,5.46,Oryza sativa,Peat,Yes,90.4
+High,Russian Federation,94.8,7.55,Oryza sativa,Loam,No,94.3
+Moderate,Gibraltar,111.1,8.43,Zea mays,Loam,No,7.5
+Low,Pakistan,121.5,6.21,Zea mays,Sand,No,67.4
+None,Niger,56.8,7.41,Zea mays,Loam,No,39.9
+Moderate,Jordan,120.5,4.94,Zea mays,Clay,No,50.8
+Low,Cape Verde,33.3,7.37,Glycine max,Loam,No,49.2
+Low,United States Minor Outlying Islands,82.4,6.03,Triticum aestivum,Loam,Yes,44.0
+Moderate,Andorra,80.8,7.58,Oryza sativa,Peat,Yes,60.3
+Moderate,China,33.3,8.4,Glycine max,Silt,Yes,53.1
+Low,Costa Rica,133.6,6.25,Zea mays,Sand,No,68.4
+Moderate,Italy,35.2,5.85,Zea mays,Clay,No,19.3
+Low,United Kingdom,41.6,7.97,Glycine max,Peat,No,25.7
+Moderate,Gibraltar,83.2,5.94,Zea mays,Silt,Yes,86.1
+None,Macao,100.8,6.77,Zea mays,Loam,Yes,49.6
+None,French Guiana,159.4,6.79,Triticum aestivum,Peat,Yes,64.8
+High,Uzbekistan,87.2,5.8,Triticum aestivum,Silt,No,46.7
+None,Croatia,157.4,6.18,Glycine max,Clay,No,82.7
+None,Gambia,63.8,5.81,Oryza sativa,Silt,No,71.5
+High,Netherlands,17.1,7.61,Oryza sativa,Clay,No,43.3
+Low,Zimbabwe,86.3,7.23,Zea mays,Clay,Yes,35.5
+High,Colombia,134.1,5.1,Glycine max,Peat,No,24.2
+Low,Tokelau,233.8,5.53,Oryza sativa,Silt,Yes,65.9
+High,Sao Tome and Principe,192.1,7.87,Zea mays,Clay,No,6.2
+None,Brazil,171.5,5.54,Zea mays,Clay,Yes,89.5
+High,Nepal,16.8,8.38,Glycine max,Peat,No,33.5
+None,Gambia,181.4,5.96,Oryza sativa,Sand,Yes,33.2
+Moderate,Finland,105.6,5.03,Glycine max,Peat,Yes,63.9
+High,Bahamas,31.4,4.92,Oryza sativa,Sand,No,64.4
+None,Saint Pierre and Miquelon,97.9,7.59,Zea mays,Sand,No,31.2
+None,Guernsey,172.4,6.66,Triticum aestivum,Peat,No,19.4
+High,Iran,104.6,6.37,Zea mays,Silt,Yes,81.6
+None,Norfolk Island,42.9,5.05,Glycine max,Silt,No,43.9
+None,Saint Pierre and Miquelon,205.7,5.53,Oryza sativa,Peat,Yes,13.9
+Moderate,Bouvet Island (Bouvetoya),219.9,5.63,Glycine max,Clay,Yes,41.9
+None,French Polynesia,234.8,6.79,Oryza sativa,Peat,No,16.7
+Low,Algeria,150.6,4.75,Glycine max,Silt,Yes,20.3
+None,Hungary,174.3,7.92,Glycine max,Sand,Yes,27.9
+High,Barbados,67.7,8.38,Zea mays,Peat,Yes,5.2
+Low,Burundi,213.1,5.45,Zea mays,Sand,No,33.6
+None,Ukraine,231.5,5.76,Triticum aestivum,Sand,Yes,3.4
+None,Yemen,201.9,5.07,Glycine max,Clay,No,89.3
+High,Pitcairn Islands,22.3,6.86,Triticum aestivum,Clay,Yes,65.9
+Moderate,Lesotho,44.6,5.81,Glycine max,Sand,Yes,1.0
+Low,Switzerland,83.9,6.44,Zea mays,Clay,Yes,50.2
+High,Guernsey,99.9,5.83,Oryza sativa,Silt,No,32.7
+None,Benin,106.8,4.71,Glycine max,Silt,Yes,66.5
+Moderate,Niue,59.5,5.29,Triticum aestivum,Peat,Yes,1.6
+None,Cyprus,202.3,4.72,Glycine max,Loam,Yes,5.3
+High,British Virgin Islands,17.1,5.84,Glycine max,Loam,Yes,74.9
+Low,French Southern Territories,51.0,6.08,Triticum aestivum,Clay,Yes,40.2
+High,Maldives,97.3,6.46,Triticum aestivum,Peat,Yes,15.3
+Moderate,Reunion,187.1,6.97,Triticum aestivum,Clay,No,4.2
+None,Micronesia,234.3,7.32,Oryza sativa,Peat,Yes,88.8
+Low,Bahrain,209.2,7.35,Triticum aestivum,Peat,No,94.7
+High,Bhutan,39.5,5.64,Zea mays,Sand,Yes,75.8
+High,Guam,28.5,5.98,Oryza sativa,Sand,No,2.0
+Moderate,New Zealand,216.6,4.97,Glycine max,Silt,Yes,45.8
+None,Tokelau,53.0,5.86,Glycine max,Sand,No,88.1
+Moderate,Kenya,39.7,6.14,Zea mays,Silt,Yes,11.6
+Moderate,Japan,219.4,6.26,Triticum aestivum,Silt,Yes,70.9
+None,Latvia,231.8,6.31,Oryza sativa,Clay,No,95.9
+High,Czech Republic,115.3,6.92,Zea mays,Silt,Yes,58.8
+Moderate,Bhutan,61.2,5.9,Glycine max,Clay,Yes,12.8
+Moderate,Iran,175.5,7.22,Zea mays,Silt,No,58.6
+None,Heard Island and McDonald Islands,23.1,8.49,Zea mays,Peat,No,71.9
+Low,Bosnia and Herzegovina,133.8,5.31,Triticum aestivum,Sand,No,86.2
+Low,Western Sahara,172.9,8.21,Zea mays,Sand,No,8.3
+High,Botswana,96.4,5.52,Zea mays,Clay,Yes,50.3
+Moderate,Malaysia,48.7,6.59,Glycine max,Loam,No,19.7
+Low,Jamaica,105.8,8.44,Zea mays,Peat,No,62.8
+High,Guinea-Bissau,54.3,7.7,Glycine max,Sand,Yes,82.2
+Moderate,Chile,106.5,6.57,Zea mays,Silt,Yes,54.1
+High,Estonia,227.8,4.88,Zea mays,Loam,Yes,11.3
+Moderate,United Kingdom,41.2,6.39,Zea mays,Peat,Yes,67.8
+Moderate,Guam,108.6,5.28,Glycine max,Sand,Yes,22.6
+Low,Bangladesh,96.8,5.19,Triticum aestivum,Peat,No,0.1
+Moderate,Pakistan,136.8,7.32,Oryza sativa,Silt,Yes,73.2
+Low,Malta,189.8,6.21,Oryza sativa,Silt,No,74.4
+Low,Pitcairn Islands,80.0,5.79,Glycine max,Loam,Yes,90.4
+High,Eritrea,200.4,6.96,Triticum aestivum,Clay,Yes,9.9
+High,South Georgia and the South Sandwich Islands,63.5,4.95,Triticum aestivum,Peat,No,53.3
+None,Sao Tome and Principe,232.2,8.42,Zea mays,Silt,No,97.7
+Low,Pakistan,240.5,6.04,Oryza sativa,Peat,Yes,27.3
+None,Serbia,129.3,5.13,Zea mays,Peat,Yes,67.1
+Moderate,Saint Lucia,99.4,6.02,Triticum aestivum,Silt,No,19.2
+Moderate,New Caledonia,168.6,8.44,Zea mays,Silt,Yes,86.4
+Moderate,Heard Island and McDonald Islands,219.4,5.66,Oryza sativa,Loam,Yes,21.5
+Low,Wallis and Futuna,240.4,8.41,Glycine max,Loam,Yes,16.3
+Low,France,129.5,4.94,Oryza sativa,Loam,No,61.3
+None,United States Virgin Islands,48.5,5.26,Oryza sativa,Clay,Yes,40.1
+Moderate,Uzbekistan,12.6,4.51,Zea mays,Silt,Yes,33.5
+Low,Cocos (Keeling) Islands,20.0,5.05,Triticum aestivum,Clay,Yes,83.4
+Moderate,Bosnia and Herzegovina,127.0,6.7,Glycine max,Peat,Yes,77.2
+Moderate,Isle of Man,168.7,5.79,Oryza sativa,Peat,No,23.7
+None,Albania,80.8,8.41,Oryza sativa,Peat,No,31.2
+Moderate,Jamaica,12.3,5.16,Zea mays,Loam,Yes,12.8
+High,Burundi,248.2,5.85,Glycine max,Peat,No,76.5
+Moderate,Croatia,10.5,6.65,Zea mays,Loam,Yes,6.7
+Moderate,Cameroon,165.3,8.3,Oryza sativa,Peat,No,73.5
+Low,Falkland Islands (Malvinas),62.1,5.53,Triticum aestivum,Clay,No,75.5
+None,Congo,161.9,7.76,Triticum aestivum,Clay,Yes,55.5
+None,Iceland,103.8,5.28,Oryza sativa,Clay,Yes,64.1
+Low,Mexico,233.5,5.07,Zea mays,Peat,Yes,4.9
+Moderate,Pitcairn Islands,153.9,7.07,Triticum aestivum,Silt,No,87.0
+None,Northern Mariana Islands,65.3,7.72,Oryza sativa,Sand,Yes,64.7
+Low,Guinea,102.3,4.99,Oryza sativa,Silt,Yes,38.4
+Low,Marshall Islands,49.4,7.52,Oryza sativa,Silt,No,14.0
+Low,Benin,47.6,6.83,Triticum aestivum,Peat,No,67.6
+None,Benin,141.2,8.08,Glycine max,Silt,Yes,38.8
+Moderate,Holy See (Vatican City State),60.0,5.16,Triticum aestivum,Peat,Yes,68.1
+Low,Eritrea,25.1,6.2,Glycine max,Sand,No,53.8
+High,Poland,226.3,5.14,Triticum aestivum,Clay,No,77.9
+High,Zimbabwe,201.1,6.68,Glycine max,Silt,Yes,14.5
+Moderate,Antigua and Barbuda,180.3,8.44,Zea mays,Loam,No,32.1
+None,Faroe Islands,210.3,6.33,Glycine max,Loam,Yes,61.6
+Moderate,Niue,196.0,6.49,Triticum aestivum,Peat,No,51.2
+Moderate,Israel,220.2,6.2,Zea mays,Clay,No,57.5
+Moderate,Qatar,189.2,7.33,Glycine max,Sand,Yes,0.1
+Low,Gambia,188.3,7.61,Glycine max,Sand,Yes,61.0
+Low,Denmark,57.1,6.23,Oryza sativa,Sand,No,0.0
+Low,Japan,236.7,7.97,Oryza sativa,Peat,No,44.4
+Low,Seychelles,154.2,8.47,Oryza sativa,Peat,No,75.8
+None,Dominican Republic,176.6,4.71,Oryza sativa,Silt,No,53.8
+Low,South Georgia and the South Sandwich Islands,157.4,6.21,Zea mays,Clay,No,83.0
+High,Benin,15.5,8.13,Zea mays,Peat,Yes,90.7
+None,Jersey,112.7,8.12,Oryza sativa,Peat,No,19.6
+None,Moldova,129.9,6.8,Zea mays,Loam,No,88.2
+None,Finland,124.6,6.72,Glycine max,Silt,Yes,27.2
+Moderate,Samoa,220.7,7.73,Glycine max,Loam,No,87.1
+None,Somalia,120.5,6.76,Glycine max,Loam,Yes,67.9
+Moderate,Latvia,175.7,7.87,Glycine max,Sand,No,88.0
+None,Belarus,202.4,7.19,Glycine max,Sand,No,12.8
+Moderate,Gambia,11.0,8.26,Oryza sativa,Peat,Yes,88.4
+Moderate,Jordan,197.6,5.48,Triticum aestivum,Peat,No,50.3
+Low,Micronesia,43.8,8.35,Glycine max,Loam,No,10.5
+None,Kyrgyz Republic,57.5,8.05,Triticum aestivum,Sand,Yes,14.6
+Low,Jersey,96.3,8.01,Glycine max,Loam,Yes,35.4
+Moderate,Bosnia and Herzegovina,141.9,4.76,Glycine max,Peat,Yes,30.1
+High,Cook Islands,192.2,4.74,Glycine max,Sand,No,30.9
+None,Anguilla,151.0,6.0,Triticum aestivum,Silt,No,46.2
+Low,Syrian Arab Republic,59.2,5.35,Triticum aestivum,Sand,No,59.3
+None,Mexico,58.4,6.94,Glycine max,Silt,Yes,8.5
+None,Cameroon,210.7,5.72,Glycine max,Clay,Yes,50.5
+Low,Zimbabwe,22.5,6.14,Glycine max,Peat,No,68.8
+None,Turkey,99.7,4.82,Zea mays,Peat,No,26.9
+None,Bahamas,241.7,7.14,Glycine max,Peat,No,64.2
+None,Morocco,131.3,5.94,Zea mays,Sand,No,54.1
+Moderate,Cuba,26.4,6.07,Oryza sativa,Clay,No,37.2
+Low,Algeria,190.9,8.25,Zea mays,Silt,No,4.0
+Low,Guadeloupe,135.5,5.33,Zea mays,Clay,Yes,67.4
+Low,Sudan,225.4,8.09,Triticum aestivum,Peat,No,89.2
+Low,Namibia,220.0,7.36,Triticum aestivum,Peat,No,82.9
+None,Cameroon,211.8,4.94,Zea mays,Sand,Yes,14.6
+Moderate,Sao Tome and Principe,90.9,5.86,Zea mays,Silt,No,72.2
+Moderate,French Southern Territories,247.4,7.95,Triticum aestivum,Clay,Yes,26.4
+Low,Colombia,102.9,6.7,Glycine max,Loam,No,67.5
+High,Holy See (Vatican City State),38.8,6.18,Triticum aestivum,Clay,No,23.6
+High,Kuwait,189.8,7.4,Glycine max,Clay,Yes,24.8
+None,Honduras,188.9,7.06,Zea mays,Peat,Yes,0.9
+High,Togo,177.6,6.81,Zea mays,Peat,Yes,56.9
+High,Bosnia and Herzegovina,14.5,6.01,Oryza sativa,Sand,Yes,91.6
+None,Mexico,47.8,8.45,Glycine max,Loam,Yes,86.5
+High,Sweden,75.6,5.2,Glycine max,Clay,No,99.2
+High,Angola,64.4,4.68,Oryza sativa,Silt,No,93.4
+Moderate,Australia,168.2,8.48,Glycine max,Clay,Yes,19.4
+High,Chad,29.6,5.79,Triticum aestivum,Silt,Yes,21.8
+Moderate,American Samoa,179.0,8.39,Oryza sativa,Clay,No,50.8
+None,Qatar,124.9,7.65,Oryza sativa,Loam,Yes,36.1
+Moderate,United States of America,78.8,5.2,Glycine max,Clay,Yes,6.2
+Low,United States Virgin Islands,161.1,8.41,Oryza sativa,Clay,Yes,32.6
+None,Norfolk Island,90.0,8.43,Glycine max,Peat,No,86.6
+High,Gibraltar,211.7,5.44,Zea mays,Peat,No,66.1
+None,Poland,158.1,4.9,Zea mays,Silt,No,53.8
+None,Belgium,221.4,5.77,Zea mays,Silt,Yes,17.1
+None,Gibraltar,94.6,6.97,Oryza sativa,Loam,No,84.4
+Moderate,Angola,63.0,7.32,Oryza sativa,Loam,No,18.5
+Low,United Kingdom,133.8,6.32,Triticum aestivum,Peat,No,21.3
+Low,Tajikistan,56.4,5.45,Triticum aestivum,Clay,No,86.4
+Moderate,Congo,91.0,5.1,Glycine max,Peat,No,33.1
+Low,Solomon Islands,198.4,4.93,Glycine max,Loam,Yes,4.7
+Moderate,Guyana,151.4,6.04,Zea mays,Loam,Yes,74.6
+None,Guernsey,144.0,8.29,Triticum aestivum,Clay,Yes,60.2
+None,Saint Martin,199.7,4.54,Triticum aestivum,Sand,Yes,68.8
+Low,Cote d'Ivoire,115.7,5.35,Oryza sativa,Silt,Yes,79.7
+High,Montenegro,86.8,6.81,Zea mays,Sand,No,83.5
+High,Cameroon,120.2,6.0,Triticum aestivum,Peat,No,38.5
+Low,Tonga,150.6,5.91,Glycine max,Loam,No,95.9
+High,Madagascar,111.6,6.13,Oryza sativa,Peat,No,18.6
+None,Niger,18.3,6.67,Glycine max,Loam,No,75.8
+Low,Zambia,184.8,5.83,Zea mays,Sand,Yes,23.2
+Low,South Africa,130.4,6.74,Zea mays,Clay,Yes,40.5
+None,Guadeloupe,164.6,6.18,Oryza sativa,Loam,No,54.7
+High,Northern Mariana Islands,239.6,8.46,Zea mays,Silt,Yes,72.7
+Low,Argentina,246.8,7.4,Zea mays,Sand,Yes,2.3
+Low,Nauru,233.4,6.41,Triticum aestivum,Clay,No,88.7
+Moderate,Syrian Arab Republic,100.0,4.94,Zea mays,Silt,Yes,51.9
+Low,Nauru,54.2,7.11,Zea mays,Silt,Yes,66.4
+Moderate,Malawi,227.7,6.78,Zea mays,Peat,No,47.9
+Low,Bhutan,127.6,7.98,Zea mays,Sand,No,31.9
+None,Swaziland,11.0,6.85,Triticum aestivum,Clay,Yes,8.8
+High,Guinea,204.5,5.52,Oryza sativa,Silt,Yes,57.3
+Low,Djibouti,99.6,6.65,Triticum aestivum,Silt,No,17.8
+Moderate,Liechtenstein,216.9,6.29,Oryza sativa,Clay,No,81.8
+High,Panama,87.0,6.57,Oryza sativa,Silt,Yes,55.7
+Low,Heard Island and McDonald Islands,105.9,5.11,Zea mays,Peat,Yes,7.8
+Moderate,Spain,91.0,6.88,Zea mays,Silt,No,83.1
+Moderate,Spain,42.8,6.94,Oryza sativa,Clay,No,70.3
+None,Uganda,126.3,5.3,Oryza sativa,Clay,Yes,52.1
+Low,Mali,157.9,4.96,Zea mays,Silt,No,85.7
+Moderate,United Kingdom,243.8,5.62,Triticum aestivum,Sand,Yes,9.2
+None,Congo,143.8,4.67,Zea mays,Loam,Yes,70.2
+None,Ukraine,225.4,5.53,Glycine max,Peat,No,22.4
+High,Benin,59.1,6.63,Triticum aestivum,Silt,Yes,60.7
+High,Sweden,73.4,7.84,Oryza sativa,Sand,Yes,99.3
+High,Greece,174.3,4.71,Oryza sativa,Peat,Yes,99.5
+Low,Canada,39.7,5.69,Zea mays,Sand,No,77.2
+Low,Myanmar,213.7,7.19,Zea mays,Sand,No,72.5
+Moderate,Switzerland,234.2,6.46,Glycine max,Silt,Yes,15.3
+Moderate,Vietnam,160.3,4.51,Triticum aestivum,Sand,No,74.0
+Low,Luxembourg,126.8,6.5,Oryza sativa,Silt,Yes,61.3
+High,Botswana,30.4,7.0,Zea mays,Loam,No,50.2
+Moderate,French Southern Territories,146.6,4.58,Zea mays,Sand,No,25.1
+Moderate,Morocco,56.3,7.9,Glycine max,Loam,No,72.8
+Moderate,Saint Pierre and Miquelon,91.9,5.15,Glycine max,Loam,Yes,11.9
+Moderate,Lebanon,10.3,6.47,Triticum aestivum,Loam,No,46.3
+Low,Gambia,81.6,7.33,Oryza sativa,Silt,No,77.3
+Moderate,Liberia,50.5,5.03,Triticum aestivum,Clay,No,24.7
+Low,Cook Islands,192.5,5.07,Oryza sativa,Peat,Yes,32.0
+Low,Monaco,217.1,7.75,Zea mays,Silt,Yes,2.7
+Low,Venezuela,134.1,8.07,Zea mays,Peat,No,99.7
+High,Saint Helena,84.7,7.25,Triticum aestivum,Peat,No,67.2
+None,Central African Republic,69.3,6.98,Zea mays,Silt,No,0.1
+Moderate,South Georgia and the South Sandwich Islands,48.4,4.72,Glycine max,Peat,No,88.0
+Moderate,Antigua and Barbuda,45.8,6.91,Triticum aestivum,Sand,No,76.1
+None,Jersey,126.8,5.98,Triticum aestivum,Silt,No,51.4
+High,Bangladesh,114.7,6.95,Zea mays,Clay,Yes,63.1
+High,Pitcairn Islands,150.1,5.24,Glycine max,Silt,Yes,22.9
+High,North Macedonia,79.9,7.39,Oryza sativa,Clay,Yes,89.0
+Low,United States Virgin Islands,174.6,4.9,Glycine max,Clay,Yes,46.0
+None,United Arab Emirates,117.0,8.2,Zea mays,Clay,No,28.1
+High,Bahamas,61.5,8.02,Oryza sativa,Peat,Yes,21.3
+None,Costa Rica,104.3,5.86,Glycine max,Clay,No,30.7
+Moderate,Portugal,226.1,7.3,Zea mays,Clay,Yes,53.8
+Moderate,Chad,18.0,6.69,Zea mays,Loam,No,99.7
+High,Bulgaria,185.6,8.03,Zea mays,Sand,Yes,10.6
+None,Burkina Faso,195.3,6.79,Zea mays,Peat,Yes,20.4
+None,Comoros,154.5,5.61,Zea mays,Clay,No,54.1
+Low,Belarus,174.0,5.72,Oryza sativa,Clay,Yes,1.0
+Moderate,Hong Kong,27.8,6.13,Zea mays,Loam,No,30.1
+High,Jersey,78.0,6.72,Triticum aestivum,Peat,No,63.8
+Low,Bangladesh,131.4,6.89,Oryza sativa,Clay,No,24.4
+Moderate,Christmas Island,222.7,5.08,Oryza sativa,Silt,No,31.0
+None,Liberia,237.4,4.64,Zea mays,Silt,Yes,31.7
+Low,Burundi,241.7,7.44,Oryza sativa,Sand,Yes,7.1
+None,Suriname,155.6,6.64,Oryza sativa,Loam,No,8.8
+None,Micronesia,229.1,5.74,Triticum aestivum,Clay,No,88.2
+Moderate,Andorra,164.5,6.49,Zea mays,Sand,No,15.6
+Moderate,Greenland,246.7,5.77,Glycine max,Sand,Yes,47.5
+Moderate,Vietnam,224.8,6.39,Triticum aestivum,Clay,No,41.5
+Moderate,Paraguay,153.9,6.3,Triticum aestivum,Clay,Yes,95.9
+High,Cambodia,157.7,5.15,Triticum aestivum,Loam,No,16.1
+Moderate,New Caledonia,204.7,7.23,Oryza sativa,Loam,No,87.8
+Low,Cape Verde,13.7,5.28,Oryza sativa,Sand,No,96.2
+Low,Djibouti,150.0,6.18,Triticum aestivum,Peat,Yes,10.4
+None,Nigeria,88.3,5.03,Zea mays,Silt,No,21.4
+None,Zambia,100.2,7.64,Glycine max,Sand,Yes,33.4
+Low,Israel,57.6,7.55,Triticum aestivum,Loam,No,84.3
+Moderate,Rwanda,131.3,7.85,Zea mays,Sand,No,57.8
+None,Malaysia,40.4,5.2,Glycine max,Silt,No,69.7
+Low,Nicaragua,38.0,7.2,Zea mays,Clay,No,94.4
+High,Sweden,31.0,6.9,Triticum aestivum,Loam,Yes,8.7
+High,Israel,24.3,7.33,Oryza sativa,Clay,Yes,93.7
+None,Luxembourg,114.4,7.79,Glycine max,Loam,Yes,62.5
+Moderate,Sierra Leone,72.9,5.17,Oryza sativa,Peat,No,19.1
+Low,Israel,39.2,8.47,Triticum aestivum,Silt,No,62.9
+High,Taiwan,102.1,7.03,Oryza sativa,Clay,No,29.7
+None,Korea,46.6,7.38,Zea mays,Loam,Yes,48.2
+None,Chad,200.4,4.99,Glycine max,Silt,Yes,2.2
+Low,Ghana,219.0,8.23,Glycine max,Loam,No,78.5
+Moderate,Togo,40.7,5.57,Glycine max,Clay,Yes,2.0
+Low,Australia,76.7,8.24,Glycine max,Clay,No,86.3
+Moderate,Bhutan,72.3,5.17,Glycine max,Sand,No,45.9
+Moderate,Benin,195.2,6.96,Zea mays,Sand,Yes,0.3
+None,Netherlands Antilles,188.7,8.33,Triticum aestivum,Silt,No,61.5
+Moderate,Bouvet Island (Bouvetoya),69.6,5.45,Zea mays,Clay,Yes,28.7
+High,Cayman Islands,17.8,6.3,Triticum aestivum,Silt,No,57.0
+High,Iran,139.5,8.42,Zea mays,Clay,Yes,52.7
+Moderate,Benin,228.4,4.87,Triticum aestivum,Peat,No,15.2
+None,Denmark,62.9,5.34,Glycine max,Loam,No,56.9
+Low,French Southern Territories,229.8,5.32,Glycine max,Loam,Yes,72.9
+None,Saint Barthelemy,148.0,5.69,Triticum aestivum,Silt,Yes,15.1
+None,Montenegro,196.4,6.75,Oryza sativa,Sand,Yes,77.5
+None,Togo,29.6,8.47,Triticum aestivum,Peat,Yes,82.0
+None,United Kingdom,197.0,5.81,Zea mays,Silt,Yes,67.8
+High,Palestinian Territory,11.6,5.17,Glycine max,Clay,No,82.8
+Moderate,South Georgia and the South Sandwich Islands,185.2,5.22,Triticum aestivum,Silt,No,35.3
+Low,Guyana,164.2,8.21,Triticum aestivum,Silt,No,43.4
+None,French Polynesia,79.2,6.81,Triticum aestivum,Sand,No,42.1
+Low,Mayotte,135.7,7.86,Triticum aestivum,Clay,Yes,71.7
+High,Guam,82.4,7.43,Oryza sativa,Sand,Yes,88.7
+Low,Syrian Arab Republic,47.1,7.8,Zea mays,Silt,No,32.9
+Moderate,Gabon,177.7,6.9,Glycine max,Peat,Yes,17.9
+Moderate,Ecuador,137.4,7.8,Oryza sativa,Clay,No,93.6
+None,Antarctica (the territory South of 60 deg S),128.0,7.99,Glycine max,Sand,Yes,3.3
+None,British Virgin Islands,201.6,4.92,Oryza sativa,Loam,Yes,19.9
+Low,Bahamas,145.2,5.85,Triticum aestivum,Sand,Yes,30.1
+High,Chad,112.6,5.42,Triticum aestivum,Peat,No,20.0
+High,Qatar,188.8,7.0,Zea mays,Loam,Yes,4.8
+High,Suriname,185.1,7.35,Oryza sativa,Sand,No,9.5
+Moderate,Montenegro,14.7,5.23,Zea mays,Peat,Yes,76.6
+Moderate,Nigeria,79.0,7.63,Zea mays,Loam,Yes,57.0
+None,Trinidad and Tobago,85.8,4.74,Glycine max,Sand,Yes,22.0
+High,Colombia,247.0,4.87,Glycine max,Sand,Yes,22.4
+Moderate,Gambia,39.5,8.39,Glycine max,Peat,Yes,31.8
+High,Russian Federation,123.3,6.14,Triticum aestivum,Clay,Yes,7.4
+Low,Congo,38.3,8.3,Glycine max,Loam,Yes,46.4
+Low,Finland,239.7,6.63,Triticum aestivum,Silt,Yes,70.1
+Moderate,Monaco,249.8,4.53,Glycine max,Peat,Yes,37.9
+None,Cote d'Ivoire,182.8,5.68,Triticum aestivum,Silt,No,12.8
+Moderate,Bahamas,141.2,5.17,Oryza sativa,Sand,Yes,47.5
+High,Lithuania,85.5,5.97,Triticum aestivum,Clay,Yes,25.9
+None,Monaco,192.8,5.11,Glycine max,Silt,Yes,17.8
+None,Niue,161.8,6.34,Zea mays,Sand,No,33.8
+Moderate,Libyan Arab Jamahiriya,226.2,7.4,Oryza sativa,Sand,No,25.8
+Low,Morocco,122.9,4.57,Zea mays,Clay,No,93.9
+Low,Aruba,198.7,6.66,Zea mays,Sand,Yes,1.2
+None,Slovenia,125.4,4.77,Zea mays,Sand,No,94.2
+None,Serbia,203.2,5.48,Glycine max,Peat,No,35.0
+Moderate,British Indian Ocean Territory (Chagos Archipelago),167.7,6.46,Oryza sativa,Loam,Yes,95.7
+Low,Macao,19.9,7.54,Triticum aestivum,Loam,No,61.6
+Low,Palestinian Territory,60.2,6.52,Triticum aestivum,Peat,Yes,44.5
+Low,San Marino,20.2,8.28,Glycine max,Clay,No,73.5
+High,Romania,54.5,4.79,Oryza sativa,Silt,No,9.8
+Low,Austria,87.9,4.66,Glycine max,Clay,Yes,63.8
+Low,Paraguay,130.7,8.43,Triticum aestivum,Peat,Yes,79.1
+High,Fiji,165.7,6.3,Zea mays,Loam,No,56.9
+High,American Samoa,209.6,5.22,Triticum aestivum,Loam,No,99.8
+High,Venezuela,83.1,7.12,Oryza sativa,Clay,No,69.4
+High,Guatemala,238.2,5.33,Zea mays,Loam,Yes,63.6
+Low,Uganda,12.1,5.61,Oryza sativa,Clay,No,67.4
+Moderate,Jersey,245.2,5.44,Zea mays,Clay,Yes,90.3
+None,Saint Kitts and Nevis,208.1,7.84,Zea mays,Loam,No,5.1
+None,Guernsey,171.9,6.34,Oryza sativa,Clay,Yes,30.6
+Moderate,Guadeloupe,170.7,7.03,Glycine max,Peat,No,47.5
+Moderate,Niger,188.3,7.21,Zea mays,Silt,Yes,11.2
+Low,Mozambique,112.7,4.63,Zea mays,Peat,No,79.4
+High,Bolivia,221.7,5.28,Triticum aestivum,Silt,Yes,39.2
+None,Faroe Islands,57.8,4.88,Oryza sativa,Loam,No,88.6
+High,Reunion,83.7,8.08,Oryza sativa,Peat,No,59.1
+Moderate,Pitcairn Islands,164.8,6.9,Oryza sativa,Silt,No,68.9
+Moderate,Seychelles,223.7,7.95,Triticum aestivum,Silt,Yes,41.6
+None,Chile,152.7,7.69,Oryza sativa,Loam,No,35.3
+Low,Malaysia,238.0,5.11,Oryza sativa,Peat,No,66.7
+High,Singapore,245.9,4.56,Zea mays,Loam,Yes,92.9
+Low,Gabon,146.3,4.68,Zea mays,Clay,Yes,79.8
+High,Andorra,180.7,7.22,Oryza sativa,Sand,No,53.2
+High,Gibraltar,172.5,7.93,Zea mays,Peat,No,54.1
+None,Slovakia (Slovak Republic),213.7,6.35,Triticum aestivum,Clay,No,43.0
+Low,Antigua and Barbuda,105.3,8.17,Oryza sativa,Clay,Yes,10.8
+Moderate,Martinique,91.0,5.21,Zea mays,Peat,No,84.4
+High,Micronesia,239.7,7.02,Oryza sativa,Loam,No,65.3
+High,Netherlands,143.0,5.51,Triticum aestivum,Loam,Yes,22.4
+Low,Namibia,183.7,4.86,Zea mays,Clay,No,23.0
+High,New Zealand,120.5,7.16,Zea mays,Clay,Yes,57.6
+Moderate,Belarus,219.9,7.02,Zea mays,Silt,Yes,58.8
+Moderate,Palau,237.2,6.62,Triticum aestivum,Peat,No,40.3
+None,Saint Lucia,51.5,7.23,Triticum aestivum,Silt,No,20.4
+Moderate,Panama,138.7,6.07,Oryza sativa,Peat,Yes,39.8
+High,Czech Republic,168.3,5.92,Triticum aestivum,Loam,Yes,20.6
+None,Denmark,143.5,4.7,Triticum aestivum,Clay,No,51.9
+Low,Papua New Guinea,239.5,5.77,Oryza sativa,Silt,Yes,98.8
+Low,Belize,109.8,6.23,Zea mays,Clay,No,4.3
+High,Poland,246.1,4.65,Glycine max,Clay,No,86.9
+Moderate,Luxembourg,35.6,6.41,Triticum aestivum,Silt,No,5.2
+Low,Cyprus,190.2,7.66,Oryza sativa,Sand,Yes,52.2
+None,Afghanistan,154.0,8.47,Triticum aestivum,Loam,No,13.5
+None,Qatar,44.3,5.22,Glycine max,Silt,Yes,71.8
+Low,Myanmar,201.9,6.46,Oryza sativa,Peat,Yes,34.4
+None,Bosnia and Herzegovina,133.7,6.49,Glycine max,Peat,Yes,36.5
+High,Montserrat,186.5,6.98,Zea mays,Peat,No,22.7
+None,Lebanon,100.6,7.84,Zea mays,Loam,No,54.5
+Low,Mongolia,190.7,4.89,Triticum aestivum,Clay,No,95.0
+None,British Virgin Islands,129.0,5.37,Zea mays,Sand,No,77.2
+Moderate,Syrian Arab Republic,70.0,6.93,Triticum aestivum,Loam,No,95.7
+None,Swaziland,191.5,7.43,Triticum aestivum,Peat,Yes,76.9
+Moderate,France,150.7,4.98,Triticum aestivum,Silt,No,12.9
+Moderate,Botswana,242.8,8.4,Glycine max,Loam,Yes,27.1
+None,Martinique,191.4,6.78,Triticum aestivum,Sand,Yes,40.7
+None,Luxembourg,144.2,6.1,Oryza sativa,Sand,Yes,11.9
+Moderate,Saint Vincent and the Grenadines,138.6,8.44,Triticum aestivum,Clay,Yes,43.5
+Low,United Arab Emirates,89.8,7.53,Triticum aestivum,Loam,No,79.2
+Moderate,Brazil,103.4,7.83,Zea mays,Peat,Yes,71.5
+High,Lithuania,71.3,7.51,Glycine max,Clay,Yes,21.4
+Moderate,Nigeria,162.9,6.58,Triticum aestivum,Clay,Yes,5.4
+High,Bosnia and Herzegovina,184.9,6.46,Triticum aestivum,Loam,Yes,82.6
+High,Madagascar,29.4,4.68,Oryza sativa,Clay,Yes,89.6
+High,Sri Lanka,239.0,4.68,Zea mays,Clay,No,34.4
+None,Vietnam,48.1,6.66,Zea mays,Silt,Yes,47.3
+Moderate,Kazakhstan,204.1,6.52,Triticum aestivum,Silt,No,97.2
+Low,Mayotte,136.9,5.62,Zea mays,Loam,Yes,95.7
+Moderate,El Salvador,208.3,8.4,Zea mays,Silt,No,19.2
+High,Kuwait,185.7,7.43,Oryza sativa,Silt,Yes,66.5
+Moderate,Romania,171.8,8.42,Zea mays,Clay,No,67.2
+Low,Reunion,164.0,8.23,Zea mays,Clay,Yes,14.1
+High,Grenada,103.8,6.6,Oryza sativa,Peat,Yes,16.2
+Low,Samoa,206.8,7.8,Glycine max,Silt,No,54.2
+High,Tuvalu,167.3,6.77,Zea mays,Peat,Yes,72.6
+None,Chad,198.7,5.99,Triticum aestivum,Peat,Yes,69.9
+High,Chad,61.5,5.66,Triticum aestivum,Silt,Yes,17.2
+Moderate,Denmark,89.4,6.79,Zea mays,Silt,Yes,98.5
+High,Kenya,155.4,7.52,Glycine max,Peat,Yes,54.2
+None,Sierra Leone,140.4,7.83,Zea mays,Clay,Yes,78.1
+High,Brunei Darussalam,67.1,6.32,Zea mays,Clay,No,84.0
+High,Dominica,214.3,6.39,Glycine max,Sand,Yes,55.5
+High,Mongolia,211.9,5.95,Oryza sativa,Silt,Yes,18.4
+None,Tunisia,158.8,5.86,Zea mays,Silt,No,79.5
+Moderate,Somalia,154.7,4.61,Zea mays,Sand,No,42.0
+High,Norfolk Island,61.6,4.61,Triticum aestivum,Sand,No,93.2
+Moderate,Gibraltar,231.0,5.4,Glycine max,Peat,Yes,81.0
+None,Saint Kitts and Nevis,209.3,5.98,Zea mays,Peat,No,26.4
+Moderate,Saint Barthelemy,145.1,6.11,Triticum aestivum,Sand,Yes,23.5
+High,Botswana,196.0,6.36,Glycine max,Loam,No,77.1
+None,Guinea-Bissau,55.4,6.76,Oryza sativa,Clay,No,93.1
+None,Guatemala,126.8,7.24,Triticum aestivum,Peat,No,69.1
+High,Heard Island and McDonald Islands,26.0,7.88,Triticum aestivum,Peat,Yes,66.7
+Low,Fiji,160.4,5.99,Glycine max,Sand,No,92.8
+Moderate,Hungary,238.4,8.12,Oryza sativa,Sand,Yes,6.7
+Moderate,Lithuania,80.7,8.46,Zea mays,Peat,No,2.2
+Moderate,Senegal,86.7,6.55,Triticum aestivum,Loam,Yes,27.3
+High,Saint Helena,205.7,8.5,Glycine max,Sand,No,8.1
+Moderate,Senegal,38.0,5.11,Glycine max,Loam,Yes,49.7
+Low,Ghana,23.3,6.35,Oryza sativa,Peat,Yes,58.5
+None,Jamaica,247.0,5.99,Oryza sativa,Sand,Yes,61.6
+High,Dominica,30.6,7.36,Oryza sativa,Sand,No,87.6
+Moderate,Andorra,87.7,5.26,Triticum aestivum,Silt,Yes,40.1
+None,Norway,71.6,7.81,Zea mays,Sand,No,68.5
+None,Bhutan,152.6,4.63,Zea mays,Peat,No,78.9
+Low,Ghana,75.7,5.67,Zea mays,Clay,Yes,67.7
+Moderate,French Polynesia,229.3,5.49,Oryza sativa,Silt,Yes,81.1
+None,Greece,178.6,7.07,Zea mays,Silt,No,22.3
+Low,Ethiopia,15.0,6.21,Oryza sativa,Silt,No,36.5
+High,Moldova,201.9,7.06,Glycine max,Sand,No,96.9
+None,New Caledonia,87.7,8.16,Zea mays,Sand,No,61.8
+High,United States Virgin Islands,176.4,5.42,Zea mays,Loam,No,72.6
+None,Syrian Arab Republic,67.6,5.01,Zea mays,Peat,Yes,73.4
+High,Luxembourg,15.7,6.65,Triticum aestivum,Silt,No,39.0
+Low,Slovakia (Slovak Republic),144.2,5.43,Triticum aestivum,Silt,Yes,4.1
+None,Bahrain,34.1,5.19,Oryza sativa,Peat,Yes,3.2
+None,Tokelau,58.7,8.47,Glycine max,Silt,Yes,48.5
+Low,Dominican Republic,161.3,7.92,Oryza sativa,Peat,Yes,92.7
+Low,Guadeloupe,136.2,6.9,Zea mays,Silt,No,57.1
+High,Armenia,58.7,6.42,Glycine max,Loam,No,41.1
+High,Suriname,59.2,8.43,Glycine max,Silt,No,62.5
+None,Cyprus,104.7,5.12,Triticum aestivum,Loam,No,90.6
+High,Wallis and Futuna,80.7,4.94,Zea mays,Peat,Yes,84.4
+Low,Comoros,46.1,5.06,Oryza sativa,Peat,Yes,52.6
+Moderate,Sri Lanka,185.7,6.17,Oryza sativa,Sand,No,14.8
+Low,Qatar,128.6,6.88,Glycine max,Peat,No,57.9
+None,Vanuatu,194.1,5.22,Zea mays,Silt,Yes,92.3
+High,Cocos (Keeling) Islands,134.9,5.3,Glycine max,Silt,No,28.7
+Low,Senegal,102.3,7.74,Glycine max,Silt,No,9.5
+Moderate,Cameroon,44.8,5.38,Glycine max,Clay,No,64.6
+Moderate,Montserrat,30.6,6.32,Glycine max,Clay,No,66.2
+Moderate,Vanuatu,137.9,8.49,Zea mays,Sand,Yes,39.4
+Low,New Caledonia,64.7,6.89,Oryza sativa,Loam,Yes,73.9
+Moderate,France,52.0,7.73,Glycine max,Loam,Yes,11.4
+High,Azerbaijan,214.5,6.59,Oryza sativa,Silt,Yes,80.1
+Moderate,Albania,180.5,5.13,Oryza sativa,Loam,No,15.2
+Moderate,Greece,70.3,7.93,Glycine max,Silt,Yes,36.2
+None,Azerbaijan,84.2,7.74,Glycine max,Clay,Yes,93.9
+Low,Israel,216.3,5.75,Zea mays,Sand,No,90.2
+None,Oman,208.4,4.99,Zea mays,Silt,Yes,86.2
+None,Fiji,138.5,6.45,Zea mays,Loam,Yes,87.0
+Moderate,Saint Martin,239.1,7.29,Triticum aestivum,Silt,No,47.4
+High,Gabon,45.9,6.75,Glycine max,Silt,No,84.3
+Moderate,Micronesia,65.7,6.67,Glycine max,Silt,Yes,32.9
+Low,Comoros,133.4,5.55,Oryza sativa,Clay,No,27.2
+Moderate,New Caledonia,32.1,7.63,Zea mays,Sand,No,30.0
+High,Jordan,134.5,8.32,Zea mays,Clay,No,22.8
+Low,Sao Tome and Principe,239.4,5.77,Oryza sativa,Loam,Yes,85.7
+High,Dominican Republic,117.5,7.82,Zea mays,Loam,Yes,10.5
+None,Malta,17.0,4.61,Glycine max,Silt,No,90.4
+Moderate,Wallis and Futuna,201.2,4.51,Zea mays,Loam,No,43.9
+High,Saint Martin,174.7,5.6,Triticum aestivum,Clay,Yes,34.3
+Moderate,Senegal,56.0,6.06,Triticum aestivum,Clay,No,60.3
+Moderate,Nigeria,227.6,4.95,Triticum aestivum,Loam,Yes,1.7
+Low,Dominican Republic,205.0,4.96,Glycine max,Loam,No,86.9
+Low,Norway,67.8,7.15,Zea mays,Clay,Yes,76.5
+Low,Chile,87.6,8.15,Glycine max,Silt,Yes,27.4
+High,British Virgin Islands,151.8,6.19,Glycine max,Sand,Yes,10.8
+Low,American Samoa,26.2,8.24,Triticum aestivum,Loam,No,58.6
+None,Vietnam,133.0,6.67,Triticum aestivum,Silt,Yes,47.7
+Low,Morocco,247.4,7.83,Zea mays,Sand,No,12.6
+Moderate,Mayotte,30.8,7.16,Triticum aestivum,Loam,No,24.0
+None,Gibraltar,125.3,8.44,Zea mays,Clay,No,80.4
+Low,Bangladesh,47.7,4.79,Triticum aestivum,Loam,Yes,24.2
+Moderate,Panama,79.1,4.78,Zea mays,Loam,Yes,87.6
+Moderate,Saint Martin,227.1,7.31,Glycine max,Sand,No,85.9
+Low,Argentina,163.6,7.12,Oryza sativa,Clay,No,13.9
+Moderate,Sudan,225.1,7.44,Triticum aestivum,Peat,No,77.0
+Moderate,Togo,183.9,5.08,Triticum aestivum,Sand,No,34.3
+Moderate,Lebanon,107.6,6.65,Glycine max,Peat,Yes,93.1
+Moderate,Reunion,82.5,7.44,Glycine max,Loam,No,76.2
+High,Faroe Islands,43.9,8.02,Glycine max,Loam,Yes,11.0
+Low,Yemen,214.3,7.52,Glycine max,Peat,No,2.6
+Low,Armenia,139.6,4.58,Glycine max,Loam,Yes,67.9
+None,Central African Republic,157.2,8.04,Glycine max,Peat,No,36.2
+Low,Japan,187.5,4.54,Oryza sativa,Sand,Yes,7.2
+Low,Georgia,238.9,8.18,Glycine max,Sand,No,53.4
+Low,United Arab Emirates,217.4,8.35,Triticum aestivum,Peat,No,56.8
+High,Norway,100.9,7.31,Glycine max,Silt,No,28.0
+Low,Denmark,210.4,6.18,Glycine max,Peat,No,81.4
+High,Jordan,147.7,6.64,Oryza sativa,Silt,No,32.9
+Moderate,Maldives,243.2,7.72,Zea mays,Clay,Yes,88.8
+Moderate,French Polynesia,88.1,6.93,Glycine max,Sand,Yes,86.2
+Moderate,Heard Island and McDonald Islands,95.0,8.46,Triticum aestivum,Clay,Yes,37.4
+None,Argentina,141.2,5.08,Glycine max,Loam,Yes,39.3
+High,Sao Tome and Principe,60.9,6.25,Zea mays,Sand,Yes,86.0
+None,Suriname,144.9,8.31,Oryza sativa,Peat,Yes,2.0
+None,South Africa,236.5,6.76,Zea mays,Clay,No,95.9
+Moderate,Kyrgyz Republic,42.6,5.96,Glycine max,Loam,Yes,88.3
+None,Sri Lanka,40.7,6.72,Triticum aestivum,Silt,Yes,57.8
+Moderate,Malaysia,45.2,7.34,Glycine max,Peat,No,5.6
+None,Mauritania,34.0,7.88,Oryza sativa,Sand,Yes,52.7
+Moderate,Liberia,33.0,4.8,Triticum aestivum,Silt,Yes,93.0
+High,Grenada,15.6,4.61,Triticum aestivum,Peat,Yes,2.6
+Moderate,Korea,35.6,5.3,Oryza sativa,Silt,No,11.0
+High,United States Minor Outlying Islands,211.0,7.37,Zea mays,Loam,No,26.7
+Low,Fiji,201.3,4.91,Oryza sativa,Loam,Yes,72.8
+Low,Germany,233.9,6.12,Triticum aestivum,Sand,Yes,59.5
+Moderate,American Samoa,35.9,7.41,Glycine max,Clay,Yes,13.0
+None,Barbados,74.9,8.41,Glycine max,Clay,Yes,56.5
+High,Sweden,130.8,5.16,Glycine max,Silt,Yes,80.9
+Low,Kiribati,238.8,6.42,Zea mays,Silt,No,86.1
+None,Estonia,78.0,8.1,Triticum aestivum,Clay,No,97.1
+None,Lesotho,154.1,6.27,Glycine max,Silt,No,12.7
+None,Swaziland,194.6,5.12,Triticum aestivum,Sand,No,88.8
+None,Wallis and Futuna,194.5,5.78,Zea mays,Loam,Yes,37.6
+None,Angola,245.2,8.02,Oryza sativa,Loam,No,18.3
+None,Togo,230.3,7.78,Oryza sativa,Peat,Yes,86.0
+None,Germany,244.3,7.72,Oryza sativa,Clay,Yes,57.0
+Moderate,Sudan,217.4,5.41,Glycine max,Sand,No,32.4
+Moderate,Ukraine,233.1,8.27,Oryza sativa,Loam,No,77.2
+Low,Ghana,42.5,5.11,Glycine max,Loam,Yes,56.5
+Low,Serbia,50.6,5.65,Glycine max,Peat,No,22.7
+High,Belize,124.0,6.86,Zea mays,Peat,Yes,69.1
+None,Suriname,142.2,6.02,Oryza sativa,Sand,Yes,9.7
+Moderate,Syrian Arab Republic,235.3,4.53,Zea mays,Silt,Yes,17.5
+Low,Micronesia,25.0,6.3,Zea mays,Silt,No,36.7
+None,Iraq,17.6,7.75,Oryza sativa,Clay,Yes,46.6
+High,Jersey,210.1,8.08,Zea mays,Silt,No,53.2
+Moderate,Germany,102.2,7.32,Triticum aestivum,Clay,Yes,66.2
+Low,Somalia,237.2,4.87,Glycine max,Silt,Yes,10.8
+High,Bhutan,62.9,5.35,Triticum aestivum,Sand,Yes,10.0
+High,Bulgaria,239.8,5.91,Glycine max,Silt,No,90.8
+High,Saint Barthelemy,207.5,7.23,Zea mays,Loam,Yes,7.3
+None,Zambia,167.1,5.79,Triticum aestivum,Sand,Yes,95.5
+High,Austria,219.9,7.85,Glycine max,Loam,No,42.5
+None,Romania,80.1,5.98,Oryza sativa,Loam,Yes,86.8
+None,Vietnam,42.5,4.78,Glycine max,Silt,No,64.4
+Low,Morocco,35.9,4.52,Zea mays,Clay,Yes,85.2
+Moderate,Ecuador,55.3,5.18,Oryza sativa,Silt,No,1.9
+None,Bolivia,232.5,6.95,Zea mays,Loam,No,93.0
+None,Bahamas,243.9,6.83,Triticum aestivum,Clay,No,2.1
+Low,Singapore,227.2,4.89,Triticum aestivum,Silt,Yes,69.0
+Moderate,Falkland Islands (Malvinas),128.4,5.92,Glycine max,Loam,Yes,23.7
+None,San Marino,72.7,5.93,Oryza sativa,Silt,Yes,45.1
+None,Malawi,82.8,5.67,Triticum aestivum,Silt,Yes,83.7
+Low,Gambia,34.9,6.97,Glycine max,Clay,No,97.8
+High,Kyrgyz Republic,132.0,5.06,Triticum aestivum,Sand,Yes,6.6
+Low,Saint Helena,98.9,5.74,Triticum aestivum,Sand,Yes,7.0
+Moderate,Niue,135.9,6.85,Zea mays,Clay,Yes,33.6
+Low,Canada,192.8,7.3,Oryza sativa,Peat,No,99.5
+None,Jordan,165.1,5.49,Glycine max,Sand,No,34.2
+High,Cyprus,88.7,7.45,Glycine max,Sand,Yes,35.1
+Low,Netherlands Antilles,81.0,6.89,Oryza sativa,Sand,No,94.7
+Moderate,Oman,218.3,6.18,Glycine max,Peat,No,51.1
+Moderate,Netherlands Antilles,15.1,7.3,Oryza sativa,Sand,Yes,96.4
+Moderate,Benin,176.1,6.97,Oryza sativa,Silt,No,86.9
+Low,French Polynesia,37.9,5.05,Oryza sativa,Silt,No,35.7
+Moderate,Cocos (Keeling) Islands,230.7,7.34,Zea mays,Peat,Yes,7.8
+None,Cambodia,58.1,5.41,Zea mays,Silt,Yes,50.6
+High,Azerbaijan,98.8,7.39,Glycine max,Loam,Yes,16.5
+High,Zambia,16.4,5.04,Glycine max,Peat,No,35.8
+None,Ecuador,31.2,6.79,Zea mays,Sand,Yes,70.9
+High,Jordan,185.6,5.84,Oryza sativa,Clay,No,80.7
+Low,Burundi,17.2,5.65,Triticum aestivum,Sand,No,34.4
+None,United States of America,217.4,4.63,Oryza sativa,Peat,Yes,70.5
+None,North Macedonia,64.9,8.15,Oryza sativa,Clay,No,92.4
+None,Philippines,27.8,4.79,Oryza sativa,Clay,No,93.1
+High,Timor-Leste,206.3,7.41,Triticum aestivum,Sand,Yes,1.1
+None,Solomon Islands,52.4,5.22,Oryza sativa,Peat,Yes,80.2
+Moderate,Morocco,190.3,4.84,Zea mays,Peat,No,18.6
+Moderate,Canada,86.0,8.07,Zea mays,Peat,Yes,92.9
+High,Belize,97.2,5.23,Zea mays,Sand,Yes,11.8
+None,Cyprus,207.2,6.07,Glycine max,Loam,Yes,19.5
+Low,Western Sahara,195.8,7.43,Zea mays,Sand,Yes,99.8
+None,Seychelles,56.8,5.67,Oryza sativa,Silt,No,49.0
+None,Montenegro,183.8,5.2,Triticum aestivum,Loam,No,2.3
+Moderate,Vanuatu,164.6,4.61,Oryza sativa,Sand,No,58.9
+Low,Algeria,84.6,7.44,Zea mays,Silt,Yes,37.6
+None,Equatorial Guinea,231.1,4.73,Oryza sativa,Loam,No,33.9
+Moderate,Croatia,191.6,6.62,Triticum aestivum,Silt,No,95.9
+Low,Gambia,238.8,5.54,Glycine max,Loam,No,20.8
+Moderate,Australia,66.3,7.95,Oryza sativa,Peat,Yes,24.5
+None,Croatia,91.9,5.59,Oryza sativa,Sand,No,81.7
+High,Sri Lanka,228.8,7.27,Glycine max,Loam,No,14.3
+High,Yemen,122.1,6.56,Zea mays,Silt,No,87.2
+High,Mongolia,241.1,7.99,Glycine max,Sand,Yes,48.8
+Low,Vietnam,246.5,5.19,Triticum aestivum,Loam,No,76.4
+Low,Ecuador,60.7,7.69,Oryza sativa,Peat,Yes,3.7
+Moderate,Mauritania,106.7,5.24,Oryza sativa,Peat,Yes,73.7
+Moderate,Netherlands,174.3,6.24,Glycine max,Sand,No,99.5
+Low,Palau,50.8,6.79,Oryza sativa,Sand,No,96.3
+High,San Marino,119.3,6.66,Zea mays,Clay,Yes,10.5
+None,New Zealand,117.1,4.85,Oryza sativa,Silt,No,80.5
+Moderate,Austria,145.3,5.07,Glycine max,Peat,Yes,62.7
+Moderate,Namibia,111.9,4.73,Zea mays,Silt,No,17.3
+None,Saint Helena,134.0,5.03,Triticum aestivum,Peat,No,68.9
+Low,Seychelles,235.1,6.77,Zea mays,Peat,Yes,18.0
+None,Moldova,238.5,7.96,Glycine max,Sand,No,5.5
+Low,Portugal,244.6,6.02,Glycine max,Peat,No,45.8
+None,Liechtenstein,81.1,7.41,Triticum aestivum,Sand,No,35.6
+High,Chile,87.5,6.31,Glycine max,Loam,Yes,52.2
+Moderate,Aruba,81.6,4.57,Oryza sativa,Clay,Yes,34.0
+Low,Pakistan,80.1,6.64,Oryza sativa,Clay,No,31.5
+Low,Palau,195.7,7.17,Oryza sativa,Clay,Yes,81.1
+None,Jersey,54.0,8.2,Oryza sativa,Clay,Yes,42.9
+High,Canada,67.3,7.64,Oryza sativa,Peat,No,0.1
+Low,United Kingdom,199.6,4.9,Zea mays,Sand,No,21.6
+Low,Mozambique,236.7,6.2,Oryza sativa,Silt,Yes,14.2
+Low,Lao People's Democratic Republic,138.1,8.16,Glycine max,Loam,Yes,94.2
+High,Malaysia,133.4,7.5,Glycine max,Peat,No,44.0
+Low,Dominican Republic,86.7,5.44,Glycine max,Clay,Yes,9.6
+Low,Benin,137.3,7.26,Glycine max,Sand,No,19.6
+Moderate,Samoa,18.1,8.2,Triticum aestivum,Sand,No,35.8
+High,Philippines,13.4,8.36,Zea mays,Clay,Yes,74.9
+Low,Japan,127.9,5.74,Oryza sativa,Loam,No,7.6
+Low,Israel,154.2,6.06,Oryza sativa,Clay,Yes,89.2
+Moderate,Cuba,248.2,7.1,Oryza sativa,Loam,Yes,72.6
+High,Holy See (Vatican City State),159.2,6.44,Glycine max,Peat,No,97.0
+Moderate,Micronesia,97.1,5.18,Zea mays,Clay,Yes,11.2
+None,Saint Vincent and the Grenadines,196.1,8.06,Triticum aestivum,Silt,No,77.2
+Moderate,Saint Helena,123.1,5.14,Zea mays,Clay,No,77.3
+None,Uganda,201.0,4.6,Zea mays,Loam,Yes,30.4
+Low,Anguilla,56.9,8.25,Glycine max,Silt,Yes,42.5
+Low,Monaco,180.5,6.92,Zea mays,Sand,Yes,24.8
+None,Chad,214.2,5.4,Zea mays,Clay,No,20.9
+None,Anguilla,60.4,4.96,Zea mays,Clay,No,82.5
+Moderate,American Samoa,117.5,7.41,Zea mays,Clay,Yes,25.6
+Moderate,Saint Pierre and Miquelon,36.2,7.46,Triticum aestivum,Peat,Yes,70.3
+None,Turkmenistan,77.1,5.27,Zea mays,Loam,Yes,18.0
+None,Pitcairn Islands,241.4,5.46,Glycine max,Silt,Yes,70.9
+Moderate,Tanzania,45.6,5.11,Zea mays,Loam,No,67.4
+Low,Aruba,200.4,7.77,Glycine max,Peat,Yes,98.1
+Low,Tunisia,13.0,5.25,Triticum aestivum,Sand,Yes,77.8
+None,Argentina,103.3,4.59,Triticum aestivum,Loam,No,57.9
+Moderate,Montserrat,66.7,8.21,Glycine max,Silt,No,93.0
+Moderate,Namibia,78.4,6.92,Glycine max,Peat,Yes,78.2
+Moderate,Bangladesh,152.0,6.82,Triticum aestivum,Clay,No,96.5
+Low,Rwanda,150.5,6.36,Oryza sativa,Peat,No,12.7
+High,Saint Lucia,233.5,5.25,Triticum aestivum,Loam,Yes,66.8
+None,Marshall Islands,48.4,5.75,Triticum aestivum,Clay,Yes,1.8
+None,Canada,108.4,7.94,Triticum aestivum,Sand,No,23.2
+High,Australia,240.5,7.8,Glycine max,Silt,Yes,37.0
+Low,Slovenia,141.8,7.79,Triticum aestivum,Sand,Yes,56.9
+Low,Micronesia,203.7,6.9,Oryza sativa,Sand,No,53.4
+Low,Gabon,43.8,4.8,Oryza sativa,Clay,No,93.2
+None,Moldova,26.3,7.01,Oryza sativa,Sand,No,63.3
+Low,Bolivia,113.3,8.43,Oryza sativa,Silt,No,27.2
+Low,Liberia,104.1,7.54,Zea mays,Loam,Yes,14.7
+Moderate,Tuvalu,188.1,5.65,Triticum aestivum,Loam,No,29.0
+Low,Sudan,182.0,6.29,Glycine max,Loam,Yes,85.6
+Moderate,Cayman Islands,135.3,7.09,Glycine max,Silt,No,60.1
+High,Jordan,180.2,5.96,Zea mays,Peat,No,52.2
+None,Cyprus,79.3,7.82,Glycine max,Clay,No,34.0
+Low,Thailand,177.4,7.94,Triticum aestivum,Peat,Yes,95.5
+None,Kiribati,194.6,6.74,Glycine max,Sand,Yes,89.0
+Low,Benin,210.6,8.07,Oryza sativa,Silt,No,3.9
+High,Vietnam,210.8,4.55,Glycine max,Sand,Yes,81.5
+High,Paraguay,199.4,5.24,Zea mays,Peat,Yes,91.8
+High,Zambia,108.0,7.39,Triticum aestivum,Loam,No,65.5
+Low,San Marino,191.8,6.23,Glycine max,Clay,Yes,99.9
+None,Bangladesh,63.5,6.05,Zea mays,Loam,Yes,93.8
+Low,Philippines,164.7,6.22,Zea mays,Sand,Yes,52.6
+High,Luxembourg,198.6,7.7,Oryza sativa,Sand,No,16.7
+Low,Heard Island and McDonald Islands,61.8,5.43,Glycine max,Silt,Yes,90.5
+Moderate,Belarus,118.4,6.97,Zea mays,Loam,No,3.3
+Low,Lesotho,79.2,6.81,Glycine max,Clay,No,2.4
+Moderate,Nepal,25.6,5.72,Triticum aestivum,Loam,No,51.9
+High,Morocco,29.9,8.04,Oryza sativa,Peat,No,85.5
+Low,Mayotte,105.6,6.43,Triticum aestivum,Clay,Yes,61.9
+Low,Gabon,216.2,6.28,Glycine max,Peat,Yes,96.6
+Low,United States of America,39.1,7.19,Zea mays,Sand,No,5.2
+Moderate,Sweden,37.1,6.5,Zea mays,Clay,No,29.0
+Low,Egypt,173.8,8.33,Glycine max,Loam,No,38.5
+Low,Hungary,90.6,7.14,Triticum aestivum,Loam,Yes,81.1
+None,Madagascar,235.1,5.61,Zea mays,Peat,No,99.8
+High,Samoa,223.3,4.85,Triticum aestivum,Silt,No,42.2
+None,Grenada,167.9,6.96,Glycine max,Silt,No,56.0
+High,Yemen,178.8,4.66,Zea mays,Loam,No,49.0
+None,Croatia,74.8,6.19,Glycine max,Silt,No,11.0
+Low,Malawi,232.8,5.37,Triticum aestivum,Clay,Yes,59.4
+High,Myanmar,57.5,7.33,Triticum aestivum,Peat,No,16.3
+High,Saint Barthelemy,158.9,7.53,Triticum aestivum,Sand,Yes,42.8
+Low,Niger,123.7,6.93,Zea mays,Loam,Yes,11.2
+Moderate,Turkey,30.0,7.84,Zea mays,Loam,Yes,24.7
+Moderate,Eritrea,246.3,5.16,Oryza sativa,Loam,No,85.1
+High,Korea,241.8,5.43,Triticum aestivum,Clay,Yes,20.5
+Low,Russian Federation,245.8,7.93,Zea mays,Loam,No,57.4
+Low,Swaziland,235.9,5.03,Zea mays,Loam,No,14.6
+None,Tanzania,81.5,7.72,Zea mays,Clay,Yes,16.6
+None,Guernsey,172.5,7.45,Glycine max,Sand,No,15.6
+High,Oman,14.9,8.04,Triticum aestivum,Clay,Yes,43.7
+High,Papua New Guinea,161.9,7.54,Triticum aestivum,Peat,Yes,26.7
+None,Pitcairn Islands,41.2,6.43,Triticum aestivum,Silt,Yes,75.2
+Moderate,Gabon,171.4,5.98,Zea mays,Silt,Yes,11.3
+Moderate,Slovakia (Slovak Republic),207.5,5.22,Zea mays,Loam,No,82.8
+Low,Monaco,40.6,7.23,Triticum aestivum,Peat,Yes,79.1
+Moderate,Nepal,69.1,6.67,Triticum aestivum,Clay,Yes,28.0
+Low,North Macedonia,216.0,6.18,Zea mays,Loam,No,18.4
+Low,Iran,122.7,5.0,Oryza sativa,Sand,Yes,14.7
+Moderate,Pitcairn Islands,179.4,7.32,Glycine max,Clay,No,27.9
+High,Puerto Rico,42.8,5.87,Oryza sativa,Silt,No,95.2
+None,Slovenia,145.5,5.6,Triticum aestivum,Loam,No,76.6
+Moderate,United States of America,23.4,8.28,Oryza sativa,Peat,Yes,9.3
+High,Iceland,145.9,5.07,Glycine max,Loam,No,95.9
+High,Namibia,152.0,8.16,Triticum aestivum,Peat,No,78.1
+Low,Tonga,224.5,4.9,Zea mays,Silt,No,7.1
+Low,Somalia,217.1,6.67,Zea mays,Sand,No,3.1
+None,Mauritius,76.3,7.73,Glycine max,Sand,Yes,26.0
+Moderate,Bahrain,242.6,7.67,Glycine max,Clay,No,57.5
+Low,Micronesia,215.9,5.16,Oryza sativa,Peat,Yes,36.5
+High,Saint Lucia,147.0,8.36,Oryza sativa,Loam,No,66.7
+Moderate,Northern Mariana Islands,175.3,4.52,Triticum aestivum,Peat,No,78.0
+Low,Malawi,72.8,6.11,Zea mays,Silt,No,20.0
+Low,French Guiana,154.0,7.69,Glycine max,Loam,No,74.0
+None,Liberia,65.3,6.62,Triticum aestivum,Peat,No,0.6
+Moderate,Burundi,218.4,5.14,Zea mays,Silt,No,91.2
+None,Jamaica,164.1,4.59,Oryza sativa,Peat,Yes,11.7
+Low,Zambia,100.7,7.42,Oryza sativa,Silt,Yes,65.3
+Low,Egypt,44.6,5.84,Glycine max,Clay,No,54.8
+Low,Antarctica (the territory South of 60 deg S),51.1,6.9,Glycine max,Sand,No,60.5
+Moderate,Belgium,172.8,6.39,Glycine max,Clay,Yes,64.5
+None,Brazil,61.5,8.49,Triticum aestivum,Peat,Yes,81.2
+Moderate,Grenada,107.4,4.65,Triticum aestivum,Silt,No,29.7
+High,Liberia,22.5,7.37,Zea mays,Clay,No,74.3
+Moderate,Benin,86.5,7.42,Zea mays,Silt,Yes,52.2
+Moderate,Equatorial Guinea,87.5,7.58,Triticum aestivum,Peat,No,77.4
+Moderate,Poland,13.9,6.58,Oryza sativa,Silt,Yes,16.4
+High,Brazil,29.1,6.89,Glycine max,Silt,No,60.9
+Moderate,Kenya,241.4,5.81,Triticum aestivum,Peat,No,53.5
+Moderate,Cook Islands,177.3,5.24,Zea mays,Loam,No,19.2
+High,Martinique,83.3,6.28,Glycine max,Peat,No,87.6
+High,Martinique,90.9,8.06,Triticum aestivum,Peat,Yes,4.3
+High,Madagascar,26.9,4.52,Zea mays,Sand,No,87.6
+None,Lesotho,249.7,5.98,Triticum aestivum,Loam,No,60.1
+High,Guernsey,190.0,5.37,Oryza sativa,Silt,Yes,22.9
+None,Maldives,167.2,5.89,Zea mays,Clay,No,7.5
+Moderate,Singapore,145.5,5.47,Triticum aestivum,Peat,No,89.0
+Moderate,Indonesia,170.2,4.86,Oryza sativa,Loam,No,16.3
+High,Burkina Faso,107.1,4.6,Oryza sativa,Silt,Yes,43.3
+Low,Somalia,81.3,8.42,Triticum aestivum,Clay,No,47.1
+High,South Georgia and the South Sandwich Islands,67.6,7.92,Triticum aestivum,Silt,Yes,88.3
+Moderate,Uruguay,226.0,6.86,Glycine max,Sand,Yes,81.8
+None,Lebanon,145.6,5.74,Oryza sativa,Silt,No,75.7
+Moderate,Sao Tome and Principe,233.7,5.61,Oryza sativa,Peat,Yes,18.2
+Moderate,Lithuania,235.5,6.57,Oryza sativa,Clay,Yes,77.2
+Moderate,Venezuela,58.2,7.66,Oryza sativa,Peat,No,31.4
+Low,Niue,207.8,5.28,Zea mays,Silt,Yes,20.8
+None,Saint Vincent and the Grenadines,93.6,8.37,Zea mays,Clay,Yes,38.4
+High,Argentina,65.4,7.16,Zea mays,Silt,Yes,4.6
+High,Saint Helena,159.6,6.78,Oryza sativa,Silt,No,49.5
+Low,Mauritania,145.0,5.05,Triticum aestivum,Silt,No,93.0
+Moderate,Papua New Guinea,24.0,7.1,Triticum aestivum,Sand,Yes,81.0
+Low,Niue,176.4,6.67,Triticum aestivum,Sand,Yes,44.1
+High,Tunisia,212.2,5.94,Oryza sativa,Sand,Yes,2.0
+None,Trinidad and Tobago,97.1,4.7,Glycine max,Loam,No,12.7
+Low,Cook Islands,193.4,8.28,Glycine max,Silt,No,91.1
+Moderate,Guernsey,15.9,7.28,Oryza sativa,Loam,No,65.6
+Low,Seychelles,14.8,7.48,Oryza sativa,Silt,Yes,93.5
+Moderate,Jamaica,20.0,6.93,Oryza sativa,Loam,Yes,55.1
+Moderate,Germany,119.6,8.1,Glycine max,Loam,Yes,75.4
+None,Liberia,199.1,4.96,Glycine max,Clay,Yes,6.0
+None,Algeria,80.2,4.68,Zea mays,Peat,No,77.5
+Moderate,Belarus,125.2,6.18,Oryza sativa,Loam,Yes,0.8
+Low,Namibia,134.4,6.69,Zea mays,Clay,No,43.7
+Moderate,Northern Mariana Islands,138.2,7.4,Glycine max,Peat,Yes,24.5
+High,Saint Pierre and Miquelon,40.9,6.63,Glycine max,Silt,Yes,6.2
+High,Belize,168.3,6.2,Oryza sativa,Clay,No,68.2
+None,Yemen,237.2,6.53,Glycine max,Peat,Yes,70.8
+None,British Virgin Islands,136.3,8.37,Oryza sativa,Clay,No,39.7
+None,Bulgaria,191.1,4.88,Triticum aestivum,Loam,No,28.0
+Moderate,Martinique,151.3,8.19,Glycine max,Loam,Yes,81.5
+High,Norway,160.7,6.04,Zea mays,Sand,Yes,47.8
+Moderate,Mauritania,20.5,5.91,Oryza sativa,Loam,No,19.2
+High,Zimbabwe,155.6,4.99,Oryza sativa,Peat,Yes,85.5
+High,Korea,131.7,7.2,Glycine max,Peat,Yes,44.1
+Low,Aruba,13.8,7.91,Oryza sativa,Loam,Yes,26.2
+Low,Afghanistan,47.9,6.61,Glycine max,Loam,No,75.5
+Low,Cayman Islands,92.7,5.08,Zea mays,Sand,Yes,32.9
+High,Kyrgyz Republic,125.3,7.57,Triticum aestivum,Loam,Yes,70.5
+None,Tanzania,220.4,5.42,Oryza sativa,Clay,No,85.2
+High,Sao Tome and Principe,144.1,5.0,Glycine max,Loam,Yes,42.6
+High,United States of America,248.9,6.57,Oryza sativa,Clay,No,27.2
+Moderate,Cyprus,150.7,5.07,Glycine max,Clay,Yes,71.2
+Low,Mongolia,194.8,6.87,Oryza sativa,Clay,Yes,93.2
+Moderate,Egypt,90.4,7.31,Triticum aestivum,Peat,No,42.5
+None,Kuwait,140.2,7.71,Triticum aestivum,Clay,No,99.1
+Low,Germany,85.7,5.6,Oryza sativa,Clay,Yes,44.9
+None,Kiribati,174.8,6.18,Zea mays,Clay,No,82.6
+High,Andorra,34.2,6.41,Glycine max,Sand,No,62.7
+None,Holy See (Vatican City State),124.2,6.21,Glycine max,Silt,No,84.2
+Low,Niger,119.3,7.85,Glycine max,Silt,No,61.5
+None,Gambia,235.4,5.25,Glycine max,Silt,No,69.5
+None,Myanmar,247.3,7.58,Triticum aestivum,Clay,Yes,87.0
+Low,Central African Republic,116.2,7.07,Triticum aestivum,Clay,Yes,57.3
+Low,Cook Islands,110.3,5.07,Zea mays,Silt,Yes,74.7
+Moderate,Saint Kitts and Nevis,243.6,8.03,Zea mays,Sand,Yes,86.5
+Low,Uzbekistan,242.3,8.05,Zea mays,Clay,No,83.2
+None,Lao People's Democratic Republic,201.1,6.41,Triticum aestivum,Sand,No,32.3
+Moderate,Uruguay,58.5,6.05,Triticum aestivum,Peat,No,43.5
+Moderate,Colombia,106.4,4.81,Zea mays,Peat,No,82.4
+High,Haiti,21.1,6.71,Zea mays,Sand,Yes,34.9
+Moderate,Marshall Islands,190.3,7.85,Zea mays,Peat,Yes,30.8
+None,Guernsey,216.1,6.48,Triticum aestivum,Clay,Yes,39.4
+High,Jamaica,209.7,6.63,Zea mays,Peat,No,79.1
+Low,Panama,234.7,4.54,Zea mays,Sand,Yes,68.5
+Low,Ukraine,162.7,5.31,Zea mays,Sand,No,74.1
+None,Burundi,244.9,6.28,Triticum aestivum,Peat,Yes,45.3
+Low,Brunei Darussalam,195.8,5.49,Glycine max,Sand,Yes,30.1
+Moderate,Mexico,152.4,6.58,Triticum aestivum,Loam,No,98.3
+Low,French Polynesia,179.1,7.24,Glycine max,Silt,No,93.2
+High,Guernsey,185.7,5.57,Triticum aestivum,Silt,Yes,26.5
+None,Guyana,18.2,8.13,Zea mays,Clay,No,83.7
+Moderate,Liberia,192.4,7.35,Triticum aestivum,Clay,Yes,18.9
+None,Cyprus,209.7,5.15,Oryza sativa,Sand,Yes,92.9
+High,Nauru,176.2,5.91,Zea mays,Sand,No,96.9
+Moderate,Russian Federation,34.4,6.57,Triticum aestivum,Sand,No,43.2
+Moderate,Syrian Arab Republic,147.2,5.87,Oryza sativa,Loam,Yes,3.4
+Moderate,Benin,33.0,6.83,Zea mays,Peat,No,91.7
+Moderate,Afghanistan,63.1,6.42,Oryza sativa,Peat,No,29.4
+Low,Grenada,35.2,7.99,Zea mays,Loam,No,19.5
+Low,Tunisia,135.6,6.79,Triticum aestivum,Clay,Yes,76.1
+Low,Martinique,80.2,7.92,Oryza sativa,Clay,No,43.2
+High,Turkmenistan,130.9,7.1,Glycine max,Loam,No,31.8
+High,Congo,157.6,5.54,Zea mays,Clay,Yes,66.2
+None,Monaco,123.1,7.97,Triticum aestivum,Loam,Yes,43.6
+Moderate,Tuvalu,231.0,7.61,Glycine max,Sand,Yes,61.1
+None,Palestinian Territory,145.5,5.1,Zea mays,Silt,No,85.4
+Low,Kazakhstan,65.5,7.2,Zea mays,Loam,No,19.4
+Low,Seychelles,198.2,6.62,Oryza sativa,Silt,Yes,86.7
+Moderate,Djibouti,145.6,6.82,Glycine max,Clay,No,5.6
+None,Lesotho,156.8,6.27,Zea mays,Silt,Yes,87.9
+Low,Moldova,117.0,6.53,Triticum aestivum,Sand,Yes,86.4
+High,Chad,160.6,8.02,Zea mays,Sand,Yes,64.0
+Low,Marshall Islands,221.5,4.75,Glycine max,Silt,No,9.5
+Moderate,Holy See (Vatican City State),213.0,7.69,Zea mays,Loam,Yes,22.1
+Moderate,French Southern Territories,101.9,4.91,Glycine max,Peat,No,91.8
+None,Saint Helena,32.8,7.15,Glycine max,Loam,No,86.8
+Moderate,Latvia,85.9,7.18,Oryza sativa,Loam,No,57.8
+Moderate,Gibraltar,40.3,7.32,Zea mays,Silt,Yes,15.3
+None,British Indian Ocean Territory (Chagos Archipelago),210.6,8.32,Triticum aestivum,Silt,Yes,31.3
+Low,India,183.9,8.3,Zea mays,Peat,No,53.8
+Moderate,United States Minor Outlying Islands,198.0,5.22,Zea mays,Clay,No,44.9
+None,Mauritius,114.1,8.29,Triticum aestivum,Loam,No,63.0
+Low,Antarctica (the territory South of 60 deg S),98.0,7.2,Oryza sativa,Clay,Yes,28.1
+None,Moldova,54.0,6.11,Triticum aestivum,Clay,No,97.4
+None,Haiti,104.7,7.34,Oryza sativa,Loam,No,6.7
+Low,Poland,116.3,4.71,Glycine max,Peat,Yes,25.8
+High,Guam,36.5,7.69,Triticum aestivum,Silt,Yes,15.4
+Low,Tokelau,158.5,7.02,Glycine max,Clay,Yes,60.0
+None,Bangladesh,105.5,7.1,Glycine max,Silt,Yes,6.8
+Low,Andorra,149.7,8.02,Zea mays,Peat,No,61.8
+None,Comoros,99.7,6.42,Glycine max,Loam,No,0.6
+High,Cayman Islands,219.7,7.0,Triticum aestivum,Clay,No,67.5
+Moderate,Lao People's Democratic Republic,80.6,4.83,Oryza sativa,Loam,No,77.5
+High,United States Minor Outlying Islands,51.8,4.52,Glycine max,Silt,No,41.4
+High,United States of America,46.3,6.72,Oryza sativa,Peat,Yes,69.2
+Moderate,Zambia,49.0,6.32,Triticum aestivum,Peat,No,52.7
+None,France,163.6,8.46,Oryza sativa,Silt,Yes,99.9
+Moderate,Singapore,20.1,7.97,Triticum aestivum,Sand,Yes,64.8
+High,Panama,189.4,8.18,Oryza sativa,Peat,Yes,66.4
+High,Togo,195.3,8.32,Glycine max,Clay,Yes,77.8
+Low,Pitcairn Islands,78.8,8.3,Glycine max,Clay,Yes,84.9
+Moderate,Turkey,231.4,4.91,Oryza sativa,Loam,Yes,11.6
+None,Dominican Republic,151.7,6.97,Oryza sativa,Peat,Yes,0.4
+Low,Belgium,40.4,5.91,Glycine max,Silt,Yes,74.1
+None,Indonesia,171.3,8.4,Triticum aestivum,Peat,Yes,76.2
+Moderate,Dominican Republic,151.9,7.63,Triticum aestivum,Silt,Yes,81.1
+Low,Portugal,125.5,5.26,Oryza sativa,Clay,No,37.2
+Moderate,Portugal,15.9,5.91,Triticum aestivum,Silt,Yes,59.7
+Moderate,Niue,137.2,8.18,Glycine max,Sand,Yes,99.6
+None,British Indian Ocean Territory (Chagos Archipelago),92.0,7.48,Triticum aestivum,Peat,Yes,33.2
+Moderate,South Georgia and the South Sandwich Islands,173.8,5.84,Triticum aestivum,Loam,No,11.2
+Low,Mali,124.9,6.08,Triticum aestivum,Silt,Yes,73.4
+None,Germany,245.5,7.13,Oryza sativa,Sand,Yes,87.3
+High,Iraq,105.1,7.47,Oryza sativa,Loam,Yes,55.7
+Moderate,Chad,212.1,6.31,Oryza sativa,Loam,Yes,40.9
+None,Czech Republic,140.1,7.26,Oryza sativa,Sand,Yes,49.5
+High,Thailand,224.3,6.13,Triticum aestivum,Clay,Yes,77.2
+Low,Sudan,137.0,5.77,Zea mays,Sand,Yes,73.6
+None,Somalia,13.3,4.81,Glycine max,Loam,Yes,1.0
+Low,Angola,227.7,5.41,Glycine max,Loam,No,71.2
+Low,Brazil,58.9,5.08,Zea mays,Peat,No,37.9
+None,Moldova,105.2,6.45,Oryza sativa,Silt,Yes,19.3
+High,China,244.5,5.86,Glycine max,Silt,No,57.3
+None,Bahamas,48.9,6.1,Oryza sativa,Sand,Yes,70.1
+Moderate,Peru,194.9,4.87,Triticum aestivum,Sand,No,47.0
+High,Indonesia,110.8,6.12,Zea mays,Silt,No,70.7
+None,United Kingdom,231.6,5.93,Oryza sativa,Peat,No,16.5
+None,Netherlands Antilles,51.8,7.22,Glycine max,Sand,No,61.3
+None,Dominican Republic,98.2,6.32,Glycine max,Sand,Yes,95.3
+High,Brazil,105.5,5.53,Zea mays,Loam,No,55.7
+High,Northern Mariana Islands,226.1,6.84,Glycine max,Silt,No,57.6
+High,Hong Kong,44.6,7.49,Triticum aestivum,Sand,No,40.2
+Low,Central African Republic,125.3,8.2,Oryza sativa,Clay,Yes,10.5
+None,Bahrain,91.4,7.17,Oryza sativa,Peat,No,89.7
+Moderate,Falkland Islands (Malvinas),167.1,7.01,Oryza sativa,Clay,Yes,66.8
+Low,Thailand,143.8,4.83,Zea mays,Sand,Yes,6.2
+Low,Cambodia,120.8,5.42,Oryza sativa,Loam,Yes,90.0
+None,Kuwait,123.8,5.72,Triticum aestivum,Silt,Yes,81.9
+Low,French Guiana,106.3,6.04,Triticum aestivum,Silt,No,52.8
+Low,Armenia,71.6,7.81,Glycine max,Clay,No,60.2
+Low,Bermuda,51.4,4.6,Zea mays,Sand,Yes,30.7
+Low,Finland,138.5,5.47,Triticum aestivum,Silt,No,13.8
+Low,American Samoa,101.5,6.79,Oryza sativa,Sand,Yes,73.4
+High,Comoros,98.0,5.31,Zea mays,Sand,Yes,54.9
+Moderate,Czech Republic,11.1,5.87,Glycine max,Silt,Yes,91.9
+Low,Netherlands,133.9,7.13,Glycine max,Silt,No,76.7
+High,Falkland Islands (Malvinas),215.7,7.93,Triticum aestivum,Sand,Yes,64.6
+High,Italy,152.5,6.38,Oryza sativa,Clay,No,63.9
+None,Tonga,197.9,4.92,Oryza sativa,Silt,No,23.7
+High,Peru,164.4,6.48,Glycine max,Silt,Yes,29.1
+Low,Burundi,160.4,8.47,Glycine max,Clay,Yes,84.9
+Moderate,Georgia,111.7,6.76,Oryza sativa,Loam,No,29.3
+High,Croatia,207.3,6.48,Triticum aestivum,Loam,Yes,73.3
+Low,Palau,101.0,6.94,Oryza sativa,Silt,Yes,87.4
+Low,Sao Tome and Principe,228.3,7.48,Glycine max,Sand,No,16.7
+Moderate,Bahrain,242.1,6.62,Zea mays,Silt,No,95.9
+Moderate,Austria,81.8,7.72,Glycine max,Sand,Yes,11.4
+None,Bahamas,245.6,8.12,Glycine max,Peat,Yes,35.9
+High,Montserrat,163.4,4.7,Triticum aestivum,Peat,Yes,84.3
+Low,Saint Kitts and Nevis,80.3,8.49,Zea mays,Silt,Yes,80.8
+High,Portugal,90.8,7.89,Glycine max,Silt,No,59.7
+Moderate,Greenland,129.5,8.14,Triticum aestivum,Clay,No,89.8
+High,Ireland,180.0,5.73,Triticum aestivum,Sand,No,88.9
+Low,Bosnia and Herzegovina,188.0,6.15,Oryza sativa,Loam,Yes,7.3
+Low,Albania,126.9,5.05,Oryza sativa,Silt,Yes,38.7
+Moderate,Macao,235.5,7.85,Zea mays,Loam,No,17.1
+None,Romania,27.6,6.16,Triticum aestivum,Peat,No,59.1
+Moderate,Tunisia,124.5,7.29,Oryza sativa,Sand,Yes,93.4
+Moderate,Fiji,69.6,6.95,Oryza sativa,Peat,Yes,4.6
+Moderate,Lithuania,249.9,6.78,Glycine max,Loam,Yes,3.0
+None,Chile,192.2,5.59,Glycine max,Clay,No,93.6
+Moderate,Armenia,234.7,6.28,Glycine max,Sand,Yes,39.1
+None,Russian Federation,225.0,5.81,Glycine max,Clay,Yes,54.7
+None,Congo,222.5,5.12,Oryza sativa,Loam,No,73.8
+High,Gambia,163.0,5.29,Triticum aestivum,Silt,No,16.5
+Moderate,Saint Martin,168.1,7.45,Zea mays,Loam,Yes,60.8
+Low,Ukraine,150.9,5.86,Zea mays,Peat,Yes,81.9
+Low,South Africa,241.5,7.23,Oryza sativa,Silt,Yes,23.9
+None,Kuwait,128.9,4.63,Zea mays,Silt,No,17.6
+High,Mauritius,224.0,7.5,Oryza sativa,Clay,Yes,3.8
+Low,Ireland,12.7,7.0,Oryza sativa,Sand,Yes,35.0
+None,Grenada,15.8,6.8,Glycine max,Silt,No,40.0
+High,Mali,115.0,6.36,Triticum aestivum,Loam,Yes,40.9
+None,Liechtenstein,190.2,4.64,Triticum aestivum,Clay,Yes,23.1
+Moderate,Myanmar,66.1,6.73,Oryza sativa,Silt,No,96.3
+None,Rwanda,124.3,5.98,Glycine max,Sand,No,33.4
+Low,Palau,165.6,7.56,Triticum aestivum,Sand,No,68.5
+Moderate,Grenada,242.0,6.48,Glycine max,Clay,Yes,26.9
+Moderate,Colombia,150.7,6.98,Oryza sativa,Silt,Yes,25.0
+High,Guatemala,217.9,5.43,Zea mays,Sand,Yes,70.0
+Low,Central African Republic,211.8,5.44,Oryza sativa,Peat,Yes,16.7
+None,Fiji,162.3,7.5,Zea mays,Clay,No,32.0
+Moderate,Cook Islands,175.9,7.16,Zea mays,Peat,No,12.8
+Low,Antigua and Barbuda,86.6,5.91,Zea mays,Loam,Yes,63.5
+Moderate,Sweden,217.9,8.22,Oryza sativa,Sand,Yes,70.6
+Moderate,Netherlands,43.4,6.87,Zea mays,Clay,Yes,43.2
+None,United Arab Emirates,53.9,8.07,Glycine max,Loam,Yes,62.1
+Moderate,Costa Rica,87.2,5.87,Triticum aestivum,Sand,Yes,66.5
+None,United States Virgin Islands,180.1,5.07,Oryza sativa,Loam,No,95.3
+High,Germany,13.5,8.02,Triticum aestivum,Clay,Yes,50.4
+High,Liechtenstein,42.1,6.04,Glycine max,Loam,Yes,57.7
+High,Guyana,222.5,6.55,Zea mays,Silt,No,64.4
+Low,Greece,136.2,7.1,Oryza sativa,Silt,No,11.6
+Low,Anguilla,88.9,5.42,Oryza sativa,Loam,Yes,60.9
+High,Costa Rica,129.8,7.42,Glycine max,Clay,No,27.8
+Low,Antarctica (the territory South of 60 deg S),169.6,7.54,Glycine max,Clay,No,73.7
+Low,Palau,162.1,5.18,Zea mays,Silt,No,26.8
+Low,Georgia,211.7,4.84,Oryza sativa,Silt,No,62.1
+Low,Maldives,196.3,5.81,Zea mays,Loam,Yes,83.2
+Moderate,Libyan Arab Jamahiriya,229.8,5.76,Triticum aestivum,Peat,No,54.9
+None,Belize,27.8,6.43,Zea mays,Silt,No,8.8
+None,Norfolk Island,106.5,7.14,Oryza sativa,Silt,No,45.8
+Moderate,Madagascar,31.5,8.3,Zea mays,Clay,No,16.7
+Low,Malawi,50.5,5.15,Glycine max,Peat,Yes,60.3
+Low,Liberia,242.7,6.32,Triticum aestivum,Silt,Yes,78.8
+None,Estonia,118.6,6.36,Glycine max,Loam,No,49.3
+High,Western Sahara,56.1,6.11,Oryza sativa,Loam,Yes,12.3
+None,Qatar,228.1,4.56,Zea mays,Silt,Yes,44.3
+Moderate,Peru,108.2,7.78,Triticum aestivum,Loam,No,48.4
+High,Uganda,152.0,5.84,Oryza sativa,Clay,No,55.0
+Moderate,Indonesia,149.7,8.48,Zea mays,Clay,No,20.8
+High,Hong Kong,168.5,4.69,Zea mays,Loam,Yes,13.2
+Moderate,Guatemala,22.3,5.68,Zea mays,Loam,No,53.4
+None,Netherlands Antilles,116.6,5.64,Oryza sativa,Loam,No,16.4
+None,Marshall Islands,177.3,7.53,Triticum aestivum,Peat,No,29.1
+Low,Zambia,18.0,5.03,Zea mays,Loam,No,17.8
+Moderate,Marshall Islands,11.1,7.85,Zea mays,Loam,No,69.7
+Moderate,Saint Helena,28.0,6.67,Zea mays,Loam,Yes,47.9
+Moderate,Sudan,82.1,5.43,Zea mays,Clay,Yes,23.1
+Low,Ecuador,152.8,7.81,Zea mays,Peat,No,4.2
+None,Gibraltar,80.6,4.6,Oryza sativa,Loam,No,91.7
+Low,French Guiana,67.5,7.86,Zea mays,Clay,Yes,57.0
+Low,Montenegro,34.7,7.8,Glycine max,Clay,No,38.3
+None,Bhutan,137.7,6.12,Oryza sativa,Peat,No,78.2
+High,Myanmar,111.1,7.72,Oryza sativa,Sand,No,15.0
+High,Peru,228.0,7.51,Triticum aestivum,Sand,No,67.5
+Moderate,Argentina,18.2,7.46,Oryza sativa,Sand,Yes,11.5
+Moderate,Faroe Islands,193.5,5.24,Zea mays,Sand,Yes,61.9
+None,Iran,114.0,6.3,Zea mays,Loam,No,50.9
+None,Liberia,160.6,7.79,Zea mays,Silt,Yes,46.7
+Moderate,Uzbekistan,109.8,7.12,Oryza sativa,Peat,No,72.3
+Low,Seychelles,124.2,4.88,Oryza sativa,Loam,Yes,84.4
+Low,Lebanon,29.1,5.21,Glycine max,Loam,Yes,41.4
+Low,Germany,200.1,6.91,Triticum aestivum,Peat,No,21.2
+High,Togo,17.6,6.63,Triticum aestivum,Peat,Yes,71.6
+High,Bouvet Island (Bouvetoya),75.6,4.84,Glycine max,Sand,Yes,18.0
+Low,United Kingdom,47.9,6.22,Glycine max,Clay,Yes,94.2
+High,Solomon Islands,247.4,5.07,Zea mays,Silt,Yes,40.6
+Moderate,Indonesia,182.7,5.17,Glycine max,Loam,No,65.8
+Moderate,Togo,23.6,6.18,Oryza sativa,Loam,No,23.6
+Low,San Marino,41.6,7.57,Glycine max,Loam,No,80.5
+Moderate,Japan,79.1,4.89,Oryza sativa,Clay,No,26.3
+High,China,42.1,6.86,Zea mays,Loam,No,81.9
+None,Western Sahara,199.4,6.05,Oryza sativa,Silt,Yes,49.0
+Moderate,Tokelau,214.4,6.7,Triticum aestivum,Clay,Yes,63.9
+Low,Germany,195.5,4.51,Zea mays,Sand,Yes,32.9
+High,French Guiana,161.3,8.08,Triticum aestivum,Silt,No,70.9
+Low,Cuba,157.7,5.58,Oryza sativa,Peat,Yes,43.4
+Low,Tunisia,143.8,7.62,Zea mays,Peat,Yes,74.4
+None,Kyrgyz Republic,165.7,8.44,Oryza sativa,Peat,No,85.9
+High,Azerbaijan,156.3,7.88,Glycine max,Clay,No,14.0
+High,Tajikistan,43.0,8.2,Oryza sativa,Loam,Yes,89.9
+None,Benin,137.3,6.05,Triticum aestivum,Sand,No,83.1
+None,Ghana,171.4,7.99,Zea mays,Peat,No,60.4
+Moderate,Saint Barthelemy,115.4,4.92,Glycine max,Peat,No,45.6
+Low,Papua New Guinea,248.1,6.78,Oryza sativa,Loam,No,94.7
+Moderate,Portugal,147.1,4.94,Triticum aestivum,Loam,No,60.3
+None,Lesotho,169.0,6.6,Oryza sativa,Sand,Yes,34.1
+High,Qatar,17.9,6.75,Zea mays,Silt,No,56.6
+High,Dominican Republic,95.7,7.98,Oryza sativa,Sand,Yes,17.9
+Moderate,Sudan,121.1,7.6,Zea mays,Clay,No,56.3
+High,Falkland Islands (Malvinas),44.6,5.34,Zea mays,Sand,Yes,10.7
+Low,Bermuda,231.3,7.59,Oryza sativa,Sand,No,54.7
+Low,Cambodia,90.9,6.81,Glycine max,Loam,No,96.9
+High,Cameroon,127.3,5.1,Oryza sativa,Sand,Yes,99.6
+Moderate,Sri Lanka,118.5,5.36,Zea mays,Sand,Yes,65.9
+High,Guinea-Bissau,111.4,7.44,Zea mays,Peat,Yes,89.2
+High,Equatorial Guinea,236.0,7.69,Oryza sativa,Peat,Yes,75.3
+Moderate,Uruguay,209.2,5.42,Zea mays,Clay,No,61.0
+High,Fiji,150.4,8.34,Zea mays,Sand,No,48.4
+None,Cameroon,218.9,5.67,Glycine max,Loam,Yes,42.8
+Moderate,Mauritius,20.9,7.07,Glycine max,Clay,Yes,5.6
+Low,Nauru,196.2,5.17,Triticum aestivum,Silt,No,90.5
+None,Greece,107.9,5.18,Glycine max,Peat,No,44.9
+Moderate,China,237.6,6.87,Oryza sativa,Silt,No,53.4
+None,Montserrat,104.8,5.79,Oryza sativa,Loam,Yes,51.7
+High,Nicaragua,186.2,7.44,Triticum aestivum,Sand,No,38.0
+High,Panama,112.9,5.03,Triticum aestivum,Sand,Yes,94.8
+High,Cote d'Ivoire,49.8,8.21,Glycine max,Sand,No,39.5
+High,Colombia,90.9,4.98,Glycine max,Loam,Yes,3.1
+High,Angola,35.8,5.88,Triticum aestivum,Silt,No,13.8
+Moderate,Grenada,229.0,6.02,Zea mays,Loam,Yes,60.6
+High,Haiti,105.4,7.91,Triticum aestivum,Loam,No,70.2
+Low,Liechtenstein,28.8,7.61,Glycine max,Loam,No,24.3
+Moderate,Cambodia,213.1,6.99,Triticum aestivum,Silt,No,38.2
+Low,Martinique,36.5,5.13,Zea mays,Clay,Yes,39.1
+Low,Madagascar,249.9,4.75,Triticum aestivum,Clay,Yes,49.4
+High,Ethiopia,122.5,5.03,Triticum aestivum,Clay,Yes,29.7
+Moderate,Tunisia,161.3,4.77,Oryza sativa,Clay,Yes,63.8
+None,Austria,99.3,7.44,Oryza sativa,Loam,Yes,61.3
+Low,Luxembourg,175.0,6.35,Oryza sativa,Silt,Yes,89.5
+Moderate,Belize,85.3,6.52,Triticum aestivum,Clay,Yes,24.2
+None,Congo,156.0,5.58,Glycine max,Peat,No,97.4
+Moderate,Switzerland,172.5,7.15,Triticum aestivum,Clay,Yes,59.0
+None,Holy See (Vatican City State),126.1,6.91,Oryza sativa,Sand,No,84.0
+High,Greece,32.3,7.57,Triticum aestivum,Loam,Yes,40.9
+Moderate,Nicaragua,15.2,6.02,Triticum aestivum,Loam,No,19.3
+Moderate,Central African Republic,20.8,5.41,Glycine max,Clay,No,38.7
+High,Austria,153.8,7.99,Glycine max,Peat,Yes,19.0
+High,Aruba,196.8,6.36,Oryza sativa,Loam,No,10.1
+Low,Timor-Leste,229.5,5.05,Oryza sativa,Silt,Yes,34.0
+High,Hong Kong,176.6,4.86,Triticum aestivum,Silt,No,77.5
+High,Congo,26.9,4.93,Glycine max,Clay,Yes,1.7
+Low,Palestinian Territory,124.5,8.38,Triticum aestivum,Clay,No,42.8
+Moderate,Serbia,176.2,8.45,Glycine max,Silt,Yes,10.8
+Moderate,Turkey,207.2,8.16,Glycine max,Clay,Yes,92.9
+None,Philippines,146.3,6.95,Glycine max,Sand,Yes,96.7
+None,Moldova,249.7,7.72,Glycine max,Loam,No,95.6
+High,Tuvalu,125.8,7.18,Glycine max,Peat,Yes,83.8
+Low,Norfolk Island,78.4,7.66,Glycine max,Loam,No,88.5
+High,Marshall Islands,131.5,5.85,Triticum aestivum,Peat,Yes,85.9
+None,Colombia,118.5,5.35,Zea mays,Loam,No,31.5
+Moderate,Cyprus,203.8,8.23,Oryza sativa,Loam,No,55.0
+Moderate,Hungary,84.2,6.18,Triticum aestivum,Loam,Yes,11.5
+High,Philippines,246.2,8.29,Triticum aestivum,Peat,No,98.8
+Low,Saint Barthelemy,93.1,6.89,Zea mays,Peat,Yes,32.9
+Low,Bahrain,91.5,5.62,Oryza sativa,Loam,No,42.5
+Low,Cameroon,150.5,8.38,Triticum aestivum,Silt,Yes,76.6
+High,Norway,156.4,5.16,Glycine max,Clay,No,25.2
+Low,Guatemala,248.9,5.72,Oryza sativa,Loam,Yes,49.5
+Low,Argentina,136.5,5.04,Triticum aestivum,Clay,No,92.5
+None,Chile,74.1,5.91,Oryza sativa,Sand,No,45.9
+High,Cameroon,161.4,6.92,Zea mays,Peat,No,78.1
+None,Montserrat,52.5,8.0,Zea mays,Clay,Yes,89.5
+Moderate,Christmas Island,210.4,7.37,Triticum aestivum,Peat,Yes,44.5
+None,Iraq,232.8,6.34,Glycine max,Clay,No,32.5
+Moderate,Rwanda,220.8,5.22,Triticum aestivum,Loam,No,62.1
+High,Ghana,93.6,7.13,Glycine max,Loam,No,84.0
+None,Georgia,185.0,8.25,Zea mays,Silt,Yes,2.5
+High,Burundi,196.4,4.88,Triticum aestivum,Loam,No,78.2
+None,Hungary,249.5,6.25,Triticum aestivum,Peat,Yes,89.4
+Low,Marshall Islands,85.2,4.97,Oryza sativa,Clay,No,43.4
+None,Falkland Islands (Malvinas),111.8,5.82,Glycine max,Loam,No,25.3
+Moderate,Malaysia,58.4,8.24,Glycine max,Clay,Yes,99.3
+High,Paraguay,220.4,7.48,Glycine max,Peat,No,52.8
+Low,Canada,38.7,7.65,Oryza sativa,Peat,Yes,48.8
+Low,Denmark,191.9,4.78,Zea mays,Loam,No,8.5
+None,Kuwait,105.2,6.01,Zea mays,Loam,Yes,65.6
+None,Comoros,242.1,5.89,Oryza sativa,Sand,Yes,46.6
+Low,Singapore,131.2,7.0,Triticum aestivum,Peat,Yes,50.7
+Low,Georgia,236.6,7.59,Zea mays,Peat,Yes,97.9
+Moderate,Niger,141.3,7.3,Triticum aestivum,Clay,No,9.4
+Moderate,Czech Republic,16.3,8.12,Glycine max,Loam,No,17.1
+None,Czech Republic,69.6,4.62,Glycine max,Sand,Yes,46.6
+High,Northern Mariana Islands,141.2,7.19,Zea mays,Silt,Yes,77.6
+None,Bhutan,234.7,5.71,Glycine max,Loam,Yes,46.5
+Low,Mozambique,227.2,4.68,Triticum aestivum,Silt,No,82.7
+Moderate,Guam,117.1,7.67,Glycine max,Peat,No,71.7
+Low,Vietnam,82.9,8.12,Zea mays,Peat,Yes,26.8
+None,Trinidad and Tobago,137.2,8.12,Triticum aestivum,Silt,No,93.9
+Moderate,United Arab Emirates,171.5,8.38,Glycine max,Loam,No,7.5
+Moderate,Greece,132.9,5.62,Zea mays,Silt,Yes,81.0
+High,Timor-Leste,77.1,7.44,Oryza sativa,Silt,No,76.3
+High,Jamaica,217.6,5.09,Zea mays,Loam,No,73.2
+High,Kazakhstan,91.6,4.65,Zea mays,Peat,No,87.6
+High,Burkina Faso,226.5,7.26,Triticum aestivum,Sand,No,52.6
+Low,Martinique,54.6,5.66,Glycine max,Silt,No,15.7
+High,Cambodia,118.8,5.31,Triticum aestivum,Silt,No,92.1
+Moderate,British Indian Ocean Territory (Chagos Archipelago),166.5,6.75,Triticum aestivum,Silt,No,15.8
+High,Kiribati,57.5,7.55,Zea mays,Silt,No,6.3
+High,Tuvalu,178.4,5.86,Oryza sativa,Silt,No,59.8
+Moderate,Netherlands,218.4,6.91,Zea mays,Sand,Yes,63.6
+Moderate,Bouvet Island (Bouvetoya),219.4,6.53,Oryza sativa,Silt,Yes,33.7
+Moderate,Luxembourg,94.3,4.78,Glycine max,Clay,No,50.3
+Moderate,Somalia,81.1,6.53,Glycine max,Clay,No,11.8
+Moderate,Switzerland,171.2,5.53,Triticum aestivum,Silt,No,22.9
+None,Kazakhstan,211.1,6.7,Glycine max,Loam,No,86.6
+Low,Mali,12.9,7.18,Zea mays,Sand,Yes,46.7
+Moderate,France,142.0,6.89,Zea mays,Silt,No,71.1
+Low,Swaziland,206.1,7.25,Oryza sativa,Sand,Yes,99.3
+Moderate,Ethiopia,237.9,5.78,Glycine max,Loam,Yes,50.1
+High,Tanzania,153.3,5.07,Zea mays,Peat,No,43.9
+High,Antarctica (the territory South of 60 deg S),236.1,8.45,Zea mays,Silt,Yes,95.0
+Low,Cambodia,41.2,4.61,Glycine max,Clay,No,72.4
+None,Northern Mariana Islands,66.1,6.75,Triticum aestivum,Peat,Yes,4.3
+Moderate,Lebanon,14.1,7.28,Triticum aestivum,Silt,Yes,93.6
+None,San Marino,182.8,7.69,Zea mays,Peat,No,72.3
+High,Marshall Islands,23.4,7.89,Oryza sativa,Peat,No,100.0
+Low,Martinique,215.3,7.84,Oryza sativa,Sand,Yes,32.7
+Moderate,South Africa,155.5,4.99,Oryza sativa,Clay,Yes,85.2
+Moderate,Heard Island and McDonald Islands,197.1,5.6,Oryza sativa,Loam,Yes,96.8
+None,Gibraltar,53.8,5.9,Oryza sativa,Sand,No,11.4
+Low,Korea,44.0,8.41,Glycine max,Clay,No,9.6
+None,Vanuatu,98.2,8.4,Zea mays,Peat,No,35.1
+Moderate,Cote d'Ivoire,109.4,8.33,Glycine max,Peat,Yes,59.9
+Moderate,Heard Island and McDonald Islands,59.5,5.14,Zea mays,Sand,No,73.2
+None,Jordan,171.4,7.9,Zea mays,Clay,No,45.7
+High,Grenada,61.0,4.77,Glycine max,Silt,No,80.9
+None,Antigua and Barbuda,91.9,5.25,Oryza sativa,Silt,No,0.7
+Moderate,Comoros,195.7,6.9,Triticum aestivum,Sand,No,18.4
+High,Botswana,237.1,5.48,Triticum aestivum,Clay,Yes,1.4
+Moderate,Tonga,15.7,7.26,Glycine max,Sand,No,92.9
+Moderate,Kuwait,202.5,8.03,Glycine max,Clay,Yes,55.3
+Low,Malaysia,75.6,8.39,Oryza sativa,Peat,Yes,21.7
+Moderate,Austria,16.8,5.62,Oryza sativa,Clay,Yes,17.6
+Low,Albania,14.1,5.87,Oryza sativa,Loam,No,83.5
+Moderate,Mongolia,223.8,4.99,Triticum aestivum,Loam,Yes,61.6
+High,Cayman Islands,94.0,5.91,Triticum aestivum,Loam,Yes,42.0
+None,Zambia,68.9,6.43,Zea mays,Silt,No,54.1
+None,Taiwan,119.4,6.5,Oryza sativa,Peat,Yes,71.0
+Moderate,Rwanda,199.5,6.32,Glycine max,Clay,No,73.8
+None,Vanuatu,160.8,7.5,Zea mays,Silt,Yes,33.8
+Low,Bosnia and Herzegovina,187.2,4.91,Glycine max,Clay,Yes,23.8
+Moderate,Iraq,33.0,4.9,Glycine max,Silt,Yes,51.2
+High,United States of America,43.4,5.05,Glycine max,Peat,No,0.5
+High,Bosnia and Herzegovina,108.3,6.48,Oryza sativa,Loam,No,60.7
+High,Belgium,126.3,6.57,Triticum aestivum,Sand,No,84.3
+Moderate,Falkland Islands (Malvinas),48.3,6.31,Triticum aestivum,Clay,Yes,42.7
+None,New Caledonia,239.6,5.38,Triticum aestivum,Loam,Yes,30.5
+Low,Malta,24.3,7.28,Triticum aestivum,Silt,Yes,73.9
+Moderate,China,190.4,8.35,Triticum aestivum,Peat,No,76.3
+High,Lesotho,79.7,7.93,Triticum aestivum,Sand,No,81.1
+None,Maldives,181.2,8.42,Oryza sativa,Loam,No,0.7
+High,Lesotho,61.9,7.41,Zea mays,Clay,No,6.8
+Moderate,Czech Republic,138.9,7.3,Zea mays,Loam,Yes,47.0
+Moderate,Grenada,56.6,6.67,Zea mays,Loam,Yes,64.5
+Low,Northern Mariana Islands,204.6,6.04,Triticum aestivum,Peat,No,75.7
+Moderate,El Salvador,177.3,5.56,Zea mays,Silt,No,7.8
+Moderate,United Kingdom,131.6,6.78,Triticum aestivum,Peat,Yes,12.8
+High,Russian Federation,230.2,4.55,Zea mays,Peat,No,86.1
+High,Swaziland,217.6,6.41,Oryza sativa,Loam,Yes,17.9
+High,Chad,117.7,8.19,Zea mays,Clay,Yes,37.3
+Moderate,Jamaica,22.4,6.71,Zea mays,Sand,Yes,48.5
+High,Mongolia,13.0,6.87,Triticum aestivum,Peat,Yes,83.0
+Low,Tunisia,169.0,7.89,Oryza sativa,Clay,Yes,14.9
+High,Czech Republic,170.4,5.7,Triticum aestivum,Silt,No,64.9
+Moderate,Portugal,180.3,6.48,Zea mays,Peat,Yes,81.8
+High,Canada,169.8,7.55,Glycine max,Silt,No,62.8
+High,Latvia,52.7,7.65,Glycine max,Clay,Yes,92.5
+Moderate,Hong Kong,79.1,4.75,Glycine max,Silt,No,60.6
+Low,Mexico,108.5,6.5,Oryza sativa,Loam,No,50.6
+None,Andorra,110.3,6.16,Oryza sativa,Peat,Yes,16.3
+Moderate,Guadeloupe,247.3,7.84,Zea mays,Peat,Yes,14.4
+Moderate,United Kingdom,223.7,6.81,Oryza sativa,Silt,Yes,32.7
+Low,Antarctica (the territory South of 60 deg S),139.1,4.83,Oryza sativa,Silt,Yes,26.7
+High,Nauru,38.9,6.81,Glycine max,Silt,No,7.3
+High,Gambia,42.3,7.85,Oryza sativa,Loam,Yes,87.6
+High,Mauritius,74.1,6.95,Zea mays,Clay,Yes,47.4
+Moderate,Greece,30.6,4.96,Glycine max,Loam,No,26.0
+None,Slovakia (Slovak Republic),213.7,6.04,Zea mays,Peat,Yes,90.6
+High,Malta,136.1,7.28,Zea mays,Silt,No,23.9
+Moderate,Honduras,160.0,4.7,Glycine max,Loam,Yes,12.0
+None,Belgium,243.2,6.82,Glycine max,Loam,No,14.3
+High,Seychelles,78.4,5.68,Glycine max,Sand,Yes,36.1
+Low,Ethiopia,70.8,7.01,Triticum aestivum,Loam,No,46.7
+Moderate,Uzbekistan,128.2,6.68,Triticum aestivum,Peat,Yes,77.3
+None,Honduras,81.9,5.49,Triticum aestivum,Silt,Yes,41.4
+Low,Ecuador,117.9,4.98,Oryza sativa,Sand,No,73.1
+High,Venezuela,160.8,7.65,Zea mays,Sand,Yes,43.9
+High,Algeria,39.5,5.19,Glycine max,Loam,No,12.1
+Low,Anguilla,164.7,6.15,Oryza sativa,Clay,Yes,7.1
+High,Ireland,166.1,7.39,Triticum aestivum,Loam,No,58.9
+High,United Arab Emirates,12.9,4.58,Zea mays,Clay,No,12.7
+High,Barbados,165.4,5.69,Zea mays,Clay,Yes,92.5
+Moderate,Gambia,37.7,7.78,Glycine max,Clay,Yes,98.5
+High,Taiwan,23.6,4.92,Zea mays,Sand,No,59.5
+None,Portugal,231.6,5.8,Triticum aestivum,Loam,No,90.2
+High,Bangladesh,179.8,6.96,Oryza sativa,Silt,Yes,59.3
+Moderate,Brunei Darussalam,211.5,8.37,Triticum aestivum,Loam,Yes,28.1
+None,Solomon Islands,232.2,7.52,Oryza sativa,Sand,Yes,54.4
+Low,Macao,190.6,8.4,Oryza sativa,Peat,Yes,31.0
+Moderate,Croatia,102.0,7.4,Triticum aestivum,Silt,No,24.9
+High,Puerto Rico,75.7,6.0,Oryza sativa,Clay,No,33.3
+Moderate,Japan,89.0,8.24,Oryza sativa,Peat,No,90.1
+Moderate,Myanmar,218.9,8.09,Zea mays,Sand,Yes,96.5
+High,Christmas Island,154.8,5.56,Triticum aestivum,Clay,Yes,5.9
+Low,Mayotte,82.6,6.35,Glycine max,Loam,No,81.2
+High,Lao People's Democratic Republic,152.0,5.37,Zea mays,Sand,No,31.9
+Low,Grenada,210.6,5.51,Oryza sativa,Peat,No,31.4
+High,Ethiopia,77.1,6.19,Glycine max,Silt,No,45.6
+High,Hong Kong,244.7,6.9,Triticum aestivum,Peat,Yes,44.5
+None,Albania,203.2,7.62,Oryza sativa,Clay,Yes,86.4
+High,Eritrea,243.8,5.45,Triticum aestivum,Sand,No,33.5
+None,Nigeria,98.8,8.27,Triticum aestivum,Clay,Yes,32.3
+None,Canada,127.2,8.23,Triticum aestivum,Peat,No,7.4
+Moderate,Kuwait,49.3,7.05,Glycine max,Clay,No,85.8
+Moderate,Papua New Guinea,230.2,5.43,Oryza sativa,Peat,No,64.6
+Moderate,Palestinian Territory,69.0,6.54,Triticum aestivum,Silt,No,11.3
+Moderate,Chile,82.3,7.85,Glycine max,Peat,Yes,54.9
+Low,Armenia,27.3,5.43,Triticum aestivum,Loam,Yes,93.1
+High,Armenia,128.2,7.37,Glycine max,Peat,Yes,1.5
+Moderate,Taiwan,53.1,6.45,Glycine max,Sand,No,83.3
+None,United States of America,229.9,6.57,Oryza sativa,Peat,Yes,31.7
+Low,Papua New Guinea,230.5,4.93,Zea mays,Clay,Yes,4.2
+High,Antigua and Barbuda,41.9,8.37,Triticum aestivum,Loam,No,65.1
+Moderate,Finland,236.5,8.25,Triticum aestivum,Peat,Yes,50.4
+Low,Kuwait,20.6,8.31,Glycine max,Peat,Yes,71.8
+Low,Netherlands Antilles,49.7,6.98,Zea mays,Sand,No,85.2
+High,Kenya,143.4,7.38,Oryza sativa,Loam,No,53.1
+Low,Haiti,116.9,5.1,Zea mays,Sand,No,33.1
+Moderate,Syrian Arab Republic,125.5,8.36,Glycine max,Loam,Yes,51.5
+Moderate,Tajikistan,148.0,6.55,Triticum aestivum,Silt,No,30.9
+Moderate,British Indian Ocean Territory (Chagos Archipelago),80.6,8.49,Zea mays,Sand,No,46.9
+High,Pitcairn Islands,238.0,5.29,Triticum aestivum,Peat,Yes,15.3
+None,Timor-Leste,43.5,4.91,Oryza sativa,Silt,No,95.6
+High,Monaco,218.3,4.57,Zea mays,Loam,Yes,63.6
+Moderate,Tanzania,174.7,5.26,Triticum aestivum,Loam,No,75.2
+High,Romania,248.3,7.21,Zea mays,Loam,Yes,82.0
+High,Holy See (Vatican City State),73.1,8.3,Glycine max,Loam,Yes,92.4
+Low,Honduras,30.7,6.46,Zea mays,Sand,No,42.2
+Low,Serbia,57.3,4.75,Oryza sativa,Loam,Yes,95.1
+None,Pakistan,121.9,5.18,Zea mays,Clay,No,10.5
+Moderate,Wallis and Futuna,67.1,6.6,Zea mays,Sand,No,18.5
+Low,Mali,87.5,6.69,Glycine max,Sand,Yes,15.7
+High,South Georgia and the South Sandwich Islands,25.2,7.69,Triticum aestivum,Sand,Yes,42.7
+High,Nepal,163.4,6.9,Glycine max,Peat,Yes,30.6
+Moderate,Turkey,24.2,6.29,Triticum aestivum,Sand,No,25.4
+Moderate,Holy See (Vatican City State),202.4,4.85,Zea mays,Silt,No,2.3
+None,Denmark,124.8,8.1,Zea mays,Loam,No,0.8
+Moderate,Grenada,171.4,5.51,Zea mays,Loam,Yes,24.7
+High,Lao People's Democratic Republic,209.1,5.53,Zea mays,Clay,Yes,26.2
+Moderate,Yemen,156.2,7.65,Zea mays,Sand,No,86.9
+Moderate,Norway,229.8,7.77,Triticum aestivum,Loam,No,41.2
+None,Kiribati,69.0,5.74,Glycine max,Silt,No,35.1
+None,Albania,132.2,5.31,Zea mays,Silt,No,86.3
+High,Seychelles,47.1,7.13,Triticum aestivum,Peat,Yes,92.6
+High,Burundi,239.1,8.01,Triticum aestivum,Loam,Yes,70.3
+Moderate,New Zealand,167.3,6.97,Zea mays,Loam,No,82.2
+Moderate,Bahrain,100.6,6.42,Glycine max,Loam,Yes,2.1
+None,Cook Islands,58.7,5.24,Triticum aestivum,Silt,Yes,46.2
+Moderate,Central African Republic,12.8,6.41,Zea mays,Loam,No,72.7
+High,Grenada,245.0,6.4,Triticum aestivum,Loam,Yes,32.2
+Moderate,Angola,72.4,5.82,Oryza sativa,Clay,Yes,34.3
+None,Sierra Leone,64.5,8.34,Oryza sativa,Clay,No,78.1
+High,Zimbabwe,161.2,8.48,Glycine max,Loam,Yes,17.9
+None,Paraguay,191.6,7.19,Glycine max,Sand,Yes,85.5
+High,Kuwait,126.0,7.21,Triticum aestivum,Loam,No,98.3
+None,Bermuda,177.6,7.62,Triticum aestivum,Sand,Yes,49.6
+None,Iceland,153.0,7.14,Zea mays,Sand,Yes,86.6
+High,Japan,134.3,7.19,Zea mays,Loam,Yes,67.2
+High,Mauritania,70.2,7.97,Zea mays,Peat,No,39.3
+Low,China,103.8,5.27,Zea mays,Loam,Yes,98.1
+High,Korea,245.7,5.98,Glycine max,Clay,Yes,77.7
+High,Cote d'Ivoire,68.4,6.1,Oryza sativa,Silt,Yes,49.6
+Low,Nicaragua,225.6,5.93,Glycine max,Clay,Yes,46.0
+High,Korea,137.5,7.45,Triticum aestivum,Clay,No,87.3
+High,Brunei Darussalam,198.6,5.62,Oryza sativa,Peat,Yes,12.1
+None,Trinidad and Tobago,144.4,5.16,Oryza sativa,Sand,No,100.0
+Moderate,Denmark,135.7,8.07,Oryza sativa,Silt,No,94.8
+Moderate,Suriname,213.1,5.53,Triticum aestivum,Silt,No,51.3
+High,Lesotho,35.4,5.42,Glycine max,Silt,No,84.6
+Low,Pitcairn Islands,245.1,7.91,Triticum aestivum,Sand,No,48.1
+Low,Belgium,216.3,4.68,Oryza sativa,Clay,Yes,15.4
+Moderate,Cayman Islands,194.9,8.37,Glycine max,Sand,Yes,22.3
+Moderate,Mongolia,89.2,8.2,Glycine max,Peat,Yes,99.7
+Moderate,Dominican Republic,93.6,5.97,Glycine max,Silt,No,6.3
+Moderate,Hong Kong,154.5,5.99,Glycine max,Silt,No,66.0
+Low,Fiji,220.7,7.89,Zea mays,Silt,No,68.6
+Low,Palau,109.9,5.04,Oryza sativa,Peat,Yes,7.0
+Moderate,Mauritania,242.7,7.72,Glycine max,Peat,Yes,73.6
+Moderate,Oman,73.6,8.42,Zea mays,Clay,No,20.1
+Low,Barbados,121.5,5.21,Oryza sativa,Loam,No,74.5
+High,Hungary,97.3,6.76,Zea mays,Silt,No,3.2
+Moderate,Palestinian Territory,15.9,5.67,Zea mays,Loam,No,14.4
+Low,Micronesia,83.3,5.08,Triticum aestivum,Peat,No,32.8
+Moderate,Dominica,35.1,5.68,Triticum aestivum,Clay,No,71.3
+Low,Congo,98.7,6.93,Oryza sativa,Peat,No,89.2
+Low,Turkey,69.8,8.03,Oryza sativa,Loam,Yes,20.4
+High,Botswana,234.3,8.34,Zea mays,Peat,Yes,22.0
+Low,Dominica,215.1,7.3,Zea mays,Loam,No,91.8
+Moderate,Seychelles,247.9,6.95,Triticum aestivum,Loam,No,65.4
+None,Peru,141.8,8.13,Zea mays,Loam,No,62.7
+Moderate,Haiti,80.3,5.31,Zea mays,Silt,No,76.5
+Moderate,Tanzania,38.3,5.33,Glycine max,Sand,No,42.1
+High,Algeria,92.1,6.69,Triticum aestivum,Clay,Yes,72.4
+None,Burundi,186.1,5.85,Glycine max,Clay,No,55.2
+Moderate,Congo,105.9,7.37,Zea mays,Clay,No,80.2
+Moderate,Chile,138.7,6.56,Triticum aestivum,Sand,No,21.1
+Moderate,Moldova,242.9,4.89,Triticum aestivum,Silt,No,65.4
+None,Rwanda,109.9,7.85,Triticum aestivum,Clay,No,73.4
+High,Puerto Rico,172.2,5.82,Triticum aestivum,Loam,No,50.2
+High,Germany,73.3,6.74,Zea mays,Clay,No,39.9
+None,Saint Lucia,127.3,6.94,Triticum aestivum,Clay,Yes,13.2
+High,Comoros,138.6,4.61,Triticum aestivum,Loam,No,30.6
+Low,Nigeria,71.1,4.97,Zea mays,Sand,Yes,61.3
+Moderate,Somalia,197.6,8.12,Zea mays,Loam,Yes,60.7
+Low,Bermuda,114.8,7.76,Oryza sativa,Sand,No,34.1
+High,Central African Republic,82.3,7.05,Oryza sativa,Silt,No,1.2
+Low,Qatar,204.7,6.57,Oryza sativa,Sand,No,64.1
+None,Slovakia (Slovak Republic),234.1,5.73,Zea mays,Clay,Yes,96.0
+None,India,127.1,4.57,Zea mays,Loam,No,91.2
+Low,Kenya,102.4,7.95,Glycine max,Sand,Yes,51.7
+High,Maldives,43.6,4.69,Zea mays,Loam,Yes,88.4
+Moderate,Turks and Caicos Islands,61.5,5.45,Oryza sativa,Peat,No,48.6
+Moderate,Cuba,32.8,8.35,Triticum aestivum,Silt,No,26.6
+Moderate,Botswana,66.3,5.91,Zea mays,Silt,No,91.1
+Moderate,South Georgia and the South Sandwich Islands,200.8,5.96,Oryza sativa,Silt,No,32.4
+Low,Russian Federation,75.4,7.45,Triticum aestivum,Peat,No,64.7
+Moderate,Cyprus,81.7,4.93,Zea mays,Silt,No,11.4
+Moderate,Svalbard & Jan Mayen Islands,240.2,7.71,Triticum aestivum,Peat,No,22.7
+Low,Guyana,18.0,5.17,Zea mays,Sand,No,72.3
+Low,Monaco,52.4,6.27,Oryza sativa,Sand,Yes,57.4
+Moderate,Italy,237.9,6.12,Oryza sativa,Clay,No,68.2
+None,Thailand,179.8,8.16,Glycine max,Sand,No,15.2
+Moderate,Palestinian Territory,58.7,6.79,Zea mays,Sand,Yes,64.7
+Moderate,Bahrain,49.4,6.34,Oryza sativa,Loam,Yes,3.3
+Moderate,South Georgia and the South Sandwich Islands,40.9,7.36,Triticum aestivum,Sand,No,60.6
+Moderate,Burundi,24.0,7.55,Glycine max,Peat,No,2.9
+None,Slovenia,180.1,6.86,Glycine max,Loam,No,40.1
+High,Mexico,159.8,4.82,Triticum aestivum,Peat,No,64.5
+None,Thailand,16.6,6.03,Triticum aestivum,Silt,No,47.6
+None,Mexico,92.5,5.48,Oryza sativa,Loam,No,33.6
+None,Russian Federation,97.0,7.78,Triticum aestivum,Clay,Yes,79.8
+High,Pakistan,165.9,7.92,Glycine max,Silt,Yes,6.8
+Low,Malawi,119.0,5.39,Oryza sativa,Loam,No,82.4
+None,Cook Islands,90.1,6.6,Oryza sativa,Loam,No,8.4
+Moderate,Mauritania,90.7,5.41,Zea mays,Peat,Yes,30.7
+High,Saint Vincent and the Grenadines,171.7,4.71,Triticum aestivum,Silt,No,30.8
+None,Haiti,174.5,7.0,Zea mays,Sand,Yes,17.6
+None,British Virgin Islands,133.7,5.81,Oryza sativa,Sand,Yes,1.7
+None,Congo,131.2,7.24,Oryza sativa,Loam,No,60.6
+High,Micronesia,90.5,7.66,Zea mays,Loam,Yes,53.4
+None,American Samoa,25.5,5.41,Zea mays,Clay,Yes,79.9
+None,Denmark,242.7,5.85,Oryza sativa,Peat,No,86.4
+None,Bulgaria,231.1,6.44,Zea mays,Clay,Yes,56.6
+None,Lebanon,167.9,8.14,Glycine max,Silt,No,58.1
+Low,Greenland,163.3,8.31,Zea mays,Peat,Yes,54.3
+High,Malawi,229.3,5.05,Glycine max,Clay,Yes,14.4
+None,United Kingdom,184.5,5.87,Triticum aestivum,Loam,Yes,24.8
+None,Kyrgyz Republic,43.8,8.14,Glycine max,Sand,No,83.1
+Low,San Marino,88.1,7.29,Triticum aestivum,Loam,No,93.6
+Moderate,Guam,36.4,8.08,Glycine max,Sand,No,52.6
+None,Gabon,101.2,6.94,Oryza sativa,Sand,No,75.5
+None,Benin,10.4,7.66,Glycine max,Sand,Yes,79.3
+Moderate,Western Sahara,129.0,7.85,Glycine max,Clay,Yes,30.1
+None,Armenia,94.9,4.6,Oryza sativa,Silt,No,75.5
+None,Guyana,22.9,8.03,Oryza sativa,Peat,Yes,55.8
+None,Martinique,79.5,6.45,Triticum aestivum,Silt,Yes,68.6
+High,Fiji,99.5,7.87,Triticum aestivum,Sand,Yes,69.8
+None,Myanmar,38.1,5.13,Oryza sativa,Peat,Yes,95.8
+High,Switzerland,78.2,8.08,Oryza sativa,Sand,Yes,62.8
+None,Papua New Guinea,62.0,8.18,Oryza sativa,Clay,Yes,84.9
+High,Grenada,211.2,6.03,Oryza sativa,Clay,Yes,62.2
+None,Seychelles,152.9,4.69,Oryza sativa,Clay,Yes,41.2
+None,Guam,240.1,6.25,Oryza sativa,Loam,No,19.4
+High,Fiji,16.1,8.34,Triticum aestivum,Sand,No,72.9
+None,Lesotho,37.9,8.12,Zea mays,Peat,Yes,88.2
+Moderate,Colombia,163.8,5.38,Glycine max,Sand,No,9.9
+Low,Sao Tome and Principe,106.1,6.89,Glycine max,Peat,Yes,52.2
+Low,Bermuda,24.3,6.1,Oryza sativa,Sand,Yes,94.1
+High,Vanuatu,173.6,6.24,Glycine max,Peat,Yes,94.2
+High,Ireland,120.5,5.36,Zea mays,Sand,Yes,89.7
+Moderate,United States of America,16.1,5.28,Oryza sativa,Clay,No,47.1
+None,Northern Mariana Islands,183.1,6.25,Glycine max,Loam,No,64.0
+None,Trinidad and Tobago,132.7,4.92,Zea mays,Clay,Yes,91.1
+Low,Western Sahara,54.7,8.12,Oryza sativa,Sand,Yes,70.0
+High,Belarus,46.8,6.61,Glycine max,Silt,Yes,25.7
+Moderate,Nicaragua,178.8,7.57,Oryza sativa,Sand,No,87.1
+Moderate,Finland,149.6,5.44,Glycine max,Clay,Yes,81.9
+High,Mayotte,51.8,7.26,Triticum aestivum,Sand,Yes,64.3
+Low,Korea,126.6,7.39,Oryza sativa,Peat,No,5.4
+Moderate,Timor-Leste,119.4,4.8,Zea mays,Silt,Yes,59.0
+Moderate,Korea,92.3,5.89,Oryza sativa,Loam,Yes,62.4
+Moderate,Vanuatu,190.1,7.54,Zea mays,Silt,Yes,96.8
+Moderate,Latvia,116.0,5.74,Glycine max,Sand,Yes,37.2
+None,Korea,212.1,4.92,Oryza sativa,Sand,Yes,33.0
+High,Cape Verde,35.2,8.31,Oryza sativa,Sand,No,91.2
+Low,Luxembourg,171.1,6.74,Oryza sativa,Sand,No,40.9
+Low,Cocos (Keeling) Islands,240.5,7.29,Triticum aestivum,Peat,Yes,46.6
+High,Northern Mariana Islands,134.6,7.76,Oryza sativa,Peat,Yes,20.2
+Moderate,Saint Lucia,229.1,6.64,Glycine max,Clay,Yes,80.3
+None,Panama,128.4,7.6,Oryza sativa,Clay,Yes,19.4
+Low,Lao People's Democratic Republic,119.9,8.3,Oryza sativa,Clay,Yes,38.8
+High,Lithuania,217.3,5.72,Glycine max,Clay,No,7.1
+High,Philippines,21.1,8.03,Oryza sativa,Clay,No,28.5
+Low,Uganda,145.6,4.75,Glycine max,Clay,No,85.9
+High,Dominica,80.5,6.28,Oryza sativa,Sand,No,73.7
+None,Liechtenstein,121.4,7.71,Zea mays,Loam,No,14.3
+High,Tonga,164.1,6.28,Zea mays,Silt,No,76.1
+Moderate,Holy See (Vatican City State),62.2,8.14,Triticum aestivum,Sand,Yes,64.0
+None,Madagascar,21.9,7.12,Oryza sativa,Sand,Yes,82.4
+Low,Egypt,24.9,6.09,Glycine max,Peat,Yes,16.4
+Low,Japan,90.2,6.4,Triticum aestivum,Clay,Yes,19.2
+None,Slovenia,239.0,5.55,Triticum aestivum,Clay,No,57.2
+None,New Caledonia,41.7,5.19,Triticum aestivum,Sand,No,91.3
+Moderate,Anguilla,157.6,6.6,Zea mays,Peat,No,22.1
+High,Vanuatu,116.9,5.64,Zea mays,Sand,No,1.8
+High,Bangladesh,68.0,7.26,Triticum aestivum,Silt,Yes,79.4
+Low,Central African Republic,65.4,7.52,Oryza sativa,Clay,No,84.6
+Moderate,British Indian Ocean Territory (Chagos Archipelago),177.6,5.07,Oryza sativa,Silt,No,88.8
+None,Fiji,84.6,4.75,Triticum aestivum,Clay,Yes,80.4
+High,Mauritius,201.2,5.08,Glycine max,Peat,No,66.5
+Low,Marshall Islands,246.9,7.42,Triticum aestivum,Sand,Yes,62.8
+High,Serbia,142.6,8.13,Oryza sativa,Loam,No,6.7
+Moderate,Iceland,197.0,5.36,Zea mays,Clay,No,31.4
+None,Zimbabwe,167.7,7.65,Oryza sativa,Peat,No,9.6
+Low,Lebanon,69.2,6.42,Glycine max,Peat,Yes,64.1
+Low,Mauritius,19.8,6.88,Triticum aestivum,Silt,No,41.3
+Moderate,Palau,76.9,8.44,Zea mays,Clay,Yes,57.1
+Low,Mauritania,64.1,7.71,Zea mays,Sand,No,84.7
+Moderate,Oman,135.1,4.54,Zea mays,Clay,No,26.9
+None,Romania,191.8,6.82,Oryza sativa,Loam,No,15.3
+Moderate,Belize,55.3,5.62,Zea mays,Peat,Yes,78.0
+Low,Bulgaria,39.3,4.64,Zea mays,Loam,Yes,69.2
+Moderate,Bulgaria,116.6,5.2,Zea mays,Sand,No,97.9
+High,Reunion,200.1,6.98,Zea mays,Silt,No,29.3
+Moderate,Romania,42.5,6.42,Oryza sativa,Silt,Yes,81.5
+None,Guadeloupe,121.5,4.82,Glycine max,Clay,Yes,67.7
+Low,Niue,84.5,5.12,Zea mays,Clay,No,95.1
+Low,Kazakhstan,77.4,6.0,Oryza sativa,Sand,No,67.7
+High,Timor-Leste,18.0,7.59,Oryza sativa,Peat,No,13.4
+High,Russian Federation,217.8,8.14,Glycine max,Silt,Yes,61.1
+None,Nigeria,188.2,6.4,Glycine max,Clay,Yes,29.1
+None,Palestinian Territory,48.5,8.27,Triticum aestivum,Silt,Yes,98.7
+Low,Eritrea,137.9,4.93,Glycine max,Silt,No,38.8
+None,Czech Republic,200.6,5.37,Triticum aestivum,Peat,No,15.2
+None,Mexico,30.0,8.14,Oryza sativa,Peat,No,51.0
+None,Mozambique,210.2,5.11,Oryza sativa,Loam,Yes,30.6
+None,Tanzania,185.8,8.04,Zea mays,Peat,Yes,62.1
+None,Gabon,48.2,7.69,Triticum aestivum,Peat,No,74.8
+None,Mayotte,101.1,7.25,Glycine max,Loam,Yes,14.1
+High,South Georgia and the South Sandwich Islands,107.6,8.11,Oryza sativa,Clay,Yes,3.5
+None,Congo,16.9,5.51,Glycine max,Silt,No,48.5
+Low,French Southern Territories,217.7,6.7,Glycine max,Peat,No,2.4
+High,Costa Rica,111.2,4.97,Zea mays,Sand,No,51.9
+High,Sri Lanka,104.0,5.49,Glycine max,Clay,Yes,54.6
+None,Myanmar,33.1,8.39,Zea mays,Sand,Yes,52.6
+None,Sweden,147.2,6.94,Zea mays,Clay,Yes,15.1
+Low,Guatemala,210.2,6.05,Zea mays,Peat,No,20.6
+Moderate,Swaziland,203.0,4.78,Oryza sativa,Loam,No,82.3
+Low,Mayotte,190.3,5.71,Glycine max,Peat,No,56.0
+High,Western Sahara,34.9,7.28,Glycine max,Sand,No,95.1
+Low,Cocos (Keeling) Islands,70.3,5.92,Oryza sativa,Peat,No,54.2
+Low,Latvia,37.5,5.34,Oryza sativa,Silt,No,8.0
+High,Martinique,196.4,5.22,Zea mays,Loam,Yes,54.5
+High,United States Virgin Islands,246.8,6.52,Glycine max,Clay,No,27.1
+High,Thailand,58.8,5.01,Glycine max,Loam,No,0.4
+None,Slovenia,177.7,6.25,Oryza sativa,Clay,No,23.0
+Low,Uzbekistan,138.6,4.59,Oryza sativa,Silt,Yes,73.4
+Moderate,Singapore,127.5,7.69,Triticum aestivum,Sand,No,84.3
+Moderate,Spain,235.4,5.59,Zea mays,Clay,No,88.9
+Low,Hong Kong,22.5,7.04,Triticum aestivum,Peat,No,20.6
+None,Guernsey,164.2,5.15,Glycine max,Sand,No,96.0
+High,Kyrgyz Republic,189.3,8.17,Triticum aestivum,Sand,No,46.3
+High,Israel,120.6,7.01,Triticum aestivum,Peat,No,75.2
+None,Central African Republic,179.5,7.76,Zea mays,Clay,No,60.9
+Low,Falkland Islands (Malvinas),69.1,8.33,Zea mays,Silt,No,82.2
+None,Belize,70.5,6.93,Zea mays,Silt,No,61.3
+High,Cook Islands,179.5,7.49,Zea mays,Loam,No,34.9
+Low,Malta,83.6,5.48,Oryza sativa,Silt,Yes,36.4
+High,Hungary,239.1,8.34,Zea mays,Loam,No,86.9
+High,Belize,60.6,5.67,Glycine max,Silt,Yes,80.8
+Low,Poland,219.8,7.69,Triticum aestivum,Loam,No,77.3
+High,Venezuela,106.4,5.98,Triticum aestivum,Sand,Yes,84.0
+Moderate,Morocco,103.3,7.7,Glycine max,Peat,Yes,76.1
+None,Malawi,20.4,7.18,Triticum aestivum,Clay,No,70.9
+None,China,182.6,6.68,Triticum aestivum,Silt,Yes,10.9
+High,Canada,67.2,6.99,Zea mays,Silt,No,87.6
+High,Congo,201.8,8.48,Zea mays,Sand,No,53.7
+High,Bangladesh,121.9,4.92,Zea mays,Loam,Yes,6.8
+Moderate,Iran,180.1,6.91,Triticum aestivum,Sand,No,84.5
+Low,Solomon Islands,173.7,6.13,Oryza sativa,Clay,No,47.4
+Low,Papua New Guinea,64.5,6.96,Oryza sativa,Sand,Yes,58.7
+Moderate,Netherlands Antilles,153.0,5.62,Oryza sativa,Loam,No,47.7
+Low,Cuba,130.8,5.02,Triticum aestivum,Clay,Yes,77.4
+Low,Senegal,237.0,5.55,Triticum aestivum,Silt,Yes,90.5
+High,Brazil,187.9,4.85,Glycine max,Loam,Yes,74.8
+High,Hungary,72.8,8.24,Zea mays,Sand,No,40.0
+High,Uruguay,148.3,4.59,Triticum aestivum,Loam,No,18.7
+High,Madagascar,159.3,4.51,Oryza sativa,Loam,Yes,57.7
+Moderate,Svalbard & Jan Mayen Islands,11.6,6.9,Triticum aestivum,Clay,Yes,52.2
+Moderate,Senegal,109.7,8.34,Zea mays,Loam,No,50.9
+Low,Saint Martin,192.1,8.14,Triticum aestivum,Silt,No,53.3
+Moderate,Morocco,37.0,5.77,Zea mays,Peat,Yes,40.6
+High,Poland,191.9,8.02,Zea mays,Silt,No,56.1
+Low,Turkey,134.8,5.47,Oryza sativa,Silt,No,36.0
+None,Cyprus,151.7,6.53,Oryza sativa,Sand,No,56.6
+Moderate,Mozambique,196.7,8.32,Triticum aestivum,Peat,Yes,61.1
+Moderate,Slovakia (Slovak Republic),10.7,6.57,Glycine max,Loam,Yes,1.4
+Moderate,Belgium,179.4,6.25,Oryza sativa,Loam,Yes,85.9
+Moderate,Bosnia and Herzegovina,179.5,5.79,Oryza sativa,Peat,Yes,13.1
+None,Martinique,10.6,8.01,Zea mays,Sand,No,54.1
+High,Isle of Man,194.2,7.47,Oryza sativa,Peat,Yes,86.8
+High,Belize,164.9,5.21,Triticum aestivum,Sand,Yes,87.9
+Low,Faroe Islands,167.0,7.6,Zea mays,Peat,Yes,2.0
+None,Dominican Republic,118.8,6.71,Triticum aestivum,Clay,Yes,37.6
+High,Netherlands,137.3,6.45,Glycine max,Peat,Yes,37.7
+None,Morocco,11.7,5.6,Zea mays,Peat,No,49.9
+High,Tunisia,28.1,6.7,Glycine max,Loam,No,38.1
+Low,Tuvalu,112.9,5.72,Oryza sativa,Clay,No,4.5
+Low,Central African Republic,172.5,5.32,Glycine max,Loam,Yes,72.8
+Low,Chile,233.9,6.09,Triticum aestivum,Loam,No,65.1
+Low,Thailand,133.4,5.59,Glycine max,Peat,No,64.0
+Low,Nicaragua,243.4,4.71,Oryza sativa,Silt,Yes,59.7
+None,Cape Verde,230.6,5.06,Zea mays,Peat,Yes,67.2
+Moderate,American Samoa,222.3,8.29,Oryza sativa,Sand,Yes,4.5
+Low,Denmark,64.2,6.43,Triticum aestivum,Silt,No,41.8
+Moderate,Egypt,126.4,7.65,Oryza sativa,Sand,No,30.4
+High,Jersey,220.5,6.62,Zea mays,Peat,Yes,5.4
+Moderate,Somalia,240.5,6.29,Zea mays,Peat,Yes,24.8
+High,French Southern Territories,153.8,8.26,Triticum aestivum,Loam,No,39.2
+Moderate,Guinea-Bissau,202.4,8.22,Oryza sativa,Peat,Yes,22.3
+High,American Samoa,43.9,4.96,Triticum aestivum,Loam,No,58.3
+None,Venezuela,70.3,5.9,Oryza sativa,Sand,No,1.2
+High,Guadeloupe,155.5,5.0,Zea mays,Clay,Yes,19.1
+None,Sierra Leone,45.5,4.85,Zea mays,Sand,Yes,21.2
+None,Guyana,141.4,5.55,Triticum aestivum,Clay,Yes,49.2
+Low,Bahrain,210.8,4.85,Glycine max,Clay,Yes,73.3
+Moderate,Martinique,126.6,8.47,Oryza sativa,Clay,No,10.8
+High,Malaysia,148.4,6.18,Oryza sativa,Peat,Yes,96.5
+None,United States Minor Outlying Islands,21.9,4.56,Oryza sativa,Peat,No,37.2
+None,Sweden,143.8,6.35,Triticum aestivum,Peat,Yes,38.1
+High,Puerto Rico,164.1,7.8,Triticum aestivum,Peat,Yes,77.4
+None,Bermuda,118.0,8.45,Zea mays,Sand,No,10.5
+Moderate,Saint Helena,183.3,6.01,Triticum aestivum,Silt,Yes,6.5
+High,Austria,200.6,6.61,Triticum aestivum,Peat,Yes,63.2
+Moderate,Argentina,180.1,6.55,Oryza sativa,Sand,No,88.3
+None,Belarus,192.8,7.13,Glycine max,Sand,Yes,88.5
+None,Qatar,193.7,6.17,Zea mays,Silt,No,0.2
+High,Christmas Island,96.9,5.07,Zea mays,Sand,Yes,93.6
+Moderate,French Guiana,101.4,8.05,Zea mays,Loam,No,97.7
+High,Singapore,198.0,5.23,Glycine max,Peat,Yes,84.2
+Moderate,Pakistan,202.9,7.25,Oryza sativa,Sand,No,19.0
+Moderate,Montenegro,131.4,5.17,Zea mays,Peat,Yes,63.1
+Moderate,Montenegro,158.3,5.28,Zea mays,Loam,No,94.6
+High,Costa Rica,182.4,7.04,Zea mays,Peat,No,93.5
+Moderate,Latvia,46.9,6.97,Glycine max,Loam,No,16.9
+None,Monaco,170.5,5.98,Glycine max,Peat,No,4.0
+High,Myanmar,108.0,4.8,Oryza sativa,Silt,Yes,2.8
+Low,Canada,188.1,6.97,Oryza sativa,Peat,Yes,81.2
+Low,Croatia,163.9,7.72,Oryza sativa,Loam,Yes,80.5
+High,Guernsey,16.2,5.79,Zea mays,Silt,No,9.7
+Moderate,Uruguay,59.1,7.43,Oryza sativa,Silt,No,55.0
+Moderate,Cameroon,138.9,7.05,Triticum aestivum,Clay,No,73.8
+Moderate,Maldives,38.0,8.3,Glycine max,Loam,Yes,9.1
+Low,Mauritania,75.5,7.34,Glycine max,Loam,Yes,14.8
+Low,Christmas Island,105.0,8.46,Triticum aestivum,Silt,No,71.7
+None,United States Minor Outlying Islands,229.0,5.94,Triticum aestivum,Clay,Yes,87.4
+Moderate,Venezuela,10.7,6.27,Zea mays,Loam,No,30.4
+None,Panama,155.1,5.88,Glycine max,Sand,Yes,39.9
+Moderate,Wallis and Futuna,189.5,6.39,Zea mays,Sand,No,68.1
+High,Venezuela,215.5,5.42,Glycine max,Sand,Yes,39.5
+Moderate,Brunei Darussalam,215.7,5.48,Glycine max,Loam,No,15.8
+High,China,24.5,6.29,Zea mays,Loam,Yes,79.9
+High,Germany,98.1,4.54,Triticum aestivum,Silt,Yes,80.2
+Low,Norway,108.3,6.09,Oryza sativa,Loam,Yes,5.7
+High,Chile,48.0,5.83,Triticum aestivum,Peat,No,6.0
+Moderate,Timor-Leste,204.0,6.79,Oryza sativa,Silt,No,78.5
+None,Morocco,80.3,6.54,Glycine max,Silt,Yes,91.6
+High,Zambia,145.3,8.19,Oryza sativa,Peat,No,48.8
+Low,Syrian Arab Republic,167.5,8.26,Triticum aestivum,Sand,No,61.5
+None,Dominican Republic,108.2,6.29,Zea mays,Silt,No,56.7
+High,Burkina Faso,130.8,7.7,Oryza sativa,Silt,No,31.4
+None,Mauritania,155.6,5.0,Glycine max,Sand,Yes,62.6
+Moderate,Slovenia,231.4,7.08,Triticum aestivum,Loam,No,82.8
+Moderate,Chile,249.8,7.27,Zea mays,Clay,Yes,46.9
+Low,New Caledonia,192.7,5.65,Oryza sativa,Clay,No,17.5
+Low,Slovakia (Slovak Republic),128.0,6.31,Glycine max,Loam,No,36.6
+High,United States Virgin Islands,152.2,5.67,Glycine max,Clay,No,81.4
+High,Cote d'Ivoire,46.1,5.6,Triticum aestivum,Clay,No,55.7
+Low,Montenegro,218.7,6.93,Zea mays,Peat,No,88.2
+Moderate,Ireland,19.2,8.41,Zea mays,Sand,Yes,0.5
+Moderate,Oman,96.4,5.63,Zea mays,Loam,Yes,91.6
+High,Peru,168.6,4.81,Oryza sativa,Peat,Yes,46.5
+None,Finland,156.8,8.42,Triticum aestivum,Sand,Yes,13.1
+High,Jamaica,69.0,6.21,Triticum aestivum,Sand,Yes,82.1
+Moderate,Canada,10.4,5.96,Zea mays,Clay,Yes,88.3
+High,Palestinian Territory,180.4,6.49,Zea mays,Peat,No,79.6
+None,Brunei Darussalam,37.7,5.56,Triticum aestivum,Loam,No,79.4
+Low,Serbia,129.4,7.05,Triticum aestivum,Clay,No,84.3
+High,Solomon Islands,177.9,7.72,Triticum aestivum,Clay,No,37.1
+Low,French Polynesia,43.2,8.18,Glycine max,Silt,Yes,70.5
+None,Swaziland,119.0,8.49,Zea mays,Clay,No,67.1
+Low,Somalia,175.1,7.02,Zea mays,Sand,Yes,35.5
+Moderate,Senegal,202.0,6.31,Glycine max,Loam,No,66.4
+High,Dominica,218.6,8.02,Triticum aestivum,Loam,Yes,88.2
+High,Nepal,94.4,8.0,Glycine max,Peat,Yes,76.0
+None,Cambodia,225.8,6.68,Triticum aestivum,Peat,No,77.9
+High,Venezuela,81.2,5.67,Zea mays,Clay,Yes,59.2
+Moderate,India,145.7,7.41,Zea mays,Peat,No,52.9
+Low,Swaziland,228.3,4.57,Triticum aestivum,Loam,Yes,12.7
+High,Pitcairn Islands,12.3,5.88,Glycine max,Clay,No,22.9
+Low,Togo,61.2,6.22,Oryza sativa,Clay,No,82.2
+None,Sudan,169.9,7.62,Oryza sativa,Loam,Yes,78.7
+Low,Nepal,163.8,7.05,Zea mays,Loam,Yes,85.9
+None,Italy,23.9,7.91,Glycine max,Loam,No,93.9
+Low,Suriname,115.7,4.93,Triticum aestivum,Silt,No,25.6
+None,Nauru,134.4,5.11,Oryza sativa,Sand,Yes,97.0
+Moderate,Monaco,212.0,4.91,Oryza sativa,Peat,No,56.1
+High,Congo,25.6,4.82,Glycine max,Sand,Yes,38.8
+None,Botswana,242.5,5.05,Zea mays,Loam,No,32.7
+Low,Finland,215.4,6.81,Oryza sativa,Silt,No,94.0
+Low,Saudi Arabia,16.1,7.83,Zea mays,Silt,No,89.4
+High,Turkmenistan,153.9,6.27,Triticum aestivum,Clay,No,12.5
+Low,Turkmenistan,231.6,5.45,Zea mays,Peat,No,75.9
+Low,Uruguay,236.7,6.58,Glycine max,Silt,Yes,98.8
+Moderate,Latvia,153.2,6.05,Glycine max,Silt,Yes,42.3
+Moderate,Mauritania,206.8,4.55,Zea mays,Sand,No,56.2
+Moderate,Slovakia (Slovak Republic),80.5,8.34,Triticum aestivum,Sand,Yes,8.0
+High,China,180.9,8.36,Triticum aestivum,Peat,No,16.9
+High,Papua New Guinea,176.7,7.57,Oryza sativa,Silt,Yes,63.2
+High,Mayotte,153.1,6.21,Oryza sativa,Sand,No,24.6
+Moderate,North Macedonia,152.6,7.56,Triticum aestivum,Loam,No,57.2
+High,Greece,114.7,5.61,Glycine max,Clay,Yes,24.3
+Low,Libyan Arab Jamahiriya,150.1,6.47,Triticum aestivum,Clay,Yes,62.5
+High,Hungary,223.5,5.77,Triticum aestivum,Loam,Yes,51.8
+Moderate,Vietnam,238.1,5.3,Glycine max,Peat,No,32.5
+None,Monaco,109.3,5.76,Oryza sativa,Clay,Yes,79.7
+Low,Chile,180.9,5.9,Zea mays,Clay,No,85.6
+Moderate,Niue,160.5,8.16,Triticum aestivum,Clay,No,71.4
+None,Turks and Caicos Islands,68.8,4.87,Oryza sativa,Loam,No,79.6
+Low,Moldova,67.7,8.43,Oryza sativa,Silt,Yes,95.6
+Low,Serbia,165.8,8.07,Oryza sativa,Peat,No,14.4
+Moderate,Israel,192.7,7.57,Triticum aestivum,Peat,No,2.9
+None,Mexico,115.4,4.83,Glycine max,Sand,No,13.8
+None,Dominican Republic,147.5,5.92,Glycine max,Sand,Yes,68.6
+Moderate,United Kingdom,222.4,5.91,Zea mays,Sand,No,29.7
+Low,Saint Vincent and the Grenadines,81.1,6.43,Zea mays,Silt,Yes,40.2
+High,Guinea,214.8,6.38,Glycine max,Sand,Yes,4.1
+Low,United Kingdom,90.3,7.28,Zea mays,Clay,No,61.0
+Moderate,Sri Lanka,171.0,7.22,Triticum aestivum,Clay,Yes,7.6
+Low,Bouvet Island (Bouvetoya),132.5,6.19,Glycine max,Silt,No,2.1
+High,Mayotte,41.9,6.87,Triticum aestivum,Silt,No,87.0
+None,Fiji,223.9,6.59,Zea mays,Silt,No,74.7
+High,Rwanda,13.7,6.26,Zea mays,Sand,No,29.7
+None,Korea,220.6,7.72,Triticum aestivum,Sand,No,97.7
+None,Brazil,127.9,6.28,Zea mays,Clay,No,27.6
+High,Japan,142.6,5.14,Triticum aestivum,Sand,No,47.8
+None,Botswana,98.8,5.28,Triticum aestivum,Sand,Yes,72.6
+High,Wallis and Futuna,234.9,8.03,Glycine max,Clay,Yes,18.7
+Moderate,Macao,183.7,6.27,Zea mays,Sand,Yes,70.5
+None,Uganda,143.6,5.76,Glycine max,Clay,No,44.1
+None,United States Virgin Islands,32.0,4.97,Glycine max,Peat,No,77.8
+None,Chile,248.1,6.68,Triticum aestivum,Silt,No,15.5
+None,Dominican Republic,128.9,7.13,Glycine max,Peat,Yes,24.8
+Moderate,Sri Lanka,210.2,6.87,Glycine max,Silt,Yes,10.7
+High,Spain,29.3,8.31,Oryza sativa,Silt,Yes,4.4
+High,Mauritania,206.7,6.17,Zea mays,Peat,No,69.6
+High,Myanmar,128.2,5.01,Triticum aestivum,Clay,Yes,39.3
+High,Qatar,184.0,7.16,Oryza sativa,Sand,No,7.5
+Low,Spain,49.8,8.17,Zea mays,Sand,No,84.8
+Low,Dominican Republic,107.3,6.08,Zea mays,Sand,No,9.3
+High,Vanuatu,85.3,5.61,Glycine max,Sand,Yes,93.3
+High,Congo,216.7,6.91,Triticum aestivum,Peat,Yes,6.1
+High,New Zealand,79.4,7.7,Oryza sativa,Peat,No,95.1
+High,Italy,207.5,4.78,Glycine max,Loam,Yes,67.5
+Moderate,Saudi Arabia,119.0,8.39,Glycine max,Loam,No,75.2
+None,Chile,143.6,8.27,Oryza sativa,Silt,No,48.9
+High,Jersey,120.1,5.8,Oryza sativa,Silt,No,68.6
+Moderate,Canada,230.8,7.7,Glycine max,Silt,Yes,73.5
+Moderate,Senegal,111.7,4.61,Zea mays,Sand,Yes,93.6
+High,Djibouti,240.0,8.32,Triticum aestivum,Peat,Yes,10.5
+High,El Salvador,73.8,7.01,Zea mays,Loam,No,23.8
+Moderate,Fiji,134.6,5.51,Zea mays,Peat,No,51.8
+High,Eritrea,224.3,4.53,Glycine max,Clay,No,48.7
+Moderate,Jordan,126.6,7.1,Triticum aestivum,Silt,Yes,55.5
+Low,Guatemala,248.2,6.47,Zea mays,Loam,Yes,36.5
+None,Gabon,158.2,5.19,Glycine max,Peat,Yes,18.3
+High,Tokelau,165.2,5.94,Triticum aestivum,Loam,No,97.8
+High,Mayotte,65.5,7.71,Glycine max,Peat,Yes,32.3
+None,Somalia,214.8,8.24,Zea mays,Loam,No,76.4
+None,Seychelles,194.6,5.4,Triticum aestivum,Silt,No,20.1
+Moderate,Kenya,102.6,7.53,Glycine max,Sand,Yes,79.8
+Low,Palestinian Territory,188.2,5.89,Oryza sativa,Silt,Yes,72.5
+High,Philippines,13.6,5.03,Glycine max,Peat,No,80.8
+None,Yemen,110.5,6.67,Zea mays,Sand,Yes,96.0
+Moderate,Hong Kong,105.0,5.89,Oryza sativa,Loam,No,8.9
+High,Wallis and Futuna,70.0,7.25,Oryza sativa,Clay,Yes,58.6
+High,Georgia,166.6,7.42,Zea mays,Sand,Yes,95.5
+Moderate,French Guiana,72.8,4.83,Zea mays,Clay,Yes,18.5
+Moderate,Malaysia,67.4,8.33,Zea mays,Peat,Yes,14.0
+Low,Czech Republic,93.0,8.31,Oryza sativa,Sand,No,48.8
+Low,Maldives,105.3,8.14,Oryza sativa,Sand,Yes,38.3
+High,Poland,61.6,7.43,Oryza sativa,Sand,Yes,35.9
+Low,Netherlands Antilles,110.2,7.07,Glycine max,Peat,Yes,17.2
+High,Guadeloupe,17.9,7.95,Glycine max,Clay,No,35.6
+Low,Guyana,50.8,5.45,Triticum aestivum,Clay,No,70.8
+Low,Cote d'Ivoire,152.2,8.36,Triticum aestivum,Peat,Yes,21.7
+High,Myanmar,162.2,8.34,Oryza sativa,Sand,No,11.4
+Low,Togo,143.3,6.43,Zea mays,Clay,Yes,97.1
+Moderate,Netherlands,78.9,7.11,Oryza sativa,Loam,No,53.3
+Moderate,Turkey,106.2,5.2,Zea mays,Loam,No,27.5
+Low,Niger,231.7,7.22,Triticum aestivum,Peat,Yes,25.6
+High,Barbados,87.5,5.6,Glycine max,Peat,Yes,90.5
+Moderate,Oman,225.1,8.22,Zea mays,Peat,Yes,84.5
+High,Brunei Darussalam,193.3,6.71,Zea mays,Clay,Yes,37.5
+High,French Polynesia,158.0,5.83,Triticum aestivum,Clay,Yes,88.1
+High,Eritrea,247.3,7.81,Zea mays,Silt,Yes,10.0
+Moderate,Aruba,199.7,8.06,Glycine max,Sand,No,68.1
+None,Bahamas,116.3,5.85,Zea mays,Peat,Yes,80.4
+Moderate,Cambodia,212.5,6.89,Oryza sativa,Peat,Yes,38.9
+Low,Singapore,234.4,8.45,Zea mays,Loam,Yes,11.6
+None,United States Minor Outlying Islands,40.2,5.77,Glycine max,Loam,Yes,2.1
+Low,Bangladesh,230.3,5.48,Oryza sativa,Loam,No,89.1
+Low,Kyrgyz Republic,144.1,6.77,Oryza sativa,Peat,Yes,41.8
+Moderate,Zambia,128.4,6.16,Oryza sativa,Peat,No,59.1
+Moderate,Montserrat,151.0,5.53,Zea mays,Silt,Yes,33.1
+Low,Cayman Islands,229.7,5.42,Triticum aestivum,Clay,Yes,73.4
+None,Thailand,11.4,5.8,Triticum aestivum,Peat,Yes,55.1
+Moderate,Slovakia (Slovak Republic),242.7,8.07,Oryza sativa,Clay,Yes,14.4
+None,Mali,22.4,8.2,Zea mays,Sand,No,21.2
+None,United States of America,62.1,8.05,Triticum aestivum,Clay,Yes,5.8
+High,Lesotho,64.1,5.85,Oryza sativa,Silt,Yes,32.7
+Moderate,Nicaragua,167.2,5.88,Glycine max,Silt,Yes,29.2
+High,British Virgin Islands,114.6,5.79,Triticum aestivum,Clay,No,28.9
+Low,Falkland Islands (Malvinas),78.2,6.35,Oryza sativa,Clay,No,74.7
+Low,Hong Kong,51.7,4.75,Triticum aestivum,Sand,No,95.3
+Moderate,Mali,206.7,8.09,Triticum aestivum,Sand,No,97.2
+Low,Christmas Island,248.9,6.9,Glycine max,Silt,Yes,51.7
+Moderate,Fiji,81.9,8.2,Triticum aestivum,Silt,No,76.6
+Moderate,Belarus,181.1,6.35,Zea mays,Loam,No,7.2
+High,Cyprus,110.2,4.61,Zea mays,Clay,Yes,50.1
+None,New Zealand,174.9,6.01,Oryza sativa,Clay,Yes,49.6
+High,Nigeria,33.8,6.06,Zea mays,Loam,Yes,25.4
+Low,Nepal,43.7,6.36,Zea mays,Loam,Yes,38.7
+Moderate,Swaziland,38.6,6.32,Zea mays,Silt,No,68.9
+Moderate,Northern Mariana Islands,249.0,7.55,Oryza sativa,Loam,No,5.3
+None,Iceland,73.7,7.85,Triticum aestivum,Silt,Yes,42.0
+None,Oman,40.9,7.95,Triticum aestivum,Loam,Yes,70.3
+None,Chile,103.0,5.94,Oryza sativa,Clay,No,9.6
+Moderate,Christmas Island,91.4,6.51,Oryza sativa,Silt,Yes,91.8
+Moderate,El Salvador,176.4,6.57,Zea mays,Sand,No,90.4
+Moderate,Denmark,144.5,6.62,Zea mays,Clay,No,73.0
+High,Macao,186.8,7.12,Triticum aestivum,Loam,No,86.4
+None,Albania,26.1,5.7,Oryza sativa,Peat,No,26.0
+Low,Bosnia and Herzegovina,70.5,6.42,Oryza sativa,Sand,No,11.9
+High,Nicaragua,249.1,6.12,Triticum aestivum,Silt,No,43.8
+None,Tokelau,102.7,5.59,Glycine max,Peat,No,89.2
+High,Mexico,81.5,6.95,Glycine max,Loam,Yes,93.5
+Moderate,Svalbard & Jan Mayen Islands,81.6,7.33,Triticum aestivum,Clay,No,58.6
+High,Madagascar,211.0,4.55,Zea mays,Silt,Yes,6.5
+High,Angola,143.8,7.59,Glycine max,Sand,Yes,95.0
+None,Sudan,46.2,8.2,Glycine max,Loam,No,60.7
+Moderate,Kiribati,114.2,5.2,Glycine max,Loam,Yes,71.7
+Moderate,Niue,197.8,5.99,Triticum aestivum,Sand,Yes,53.6
+Low,Uruguay,208.5,7.54,Zea mays,Loam,Yes,58.3
+High,Vanuatu,98.9,7.49,Triticum aestivum,Silt,No,63.2
+Low,Uzbekistan,178.5,6.89,Glycine max,Sand,No,56.3
+Low,Angola,121.3,6.14,Oryza sativa,Peat,No,59.9
+Moderate,Peru,235.8,6.56,Zea mays,Peat,Yes,90.2
+High,Gambia,71.5,7.21,Glycine max,Loam,No,36.4
+Moderate,Honduras,198.1,6.07,Zea mays,Loam,No,55.6
+High,Bahamas,29.9,4.54,Glycine max,Sand,No,45.3
+Low,Argentina,91.5,6.12,Triticum aestivum,Loam,Yes,93.7
+High,Liechtenstein,145.8,5.81,Oryza sativa,Clay,No,12.9
+Low,Antarctica (the territory South of 60 deg S),157.7,5.05,Triticum aestivum,Silt,No,21.8
+Moderate,Saint Pierre and Miquelon,24.0,5.06,Oryza sativa,Sand,Yes,54.9
+Moderate,Nepal,247.9,5.51,Glycine max,Clay,No,94.4
+Moderate,Malaysia,62.1,8.06,Triticum aestivum,Peat,No,34.3
+None,Argentina,176.1,5.88,Oryza sativa,Peat,Yes,77.4
+Low,North Macedonia,72.8,7.77,Glycine max,Loam,No,83.0
+None,Belarus,90.2,7.78,Glycine max,Peat,No,95.7
+Moderate,Indonesia,84.4,7.08,Glycine max,Loam,Yes,76.6
+High,Zambia,197.0,7.17,Glycine max,Silt,No,30.1
+None,Congo,101.8,6.54,Glycine max,Clay,No,68.2
+Moderate,Romania,214.4,8.15,Triticum aestivum,Sand,No,85.8
+Moderate,Macao,110.5,8.49,Triticum aestivum,Loam,Yes,76.0
+None,Montenegro,26.0,4.67,Oryza sativa,Loam,No,54.1
+Moderate,Saint Lucia,205.3,4.65,Glycine max,Clay,Yes,74.9
+Moderate,Bahamas,213.8,5.43,Oryza sativa,Peat,No,44.2
+Moderate,Togo,245.6,6.55,Zea mays,Silt,No,37.6
+Moderate,Burkina Faso,78.5,6.93,Oryza sativa,Sand,No,84.7
+Moderate,Niger,143.3,7.08,Triticum aestivum,Silt,Yes,25.3
+None,Finland,165.3,7.93,Zea mays,Loam,No,87.5
+Low,Bangladesh,18.5,6.31,Oryza sativa,Loam,Yes,83.2
+Low,French Guiana,199.8,5.13,Triticum aestivum,Loam,Yes,95.0
+Low,Denmark,177.1,4.78,Oryza sativa,Peat,Yes,26.0
+Moderate,United States Virgin Islands,162.3,7.38,Oryza sativa,Clay,Yes,83.3
+High,Bahamas,117.5,8.32,Oryza sativa,Loam,No,29.7
+None,Wallis and Futuna,115.6,8.15,Glycine max,Sand,Yes,61.7
+None,Gambia,62.7,5.15,Glycine max,Peat,No,21.0
+Low,Mali,103.7,4.75,Glycine max,Peat,No,14.3
+None,Chad,163.6,7.04,Zea mays,Peat,Yes,17.5
+Moderate,Norfolk Island,200.1,4.74,Zea mays,Silt,Yes,57.2
+Moderate,Tonga,126.0,5.09,Zea mays,Silt,No,51.6
+Moderate,Maldives,151.7,4.52,Oryza sativa,Sand,No,96.1
+Low,Saint Vincent and the Grenadines,219.3,6.19,Oryza sativa,Clay,No,30.3
+Low,Honduras,210.2,8.32,Glycine max,Loam,No,16.8
+Moderate,Saint Kitts and Nevis,118.2,6.45,Zea mays,Silt,No,56.2
+High,Bulgaria,31.7,8.2,Oryza sativa,Sand,No,92.9
+Moderate,France,92.5,5.59,Glycine max,Sand,Yes,28.1
+None,Gabon,44.2,8.35,Zea mays,Sand,Yes,34.4
+Moderate,Kyrgyz Republic,168.5,4.79,Zea mays,Clay,No,82.1
+High,Hong Kong,197.7,5.96,Triticum aestivum,Loam,Yes,24.9
+None,South Africa,135.2,5.62,Oryza sativa,Clay,Yes,59.9
+Moderate,Northern Mariana Islands,166.0,5.15,Oryza sativa,Silt,No,40.2
+Low,Gambia,65.0,6.98,Zea mays,Silt,Yes,73.0
+High,Lesotho,63.0,8.15,Glycine max,Clay,No,7.0
+High,Madagascar,222.4,6.81,Glycine max,Sand,No,64.3
+Moderate,Sri Lanka,219.4,7.52,Oryza sativa,Sand,No,44.1
+Low,Liberia,41.3,7.51,Zea mays,Silt,Yes,28.5
+Low,Colombia,89.1,5.72,Glycine max,Sand,Yes,30.3
+Low,Malta,44.8,6.84,Oryza sativa,Sand,Yes,39.6
+High,Equatorial Guinea,139.7,7.08,Triticum aestivum,Peat,No,47.7
+Low,Vanuatu,55.0,5.44,Glycine max,Silt,No,99.9
+High,North Macedonia,208.2,8.26,Oryza sativa,Silt,Yes,97.8
+High,Latvia,66.2,7.93,Triticum aestivum,Loam,No,4.6
+Low,Macao,190.1,7.51,Glycine max,Silt,Yes,63.3
+None,Azerbaijan,95.4,7.32,Triticum aestivum,Sand,No,22.3
+Low,Djibouti,166.9,8.07,Zea mays,Clay,No,66.1
+Moderate,Poland,86.8,8.47,Glycine max,Loam,Yes,61.9
+Moderate,Bahrain,187.0,7.81,Zea mays,Sand,Yes,18.1
+Low,French Southern Territories,46.9,7.76,Oryza sativa,Loam,No,42.9
+High,Monaco,83.7,6.38,Triticum aestivum,Peat,Yes,19.5
+None,Yemen,241.1,5.42,Glycine max,Clay,No,71.1
+None,Senegal,60.3,8.41,Oryza sativa,Silt,Yes,97.0
+None,British Virgin Islands,53.5,7.55,Glycine max,Silt,Yes,84.8
+High,Palau,28.9,6.5,Glycine max,Silt,No,31.6
+Low,Greenland,195.7,8.4,Glycine max,Peat,No,36.3
+High,Holy See (Vatican City State),205.9,6.18,Oryza sativa,Clay,No,68.9
+None,British Indian Ocean Territory (Chagos Archipelago),247.9,6.85,Glycine max,Silt,No,71.7
+High,Lao People's Democratic Republic,91.8,5.81,Glycine max,Sand,Yes,79.2
+None,Uzbekistan,63.3,8.08,Glycine max,Loam,No,29.4
+Low,Nigeria,237.0,5.57,Zea mays,Peat,Yes,77.1
+None,Brunei Darussalam,117.0,8.34,Glycine max,Silt,Yes,5.1
+High,Guadeloupe,33.0,7.79,Glycine max,Sand,No,6.8
+Low,Nigeria,27.4,7.42,Zea mays,Loam,Yes,87.7
+High,Serbia,28.0,7.4,Glycine max,Loam,No,75.8
+Moderate,Cocos (Keeling) Islands,178.0,5.14,Zea mays,Sand,Yes,56.7
+Moderate,Congo,51.6,6.5,Triticum aestivum,Sand,No,97.3
+High,Cocos (Keeling) Islands,127.5,6.63,Triticum aestivum,Clay,No,94.3
+Moderate,Oman,142.2,7.39,Glycine max,Silt,Yes,98.5
+High,Congo,170.2,7.34,Oryza sativa,Clay,No,58.9
+None,Mozambique,180.2,8.2,Glycine max,Loam,Yes,8.1
+Low,Jordan,97.1,4.6,Oryza sativa,Loam,Yes,88.1
+High,Bahamas,51.6,6.31,Glycine max,Clay,Yes,26.8
+None,Marshall Islands,53.7,8.29,Triticum aestivum,Sand,Yes,75.5
+High,Cayman Islands,171.2,7.29,Zea mays,Sand,No,93.3
+High,Slovenia,166.4,7.71,Triticum aestivum,Silt,Yes,2.5
+Moderate,Ukraine,202.5,5.25,Zea mays,Peat,Yes,16.7
+Moderate,Guinea,17.7,6.3,Glycine max,Clay,No,57.9
+Low,Belgium,153.9,5.87,Oryza sativa,Peat,No,62.0
+High,Czech Republic,80.8,7.37,Glycine max,Clay,No,75.6
+None,Italy,199.7,6.56,Oryza sativa,Silt,Yes,84.6
+High,Saint Pierre and Miquelon,214.6,5.8,Glycine max,Loam,No,26.9
+Moderate,Togo,40.0,7.07,Zea mays,Loam,No,74.3
+Moderate,Isle of Man,180.8,7.15,Glycine max,Clay,No,17.2
+Low,Kiribati,103.0,5.59,Oryza sativa,Sand,No,64.7
+High,Mongolia,71.2,7.13,Glycine max,Sand,Yes,77.8
+Moderate,Bulgaria,153.0,7.4,Glycine max,Silt,Yes,17.6
+None,Oman,93.4,8.1,Glycine max,Sand,No,33.5
+Moderate,Romania,145.4,7.03,Zea mays,Sand,Yes,75.4
+Moderate,Cape Verde,31.5,5.93,Triticum aestivum,Silt,No,66.9
+None,Gabon,219.2,6.55,Oryza sativa,Clay,Yes,72.0
+High,Guam,180.8,5.61,Triticum aestivum,Sand,No,96.4
+High,Peru,154.0,7.98,Glycine max,Loam,Yes,94.3
+Moderate,Comoros,75.1,7.53,Triticum aestivum,Silt,No,17.9
+Low,Tokelau,244.1,7.25,Glycine max,Clay,No,59.0
+Moderate,Israel,107.8,7.39,Oryza sativa,Clay,No,62.9
+None,Saint Barthelemy,71.8,6.14,Zea mays,Silt,Yes,49.4
+Moderate,Marshall Islands,235.9,4.51,Zea mays,Clay,No,45.8
+Moderate,French Guiana,112.2,7.82,Glycine max,Sand,Yes,55.3
+Moderate,Serbia,157.6,5.64,Glycine max,Clay,No,37.4
+Low,Aruba,201.1,8.39,Zea mays,Loam,No,13.3
+Low,Venezuela,244.4,5.26,Oryza sativa,Silt,No,98.7
+None,Iraq,233.2,5.16,Glycine max,Loam,No,97.5
+None,Canada,124.0,6.5,Oryza sativa,Silt,No,1.7
+Moderate,French Polynesia,197.0,5.86,Oryza sativa,Clay,Yes,6.0
+High,Syrian Arab Republic,127.6,6.95,Glycine max,Sand,Yes,49.1
+None,Eritrea,144.7,7.18,Oryza sativa,Sand,Yes,39.4
+Moderate,Papua New Guinea,109.3,5.83,Triticum aestivum,Sand,No,27.8
+High,Bermuda,50.9,4.53,Glycine max,Peat,No,59.7
+Moderate,Mexico,26.9,5.7,Glycine max,Peat,No,88.2
+High,Cambodia,48.0,7.53,Glycine max,Peat,No,41.7
+Moderate,Puerto Rico,34.4,4.84,Glycine max,Peat,Yes,20.3
+None,Ghana,99.8,8.18,Triticum aestivum,Clay,No,71.0
+None,Montserrat,223.1,6.98,Glycine max,Sand,Yes,87.1
+Low,Portugal,209.5,7.69,Triticum aestivum,Loam,Yes,10.2
+None,Cameroon,46.5,5.18,Glycine max,Silt,Yes,65.9
+Moderate,Croatia,10.3,5.01,Oryza sativa,Peat,No,30.1
+High,Japan,236.3,5.41,Zea mays,Sand,No,86.5
+High,New Zealand,115.4,6.89,Glycine max,Clay,No,5.1
+Low,Kuwait,77.6,7.5,Triticum aestivum,Silt,Yes,66.2
+Moderate,Ghana,57.0,7.45,Oryza sativa,Clay,No,34.9
+None,Chile,114.0,6.64,Oryza sativa,Loam,Yes,81.5
+High,Vietnam,228.2,5.03,Oryza sativa,Peat,No,43.7
+Low,Philippines,40.3,4.7,Glycine max,Peat,Yes,39.5
+High,Bhutan,74.8,5.95,Triticum aestivum,Peat,Yes,64.7
+None,Nigeria,63.6,5.47,Glycine max,Sand,No,23.8
+None,Greenland,241.0,6.57,Oryza sativa,Silt,Yes,23.2
+Low,Cayman Islands,215.3,6.84,Triticum aestivum,Loam,No,5.5
+High,Uganda,161.5,6.4,Glycine max,Sand,Yes,91.2
+High,Saudi Arabia,91.8,8.26,Triticum aestivum,Peat,Yes,30.5
+Moderate,Congo,96.0,7.43,Triticum aestivum,Loam,Yes,68.0
+None,United States Virgin Islands,170.4,5.81,Oryza sativa,Sand,No,28.4
+Low,Heard Island and McDonald Islands,55.0,6.51,Zea mays,Sand,No,97.8
+None,Bahamas,96.3,8.36,Glycine max,Silt,Yes,98.8
+Moderate,Zimbabwe,195.1,5.19,Triticum aestivum,Sand,Yes,39.9
+Moderate,Lithuania,61.8,7.98,Triticum aestivum,Loam,Yes,22.3
+None,Bosnia and Herzegovina,42.5,5.42,Oryza sativa,Clay,No,47.3
+Moderate,Lebanon,145.0,7.62,Oryza sativa,Clay,Yes,11.2
+Low,Belarus,122.2,7.34,Glycine max,Silt,Yes,7.3
+High,Djibouti,52.0,6.69,Glycine max,Sand,No,14.6
+Moderate,Micronesia,10.9,6.85,Triticum aestivum,Loam,No,45.4
+Low,Belarus,204.2,7.53,Zea mays,Sand,Yes,52.6
+High,Chile,65.4,8.45,Oryza sativa,Silt,No,30.6
+None,Madagascar,17.7,5.47,Glycine max,Loam,Yes,85.4
+None,Congo,148.7,8.47,Glycine max,Silt,No,38.1
+Moderate,British Indian Ocean Territory (Chagos Archipelago),163.2,5.0,Oryza sativa,Clay,Yes,59.0
+Moderate,Belarus,107.2,7.58,Oryza sativa,Silt,No,63.0
+Low,Norfolk Island,157.2,5.01,Triticum aestivum,Silt,No,76.2
+High,Trinidad and Tobago,237.9,6.16,Oryza sativa,Peat,Yes,28.3
+None,Italy,163.1,8.41,Triticum aestivum,Loam,Yes,0.5
+Moderate,Gambia,47.7,7.01,Triticum aestivum,Silt,No,15.7
+High,Pakistan,27.8,8.44,Glycine max,Clay,Yes,52.6
+High,El Salvador,104.6,5.41,Triticum aestivum,Silt,No,67.3
+High,Belgium,221.7,7.31,Glycine max,Loam,Yes,82.5
+Moderate,Dominican Republic,208.8,7.34,Zea mays,Silt,Yes,12.3
+Moderate,Rwanda,240.5,4.94,Zea mays,Peat,No,90.9
+None,South Africa,67.9,8.18,Triticum aestivum,Loam,No,45.1
+High,Moldova,185.2,7.84,Triticum aestivum,Silt,Yes,24.4
+None,Chad,197.6,5.37,Glycine max,Sand,No,62.6
+Low,Lao People's Democratic Republic,190.7,5.36,Glycine max,Silt,No,81.9
+High,Anguilla,153.6,5.24,Oryza sativa,Sand,No,89.3
+Moderate,Russian Federation,143.1,5.61,Oryza sativa,Sand,No,73.5
+High,Saint Barthelemy,63.0,5.39,Zea mays,Sand,No,32.4
+Moderate,Turkey,68.9,7.51,Oryza sativa,Sand,No,75.7
+None,Guam,28.3,7.88,Oryza sativa,Loam,Yes,73.0
+Low,Kazakhstan,129.5,5.9,Oryza sativa,Peat,No,71.3
+None,Uzbekistan,186.0,6.3,Glycine max,Loam,Yes,45.0
+None,Uganda,178.1,6.12,Glycine max,Sand,Yes,86.3
+Moderate,Maldives,233.4,7.79,Triticum aestivum,Clay,Yes,61.9
+High,New Zealand,47.4,7.01,Zea mays,Clay,Yes,16.4
+Moderate,Faroe Islands,14.7,7.11,Glycine max,Loam,No,55.5
+Low,United States Minor Outlying Islands,73.6,7.0,Glycine max,Sand,No,21.9
+Low,Poland,183.7,5.46,Glycine max,Peat,Yes,44.8
+High,Antarctica (the territory South of 60 deg S),177.1,5.75,Glycine max,Sand,Yes,11.4
+Low,Hungary,82.4,4.52,Triticum aestivum,Loam,Yes,75.0
+Low,Micronesia,162.7,5.81,Zea mays,Clay,No,79.7
+Moderate,Mali,10.2,6.89,Zea mays,Clay,Yes,40.8
+Moderate,Greenland,94.4,7.9,Zea mays,Silt,No,12.2
+High,Azerbaijan,47.8,7.95,Zea mays,Silt,Yes,91.3
+Moderate,Vietnam,20.5,7.66,Zea mays,Silt,No,15.0
+Moderate,Liberia,213.6,8.31,Triticum aestivum,Sand,Yes,51.3
+None,Cuba,222.0,7.93,Glycine max,Loam,No,73.9
+None,Saint Lucia,229.6,5.75,Glycine max,Peat,No,19.9
+None,Bolivia,182.9,7.49,Zea mays,Clay,No,3.1
+Low,Sweden,155.1,7.12,Oryza sativa,Peat,Yes,30.7
+Moderate,Sudan,222.4,5.04,Oryza sativa,Clay,Yes,63.1
+High,Montenegro,149.2,7.68,Triticum aestivum,Sand,No,4.4
+Moderate,Cameroon,235.4,7.53,Oryza sativa,Clay,Yes,99.2
+None,Andorra,234.1,6.95,Triticum aestivum,Clay,No,46.7
+Low,Vietnam,216.6,8.43,Triticum aestivum,Loam,No,65.0
+None,Cambodia,175.0,5.39,Oryza sativa,Sand,Yes,48.5
+High,Germany,106.5,6.51,Oryza sativa,Silt,Yes,10.7
+Low,Yemen,103.1,6.42,Oryza sativa,Sand,Yes,91.0
+High,Netherlands,143.0,6.86,Oryza sativa,Loam,Yes,62.6
+Moderate,Benin,16.7,5.02,Oryza sativa,Clay,No,70.1
+Moderate,Yemen,128.8,5.53,Glycine max,Peat,Yes,34.9
+Low,Slovakia (Slovak Republic),143.9,8.2,Oryza sativa,Peat,No,72.9
+Low,Congo,245.7,4.59,Oryza sativa,Loam,Yes,78.5
+Moderate,Nicaragua,223.2,5.69,Triticum aestivum,Clay,Yes,33.6
+Moderate,New Zealand,237.5,6.96,Zea mays,Peat,No,42.4
+High,Burkina Faso,86.3,6.91,Triticum aestivum,Sand,No,5.6
+Moderate,Micronesia,93.1,6.95,Zea mays,Peat,No,39.7
+Moderate,Turkmenistan,62.1,6.91,Triticum aestivum,Loam,Yes,20.6
+High,Liberia,239.4,6.33,Triticum aestivum,Sand,No,43.3
+Moderate,Lesotho,226.3,5.64,Glycine max,Sand,Yes,61.3
+Moderate,Saint Lucia,175.0,8.37,Triticum aestivum,Silt,No,29.9
+Low,Sierra Leone,102.6,7.6,Triticum aestivum,Loam,No,64.7
+None,Costa Rica,69.0,8.43,Oryza sativa,Clay,Yes,63.0
+None,Finland,66.8,4.52,Zea mays,Clay,Yes,92.2
+Moderate,Spain,28.1,5.91,Oryza sativa,Clay,No,18.8
+Moderate,Cape Verde,232.6,6.11,Glycine max,Silt,No,23.3
+High,Ghana,141.9,5.05,Glycine max,Sand,Yes,98.2
+Low,Bahamas,181.1,4.73,Triticum aestivum,Silt,No,74.6
+High,Timor-Leste,207.3,6.52,Oryza sativa,Sand,Yes,61.4
+Moderate,Germany,207.1,6.11,Oryza sativa,Silt,Yes,27.9
+Low,Italy,64.7,4.57,Zea mays,Silt,No,58.4
+Moderate,Bosnia and Herzegovina,151.1,5.17,Oryza sativa,Loam,Yes,1.7
+Low,French Southern Territories,223.4,5.38,Glycine max,Clay,No,81.2
+Moderate,Samoa,168.7,5.21,Oryza sativa,Clay,Yes,40.8
+None,Nauru,84.7,7.14,Glycine max,Peat,Yes,22.5
+High,Tuvalu,182.6,4.81,Zea mays,Silt,No,28.8
+Low,Japan,167.0,5.54,Triticum aestivum,Peat,No,9.9
+None,Kyrgyz Republic,117.3,5.04,Glycine max,Silt,No,79.9
+High,Mongolia,224.3,5.15,Zea mays,Silt,Yes,39.1
+Moderate,United Arab Emirates,124.4,5.56,Zea mays,Peat,No,92.1
+Moderate,Saint Kitts and Nevis,130.9,8.35,Triticum aestivum,Peat,No,27.4
+None,Haiti,166.5,5.52,Glycine max,Silt,Yes,99.3
+None,Mongolia,204.9,7.77,Triticum aestivum,Silt,No,7.4
+Moderate,Bolivia,183.3,6.04,Zea mays,Clay,No,23.3
+High,Saint Vincent and the Grenadines,48.5,6.43,Glycine max,Clay,No,73.9
+None,Uganda,106.2,7.72,Glycine max,Sand,Yes,15.9
+Low,Libyan Arab Jamahiriya,190.9,6.07,Zea mays,Loam,No,17.3
+Moderate,Lithuania,194.6,4.57,Oryza sativa,Clay,Yes,80.6
+None,Wallis and Futuna,170.8,6.37,Zea mays,Clay,Yes,93.9
+High,Cocos (Keeling) Islands,187.8,6.56,Oryza sativa,Peat,Yes,52.6
+Moderate,Mauritania,165.6,7.97,Oryza sativa,Peat,Yes,16.2
+None,Botswana,189.2,5.72,Zea mays,Loam,Yes,35.8
+None,British Virgin Islands,245.1,6.87,Glycine max,Silt,No,82.0
+Moderate,Pakistan,247.1,7.29,Glycine max,Loam,No,7.1
+None,Maldives,177.1,5.83,Oryza sativa,Loam,No,79.4
+None,Tuvalu,150.6,6.6,Oryza sativa,Loam,No,20.9
+None,Cape Verde,143.4,7.4,Glycine max,Sand,Yes,90.1
+None,Pakistan,242.1,7.03,Glycine max,Clay,No,47.6
+High,Syrian Arab Republic,29.0,5.99,Zea mays,Silt,Yes,20.7
+High,Palestinian Territory,180.1,8.37,Zea mays,Clay,No,52.1
+High,Angola,172.1,5.63,Oryza sativa,Loam,No,26.5
+High,Cambodia,102.9,4.72,Triticum aestivum,Sand,No,15.7
+High,Italy,51.3,7.64,Zea mays,Peat,No,6.0
+Moderate,American Samoa,94.9,4.55,Zea mays,Loam,No,7.8
+High,British Virgin Islands,34.8,4.83,Oryza sativa,Loam,No,42.8
+Moderate,Mauritania,60.7,6.5,Oryza sativa,Sand,No,11.6
+High,New Caledonia,22.8,5.82,Glycine max,Sand,Yes,13.9
+None,Gabon,29.6,8.15,Glycine max,Peat,Yes,56.8
+High,Barbados,98.4,8.26,Oryza sativa,Clay,No,61.6
+Low,Panama,238.1,5.76,Triticum aestivum,Clay,No,58.9
+High,Equatorial Guinea,123.0,6.05,Triticum aestivum,Silt,Yes,99.1
+Moderate,Mauritius,185.2,8.12,Triticum aestivum,Peat,Yes,37.3
+Moderate,Japan,103.7,6.94,Glycine max,Silt,Yes,17.9
+Low,Saint Lucia,35.0,7.22,Glycine max,Clay,No,6.9
+Low,Timor-Leste,191.6,4.8,Triticum aestivum,Clay,No,61.9
+Moderate,Sri Lanka,188.9,6.38,Glycine max,Sand,Yes,18.7
+Low,Anguilla,89.1,7.91,Triticum aestivum,Silt,No,51.4
+Moderate,Guinea-Bissau,133.5,6.33,Zea mays,Silt,No,82.8
+High,Cameroon,234.3,7.94,Oryza sativa,Clay,Yes,43.7
+High,Georgia,194.2,8.08,Triticum aestivum,Loam,Yes,38.6
+Moderate,Niger,84.5,6.03,Glycine max,Clay,Yes,37.2
+None,Aruba,187.4,5.39,Oryza sativa,Sand,Yes,22.2
+High,Botswana,236.1,8.38,Zea mays,Peat,Yes,96.8
+Moderate,Libyan Arab Jamahiriya,173.0,5.82,Zea mays,Loam,No,12.9
+None,Bangladesh,93.7,7.16,Triticum aestivum,Silt,Yes,14.8
+High,Cocos (Keeling) Islands,132.2,8.19,Glycine max,Loam,Yes,50.5
+Low,Liechtenstein,21.6,7.67,Zea mays,Peat,Yes,13.6
+High,Barbados,29.7,8.22,Triticum aestivum,Silt,No,69.1
+Moderate,French Guiana,122.4,4.75,Triticum aestivum,Clay,Yes,95.0
+High,Lao People's Democratic Republic,148.2,5.6,Triticum aestivum,Peat,No,89.3
+None,Tonga,46.0,4.51,Triticum aestivum,Clay,Yes,85.9
+Low,Dominica,93.6,8.03,Oryza sativa,Loam,Yes,0.5
+None,Rwanda,166.7,5.31,Glycine max,Clay,No,68.6
+None,Korea,105.7,6.83,Triticum aestivum,Silt,Yes,26.8
+Moderate,New Zealand,136.7,5.91,Oryza sativa,Silt,No,29.8
+Moderate,Papua New Guinea,111.7,5.81,Glycine max,Sand,No,8.5
+None,Cambodia,15.4,7.41,Glycine max,Clay,Yes,56.2
+Moderate,Bolivia,164.4,4.56,Zea mays,Sand,No,33.2
+None,Mauritius,150.3,7.08,Zea mays,Silt,Yes,44.1
+None,Switzerland,28.3,6.42,Oryza sativa,Peat,Yes,48.2
+Moderate,Senegal,231.8,5.64,Zea mays,Sand,No,17.1
+High,British Indian Ocean Territory (Chagos Archipelago),205.2,5.9,Glycine max,Silt,No,17.9
+Moderate,Yemen,200.3,5.43,Oryza sativa,Peat,No,79.7
+High,Tokelau,83.7,8.48,Triticum aestivum,Silt,No,11.2
+Low,Cook Islands,33.0,7.04,Zea mays,Silt,No,81.7
+Low,Guyana,12.0,5.59,Triticum aestivum,Loam,No,90.9
+High,Cuba,145.8,8.43,Glycine max,Sand,Yes,11.9
+Low,Guinea-Bissau,177.0,5.41,Triticum aestivum,Silt,No,42.9
+High,French Southern Territories,247.5,8.46,Zea mays,Loam,No,36.8
+None,Kiribati,123.4,6.73,Zea mays,Loam,No,25.8
+Low,Lao People's Democratic Republic,74.1,7.13,Glycine max,Clay,No,45.1
+Moderate,New Zealand,116.4,7.81,Triticum aestivum,Loam,No,76.4
+None,Cayman Islands,160.0,7.62,Triticum aestivum,Sand,Yes,9.4
+Low,Germany,106.6,6.45,Glycine max,Clay,No,14.9
+None,Lao People's Democratic Republic,113.5,7.88,Oryza sativa,Peat,Yes,48.0
+High,Vietnam,39.0,7.68,Triticum aestivum,Loam,No,73.3
+Low,Cayman Islands,184.3,8.43,Oryza sativa,Clay,Yes,93.4
+Moderate,Belarus,241.9,5.06,Glycine max,Clay,Yes,25.1
+None,Jamaica,67.2,5.86,Oryza sativa,Clay,No,40.1
+None,Saint Barthelemy,234.6,7.55,Glycine max,Peat,Yes,50.4
+High,French Southern Territories,159.1,5.93,Triticum aestivum,Silt,Yes,50.9
+Moderate,France,157.6,4.74,Zea mays,Loam,Yes,61.9
+None,Tokelau,18.9,7.45,Oryza sativa,Peat,No,25.5
+High,Falkland Islands (Malvinas),205.9,5.85,Glycine max,Clay,Yes,36.2
+None,Christmas Island,62.8,8.05,Oryza sativa,Peat,No,24.1
+None,Seychelles,102.6,6.06,Oryza sativa,Silt,Yes,47.0
+None,Vanuatu,42.6,4.67,Glycine max,Peat,No,33.0
+High,Cocos (Keeling) Islands,180.8,4.72,Zea mays,Silt,No,74.1
+Moderate,Falkland Islands (Malvinas),222.3,7.79,Glycine max,Clay,No,85.6
+High,Zambia,44.3,5.02,Zea mays,Sand,No,73.0
+Moderate,Indonesia,239.5,7.82,Glycine max,Loam,Yes,19.7
+High,Swaziland,172.1,7.85,Oryza sativa,Sand,Yes,60.8
+Moderate,Palau,229.5,5.95,Triticum aestivum,Clay,No,45.6
+High,Cook Islands,244.3,5.86,Triticum aestivum,Loam,Yes,83.7
+Low,Burundi,219.7,6.26,Glycine max,Loam,Yes,71.4
+Moderate,Argentina,166.0,6.83,Oryza sativa,Peat,Yes,15.8
+None,South Africa,67.4,5.19,Glycine max,Clay,No,23.8
+Low,Namibia,148.2,6.62,Oryza sativa,Loam,No,50.5
+High,Turks and Caicos Islands,75.0,6.66,Glycine max,Peat,Yes,80.0
+None,New Zealand,242.9,5.04,Oryza sativa,Silt,Yes,79.6
+Moderate,Dominican Republic,229.5,5.71,Oryza sativa,Clay,Yes,6.5
+Low,Cameroon,221.5,7.12,Triticum aestivum,Peat,Yes,28.9
+Low,Tuvalu,75.4,4.85,Glycine max,Sand,Yes,8.0
+Moderate,Portugal,246.0,5.46,Triticum aestivum,Loam,No,9.6
+High,North Macedonia,97.4,8.35,Triticum aestivum,Clay,Yes,5.4
+Moderate,Namibia,48.9,7.83,Glycine max,Peat,No,43.9
+High,Paraguay,215.5,8.47,Glycine max,Sand,Yes,55.5
+Low,Kenya,163.6,7.96,Zea mays,Clay,No,6.9
+Low,Guatemala,92.1,5.61,Oryza sativa,Sand,Yes,37.7
+None,Togo,188.3,6.22,Zea mays,Clay,Yes,61.2
+Low,Botswana,164.3,6.19,Oryza sativa,Loam,No,93.9
+Low,Grenada,73.5,5.68,Zea mays,Loam,Yes,34.6
+High,Liechtenstein,168.7,6.81,Glycine max,Loam,Yes,57.4
+None,Martinique,19.8,6.74,Glycine max,Peat,Yes,26.7
+High,New Caledonia,197.2,7.74,Zea mays,Loam,No,99.4
+Low,Lithuania,182.1,5.25,Oryza sativa,Clay,No,52.1
+High,Afghanistan,84.0,6.79,Zea mays,Sand,No,32.9
+Moderate,Canada,132.5,6.7,Triticum aestivum,Silt,No,37.1
+Moderate,Saint Lucia,128.5,5.85,Triticum aestivum,Loam,No,83.0
+High,Saint Barthelemy,245.1,5.01,Zea mays,Sand,No,64.9
+High,United States Minor Outlying Islands,237.9,7.45,Oryza sativa,Loam,Yes,62.1
+High,Central African Republic,237.3,6.92,Zea mays,Peat,No,47.8
+High,Azerbaijan,215.7,7.88,Glycine max,Loam,Yes,45.9
+High,Haiti,44.9,7.7,Zea mays,Silt,No,97.6
+Moderate,Saint Helena,189.2,6.06,Oryza sativa,Sand,No,70.2
+Moderate,Burundi,101.4,5.28,Triticum aestivum,Clay,No,2.8
+Moderate,Saint Lucia,165.0,8.46,Triticum aestivum,Sand,No,42.4
+None,Korea,87.8,5.69,Glycine max,Sand,No,18.5
+None,Mauritania,114.8,4.89,Zea mays,Peat,Yes,89.7
+High,Belize,121.0,6.13,Zea mays,Clay,Yes,67.5
+None,Kenya,140.5,6.26,Triticum aestivum,Clay,Yes,47.4
+Low,Switzerland,35.7,7.19,Zea mays,Silt,Yes,64.9
+Low,Antarctica (the territory South of 60 deg S),152.8,6.86,Oryza sativa,Clay,Yes,78.4
+High,Comoros,194.7,5.79,Zea mays,Sand,No,33.2
+High,Colombia,43.2,7.91,Triticum aestivum,Peat,Yes,6.5
+Moderate,Lesotho,28.9,5.68,Oryza sativa,Sand,Yes,67.4
+Moderate,Uganda,122.8,5.84,Triticum aestivum,Peat,Yes,38.2
+High,Netherlands,116.9,6.01,Zea mays,Loam,No,98.5
+None,Antigua and Barbuda,233.5,6.56,Zea mays,Loam,Yes,73.3
+High,Guinea,46.2,6.45,Triticum aestivum,Clay,No,54.0
+High,Australia,224.8,7.4,Glycine max,Clay,Yes,10.8
+High,Greenland,223.8,8.35,Glycine max,Silt,No,8.8
+Low,Mauritania,22.8,6.28,Zea mays,Peat,Yes,27.1
+High,Sweden,70.1,6.47,Oryza sativa,Loam,No,61.5
+None,Vanuatu,145.8,5.47,Triticum aestivum,Silt,Yes,21.4
+Moderate,Costa Rica,162.1,5.88,Oryza sativa,Peat,Yes,27.6
+High,Sri Lanka,159.7,5.73,Zea mays,Peat,No,53.7
+Moderate,Korea,249.8,7.09,Glycine max,Peat,Yes,71.5
+None,Palau,147.4,6.6,Triticum aestivum,Loam,No,22.5
+High,United Kingdom,187.7,6.48,Glycine max,Clay,Yes,47.9
+High,Luxembourg,56.3,4.68,Zea mays,Loam,Yes,38.8
+None,Tunisia,181.9,5.28,Oryza sativa,Silt,No,32.1
+Moderate,Suriname,95.0,6.75,Zea mays,Peat,Yes,7.2
+None,Djibouti,221.0,7.97,Glycine max,Silt,Yes,60.6
+High,Lebanon,128.8,4.89,Triticum aestivum,Sand,Yes,64.3
+High,Mayotte,148.4,6.56,Triticum aestivum,Loam,Yes,39.7
+High,Comoros,129.3,7.34,Zea mays,Loam,Yes,81.3
+Moderate,Kuwait,234.7,4.69,Zea mays,Peat,Yes,11.4
+None,Nauru,238.4,6.67,Glycine max,Silt,Yes,86.7
+Moderate,Cayman Islands,174.0,4.56,Zea mays,Silt,No,46.6
+Low,Turks and Caicos Islands,140.1,8.0,Zea mays,Clay,Yes,48.6
+Moderate,Saint Martin,141.1,6.26,Triticum aestivum,Clay,Yes,23.9
+None,Wallis and Futuna,57.5,4.68,Triticum aestivum,Peat,No,92.8
+High,Cocos (Keeling) Islands,74.2,4.99,Glycine max,Sand,Yes,37.1
+Moderate,Antarctica (the territory South of 60 deg S),44.6,6.77,Oryza sativa,Sand,Yes,38.2
+Moderate,Cameroon,112.6,7.18,Zea mays,Peat,No,45.3
+Low,Kiribati,84.5,4.67,Oryza sativa,Sand,No,8.3
+High,Pakistan,218.5,8.25,Oryza sativa,Silt,Yes,3.7
+High,Sierra Leone,130.8,4.54,Zea mays,Sand,Yes,29.4
+Moderate,Serbia,119.3,4.87,Oryza sativa,Clay,Yes,43.3
+None,Moldova,147.7,6.52,Oryza sativa,Loam,No,3.4
+Moderate,Bahamas,125.0,7.66,Zea mays,Silt,No,100.0
+High,Liberia,16.0,7.93,Glycine max,Clay,No,52.9
+High,French Polynesia,67.1,4.92,Zea mays,Silt,No,72.2
+None,Panama,123.2,8.32,Zea mays,Peat,No,72.9
+Low,Angola,169.5,5.69,Triticum aestivum,Clay,No,46.4
+High,Christmas Island,114.3,6.12,Zea mays,Clay,Yes,31.0
+None,Eritrea,139.5,8.17,Glycine max,Silt,No,74.6
+Low,China,167.7,4.58,Zea mays,Clay,Yes,72.8
+None,San Marino,52.7,7.37,Oryza sativa,Loam,Yes,25.7
+None,Heard Island and McDonald Islands,187.9,7.52,Triticum aestivum,Clay,Yes,76.4
+None,United States Virgin Islands,171.2,5.89,Zea mays,Clay,Yes,84.5
+None,Liechtenstein,95.7,8.32,Zea mays,Silt,Yes,23.5
+Low,Kazakhstan,11.7,6.64,Glycine max,Loam,No,46.8
+Moderate,Zambia,195.3,6.35,Triticum aestivum,Sand,Yes,9.5
+High,Poland,115.1,4.82,Oryza sativa,Clay,No,24.9
+Moderate,Croatia,138.3,4.71,Zea mays,Clay,Yes,10.1
+High,Cambodia,217.0,5.03,Triticum aestivum,Sand,Yes,50.4
+High,Kuwait,75.5,7.41,Glycine max,Silt,Yes,62.1
+High,Falkland Islands (Malvinas),49.1,6.44,Oryza sativa,Clay,No,70.1
+High,Cayman Islands,39.4,7.3,Triticum aestivum,Peat,Yes,62.8
+None,Pitcairn Islands,190.9,7.72,Glycine max,Silt,Yes,84.6
+High,Lebanon,72.3,4.71,Oryza sativa,Sand,Yes,57.6
+High,Congo,69.7,4.91,Zea mays,Silt,Yes,55.5
+Moderate,New Caledonia,151.4,6.66,Glycine max,Silt,No,17.4
+Moderate,Trinidad and Tobago,102.9,7.81,Zea mays,Loam,Yes,25.2
+Low,Bahamas,225.5,6.14,Oryza sativa,Silt,Yes,58.7
+Moderate,China,148.8,6.34,Oryza sativa,Silt,Yes,8.0
+Moderate,Cape Verde,76.4,8.42,Zea mays,Clay,No,66.1
+Moderate,British Indian Ocean Territory (Chagos Archipelago),131.2,8.05,Zea mays,Sand,No,53.2
+Low,British Virgin Islands,101.4,6.19,Glycine max,Loam,Yes,63.8
+High,Panama,74.1,4.85,Oryza sativa,Clay,Yes,47.7
+None,Tonga,196.5,6.29,Triticum aestivum,Loam,Yes,18.0
+High,Colombia,129.7,7.87,Oryza sativa,Silt,No,29.8
+High,Finland,186.2,5.06,Zea mays,Silt,No,60.8
+None,Uzbekistan,101.7,5.1,Oryza sativa,Loam,Yes,11.2
+Low,Sri Lanka,168.7,4.6,Triticum aestivum,Silt,No,32.0
+High,Monaco,108.2,6.65,Zea mays,Loam,No,19.9
+Low,Malaysia,40.6,7.24,Triticum aestivum,Silt,Yes,15.6

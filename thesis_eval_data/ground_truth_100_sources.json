@@ -1,0 +1,314 @@
+{
+  "query_1": {
+    "query": "fetch data sources related to economics sector",
+    "datasets": [
+      "4.csv",
+      "14.csv",
+      "24.csv",
+      "34.csv",
+      "44.csv",
+      "54.txt",
+      "64.txt",
+      "74.json",
+      "84.json",
+      "94.json"
+    ]
+  },
+  "query_2": {
+    "query": "fetch data sources related to trading sector",
+    "datasets": [
+      "3.csv",
+      "13.csv",
+      "23.csv",
+      "33.csv",
+      "43.csv",
+      "53.txt",
+      "63.txt",
+      "73.json",
+      "83.json",
+      "93.json"
+    ]
+  },
+
+  "query_3": {
+    "query": "fetch data sources about stock market or trading",
+    "datasets": [
+      "3.csv",
+      "13.csv",
+      "23.csv",
+      "33.csv",
+      "43.csv",
+      "53.txt",
+      "63.txt",
+      "73.json",
+      "83.json",
+      "93.json"
+    ]
+  },
+  "query_4": {
+    "query": "fetch data sources related to economy and/or trading sectors",
+    "datasets": [
+      "3.csv",
+      "13.csv",
+      "23.csv",
+      "33.csv",
+      "43.csv",
+      "53.txt",
+      "63.txt",
+      "73.json",
+      "83.json",
+      "93.json",
+      "4.csv",
+      "14.csv",
+      "24.csv",
+      "34.csv",
+      "44.csv",
+      "54.txt",
+      "64.txt",
+      "74.json",
+      "84.json",
+      "94.json"
+    ]
+  },
+  "query_5": {
+    "query": "fetch data sources related to real estate sector",
+    "datasets": [
+      "1.csv",
+      "11.csv",
+      "21.csv",
+      "31.csv",
+      "41.csv",
+      "51.txt",
+      "61.txt",
+      "71.json",
+      "81.json",
+      "91.json"
+    ]
+  },
+  "query_6": {
+    "query": "fetch data sources related to automotive sector",
+    "datasets": [
+      "2.csv",
+      "12.csv",
+      "22.csv",
+      "32.csv",
+      "42.csv",
+      "52.txt",
+      "62.txt",
+      "72.json",
+      "82.json",
+      "92.json"
+    ]
+  },
+  "query_7": {
+    "query": "fetch data sources related to sales of any kind",
+    "datasets": [
+      "1.csv","8.csv","2.csv",
+      "12.csv","22.csv","42.csv","82.json",
+      "31.csv","71.json","81.json","91.json"
+    ]
+  },
+  "query_8": {
+    "query": "fetch data sources related to biology",
+    "datasets": [
+      "6.json",
+      "16.csv", "26.csv", "36.csv", "46.csv", "56.txt", "66.txt",
+      "76.json", "86.json", "96.json"
+    ]
+  },
+  "query_9": {
+    "query": "fetch data sources related to healthcare sector",
+    "datasets": [
+      "7.csv",
+      "17.csv", "27.csv", "37.csv", "47.csv", "57.txt", "67.txt",
+      "77.json", "87.json", "97.json"
+    ]
+  },
+  "query_10": {
+    "query": "fetch data sources related to tech industry sector",
+    "datasets": [
+      "10.csv", "20.csv", "30.csv", "40.csv", "50.csv", "60.txt",
+      "70.txt", "80.json", "90.json", "100.json"
+    ]
+  },
+  "query_11": {
+    "query": "fetch data sources related to E-commerce sector",
+    "datasets": [
+      "8.csv",
+      "18.csv", "28.csv", "38.csv", "48.csv","68.txt",
+      "78.json", "88.json", "98.json"
+    ]
+  },
+  "query_12": {
+    "query": "fetch data sources related to retail sector",
+    "datasets": [
+      "8.csv",
+      "18.csv", "28.csv", "38.csv", "48.csv", "58.txt",
+      "78.json", "88.json", "98.json","2.csv","12.csv","22.csv","32.csv","42.csv",
+      "52.txt","62.txt","72.json","82.json","92.json"
+    ]
+  },
+  "query_13": {
+    "query": "fetch data sources related to space or environmental sector",
+    "datasets": [
+      "5.csv",
+      "15.csv", "25.csv", "35.csv", "45.csv", "55.txt", "65.txt",
+      "75.json", "85.json", "95.json","16.csv", "26.csv", "36.csv", "46.csv", "56.txt", "66.txt",
+      "76.json", "86.json", "96.json"
+    ]
+  },
+  "query_14": {
+    "query": "fetch data sources related to economy and healthcare",
+    "datasets": [
+      "7.csv", "4.csv",
+      "14.csv", "24.csv", "34.csv", "44.csv", "54.txt", "64.txt",
+      "74.json", "84.json", "94.json",
+      "17.csv", "27.csv", "37.csv", "47.csv", "57.txt", "67.txt",
+      "77.json", "87.json", "97.json"
+    ]
+  },
+  "query_15": {
+    "query": "fetch data sources related to automotive and tech industry",
+    "datasets": [
+      "2.csv",
+      "12.csv", "22.csv", "32.csv", "42.csv", "52.txt", "62.txt",
+      "72.json", "82.json", "92.json",
+      "10.csv", "20.csv", "30.csv", "40.csv", "50.csv", "60.txt",
+      "70.txt", "80.json", "90.json","100.json"
+    ]
+  },
+  "query_16": {
+    "query": "show data related to real estate and inflation trends",
+    "datasets": [
+      "1.csv",
+      "11.csv",
+      "21.csv",
+      "31.csv",
+      "41.csv",
+      "51.txt",
+      "61.txt",
+      "71.json",
+      "81.json",
+      "91.json",
+      "4.csv",
+      "64.txt"
+    ]
+  },
+  "query_17": {
+    "query": "which data sources relate to public health and education",
+    "datasets": [
+      "7.csv",
+      "17.csv", "27.csv", "37.csv", "47.csv", "57.txt", "67.txt", "77.json", "87.json", "97.json",
+      "19.csv", "29.csv", "39.csv", "59.txt", "69.txt", "79.json", "89.json", "99.json",
+      "9.json"
+    ]
+  },
+  "query_18": {
+    "query": "get data on vehicle information",
+    "datasets": [
+      "2.csv",
+      "12.csv", "22.csv", "32.csv", "42.csv", "52.txt", "62.txt",
+      "72.json", "82.json", "92.json"
+    ]
+  },
+  "query_19": {
+    "query": "data on pandemic or virus outbreaks",
+    "datasets": ["7.csv","57.txt"]
+  },
+  "query_20": {
+    "query": "show datasets with student performance",
+    "datasets": [
+      "19.csv", "29.csv", "39.csv","69.txt",
+      "79.json", "89.json", "99.json",
+      "9.json"
+    ]
+  },
+  "query_21": {
+    "query": "retrieve product ranking or sales popularity",
+    "datasets": [
+      "8.csv",
+      "18.csv","28.csv","38.csv","48.csv",
+      "78.json", "88.json", "98.json"
+    ]
+  },
+  "query_22": {
+    "query": "sources about environmental hazards",
+    "datasets": ["5.csv","15.csv","25.csv","35.csv","45.csv","75.json"]
+  },
+  "query_23": {
+    "query": "any files related to nature or plants",
+    "datasets": [
+      "6.json",
+      "16.csv", "26.csv", "36.csv", "46.csv", "56.txt", "66.txt",
+      "76.json", "86.json", "96.json"
+    ]
+  },
+  "query_24": {
+    "query": "sources with job or salary information",
+    "datasets": [
+      "10.csv","60.csv","100.json","40.csv","50.csv","80.json"
+    ]
+  },
+  "query_25": {
+    "query": "data on consumer preferences",
+    "datasets": [
+      "8.csv",
+      "18.csv", "38.csv", "48.csv",
+      "78.json", "88.json", "98.json"
+    ]
+  },
+  "query_26": {
+    "query": "fetch data sources about ocean biodiversity",
+    "datasets": []
+  },
+  "query_27": {
+    "query": "any datasets on cryptocurrency mining",
+    "datasets": []
+  },
+  "query_28": {
+    "query": "show data about fashion trends",
+    "datasets": []
+  },
+  "query_29": {
+    "query": "fetch sources related to plumbing",
+    "datasets": []
+  },
+  "query_30": {
+    "query": "fetch data sources related to consumer behavior and online shopping",
+    "datasets": [
+      "8.csv",
+      "18.csv", "28.csv", "38.csv", "48.csv","68.txt",
+      "78.json", "88.json", "98.json"
+    ]
+  },
+  "query_31": {
+    "query": "fetch sources related to environmental hazards or public health",
+    "datasets": [
+    "5.csv",
+    "7.csv",
+    "17.csv",
+    "27.csv",
+    "37.csv",
+    "47.csv",
+    "57.txt",
+    "67.txt",
+    "77.json",
+    "87.json",
+    "97.json","15.csv","25.csv","35.csv","45.csv","75.json"
+    ]
+  },
+  "query_32": {
+    "query": "fetch economic and/or technological sector datasets",
+    "datasets": [
+      "4.csv", "14.csv", "24.csv", "34.csv", "44.csv", "54.txt", "64.txt", "74.json", "84.json", "94.json",
+      "10.csv", "20.csv", "30.csv", "40.csv", "50.csv", "60.txt", "70.txt", "80.json", "90.json","100.json"
+    ]
+  },
+  "query_33": {
+    "query": "get data sources with indicators on education and/or consumer preferences",
+    "datasets": [
+    "9.json", "19.csv", "29.csv", "39.csv", "59.txt", "69.txt", "79.json", "89.json", "99.json",
+    "8.csv", "18.csv", "28.csv", "38.csv", "58.txt", "78.json", "88.json", "98.json"
+    ]
+  }
+}

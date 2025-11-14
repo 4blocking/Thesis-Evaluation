@@ -1,0 +1,3001 @@
+pollinator_count,soil_ph,growth_stage,country,field_id,canopy_cover_percent,pesticide_use
+222,7.89,Flowering,Uruguay,FLD-8298,38.3,Moderate
+346,6.65,Vegetative,Dominican Republic,FLD-1513,6.2,Moderate
+132,5.15,Flowering,Benin,FLD-9762,23.6,None
+17,6.2,Seedling,Moldova,FLD-5719,9.4,High
+28,6.89,Flowering,Kenya,FLD-5244,52.0,Low
+148,4.84,Budding,British Virgin Islands,FLD-5415,78.7,Low
+129,6.73,Vegetative,Belarus,FLD-3540,74.4,None
+229,4.96,Vegetative,Slovenia,FLD-5816,33.2,High
+48,7.72,Seedling,Liechtenstein,FLD-5161,4.2,None
+302,6.11,Budding,Israel,FLD-7188,7.0,Moderate
+180,5.45,Budding,Cyprus,FLD-6552,92.3,Low
+9,6.17,Budding,Bhutan,FLD-8878,10.6,None
+149,8.04,Mature,Gabon,FLD-7462,88.9,None
+58,4.51,Seedling,Costa Rica,FLD-4186,68.4,None
+360,8.08,Vegetative,Heard Island and McDonald Islands,FLD-5913,11.9,Moderate
+465,7.88,Mature,Azerbaijan,FLD-4922,43.0,None
+426,5.75,Vegetative,Zambia,FLD-9955,97.0,None
+105,7.28,Budding,Romania,FLD-6325,89.5,High
+275,5.73,Vegetative,Zimbabwe,FLD-3923,92.6,Low
+292,5.61,Budding,Georgia,FLD-6297,81.1,Moderate
+63,5.7,Budding,Brunei Darussalam,FLD-5941,61.9,Low
+106,6.49,Vegetative,Cote d'Ivoire,FLD-8919,68.0,Moderate
+432,7.95,Vegetative,Papua New Guinea,FLD-1530,22.9,Low
+196,7.1,Mature,Australia,FLD-7818,58.8,Moderate
+265,5.07,Mature,Chile,FLD-2971,30.0,Moderate
+436,7.92,Mature,Dominican Republic,FLD-8856,59.4,None
+42,5.96,Seedling,Cote d'Ivoire,FLD-4360,9.0,High
+302,6.7,Seedling,Japan,FLD-3838,28.8,Moderate
+143,8.04,Mature,Falkland Islands (Malvinas),FLD-9366,27.3,None
+140,7.44,Budding,Dominica,FLD-2159,89.7,None
+450,6.55,Mature,South Africa,FLD-2439,83.3,None
+246,5.85,Seedling,Mexico,FLD-4722,33.9,Moderate
+271,7.92,Flowering,Ukraine,FLD-7732,72.6,Moderate
+110,8.26,Budding,Portugal,FLD-4062,91.1,None
+286,5.08,Budding,French Guiana,FLD-2797,78.2,None
+435,5.56,Budding,Cuba,FLD-1738,82.2,Low
+68,6.08,Seedling,Turkmenistan,FLD-2818,95.6,High
+100,5.45,Mature,Wallis and Futuna,FLD-2365,50.9,High
+403,8.06,Vegetative,Jamaica,FLD-1820,30.3,None
+151,8.44,Vegetative,Czech Republic,FLD-7836,60.2,Low
+357,7.08,Budding,El Salvador,FLD-7921,31.6,None
+70,7.58,Vegetative,Korea,FLD-9804,90.1,High
+48,5.64,Seedling,Papua New Guinea,FLD-6257,33.0,Moderate
+295,6.75,Seedling,New Caledonia,FLD-2607,39.3,High
+54,8.07,Vegetative,Burundi,FLD-3987,55.1,Moderate
+495,6.01,Budding,Korea,FLD-7117,78.0,High
+57,5.95,Budding,Benin,FLD-1665,86.0,Moderate
+482,6.28,Vegetative,Taiwan,FLD-5921,31.0,High
+266,8.47,Mature,Malawi,FLD-1495,54.3,Moderate
+103,6.34,Vegetative,North Macedonia,FLD-3010,77.7,None
+386,6.73,Flowering,Jersey,FLD-1351,2.1,Moderate
+168,4.88,Flowering,Liberia,FLD-7380,60.4,Low
+276,7.98,Mature,Mongolia,FLD-7968,78.7,Low
+475,8.15,Flowering,Cuba,FLD-3209,50.5,Low
+74,4.74,Mature,Cote d'Ivoire,FLD-3982,91.8,Low
+402,7.67,Vegetative,Honduras,FLD-9802,22.3,High
+238,5.22,Budding,Cape Verde,FLD-3251,92.6,High
+387,5.19,Vegetative,Faroe Islands,FLD-7976,40.5,Low
+411,7.87,Flowering,Bahamas,FLD-6573,76.7,None
+483,5.43,Budding,Paraguay,FLD-9488,31.4,High
+385,5.35,Flowering,Germany,FLD-8005,24.1,None
+223,8.43,Vegetative,Venezuela,FLD-7651,94.2,Low
+407,5.33,Seedling,Nepal,FLD-3309,60.4,Moderate
+188,7.21,Budding,Ukraine,FLD-5905,34.5,None
+458,8.15,Flowering,Saint Martin,FLD-4199,70.7,High
+44,8.1,Vegetative,Cape Verde,FLD-9046,45.2,Low
+260,4.67,Budding,Saint Barthelemy,FLD-5377,31.3,None
+16,5.92,Seedling,United States Minor Outlying Islands,FLD-4275,21.2,Moderate
+98,5.62,Mature,Jersey,FLD-4479,53.3,High
+240,7.95,Mature,Honduras,FLD-7964,46.5,None
+331,5.66,Budding,Burkina Faso,FLD-3697,65.1,Moderate
+143,4.55,Seedling,American Samoa,FLD-7017,89.3,Moderate
+344,7.83,Seedling,Guatemala,FLD-1362,54.3,Moderate
+41,7.18,Budding,Palestinian Territory,FLD-1494,46.9,Moderate
+186,5.46,Mature,British Virgin Islands,FLD-4695,33.2,Low
+478,5.56,Vegetative,Swaziland,FLD-4635,44.8,Moderate
+382,8.39,Budding,Iceland,FLD-2536,41.2,None
+223,8.43,Vegetative,Jordan,FLD-7769,66.1,Low
+192,6.62,Mature,Antarctica (the territory South of 60 deg S),FLD-6240,5.8,Moderate
+61,7.52,Budding,Samoa,FLD-7163,87.8,Low
+312,6.18,Budding,Vanuatu,FLD-4879,14.2,Low
+181,7.74,Seedling,Vietnam,FLD-5485,15.5,Low
+126,6.33,Flowering,Taiwan,FLD-6206,48.4,Low
+32,6.07,Budding,Benin,FLD-7622,3.0,None
+36,6.67,Mature,Luxembourg,FLD-5799,37.7,High
+323,6.45,Mature,Brunei Darussalam,FLD-2484,84.4,Moderate
+126,5.91,Budding,Namibia,FLD-3851,75.8,Low
+337,6.2,Mature,Gibraltar,FLD-8471,19.5,None
+440,8.16,Seedling,Guinea,FLD-5110,72.5,High
+448,4.89,Flowering,Madagascar,FLD-9984,95.1,High
+263,5.29,Seedling,Northern Mariana Islands,FLD-7559,18.1,Moderate
+237,4.93,Flowering,Kuwait,FLD-5434,92.5,None
+312,6.78,Seedling,Saint Barthelemy,FLD-3608,2.7,Moderate
+311,5.63,Budding,Belgium,FLD-9247,61.6,Low
+383,5.65,Vegetative,Jersey,FLD-1560,31.2,High
+429,5.14,Seedling,Tokelau,FLD-9062,70.5,High
+4,6.14,Budding,Israel,FLD-9261,22.2,Low
+498,8.2,Vegetative,Liechtenstein,FLD-5225,35.5,Moderate
+241,7.88,Seedling,Botswana,FLD-1297,39.5,Low
+102,6.61,Seedling,Lao People's Democratic Republic,FLD-7944,86.8,Moderate
+187,5.21,Mature,Colombia,FLD-8231,24.8,Moderate
+190,5.01,Budding,Hungary,FLD-8423,14.1,None
+337,7.11,Flowering,Egypt,FLD-5440,89.6,None
+358,7.54,Seedling,Saint Martin,FLD-1584,4.7,Moderate
+316,6.78,Flowering,Morocco,FLD-8987,96.9,Moderate
+389,6.29,Seedling,Zambia,FLD-9179,6.9,Low
+182,6.25,Vegetative,Morocco,FLD-3144,27.0,High
+432,4.54,Seedling,Guatemala,FLD-6108,15.4,Moderate
+357,8.49,Vegetative,Antigua and Barbuda,FLD-9870,50.0,None
+208,5.88,Mature,Singapore,FLD-3236,5.7,High
+160,7.26,Vegetative,Kyrgyz Republic,FLD-1064,59.6,None
+382,6.36,Budding,Palau,FLD-2919,98.5,Low
+55,6.79,Seedling,Saint Pierre and Miquelon,FLD-3633,95.5,None
+429,5.92,Mature,San Marino,FLD-1724,14.7,Moderate
+423,6.74,Mature,Montserrat,FLD-1174,46.9,Moderate
+114,7.15,Vegetative,Haiti,FLD-2471,19.4,Moderate
+183,6.93,Budding,Mauritania,FLD-2927,29.9,Moderate
+217,8.49,Mature,Slovenia,FLD-8357,61.7,Moderate
+0,4.81,Flowering,Czech Republic,FLD-6843,39.5,Low
+129,8.02,Mature,Myanmar,FLD-2780,97.3,High
+99,5.5,Budding,Slovenia,FLD-7151,97.5,High
+195,5.57,Vegetative,Anguilla,FLD-7554,37.0,Moderate
+362,6.98,Seedling,Lithuania,FLD-4419,4.1,None
+415,7.74,Seedling,Lithuania,FLD-6452,54.8,High
+82,6.19,Mature,Algeria,FLD-2317,16.3,None
+86,6.11,Flowering,Seychelles,FLD-1440,85.6,Low
+383,6.08,Flowering,Turkey,FLD-8763,0.4,Low
+331,6.38,Flowering,Wallis and Futuna,FLD-4437,14.7,High
+110,6.19,Seedling,Bahrain,FLD-4371,76.7,Low
+110,4.88,Seedling,Kyrgyz Republic,FLD-8173,71.2,None
+468,5.15,Vegetative,Antarctica (the territory South of 60 deg S),FLD-2400,98.8,Moderate
+33,8.39,Mature,Solomon Islands,FLD-2813,48.6,Moderate
+243,6.27,Mature,Mauritius,FLD-4257,24.7,Moderate
+107,6.97,Flowering,South Georgia and the South Sandwich Islands,FLD-4183,99.7,None
+269,6.98,Budding,Korea,FLD-3447,29.1,High
+207,7.29,Seedling,Syrian Arab Republic,FLD-4715,66.4,High
+390,5.94,Seedling,Slovakia (Slovak Republic),FLD-5449,12.9,Low
+393,7.43,Seedling,Tanzania,FLD-4408,62.5,Low
+150,7.72,Mature,Iran,FLD-1359,98.1,Low
+377,6.56,Budding,Finland,FLD-4746,38.3,High
+472,8.22,Vegetative,Uzbekistan,FLD-5348,29.1,Low
+196,7.55,Mature,Bahamas,FLD-8554,93.8,Moderate
+9,4.54,Seedling,Burkina Faso,FLD-8531,86.5,High
+364,4.5,Mature,Cyprus,FLD-5178,74.9,Low
+483,5.14,Budding,Bangladesh,FLD-8931,96.9,None
+332,7.73,Budding,San Marino,FLD-1822,29.5,Low
+239,7.84,Budding,Zimbabwe,FLD-6398,32.5,Low
+139,6.58,Mature,Thailand,FLD-8524,82.9,Low
+324,5.1,Vegetative,Macao,FLD-4575,83.8,Low
+303,5.59,Vegetative,Bhutan,FLD-4572,15.9,Moderate
+348,4.82,Mature,Holy See (Vatican City State),FLD-2222,46.3,Moderate
+333,8.2,Flowering,Gambia,FLD-5417,59.8,Low
+1,5.05,Mature,Sweden,FLD-8341,90.3,None
+319,4.77,Budding,Tokelau,FLD-5289,28.8,Low
+130,5.37,Seedling,Uzbekistan,FLD-2256,5.7,Moderate
+149,4.71,Seedling,Cocos (Keeling) Islands,FLD-1795,29.7,None
+1,6.12,Flowering,Puerto Rico,FLD-2310,9.3,Low
+353,4.84,Flowering,Jamaica,FLD-5356,81.8,None
+194,5.62,Vegetative,Jordan,FLD-2889,30.5,Moderate
+225,5.97,Budding,Israel,FLD-4112,27.9,Moderate
+54,5.84,Flowering,Bermuda,FLD-7910,72.8,None
+120,5.3,Budding,Afghanistan,FLD-4880,71.1,High
+484,4.6,Vegetative,Honduras,FLD-2967,47.2,High
+431,8.03,Flowering,Lao People's Democratic Republic,FLD-5672,72.4,None
+383,6.37,Flowering,Holy See (Vatican City State),FLD-1614,88.1,Moderate
+498,5.03,Vegetative,Comoros,FLD-8943,18.1,Low
+354,6.49,Mature,Japan,FLD-4950,30.1,High
+9,6.82,Mature,Afghanistan,FLD-5873,95.2,None
+68,4.83,Flowering,Iraq,FLD-3305,10.4,High
+251,8.5,Vegetative,Slovakia (Slovak Republic),FLD-1973,2.1,None
+31,5.88,Vegetative,Gambia,FLD-9119,56.5,None
+203,5.9,Vegetative,Palestinian Territory,FLD-8231,48.1,Low
+272,6.11,Vegetative,Rwanda,FLD-5914,82.1,High
+8,6.91,Budding,Algeria,FLD-5144,90.8,Moderate
+89,6.64,Flowering,Bolivia,FLD-5431,20.0,Moderate
+250,8.09,Seedling,Andorra,FLD-4502,48.4,Low
+12,7.47,Mature,Congo,FLD-6978,42.9,None
+124,6.11,Seedling,Seychelles,FLD-3694,4.2,Moderate
+24,7.39,Mature,Canada,FLD-1640,2.0,Moderate
+392,6.67,Seedling,Slovenia,FLD-6763,11.8,High
+139,8.43,Seedling,Cape Verde,FLD-6884,50.1,Moderate
+85,6.26,Flowering,Burundi,FLD-6478,14.5,High
+161,8.47,Vegetative,Turks and Caicos Islands,FLD-8518,21.4,Low
+74,4.5,Budding,Ecuador,FLD-6347,17.7,Moderate
+38,8.14,Flowering,British Virgin Islands,FLD-1170,97.6,High
+374,5.84,Mature,Bahrain,FLD-7566,0.7,None
+230,7.63,Flowering,Netherlands Antilles,FLD-9857,90.4,Moderate
+93,7.27,Seedling,Kuwait,FLD-3261,9.7,High
+150,7.29,Mature,Mauritania,FLD-5043,58.7,Low
+348,8.02,Flowering,Tunisia,FLD-2556,15.4,High
+450,8.27,Flowering,Malawi,FLD-2893,83.1,Moderate
+270,4.84,Mature,Israel,FLD-6312,63.9,Low
+41,5.29,Flowering,Liberia,FLD-7643,74.3,High
+471,6.82,Flowering,Sao Tome and Principe,FLD-1931,52.6,Moderate
+211,8.45,Flowering,Antarctica (the territory South of 60 deg S),FLD-8564,68.3,Low
+159,5.11,Mature,Ukraine,FLD-5309,30.9,None
+36,6.48,Seedling,Peru,FLD-1525,53.9,High
+90,6.59,Mature,Libyan Arab Jamahiriya,FLD-5731,28.9,High
+278,6.97,Flowering,Antarctica (the territory South of 60 deg S),FLD-8860,76.9,High
+327,8.47,Flowering,Namibia,FLD-5516,15.7,Moderate
+400,6.38,Vegetative,Yemen,FLD-4302,55.9,Low
+117,7.8,Vegetative,Jersey,FLD-2466,19.0,Moderate
+227,5.57,Flowering,South Georgia and the South Sandwich Islands,FLD-4070,47.1,High
+98,5.87,Seedling,Haiti,FLD-7235,34.3,None
+258,7.12,Flowering,Russian Federation,FLD-7902,83.0,None
+65,7.83,Flowering,Niue,FLD-1054,8.7,None
+330,7.91,Flowering,Gambia,FLD-2250,94.4,High
+438,4.8,Budding,Barbados,FLD-6481,54.2,High
+370,7.0,Flowering,Mozambique,FLD-5511,6.8,Moderate
+183,7.77,Vegetative,Mayotte,FLD-6944,11.5,None
+473,5.06,Mature,Taiwan,FLD-9138,76.8,High
+45,6.64,Budding,Turks and Caicos Islands,FLD-4225,50.3,Moderate
+301,8.35,Flowering,Greenland,FLD-8452,43.4,Moderate
+404,8.19,Seedling,United States of America,FLD-1021,47.1,Low
+298,7.38,Mature,Russian Federation,FLD-5625,24.4,High
+316,5.71,Mature,Lithuania,FLD-9478,97.6,Moderate
+171,6.79,Vegetative,Croatia,FLD-7318,86.5,High
+485,7.11,Flowering,Serbia,FLD-7088,57.7,Low
+477,7.96,Budding,Luxembourg,FLD-1999,0.3,High
+282,4.91,Mature,Hong Kong,FLD-8573,81.1,Moderate
+445,6.58,Vegetative,Maldives,FLD-7446,26.7,Moderate
+44,6.41,Mature,Tonga,FLD-8576,49.5,None
+354,7.57,Vegetative,Saint Helena,FLD-4296,11.3,Moderate
+401,5.33,Flowering,Bolivia,FLD-2808,99.8,None
+126,8.15,Vegetative,Vietnam,FLD-2595,96.2,None
+37,6.22,Mature,Mali,FLD-3877,5.1,None
+341,6.85,Vegetative,Cuba,FLD-4825,34.6,High
+32,5.71,Vegetative,Latvia,FLD-5419,11.8,Low
+163,6.47,Flowering,Montenegro,FLD-4443,12.1,None
+459,6.13,Mature,United Kingdom,FLD-2593,96.0,Low
+111,7.86,Mature,Lithuania,FLD-4625,22.6,High
+288,6.73,Budding,Aruba,FLD-4547,92.5,Low
+5,6.37,Mature,Australia,FLD-7463,20.7,Moderate
+43,6.32,Flowering,Saint Barthelemy,FLD-4336,61.5,None
+412,5.93,Vegetative,Cayman Islands,FLD-2227,69.6,Low
+175,7.91,Seedling,Mauritania,FLD-8026,11.4,High
+417,5.66,Flowering,Austria,FLD-4817,38.3,High
+126,6.95,Mature,Namibia,FLD-1655,40.2,Moderate
+153,8.22,Seedling,Faroe Islands,FLD-5778,92.6,Low
+261,6.46,Seedling,Oman,FLD-2222,68.8,High
+401,7.68,Budding,Timor-Leste,FLD-3267,59.6,None
+397,5.07,Mature,Turks and Caicos Islands,FLD-4240,44.5,High
+53,7.43,Vegetative,Iraq,FLD-2265,20.7,Low
+150,4.51,Mature,Congo,FLD-1942,16.2,Low
+236,5.45,Flowering,Lao People's Democratic Republic,FLD-4426,71.6,None
+305,8.44,Mature,Malawi,FLD-5313,14.8,None
+59,6.71,Flowering,Cote d'Ivoire,FLD-4330,26.3,Moderate
+475,7.55,Flowering,Kuwait,FLD-3167,71.2,High
+142,8.18,Seedling,Greenland,FLD-2126,87.5,Low
+249,5.83,Vegetative,Bouvet Island (Bouvetoya),FLD-7089,45.3,High
+25,5.27,Mature,Australia,FLD-5006,44.5,High
+390,7.88,Mature,Poland,FLD-1695,14.3,None
+410,8.29,Seedling,Kyrgyz Republic,FLD-7781,79.1,High
+18,7.02,Seedling,Algeria,FLD-3689,44.0,Low
+416,7.72,Flowering,Japan,FLD-1832,34.6,High
+308,7.97,Flowering,British Virgin Islands,FLD-2523,69.7,None
+383,6.27,Budding,Papua New Guinea,FLD-1116,4.4,Moderate
+9,8.03,Budding,China,FLD-7773,11.3,Low
+355,5.23,Budding,India,FLD-3355,50.9,None
+274,4.83,Seedling,Burkina Faso,FLD-5857,51.6,High
+478,8.0,Mature,Western Sahara,FLD-4059,76.9,High
+377,7.7,Flowering,Guernsey,FLD-5693,14.8,Moderate
+344,8.14,Budding,Guernsey,FLD-8608,11.9,High
+134,6.7,Vegetative,Papua New Guinea,FLD-7400,10.3,Moderate
+455,4.89,Flowering,Myanmar,FLD-2552,37.4,High
+331,8.49,Budding,Paraguay,FLD-5563,22.9,None
+128,6.05,Budding,Netherlands,FLD-3581,53.8,None
+65,5.85,Flowering,Solomon Islands,FLD-5576,40.4,Low
+486,4.98,Vegetative,Cote d'Ivoire,FLD-2762,39.8,Moderate
+481,8.13,Seedling,Egypt,FLD-5724,62.1,None
+172,8.12,Vegetative,Cape Verde,FLD-5238,83.9,High
+79,7.41,Flowering,Honduras,FLD-2232,73.4,Moderate
+273,7.0,Vegetative,Bouvet Island (Bouvetoya),FLD-1777,49.8,Moderate
+169,7.02,Flowering,Chile,FLD-7016,79.6,Low
+322,7.02,Mature,Ethiopia,FLD-5341,36.5,None
+352,6.62,Vegetative,Maldives,FLD-2027,30.5,None
+137,6.04,Seedling,Philippines,FLD-6224,57.3,Low
+185,6.55,Vegetative,Kazakhstan,FLD-1472,23.8,Moderate
+284,4.51,Vegetative,United Kingdom,FLD-8864,11.9,None
+180,7.14,Mature,Eritrea,FLD-6625,98.3,Low
+311,5.22,Vegetative,French Guiana,FLD-1902,45.5,None
+289,4.59,Flowering,Russian Federation,FLD-4293,96.4,Low
+92,5.71,Budding,Uzbekistan,FLD-8735,39.2,High
+478,8.16,Vegetative,Hungary,FLD-5963,33.5,Low
+11,7.86,Seedling,Venezuela,FLD-6525,57.0,Low
+198,7.62,Flowering,Bermuda,FLD-5509,73.7,Low
+28,5.61,Seedling,Pakistan,FLD-3557,29.7,High
+96,7.32,Vegetative,Cayman Islands,FLD-3111,42.8,Moderate
+476,6.56,Vegetative,Saint Barthelemy,FLD-2067,85.1,Low
+342,7.75,Flowering,Guyana,FLD-1479,24.6,High
+163,5.14,Vegetative,Sweden,FLD-5320,12.1,None
+328,5.9,Vegetative,New Zealand,FLD-3866,12.6,High
+373,7.28,Budding,Gabon,FLD-9399,15.5,High
+146,5.6,Mature,Dominica,FLD-3007,44.6,High
+34,6.4,Flowering,Aruba,FLD-9479,41.9,Low
+388,7.78,Vegetative,San Marino,FLD-1915,11.4,Moderate
+437,5.63,Seedling,Cuba,FLD-1698,64.4,None
+416,7.43,Vegetative,Nicaragua,FLD-6799,80.7,None
+329,7.78,Flowering,Bulgaria,FLD-5351,94.6,High
+351,7.8,Seedling,Uzbekistan,FLD-5410,73.7,Low
+236,8.33,Flowering,British Virgin Islands,FLD-5375,82.8,None
+461,5.16,Budding,Cambodia,FLD-6310,9.1,High
+247,6.61,Budding,Canada,FLD-1222,14.9,None
+492,6.53,Mature,Barbados,FLD-2293,19.0,None
+242,6.31,Seedling,Saint Barthelemy,FLD-1447,30.1,Low
+159,6.83,Vegetative,Holy See (Vatican City State),FLD-3607,12.2,Moderate
+102,8.0,Seedling,Egypt,FLD-8022,34.6,Low
+313,7.03,Vegetative,Moldova,FLD-8876,13.3,High
+306,7.64,Vegetative,Colombia,FLD-6063,80.1,Low
+32,8.46,Seedling,Maldives,FLD-3414,52.0,High
+396,5.38,Vegetative,New Zealand,FLD-2178,17.6,None
+216,6.46,Seedling,Vietnam,FLD-5559,66.4,High
+100,7.02,Seedling,New Zealand,FLD-3635,24.4,Low
+352,5.81,Budding,Paraguay,FLD-8874,31.3,Moderate
+181,7.18,Budding,Benin,FLD-5666,51.2,Low
+49,8.09,Budding,Vietnam,FLD-9552,65.5,None
+272,6.48,Mature,Tuvalu,FLD-6867,59.0,High
+434,5.98,Mature,Burundi,FLD-4157,80.6,None
+438,7.16,Mature,Micronesia,FLD-7612,68.1,Low
+384,5.94,Flowering,Rwanda,FLD-4292,34.9,Moderate
+255,4.57,Seedling,Greece,FLD-3975,81.2,Low
+410,5.47,Mature,Tonga,FLD-9823,91.3,Moderate
+180,5.14,Seedling,South Georgia and the South Sandwich Islands,FLD-7840,94.2,Low
+310,5.62,Mature,Lithuania,FLD-3675,22.3,High
+141,7.86,Budding,Burkina Faso,FLD-3040,88.1,High
+141,8.25,Vegetative,China,FLD-8704,27.5,Moderate
+52,7.85,Seedling,Brunei Darussalam,FLD-5153,87.4,Low
+96,8.36,Mature,Mongolia,FLD-4125,22.6,None
+170,7.55,Vegetative,Austria,FLD-1541,5.9,Moderate
+177,6.5,Vegetative,Tokelau,FLD-6993,14.5,None
+82,5.33,Vegetative,Kenya,FLD-7662,37.4,None
+405,6.18,Vegetative,Brunei Darussalam,FLD-5116,83.4,High
+342,5.45,Vegetative,Djibouti,FLD-6103,45.0,Moderate
+240,8.04,Seedling,Andorra,FLD-8256,66.2,High
+372,5.38,Vegetative,Cambodia,FLD-9481,85.3,None
+276,5.69,Mature,Japan,FLD-3795,71.9,None
+422,8.07,Mature,Greece,FLD-7106,63.4,Moderate
+431,7.79,Vegetative,Yemen,FLD-4897,39.8,Low
+251,7.75,Seedling,Luxembourg,FLD-5025,25.0,Moderate
+168,5.43,Mature,Lebanon,FLD-1846,47.5,High
+266,5.75,Budding,Serbia,FLD-8432,65.7,High
+167,4.89,Seedling,Croatia,FLD-4452,97.8,None
+98,4.51,Vegetative,Albania,FLD-6633,42.8,High
+251,6.41,Budding,Equatorial Guinea,FLD-9933,59.8,Moderate
+310,8.24,Vegetative,New Zealand,FLD-2815,21.9,Low
+55,7.21,Seedling,Cote d'Ivoire,FLD-3905,46.1,None
+331,6.9,Budding,Guatemala,FLD-9369,55.4,None
+491,5.05,Budding,Gibraltar,FLD-3209,19.5,Moderate
+78,7.42,Seedling,Malta,FLD-6026,41.4,High
+404,7.69,Seedling,Palestinian Territory,FLD-9651,77.4,High
+139,4.6,Vegetative,Albania,FLD-3617,67.1,High
+334,6.67,Mature,Tunisia,FLD-8844,85.2,None
+126,5.99,Mature,Brazil,FLD-9217,85.6,Moderate
+162,6.53,Vegetative,Yemen,FLD-8079,54.4,None
+482,6.24,Seedling,China,FLD-9464,23.1,Moderate
+337,4.9,Budding,Panama,FLD-3400,17.7,Low
+491,4.62,Budding,Faroe Islands,FLD-8790,48.7,None
+52,8.35,Budding,Chile,FLD-4859,29.4,Low
+465,7.6,Seedling,Cambodia,FLD-5775,15.9,Low
+442,7.0,Flowering,Cote d'Ivoire,FLD-1662,87.5,Moderate
+153,8.24,Budding,American Samoa,FLD-7170,36.7,Low
+160,4.84,Mature,Bahamas,FLD-6613,95.6,None
+145,6.84,Budding,Malaysia,FLD-9463,8.0,Moderate
+115,6.99,Seedling,Greece,FLD-8669,98.6,Moderate
+293,6.96,Seedling,Slovenia,FLD-1180,36.1,High
+334,8.06,Budding,Korea,FLD-4253,42.8,Low
+11,6.89,Vegetative,Monaco,FLD-6475,49.1,High
+349,6.61,Mature,Mayotte,FLD-9332,22.0,None
+494,7.08,Seedling,Kiribati,FLD-5342,84.5,Low
+447,4.58,Seedling,Estonia,FLD-8175,44.8,High
+192,5.93,Budding,Guinea-Bissau,FLD-6031,17.8,Moderate
+136,5.42,Seedling,Canada,FLD-5197,7.8,Low
+456,7.67,Seedling,Belgium,FLD-7153,20.5,High
+154,7.78,Vegetative,Western Sahara,FLD-2678,98.9,Moderate
+400,7.81,Budding,Solomon Islands,FLD-8046,97.6,None
+239,6.11,Vegetative,Nigeria,FLD-7656,65.9,None
+399,7.02,Flowering,Egypt,FLD-9968,46.4,Moderate
+495,5.18,Seedling,North Macedonia,FLD-3828,38.6,Low
+45,7.56,Budding,Tonga,FLD-1714,97.3,Low
+299,5.31,Budding,Madagascar,FLD-1386,68.0,High
+419,5.68,Vegetative,Guadeloupe,FLD-7577,64.1,High
+395,8.36,Budding,Spain,FLD-9481,24.8,Low
+349,5.09,Budding,Tunisia,FLD-6015,87.2,None
+459,5.69,Seedling,Martinique,FLD-2318,29.7,High
+462,4.63,Flowering,Turks and Caicos Islands,FLD-7960,58.4,Moderate
+278,4.76,Vegetative,Puerto Rico,FLD-7618,99.4,Moderate
+334,5.7,Vegetative,Tonga,FLD-5482,90.4,Low
+427,5.39,Vegetative,Slovakia (Slovak Republic),FLD-5364,16.3,High
+148,5.64,Flowering,Lesotho,FLD-1054,61.3,Low
+398,7.39,Flowering,Isle of Man,FLD-1905,81.0,Moderate
+87,5.85,Mature,Paraguay,FLD-9892,58.6,Moderate
+369,6.49,Seedling,New Zealand,FLD-4462,40.1,None
+401,7.72,Flowering,Bhutan,FLD-9959,34.2,High
+360,6.9,Budding,Georgia,FLD-2019,3.9,Low
+93,4.88,Budding,Hungary,FLD-8634,75.1,None
+380,7.61,Budding,Lesotho,FLD-2412,30.8,Moderate
+486,7.13,Budding,Saint Helena,FLD-4319,88.1,Low
+319,4.92,Budding,Malta,FLD-9106,7.9,High
+159,5.95,Budding,Anguilla,FLD-4821,4.6,None
+218,6.34,Vegetative,Korea,FLD-4153,49.3,Moderate
+406,6.14,Budding,Marshall Islands,FLD-5566,38.7,High
+360,8.09,Mature,Faroe Islands,FLD-2398,65.6,None
+223,4.76,Seedling,Tanzania,FLD-4041,5.9,Low
+189,6.77,Seedling,Jersey,FLD-6418,23.9,None
+13,5.36,Flowering,Reunion,FLD-9218,39.2,None
+57,4.51,Flowering,Vietnam,FLD-5902,97.6,None
+80,4.64,Vegetative,Uganda,FLD-8521,15.2,None
+120,5.28,Budding,Philippines,FLD-9820,50.7,Low
+41,4.66,Vegetative,Ukraine,FLD-4447,89.8,Low
+135,8.28,Seedling,Pakistan,FLD-8057,58.1,None
+165,7.86,Seedling,Jamaica,FLD-6079,50.3,High
+319,6.38,Seedling,Andorra,FLD-4335,36.9,High
+444,6.84,Budding,Northern Mariana Islands,FLD-8954,95.0,High
+348,5.69,Budding,Uruguay,FLD-9901,74.7,Low
+356,6.19,Vegetative,Austria,FLD-1818,56.4,Moderate
+138,6.19,Seedling,Turkmenistan,FLD-8729,65.1,Moderate
+10,5.78,Flowering,Egypt,FLD-2125,59.2,None
+405,6.72,Vegetative,Jersey,FLD-6491,79.4,Moderate
+413,6.53,Vegetative,Reunion,FLD-1245,97.6,High
+284,7.82,Mature,France,FLD-8028,96.2,Low
+192,6.3,Mature,Paraguay,FLD-2754,98.9,Moderate
+211,6.46,Budding,Slovenia,FLD-6047,87.7,Low
+257,5.32,Vegetative,Svalbard & Jan Mayen Islands,FLD-5239,52.0,Low
+102,6.75,Mature,Belarus,FLD-3997,60.4,High
+130,7.93,Seedling,Uganda,FLD-2652,7.0,Moderate
+270,7.12,Flowering,France,FLD-4345,64.2,Low
+13,8.07,Budding,Finland,FLD-7921,20.7,High
+23,8.1,Budding,Antigua and Barbuda,FLD-1946,6.8,Low
+488,5.75,Flowering,Malawi,FLD-4975,82.5,Moderate
+77,6.46,Flowering,Guinea,FLD-3633,11.5,Low
+176,5.25,Flowering,Kenya,FLD-8427,74.1,Moderate
+198,6.81,Seedling,Sri Lanka,FLD-2433,52.1,None
+471,5.76,Seedling,Hong Kong,FLD-2739,2.2,High
+361,6.42,Vegetative,Ecuador,FLD-4675,35.2,Moderate
+487,4.93,Vegetative,Madagascar,FLD-4972,14.9,None
+250,5.93,Vegetative,Christmas Island,FLD-5853,34.0,Moderate
+273,6.81,Flowering,Hungary,FLD-1756,50.5,None
+444,6.15,Budding,Sri Lanka,FLD-6916,53.0,None
+154,6.58,Vegetative,Brunei Darussalam,FLD-3670,55.4,Low
+335,6.69,Vegetative,Yemen,FLD-1373,57.5,None
+123,5.99,Vegetative,Croatia,FLD-7081,53.8,None
+306,6.92,Mature,Denmark,FLD-5026,66.9,Low
+456,8.12,Mature,Saint Kitts and Nevis,FLD-8693,33.0,Low
+88,7.68,Mature,Niger,FLD-4993,55.8,Moderate
+116,8.32,Vegetative,Togo,FLD-2729,21.2,High
+27,6.81,Mature,Romania,FLD-4032,88.4,None
+11,6.43,Mature,Bulgaria,FLD-9152,90.1,High
+251,7.0,Vegetative,Christmas Island,FLD-5227,99.5,None
+360,6.65,Seedling,Holy See (Vatican City State),FLD-3851,49.5,Low
+333,7.83,Mature,Poland,FLD-8809,71.8,Low
+146,7.2,Budding,Lesotho,FLD-6148,32.4,None
+114,5.07,Seedling,Cook Islands,FLD-8835,5.5,Moderate
+286,8.27,Budding,Bermuda,FLD-7653,64.9,Moderate
+389,6.58,Budding,Suriname,FLD-3589,58.1,Moderate
+224,7.41,Mature,Suriname,FLD-6787,87.5,Low
+258,7.28,Mature,Venezuela,FLD-3065,89.3,Low
+119,7.93,Mature,Zimbabwe,FLD-6441,7.8,Moderate
+3,6.36,Seedling,Montserrat,FLD-4304,56.2,Moderate
+322,7.03,Flowering,Saint Helena,FLD-6591,98.7,High
+330,5.36,Budding,Cape Verde,FLD-2454,29.8,Low
+130,8.42,Seedling,Afghanistan,FLD-6716,67.9,None
+128,5.57,Mature,Netherlands Antilles,FLD-8931,20.0,None
+268,6.44,Flowering,Malaysia,FLD-7936,18.4,High
+435,7.58,Budding,Holy See (Vatican City State),FLD-7993,91.2,Low
+10,6.26,Mature,South Africa,FLD-6969,36.7,Moderate
+204,6.78,Vegetative,Bermuda,FLD-7060,5.0,High
+239,6.97,Mature,United States Minor Outlying Islands,FLD-1797,14.9,Low
+441,5.01,Budding,Vietnam,FLD-4299,7.7,None
+52,4.86,Vegetative,Saint Kitts and Nevis,FLD-4608,66.1,Low
+251,4.7,Vegetative,Reunion,FLD-7150,9.5,High
+320,8.21,Flowering,Taiwan,FLD-2386,65.0,None
+274,7.09,Budding,Guam,FLD-2126,10.3,Moderate
+73,7.4,Vegetative,Dominican Republic,FLD-7226,31.0,Low
+378,5.36,Flowering,Seychelles,FLD-7549,3.7,High
+58,7.17,Vegetative,Afghanistan,FLD-1466,23.4,Low
+349,8.46,Budding,Benin,FLD-3409,18.7,Moderate
+496,4.97,Flowering,Guyana,FLD-2161,88.2,Moderate
+134,5.84,Vegetative,Romania,FLD-6441,12.5,None
+472,7.51,Seedling,Lesotho,FLD-4858,29.7,Moderate
+125,5.47,Mature,Ukraine,FLD-2707,66.4,High
+68,6.87,Mature,Montenegro,FLD-8556,10.8,High
+450,6.06,Seedling,Albania,FLD-1739,77.9,High
+51,7.16,Mature,Sudan,FLD-8418,23.0,Moderate
+194,7.7,Seedling,Lesotho,FLD-8036,48.4,High
+341,5.95,Seedling,Anguilla,FLD-7645,83.6,High
+44,5.12,Seedling,Pakistan,FLD-5564,72.3,Low
+266,4.86,Flowering,Tajikistan,FLD-8759,24.3,Moderate
+408,7.49,Mature,Saint Vincent and the Grenadines,FLD-9850,5.4,Moderate
+347,6.85,Vegetative,New Zealand,FLD-8633,93.7,Moderate
+10,5.45,Seedling,French Guiana,FLD-5778,76.1,High
+418,7.92,Seedling,Ukraine,FLD-1570,82.7,None
+103,7.59,Budding,Serbia,FLD-2745,58.3,High
+152,6.78,Budding,Saint Pierre and Miquelon,FLD-8273,10.0,Low
+189,4.79,Seedling,Nauru,FLD-1301,23.6,Moderate
+443,8.34,Budding,Hungary,FLD-7104,35.6,Moderate
+93,8.47,Budding,Seychelles,FLD-8415,39.1,Moderate
+265,6.23,Flowering,Austria,FLD-8060,0.4,Low
+418,7.61,Seedling,Australia,FLD-3321,34.1,None
+97,5.68,Mature,Tonga,FLD-3307,17.8,Low
+61,7.08,Vegetative,Namibia,FLD-2968,35.4,High
+122,6.01,Vegetative,Swaziland,FLD-5539,7.8,None
+417,4.78,Budding,Cape Verde,FLD-5140,97.1,None
+401,6.78,Flowering,Denmark,FLD-2965,57.8,High
+419,5.47,Vegetative,Comoros,FLD-4487,8.6,High
+2,8.41,Seedling,Timor-Leste,FLD-7867,58.6,High
+323,8.19,Flowering,Portugal,FLD-5838,91.1,Low
+477,5.93,Budding,Saudi Arabia,FLD-3746,31.8,High
+107,4.75,Flowering,Kenya,FLD-5089,93.0,None
+80,5.08,Flowering,Czech Republic,FLD-1503,29.5,Low
+168,6.49,Mature,British Indian Ocean Territory (Chagos Archipelago),FLD-8010,75.8,Low
+9,6.92,Flowering,Barbados,FLD-6523,14.5,None
+490,6.21,Vegetative,Oman,FLD-7448,8.5,Low
+361,5.89,Budding,Rwanda,FLD-1009,96.4,Low
+100,7.48,Flowering,Palau,FLD-1744,76.4,Low
+161,8.34,Mature,Holy See (Vatican City State),FLD-5231,74.8,Moderate
+480,6.86,Vegetative,Kenya,FLD-2949,45.3,Moderate
+1,6.0,Seedling,Mozambique,FLD-6324,87.0,High
+290,5.76,Vegetative,Holy See (Vatican City State),FLD-2937,72.1,High
+15,5.56,Mature,Guadeloupe,FLD-5420,48.2,Low
+55,8.22,Mature,Georgia,FLD-7462,39.2,Moderate
+210,6.55,Vegetative,Dominica,FLD-7842,59.2,Low
+398,5.14,Flowering,United States Minor Outlying Islands,FLD-3879,37.0,None
+133,6.14,Vegetative,Romania,FLD-2212,0.6,None
+6,4.74,Vegetative,Peru,FLD-3881,12.3,Low
+269,8.5,Budding,Sudan,FLD-3349,68.7,None
+60,5.86,Budding,United Kingdom,FLD-8669,72.0,None
+259,7.05,Mature,Iran,FLD-6308,69.4,Low
+64,4.58,Flowering,Bhutan,FLD-5730,52.1,High
+180,7.6,Seedling,South Georgia and the South Sandwich Islands,FLD-6316,16.8,Moderate
+370,7.72,Mature,Senegal,FLD-1039,29.9,Moderate
+48,8.34,Seedling,Ireland,FLD-7841,48.6,Low
+89,6.56,Budding,Serbia,FLD-8005,34.8,None
+307,8.27,Vegetative,Jordan,FLD-8535,12.4,Low
+31,6.68,Budding,Martinique,FLD-5312,78.5,None
+242,5.94,Seedling,Netherlands Antilles,FLD-3875,70.5,Moderate
+49,8.38,Flowering,Cayman Islands,FLD-2765,96.9,Moderate
+473,5.92,Budding,Tanzania,FLD-6431,79.9,Moderate
+142,7.37,Flowering,Guinea,FLD-1634,24.7,High
+318,5.33,Budding,Bangladesh,FLD-7834,47.4,None
+147,8.31,Flowering,Netherlands,FLD-9225,0.1,None
+253,6.09,Budding,Guam,FLD-8270,80.5,Moderate
+410,8.45,Budding,Central African Republic,FLD-9849,49.6,None
+255,4.65,Flowering,Kazakhstan,FLD-1857,90.5,High
+100,4.92,Budding,Colombia,FLD-7762,79.4,Low
+86,5.05,Vegetative,Mozambique,FLD-9932,88.9,None
+283,7.27,Vegetative,British Indian Ocean Territory (Chagos Archipelago),FLD-2687,31.3,Moderate
+214,8.04,Vegetative,Georgia,FLD-5805,17.3,Moderate
+273,7.68,Flowering,Reunion,FLD-1993,17.4,High
+114,6.93,Mature,Saint Barthelemy,FLD-3573,23.7,Moderate
+175,5.43,Budding,Aruba,FLD-7143,1.6,Moderate
+246,8.5,Mature,Montenegro,FLD-4173,27.3,Moderate
+485,4.76,Seedling,Indonesia,FLD-5556,61.2,Low
+245,6.3,Flowering,Kenya,FLD-3272,38.7,Moderate
+417,6.32,Seedling,Russian Federation,FLD-3048,45.3,Low
+179,7.74,Mature,Djibouti,FLD-3349,11.7,High
+1,6.51,Vegetative,Christmas Island,FLD-4311,37.1,Moderate
+463,7.92,Flowering,Guatemala,FLD-2818,44.5,High
+343,6.03,Seedling,Hong Kong,FLD-5293,39.4,None
+57,5.96,Seedling,Austria,FLD-4782,23.3,None
+65,6.97,Flowering,Congo,FLD-9243,79.1,Low
+53,6.68,Budding,Antarctica (the territory South of 60 deg S),FLD-3614,26.5,Moderate
+155,5.55,Mature,Holy See (Vatican City State),FLD-9988,10.5,None
+138,6.95,Mature,Colombia,FLD-9699,52.1,High
+420,6.08,Seedling,Jamaica,FLD-8231,61.1,None
+41,6.99,Flowering,Guadeloupe,FLD-7092,93.9,Low
+220,4.7,Vegetative,Heard Island and McDonald Islands,FLD-2670,71.1,None
+52,6.89,Flowering,Algeria,FLD-8848,78.1,Moderate
+42,6.32,Flowering,Madagascar,FLD-2922,92.8,Moderate
+481,7.58,Budding,Cuba,FLD-9419,20.8,Moderate
+309,7.55,Budding,Mozambique,FLD-1454,33.2,Low
+178,4.56,Flowering,Israel,FLD-6034,53.2,High
+35,4.53,Budding,Tanzania,FLD-8698,73.8,Low
+302,8.4,Budding,Swaziland,FLD-8588,43.7,Low
+353,6.24,Vegetative,Ireland,FLD-4729,54.3,None
+119,6.65,Mature,Aruba,FLD-2296,32.2,Moderate
+64,4.75,Flowering,Ethiopia,FLD-3745,81.2,Moderate
+240,5.63,Budding,Faroe Islands,FLD-2611,38.4,Low
+66,5.65,Mature,Vanuatu,FLD-1881,93.7,Low
+458,5.33,Flowering,Norway,FLD-6989,61.2,Low
+195,7.71,Mature,Kazakhstan,FLD-7149,95.2,None
+106,7.32,Mature,Bolivia,FLD-2522,31.6,Moderate
+295,5.22,Seedling,Sierra Leone,FLD-7219,11.3,Moderate
+29,8.07,Flowering,Belarus,FLD-3210,47.4,High
+127,6.4,Seedling,India,FLD-1682,100.0,Moderate
+133,7.9,Seedling,Tajikistan,FLD-9352,58.7,High
+14,5.39,Flowering,Slovenia,FLD-9942,86.0,High
+114,5.06,Vegetative,Senegal,FLD-7703,15.2,None
+409,6.25,Vegetative,South Georgia and the South Sandwich Islands,FLD-4498,54.8,High
+192,7.63,Seedling,Oman,FLD-9496,25.5,Moderate
+426,7.21,Mature,Madagascar,FLD-1445,3.8,High
+437,7.32,Budding,Egypt,FLD-7186,39.1,Low
+92,7.02,Seedling,Dominica,FLD-5346,12.2,High
+205,6.29,Mature,France,FLD-3172,67.0,Moderate
+93,6.18,Seedling,United States Virgin Islands,FLD-8868,90.9,Low
+205,6.57,Flowering,Fiji,FLD-8290,26.1,Low
+456,6.65,Flowering,Guinea,FLD-6505,77.7,None
+146,6.22,Seedling,Guatemala,FLD-7443,69.3,Low
+37,7.03,Budding,Chad,FLD-6037,65.2,Low
+296,8.44,Vegetative,Sweden,FLD-3122,50.9,None
+93,6.5,Budding,Sierra Leone,FLD-5460,18.0,Moderate
+131,7.43,Vegetative,Saint Kitts and Nevis,FLD-1608,30.1,Low
+143,6.0,Flowering,Bahamas,FLD-1009,28.9,Moderate
+253,7.06,Budding,Slovakia (Slovak Republic),FLD-4811,12.4,Low
+296,7.92,Flowering,Indonesia,FLD-5167,63.5,None
+141,7.95,Vegetative,Central African Republic,FLD-8011,53.4,Low
+55,6.62,Flowering,United States Minor Outlying Islands,FLD-9744,61.1,Low
+186,6.71,Seedling,British Indian Ocean Territory (Chagos Archipelago),FLD-3217,33.6,None
+395,7.77,Seedling,Norfolk Island,FLD-4192,32.7,High
+27,5.37,Budding,Isle of Man,FLD-2456,23.5,Moderate
+297,5.67,Vegetative,Papua New Guinea,FLD-8635,81.1,Low
+41,5.77,Seedling,Belgium,FLD-7652,81.1,High
+433,6.55,Mature,Poland,FLD-6578,45.0,High
+202,6.86,Vegetative,Tuvalu,FLD-8437,18.4,Moderate
+204,7.79,Mature,Tunisia,FLD-2998,53.7,Moderate
+213,4.76,Seedling,Saint Martin,FLD-7064,3.2,Moderate
+383,7.42,Budding,United States Virgin Islands,FLD-2452,35.7,Moderate
+314,4.53,Seedling,South Africa,FLD-4309,84.9,None
+162,8.01,Budding,Gambia,FLD-4354,3.9,None
+457,7.53,Mature,Saint Helena,FLD-8511,12.2,Moderate
+351,4.87,Seedling,Saint Lucia,FLD-7483,86.5,High
+1,8.26,Budding,Saint Kitts and Nevis,FLD-7255,88.9,High
+115,6.75,Budding,Equatorial Guinea,FLD-4250,77.4,Moderate
+10,5.51,Flowering,Suriname,FLD-8224,22.5,High
+357,8.38,Mature,Georgia,FLD-6076,88.6,Moderate
+462,7.69,Seedling,Paraguay,FLD-8329,62.2,None
+366,6.11,Seedling,Zambia,FLD-3959,13.7,Low
+248,4.76,Flowering,Belgium,FLD-9348,13.4,Moderate
+237,6.17,Mature,Brunei Darussalam,FLD-6785,29.2,None
+270,5.91,Flowering,Vietnam,FLD-6437,63.8,High
+81,4.59,Budding,Korea,FLD-4900,48.6,Moderate
+39,5.17,Vegetative,Estonia,FLD-3662,31.3,High
+311,7.65,Vegetative,Cocos (Keeling) Islands,FLD-8982,77.5,Low
+439,7.72,Flowering,Suriname,FLD-1727,21.8,Low
+199,4.77,Mature,Ukraine,FLD-2296,39.0,High
+38,6.48,Mature,Guadeloupe,FLD-7720,85.9,Low
+224,4.98,Budding,Malawi,FLD-4050,77.0,None
+257,7.18,Vegetative,Namibia,FLD-1843,59.7,None
+305,4.9,Mature,Bhutan,FLD-5269,68.7,Low
+356,5.6,Vegetative,Afghanistan,FLD-7394,9.8,Moderate
+138,4.71,Flowering,Cook Islands,FLD-4915,73.3,Low
+229,4.77,Vegetative,Mozambique,FLD-1335,23.4,Low
+36,6.78,Mature,Turkmenistan,FLD-1499,20.6,None
+88,4.79,Seedling,Colombia,FLD-4945,26.5,None
+408,7.82,Seedling,French Guiana,FLD-5838,14.2,None
+186,6.76,Vegetative,Ireland,FLD-6451,98.1,Low
+139,6.44,Budding,Canada,FLD-2088,21.1,Low
+375,5.54,Flowering,Serbia,FLD-2478,20.4,Moderate
+242,7.08,Seedling,Cuba,FLD-2101,41.8,None
+35,4.91,Budding,Canada,FLD-7247,66.1,Low
+3,6.83,Flowering,Greenland,FLD-3686,57.7,High
+96,6.14,Budding,Pakistan,FLD-2060,49.7,Moderate
+115,4.59,Vegetative,Holy See (Vatican City State),FLD-7836,85.8,None
+275,8.07,Mature,Djibouti,FLD-4410,22.9,High
+166,6.5,Flowering,Ethiopia,FLD-3345,62.2,None
+321,8.09,Flowering,Benin,FLD-3856,17.9,High
+166,5.68,Budding,Colombia,FLD-2686,38.4,Moderate
+493,8.44,Mature,Sweden,FLD-5399,17.6,Low
+139,7.84,Flowering,Taiwan,FLD-4873,26.2,High
+225,4.96,Flowering,Dominican Republic,FLD-5789,89.5,Moderate
+462,7.08,Flowering,Slovakia (Slovak Republic),FLD-5965,96.9,None
+15,6.04,Mature,Tanzania,FLD-5464,0.6,High
+452,6.64,Flowering,Bolivia,FLD-3468,46.2,Moderate
+209,5.85,Mature,Iceland,FLD-3768,83.9,None
+464,4.66,Flowering,Bangladesh,FLD-5953,88.2,High
+372,6.62,Mature,Thailand,FLD-3383,35.9,Low
+263,6.32,Mature,Portugal,FLD-8767,95.0,Moderate
+173,5.32,Mature,Brunei Darussalam,FLD-5644,18.1,Low
+74,8.04,Seedling,Cote d'Ivoire,FLD-5763,55.2,Moderate
+64,4.65,Mature,Belarus,FLD-8469,69.2,None
+456,6.79,Mature,Switzerland,FLD-5988,70.9,Moderate
+475,6.15,Budding,Western Sahara,FLD-5712,68.6,Moderate
+490,6.9,Flowering,Serbia,FLD-5044,22.6,Moderate
+151,5.06,Budding,France,FLD-2634,89.6,Low
+465,6.08,Flowering,China,FLD-2009,3.3,Low
+458,5.86,Flowering,Montenegro,FLD-4013,12.8,Low
+302,6.23,Seedling,Nigeria,FLD-1004,85.6,None
+2,6.77,Budding,Dominican Republic,FLD-9217,27.2,Moderate
+310,7.71,Budding,Seychelles,FLD-1342,1.0,Moderate
+74,7.84,Flowering,Bahrain,FLD-2673,61.5,Low
+53,5.84,Budding,Mexico,FLD-5484,49.6,Moderate
+258,5.13,Flowering,British Virgin Islands,FLD-6217,41.4,High
+255,6.97,Mature,Colombia,FLD-9599,77.4,Moderate
+65,5.82,Mature,Lebanon,FLD-8848,83.6,High
+88,8.3,Budding,Saint Lucia,FLD-7445,96.7,None
+214,8.21,Seedling,Cuba,FLD-7114,65.7,Low
+174,5.45,Mature,Sri Lanka,FLD-8070,33.8,Moderate
+48,5.99,Seedling,Haiti,FLD-4038,33.4,High
+7,7.08,Flowering,Panama,FLD-8158,29.2,High
+459,5.98,Seedling,Morocco,FLD-6998,15.9,Low
+36,8.25,Seedling,Montenegro,FLD-5571,44.2,None
+387,7.8,Budding,Timor-Leste,FLD-1189,85.3,None
+496,5.71,Flowering,Ukraine,FLD-2717,64.6,High
+420,7.01,Budding,Macao,FLD-4234,62.9,High
+494,4.68,Vegetative,Tuvalu,FLD-4942,38.9,Low
+53,5.5,Mature,Haiti,FLD-2948,46.2,None
+279,5.35,Flowering,France,FLD-2114,28.1,Low
+299,8.37,Mature,Netherlands Antilles,FLD-9610,61.8,Low
+161,5.33,Vegetative,Croatia,FLD-5311,0.5,None
+162,6.15,Vegetative,South Georgia and the South Sandwich Islands,FLD-7760,13.7,Moderate
+260,5.51,Seedling,Belgium,FLD-9054,49.8,High
+143,8.22,Seedling,Niue,FLD-6911,25.5,None
+349,6.04,Mature,Christmas Island,FLD-8075,1.2,Low
+43,6.08,Seedling,Bolivia,FLD-2930,93.6,High
+165,7.17,Mature,Tunisia,FLD-1957,93.1,Low
+430,6.28,Mature,Chile,FLD-2512,71.8,Low
+35,6.63,Budding,Antigua and Barbuda,FLD-2578,95.3,Low
+377,4.65,Budding,Anguilla,FLD-7787,77.3,High
+201,5.25,Seedling,Tuvalu,FLD-1396,48.8,Moderate
+480,6.71,Vegetative,Guinea-Bissau,FLD-8990,15.0,Low
+460,7.7,Seedling,Vietnam,FLD-9392,96.6,Moderate
+159,5.3,Flowering,Philippines,FLD-2257,39.8,None
+403,4.8,Mature,Slovakia (Slovak Republic),FLD-9721,50.0,High
+115,6.62,Budding,Israel,FLD-4469,66.6,High
+36,5.82,Seedling,Portugal,FLD-8979,68.1,High
+439,8.19,Vegetative,Vanuatu,FLD-9077,20.6,High
+365,6.88,Seedling,Mali,FLD-1562,73.7,Low
+191,6.39,Seedling,Haiti,FLD-9690,13.3,Moderate
+138,7.95,Seedling,New Caledonia,FLD-7337,91.2,Low
+432,5.54,Budding,Mozambique,FLD-5942,72.6,Low
+40,4.93,Seedling,Philippines,FLD-6259,85.4,Moderate
+390,7.26,Mature,Nauru,FLD-9505,80.8,None
+485,6.62,Mature,Bahrain,FLD-3165,84.3,Moderate
+110,5.75,Mature,New Caledonia,FLD-7937,7.1,Moderate
+253,5.72,Flowering,French Guiana,FLD-3902,76.2,High
+281,4.53,Seedling,Barbados,FLD-7822,18.4,High
+33,4.81,Seedling,Korea,FLD-3028,58.1,Low
+172,7.35,Mature,Papua New Guinea,FLD-1723,2.7,Low
+253,6.42,Mature,Timor-Leste,FLD-2832,34.9,High
+367,7.33,Vegetative,Libyan Arab Jamahiriya,FLD-7352,94.0,None
+486,4.8,Vegetative,Congo,FLD-5999,45.8,High
+466,7.66,Seedling,Saint Helena,FLD-5694,90.2,High
+474,6.77,Seedling,Mongolia,FLD-4272,98.8,None
+319,7.06,Seedling,Falkland Islands (Malvinas),FLD-1580,81.4,Low
+57,7.44,Seedling,Antarctica (the territory South of 60 deg S),FLD-8199,91.6,None
+175,6.53,Flowering,Saint Lucia,FLD-8565,86.2,None
+355,6.91,Mature,Iran,FLD-2731,50.5,Low
+294,5.41,Flowering,Tokelau,FLD-2066,79.4,High
+435,7.9,Vegetative,Comoros,FLD-1384,63.4,High
+325,7.87,Seedling,New Zealand,FLD-2439,14.3,Moderate
+75,7.02,Vegetative,Iraq,FLD-2931,60.7,None
+158,6.01,Flowering,Gambia,FLD-6905,5.7,High
+482,7.38,Mature,Congo,FLD-9517,23.1,Low
+259,7.71,Budding,Saint Pierre and Miquelon,FLD-3789,4.8,None
+400,7.23,Vegetative,Indonesia,FLD-7325,4.8,Low
+211,5.87,Flowering,Palestinian Territory,FLD-6197,59.6,Moderate
+273,7.92,Seedling,Switzerland,FLD-8300,54.8,High
+397,5.39,Vegetative,Falkland Islands (Malvinas),FLD-1871,76.1,Low
+193,7.68,Vegetative,Tanzania,FLD-7800,81.4,Low
+206,4.7,Flowering,Lesotho,FLD-8996,72.4,Moderate
+343,8.26,Budding,Brunei Darussalam,FLD-1947,34.4,Low
+214,5.2,Seedling,Ghana,FLD-8792,72.8,Low
+481,8.33,Seedling,Albania,FLD-4769,87.7,Low
+63,5.11,Seedling,Lithuania,FLD-7806,16.2,High
+70,8.44,Vegetative,Nicaragua,FLD-7394,17.3,Low
+348,5.56,Flowering,Dominica,FLD-3849,83.9,Moderate
+116,8.23,Budding,Mali,FLD-3498,96.2,Moderate
+309,7.3,Vegetative,Saint Barthelemy,FLD-3020,29.6,Moderate
+337,7.35,Flowering,India,FLD-6065,14.9,High
+72,7.47,Mature,Azerbaijan,FLD-6526,76.2,Low
+303,7.49,Flowering,Martinique,FLD-9513,15.1,High
+345,5.1,Vegetative,Malawi,FLD-5281,27.6,Moderate
+145,7.37,Seedling,Saint Helena,FLD-6955,59.2,None
+92,6.46,Vegetative,Canada,FLD-9825,20.6,None
+365,7.93,Budding,Egypt,FLD-2141,45.9,High
+153,7.01,Flowering,North Macedonia,FLD-4541,51.9,Moderate
+443,8.07,Vegetative,Andorra,FLD-3933,67.1,None
+87,6.1,Budding,Angola,FLD-2077,94.9,High
+400,6.56,Vegetative,Qatar,FLD-7591,91.5,Low
+248,8.28,Seedling,Saint Vincent and the Grenadines,FLD-7785,81.0,High
+462,4.54,Budding,Fiji,FLD-2547,56.5,Low
+147,5.27,Flowering,Peru,FLD-4288,42.5,High
+200,5.66,Vegetative,Georgia,FLD-5149,40.3,None
+189,6.14,Flowering,Suriname,FLD-4110,27.7,None
+200,8.46,Mature,Cote d'Ivoire,FLD-5956,2.7,Low
+351,6.67,Seedling,Cook Islands,FLD-4796,94.4,High
+249,5.06,Budding,Guyana,FLD-5158,24.2,Low
+446,5.57,Flowering,San Marino,FLD-9586,77.5,Low
+135,8.41,Flowering,Saint Helena,FLD-5360,70.4,High
+63,6.63,Budding,Mexico,FLD-7214,60.5,High
+294,8.17,Vegetative,Honduras,FLD-4559,93.5,Low
+181,5.81,Budding,British Indian Ocean Territory (Chagos Archipelago),FLD-4287,64.6,None
+95,4.79,Budding,Albania,FLD-9779,52.4,High
+120,5.76,Vegetative,Pakistan,FLD-6341,61.6,High
+385,6.5,Vegetative,Saint Helena,FLD-6895,97.9,Low
+482,6.66,Vegetative,Peru,FLD-2657,95.8,Moderate
+334,5.46,Vegetative,Antarctica (the territory South of 60 deg S),FLD-7907,90.0,None
+327,6.79,Flowering,Czech Republic,FLD-8546,73.8,Low
+345,7.38,Budding,Reunion,FLD-9856,17.7,Low
+145,7.9,Vegetative,Barbados,FLD-8517,34.9,Moderate
+272,6.67,Mature,South Georgia and the South Sandwich Islands,FLD-6489,13.7,Moderate
+240,8.37,Seedling,Qatar,FLD-4592,69.3,Low
+294,4.68,Seedling,Wallis and Futuna,FLD-9077,62.8,Moderate
+288,8.01,Flowering,Pakistan,FLD-3688,35.7,Moderate
+421,7.78,Budding,Central African Republic,FLD-4907,74.3,None
+230,5.65,Vegetative,Georgia,FLD-6998,41.3,High
+463,8.22,Seedling,Bahamas,FLD-8265,18.9,Low
+291,7.75,Mature,Somalia,FLD-8265,22.4,High
+323,5.82,Budding,Kyrgyz Republic,FLD-2958,87.7,Low
+268,5.97,Flowering,United Arab Emirates,FLD-8324,5.2,None
+46,5.66,Budding,Armenia,FLD-2114,70.9,High
+89,7.79,Seedling,Vietnam,FLD-6251,29.3,High
+28,7.47,Seedling,Moldova,FLD-2642,62.5,Moderate
+447,6.73,Vegetative,Bosnia and Herzegovina,FLD-1419,96.0,Moderate
+361,6.14,Vegetative,Korea,FLD-5573,39.0,None
+56,6.53,Seedling,Tanzania,FLD-4124,30.6,High
+307,6.96,Mature,Armenia,FLD-8096,61.0,High
+170,4.8,Budding,Dominica,FLD-6721,58.0,Moderate
+145,5.87,Seedling,Barbados,FLD-6937,69.7,None
+45,5.65,Flowering,Spain,FLD-9498,25.2,High
+500,5.25,Seedling,Slovenia,FLD-3132,58.7,Low
+360,5.03,Vegetative,Dominica,FLD-7896,74.2,Moderate
+241,7.93,Flowering,Macao,FLD-9273,22.0,High
+275,6.67,Budding,North Macedonia,FLD-8427,44.3,None
+40,7.39,Vegetative,Kenya,FLD-2962,61.1,None
+236,6.09,Budding,Chad,FLD-5936,82.7,Low
+177,8.14,Budding,Algeria,FLD-8396,29.4,Low
+293,4.72,Flowering,Peru,FLD-9903,47.0,High
+67,5.62,Seedling,Belarus,FLD-5815,20.5,Moderate
+433,5.79,Seedling,Greece,FLD-1353,72.2,None
+150,6.66,Mature,United States of America,FLD-6616,86.7,None
+6,5.05,Budding,Turkey,FLD-1098,73.0,Low
+335,5.13,Vegetative,Sudan,FLD-2691,11.4,None
+270,8.46,Mature,Estonia,FLD-7472,19.6,Moderate
+58,8.29,Budding,Cyprus,FLD-4873,15.6,High
+28,7.79,Budding,South Africa,FLD-6436,30.5,High
+374,8.29,Seedling,Nauru,FLD-8146,50.2,High
+382,4.52,Flowering,Dominica,FLD-4192,77.8,High
+82,7.71,Seedling,Togo,FLD-6825,47.6,High
+306,7.6,Seedling,Kuwait,FLD-4377,45.9,Moderate
+157,6.82,Vegetative,Guinea-Bissau,FLD-9559,22.6,Moderate
+198,5.87,Mature,Croatia,FLD-3180,25.9,Moderate
+249,5.79,Budding,Morocco,FLD-8177,35.4,High
+240,4.7,Budding,Swaziland,FLD-1988,93.6,Moderate
+160,6.91,Budding,Ghana,FLD-3469,88.9,Moderate
+142,8.02,Budding,Kenya,FLD-8208,68.4,High
+36,6.76,Mature,Equatorial Guinea,FLD-1165,92.1,None
+438,4.84,Mature,Korea,FLD-7784,77.3,Moderate
+372,6.68,Flowering,Swaziland,FLD-7191,93.8,High
+280,7.23,Seedling,Afghanistan,FLD-4122,40.9,High
+91,6.72,Budding,Niger,FLD-6112,3.7,None
+499,7.86,Vegetative,Lao People's Democratic Republic,FLD-5928,92.3,High
+327,5.59,Seedling,North Macedonia,FLD-3364,44.8,None
+27,5.35,Seedling,Wallis and Futuna,FLD-8916,23.7,Low
+89,6.2,Budding,Anguilla,FLD-5793,40.4,None
+25,8.22,Flowering,Belgium,FLD-3429,97.5,High
+362,5.61,Mature,Colombia,FLD-1312,34.0,Low
+18,5.1,Seedling,Greece,FLD-4347,42.7,Low
+349,6.6,Seedling,Indonesia,FLD-1095,55.4,Moderate
+314,5.44,Vegetative,Anguilla,FLD-7281,7.2,Low
+64,4.71,Vegetative,Armenia,FLD-9182,55.8,High
+487,8.44,Flowering,Norfolk Island,FLD-2333,39.5,Low
+445,4.61,Vegetative,Ecuador,FLD-7395,92.6,High
+199,8.37,Vegetative,Finland,FLD-6006,13.3,High
+428,8.0,Budding,Botswana,FLD-1501,19.3,Low
+242,7.21,Budding,Palau,FLD-9047,67.4,None
+481,6.09,Vegetative,Antarctica (the territory South of 60 deg S),FLD-4419,84.6,Low
+242,6.93,Flowering,Saint Kitts and Nevis,FLD-9742,3.1,High
+411,5.48,Budding,Guyana,FLD-4088,10.4,None
+347,8.09,Seedling,Cook Islands,FLD-2319,15.5,Moderate
+256,7.9,Budding,Thailand,FLD-8254,35.5,None
+450,6.01,Vegetative,Lesotho,FLD-5323,39.7,Low
+116,5.43,Mature,Andorra,FLD-7301,41.3,Low
+338,6.08,Flowering,Cameroon,FLD-1209,52.1,High
+158,5.73,Mature,Sao Tome and Principe,FLD-2624,92.7,None
+184,5.64,Mature,Albania,FLD-6234,26.6,None
+84,8.32,Mature,Andorra,FLD-2965,34.0,Moderate
+238,5.05,Seedling,China,FLD-9433,1.9,None
+321,7.54,Vegetative,Bahamas,FLD-7610,14.5,None
+395,4.72,Seedling,Sweden,FLD-6910,42.7,Low
+492,7.92,Vegetative,Taiwan,FLD-4497,15.9,Low
+450,6.69,Vegetative,Benin,FLD-2844,83.5,Low
+374,6.75,Vegetative,Bolivia,FLD-1856,3.0,None
+93,6.79,Budding,Norfolk Island,FLD-2046,73.2,Low
+107,7.87,Mature,Costa Rica,FLD-2893,11.2,High
+6,6.32,Budding,Marshall Islands,FLD-8413,82.1,Low
+288,5.13,Vegetative,Saint Kitts and Nevis,FLD-2334,49.6,Moderate
+489,6.61,Budding,Burundi,FLD-5837,5.0,Moderate
+72,7.63,Seedling,Liechtenstein,FLD-3835,76.2,High
+130,5.46,Budding,Austria,FLD-5804,98.0,Moderate
+21,4.74,Vegetative,Philippines,FLD-7412,76.5,High
+316,8.0,Vegetative,Venezuela,FLD-1153,83.3,Low
+180,7.34,Flowering,Kazakhstan,FLD-6606,32.5,None
+237,5.7,Flowering,Anguilla,FLD-3643,44.3,Moderate
+322,7.57,Mature,Saint Vincent and the Grenadines,FLD-6375,61.2,Moderate
+465,7.78,Vegetative,Sri Lanka,FLD-1037,99.1,High
+149,7.76,Mature,Gambia,FLD-1140,51.5,High
+109,5.62,Flowering,Djibouti,FLD-5060,49.0,High
+46,4.73,Vegetative,Gabon,FLD-9549,1.4,None
+407,5.98,Vegetative,Uruguay,FLD-4924,7.5,High
+143,6.14,Flowering,Fiji,FLD-9805,17.0,High
+216,5.02,Vegetative,Haiti,FLD-4425,17.0,None
+255,5.41,Seedling,Cuba,FLD-9398,7.7,High
+112,7.99,Flowering,Senegal,FLD-1364,76.3,Moderate
+195,8.23,Vegetative,French Southern Territories,FLD-5062,19.6,None
+221,6.36,Seedling,Syrian Arab Republic,FLD-2425,80.7,Moderate
+303,4.99,Vegetative,United States of America,FLD-7580,33.6,Low
+383,4.7,Flowering,Niue,FLD-9258,73.1,Moderate
+84,4.89,Vegetative,Marshall Islands,FLD-4416,59.8,None
+211,7.99,Mature,United Arab Emirates,FLD-7867,21.3,None
+149,5.19,Mature,India,FLD-8588,81.0,Moderate
+264,7.68,Seedling,Tonga,FLD-3678,57.9,Low
+350,6.83,Seedling,Venezuela,FLD-1353,51.2,None
+168,4.68,Seedling,Namibia,FLD-9522,9.9,High
+104,5.3,Vegetative,Equatorial Guinea,FLD-2861,11.6,High
+31,7.89,Flowering,Tonga,FLD-9334,18.4,Moderate
+275,5.99,Vegetative,France,FLD-3705,86.0,Low
+89,7.56,Mature,Guernsey,FLD-8077,93.6,Moderate
+238,7.69,Vegetative,Aruba,FLD-3133,64.6,Moderate
+481,8.37,Budding,Tunisia,FLD-3779,1.8,Moderate
+20,5.04,Mature,Armenia,FLD-5461,97.0,Low
+446,5.08,Seedling,Bulgaria,FLD-3694,24.7,Moderate
+232,4.74,Mature,Cote d'Ivoire,FLD-4020,74.7,Low
+157,7.48,Mature,Serbia,FLD-9097,74.1,Moderate
+282,7.85,Seedling,Equatorial Guinea,FLD-5342,95.7,None
+80,6.08,Vegetative,Algeria,FLD-5132,23.6,High
+160,7.76,Vegetative,Poland,FLD-2019,1.6,Low
+369,6.18,Vegetative,French Polynesia,FLD-6374,64.2,None
+358,6.02,Vegetative,Moldova,FLD-3888,60.8,Low
+81,5.92,Flowering,South Georgia and the South Sandwich Islands,FLD-4190,21.8,High
+425,5.14,Vegetative,Netherlands Antilles,FLD-2058,19.0,None
+9,4.75,Mature,Cambodia,FLD-7129,98.3,Moderate
+233,6.35,Seedling,Cayman Islands,FLD-1081,57.2,None
+206,6.24,Budding,South Georgia and the South Sandwich Islands,FLD-9581,83.6,None
+133,7.25,Vegetative,Saint Martin,FLD-4450,40.2,Moderate
+417,6.56,Budding,Saudi Arabia,FLD-9511,48.9,Low
+304,7.66,Flowering,Pakistan,FLD-8793,75.7,None
+37,8.28,Budding,Mexico,FLD-5734,40.7,High
+139,7.02,Flowering,Saint Kitts and Nevis,FLD-4861,42.9,None
+371,5.34,Vegetative,Costa Rica,FLD-7914,92.7,Moderate
+491,7.51,Flowering,Kazakhstan,FLD-6195,58.2,None
+291,7.11,Mature,Pitcairn Islands,FLD-9885,46.2,Moderate
+102,6.12,Vegetative,Gibraltar,FLD-2655,53.9,Moderate
+14,5.25,Budding,United States of America,FLD-9439,46.4,None
+147,7.23,Vegetative,Panama,FLD-9479,46.2,Moderate
+290,6.68,Budding,Dominica,FLD-7945,54.2,None
+254,7.23,Budding,Bolivia,FLD-3726,34.9,High
+43,5.83,Vegetative,Mayotte,FLD-7111,77.5,Moderate
+325,5.51,Seedling,Namibia,FLD-2451,46.0,None
+402,6.66,Seedling,Cape Verde,FLD-8771,9.3,High
+219,5.5,Vegetative,Germany,FLD-4575,90.0,High
+241,8.35,Vegetative,Kyrgyz Republic,FLD-9212,70.4,Low
+497,6.27,Flowering,Zimbabwe,FLD-5769,49.7,None
+331,6.7,Flowering,United States Virgin Islands,FLD-4473,66.2,Low
+32,5.86,Flowering,Cote d'Ivoire,FLD-7250,74.9,Moderate
+194,4.82,Budding,Sierra Leone,FLD-4856,34.5,Low
+425,7.75,Mature,Russian Federation,FLD-2002,85.0,Low
+336,7.91,Budding,Switzerland,FLD-5724,45.1,Low
+320,4.98,Flowering,Saudi Arabia,FLD-2909,78.3,High
+341,7.03,Flowering,Turkmenistan,FLD-8533,21.0,Low
+467,5.29,Budding,Saint Lucia,FLD-9211,43.1,Moderate
+337,7.31,Mature,Indonesia,FLD-4868,41.7,Moderate
+65,5.56,Vegetative,British Indian Ocean Territory (Chagos Archipelago),FLD-7157,65.4,None
+363,5.74,Vegetative,Falkland Islands (Malvinas),FLD-6621,14.2,Low
+300,4.99,Mature,Bahamas,FLD-9489,74.4,High
+228,4.85,Vegetative,Christmas Island,FLD-7118,92.1,Low
+313,6.82,Vegetative,Fiji,FLD-7054,37.8,None
+436,7.95,Mature,Zambia,FLD-2885,38.3,Moderate
+2,5.99,Seedling,Cambodia,FLD-3242,24.8,Low
+239,7.56,Mature,Bhutan,FLD-7761,60.0,Moderate
+218,7.45,Mature,Iraq,FLD-3607,29.6,Low
+263,6.77,Flowering,Bermuda,FLD-7544,30.1,None
+7,7.39,Flowering,United States Minor Outlying Islands,FLD-4399,77.2,Moderate
+44,7.46,Vegetative,Gibraltar,FLD-8402,93.6,None
+480,6.77,Seedling,China,FLD-1248,43.3,Low
+466,6.0,Seedling,Indonesia,FLD-3004,36.1,Low
+317,4.71,Seedling,Liberia,FLD-6018,45.5,None
+400,7.07,Flowering,Reunion,FLD-4881,2.4,None
+303,5.45,Budding,Libyan Arab Jamahiriya,FLD-3948,99.3,Moderate
+467,6.09,Mature,Micronesia,FLD-2422,66.1,High
+466,7.71,Budding,Kiribati,FLD-5908,3.3,None
+445,5.79,Budding,Rwanda,FLD-9164,97.1,None
+0,6.94,Seedling,Lao People's Democratic Republic,FLD-2046,95.2,Low
+190,5.78,Mature,United States Minor Outlying Islands,FLD-8409,44.2,Moderate
+332,4.91,Seedling,Liechtenstein,FLD-2683,50.1,High
+435,6.96,Vegetative,Saudi Arabia,FLD-9769,21.8,Low
+0,7.81,Seedling,Cuba,FLD-8762,36.4,None
+162,5.31,Mature,Chile,FLD-6158,48.4,Moderate
+96,6.35,Seedling,Maldives,FLD-6637,39.0,Low
+308,7.39,Flowering,Suriname,FLD-3143,3.9,Moderate
+344,7.5,Budding,Trinidad and Tobago,FLD-3923,93.6,High
+295,7.05,Budding,Serbia,FLD-6094,48.3,Moderate
+242,5.64,Mature,Paraguay,FLD-6008,70.5,Low
+312,5.32,Budding,Finland,FLD-2887,66.1,None
+319,6.39,Seedling,Guyana,FLD-5816,36.6,High
+470,6.19,Vegetative,Colombia,FLD-3906,35.1,High
+338,7.45,Mature,Netherlands,FLD-1622,36.0,None
+30,7.81,Vegetative,Ethiopia,FLD-9301,98.4,Moderate
+40,7.12,Mature,Mauritius,FLD-4348,73.3,None
+261,7.21,Flowering,Malawi,FLD-2073,65.7,None
+79,4.85,Mature,Oman,FLD-8098,7.3,Low
+148,5.51,Budding,Seychelles,FLD-2576,77.4,None
+201,7.23,Budding,Cuba,FLD-9988,66.3,Low
+390,6.7,Vegetative,Pakistan,FLD-2109,80.1,None
+300,5.18,Flowering,Dominica,FLD-6923,56.6,High
+125,6.08,Mature,Togo,FLD-1483,85.8,Moderate
+124,8.3,Mature,Antarctica (the territory South of 60 deg S),FLD-2798,1.1,None
+244,5.34,Mature,Switzerland,FLD-9807,72.7,High
+175,6.99,Budding,Puerto Rico,FLD-2226,11.7,Low
+363,6.0,Mature,Jordan,FLD-8889,99.7,Low
+233,6.91,Flowering,Norfolk Island,FLD-6593,66.1,Low
+408,4.65,Seedling,Uzbekistan,FLD-1240,50.4,None
+159,5.52,Budding,Korea,FLD-7214,70.7,None
+376,5.8,Flowering,Netherlands Antilles,FLD-2027,28.4,High
+479,4.68,Vegetative,Thailand,FLD-6114,52.3,Low
+344,8.46,Seedling,Faroe Islands,FLD-5571,64.5,None
+120,6.17,Budding,Australia,FLD-9915,84.1,Low
+492,5.55,Mature,Togo,FLD-6617,34.6,High
+373,5.31,Mature,Norfolk Island,FLD-3841,6.0,Low
+424,6.97,Vegetative,Iraq,FLD-8277,41.3,High
+455,5.93,Budding,India,FLD-6162,83.8,Low
+153,5.37,Seedling,Mali,FLD-6264,33.5,Moderate
+479,6.51,Budding,Turks and Caicos Islands,FLD-3785,32.0,Moderate
+162,7.58,Seedling,Comoros,FLD-7273,28.7,None
+457,4.97,Mature,Lebanon,FLD-6957,37.6,High
+409,7.0,Vegetative,Spain,FLD-4538,64.0,High
+273,6.17,Mature,Honduras,FLD-2405,35.6,None
+141,8.46,Vegetative,Bhutan,FLD-1869,7.8,Low
+207,5.34,Flowering,Georgia,FLD-1363,50.6,Low
+411,5.93,Mature,Benin,FLD-3931,92.2,Moderate
+213,4.64,Mature,Gambia,FLD-2800,97.8,None
+269,7.84,Seedling,Guinea-Bissau,FLD-7725,12.0,Low
+64,6.58,Budding,Mayotte,FLD-2349,30.6,High
+162,5.87,Budding,Paraguay,FLD-2246,59.1,None
+285,8.48,Vegetative,Benin,FLD-5238,34.5,Low
+353,7.85,Budding,Christmas Island,FLD-8189,27.3,Moderate
+34,8.25,Mature,Haiti,FLD-1545,55.9,Moderate
+427,4.61,Vegetative,Estonia,FLD-1692,4.9,Low
+461,6.3,Seedling,Iceland,FLD-9994,6.8,Low
+368,6.77,Mature,Saint Barthelemy,FLD-8713,14.3,None
+53,5.98,Budding,Maldives,FLD-4890,63.4,High
+474,5.35,Seedling,Congo,FLD-2605,18.0,High
+253,4.76,Flowering,Chad,FLD-8847,29.3,None
+32,6.86,Seedling,Namibia,FLD-2999,62.8,Moderate
+433,6.07,Budding,El Salvador,FLD-7964,18.8,Moderate
+281,6.74,Budding,Vanuatu,FLD-3809,27.1,High
+175,6.86,Flowering,Ireland,FLD-1398,89.4,Moderate
+413,6.14,Budding,Andorra,FLD-5746,87.9,Low
+214,4.8,Vegetative,Romania,FLD-8151,63.7,Moderate
+200,5.52,Flowering,Luxembourg,FLD-6319,40.1,Low
+374,6.39,Seedling,Central African Republic,FLD-4045,27.7,High
+480,5.46,Flowering,Switzerland,FLD-6143,51.4,High
+335,5.4,Seedling,Botswana,FLD-8705,42.9,Low
+240,6.77,Mature,Kuwait,FLD-7879,29.7,High
+299,6.35,Flowering,Palau,FLD-2053,35.2,Moderate
+290,4.83,Budding,Tajikistan,FLD-2634,82.5,Moderate
+286,7.14,Vegetative,Tokelau,FLD-3919,13.8,High
+50,6.9,Flowering,Zimbabwe,FLD-1579,37.3,None
+259,8.45,Mature,Northern Mariana Islands,FLD-8388,58.8,Moderate
+51,4.84,Vegetative,Cayman Islands,FLD-4362,34.4,Moderate
+53,6.28,Seedling,Lao People's Democratic Republic,FLD-6300,30.4,High
+199,4.64,Budding,Georgia,FLD-6498,99.0,None
+455,4.99,Flowering,Central African Republic,FLD-4320,59.5,None
+294,6.89,Flowering,Gabon,FLD-6040,4.7,High
+264,4.51,Vegetative,Italy,FLD-9244,53.2,Low
+194,5.85,Flowering,Turkmenistan,FLD-5251,49.2,None
+25,5.63,Mature,Ukraine,FLD-8876,81.4,Low
+449,8.28,Seedling,Ecuador,FLD-8936,93.0,High
+316,6.76,Vegetative,Turkey,FLD-6780,2.0,Low
+352,8.17,Vegetative,Romania,FLD-6571,55.5,High
+498,6.05,Budding,American Samoa,FLD-9748,13.1,Moderate
+404,6.92,Flowering,British Virgin Islands,FLD-1417,22.6,None
+315,6.19,Flowering,Burundi,FLD-9525,97.8,Low
+338,5.35,Mature,Vietnam,FLD-4439,26.6,Low
+281,8.23,Vegetative,Lebanon,FLD-4755,61.3,High
+20,6.81,Vegetative,Iceland,FLD-2435,61.5,Moderate
+458,7.17,Seedling,Ireland,FLD-8601,16.9,None
+152,7.7,Vegetative,Chad,FLD-2506,58.2,High
+304,5.57,Flowering,Falkland Islands (Malvinas),FLD-1503,63.1,Moderate
+425,8.17,Seedling,Bermuda,FLD-5510,41.1,Moderate
+299,6.63,Seedling,Faroe Islands,FLD-4511,14.5,Moderate
+288,6.95,Budding,Malta,FLD-7452,26.8,None
+400,4.61,Budding,Burkina Faso,FLD-9667,24.2,Moderate
+405,7.99,Mature,Myanmar,FLD-4537,30.7,Moderate
+322,6.61,Seedling,Taiwan,FLD-4481,44.1,None
+37,6.09,Flowering,North Macedonia,FLD-3804,2.0,Moderate
+128,7.88,Flowering,Swaziland,FLD-6042,87.8,Low
+221,4.9,Vegetative,Norfolk Island,FLD-1519,34.8,Low
+59,4.65,Budding,Portugal,FLD-1097,96.6,None
+454,6.28,Seedling,Sierra Leone,FLD-7635,81.2,High
+344,5.43,Mature,Christmas Island,FLD-5048,31.0,High
+86,8.06,Flowering,Tuvalu,FLD-7610,80.9,Moderate
+468,4.79,Mature,Monaco,FLD-9629,17.9,High
+268,7.79,Seedling,Norway,FLD-2580,80.8,Moderate
+425,5.92,Flowering,Dominica,FLD-6652,56.0,None
+42,6.67,Flowering,North Macedonia,FLD-4292,88.9,Moderate
+497,7.86,Vegetative,Tajikistan,FLD-4909,76.2,None
+352,7.43,Budding,Georgia,FLD-1887,39.1,High
+143,4.63,Seedling,Guam,FLD-4280,70.2,None
+362,8.13,Flowering,Bhutan,FLD-8364,5.8,None
+277,5.29,Seedling,Panama,FLD-5070,36.7,High
+270,5.9,Seedling,Suriname,FLD-8324,33.3,Low
+422,6.14,Seedling,Belgium,FLD-5796,20.2,High
+14,8.35,Mature,Kenya,FLD-6127,51.7,High
+341,6.48,Seedling,Montserrat,FLD-3277,15.8,Moderate
+251,5.34,Vegetative,Syrian Arab Republic,FLD-9551,28.0,Low
+105,5.98,Mature,Antigua and Barbuda,FLD-4594,97.1,Low
+186,7.95,Mature,Anguilla,FLD-8662,69.2,Low
+366,5.26,Flowering,Zimbabwe,FLD-2407,57.1,High
+382,7.62,Flowering,Korea,FLD-3922,27.2,None
+404,7.58,Budding,Brunei Darussalam,FLD-9384,83.1,None
+147,5.61,Budding,Croatia,FLD-7183,73.4,High
+229,4.94,Mature,Kenya,FLD-3641,23.4,None
+78,8.0,Flowering,Botswana,FLD-6123,77.0,High
+174,6.68,Mature,Jordan,FLD-6683,33.7,None
+136,6.28,Flowering,Cambodia,FLD-7744,58.0,Moderate
+273,5.86,Mature,Chad,FLD-1550,95.1,None
+374,6.9,Mature,Dominica,FLD-8279,7.5,Moderate
+34,6.11,Flowering,Wallis and Futuna,FLD-3134,80.8,High
+375,5.24,Seedling,Cape Verde,FLD-1864,73.2,None
+16,5.35,Vegetative,South Africa,FLD-8511,2.4,Moderate
+275,6.14,Flowering,Christmas Island,FLD-5974,86.9,None
+62,6.39,Vegetative,Bhutan,FLD-9216,54.9,Moderate
+347,7.49,Seedling,Burkina Faso,FLD-5032,8.7,High
+152,6.12,Vegetative,Papua New Guinea,FLD-7053,29.5,None
+257,5.46,Budding,Western Sahara,FLD-3932,50.9,Moderate
+153,8.49,Flowering,Iraq,FLD-3541,25.2,Low
+298,5.15,Flowering,Denmark,FLD-5703,45.5,None
+340,7.85,Budding,Slovakia (Slovak Republic),FLD-9561,27.3,High
+66,7.75,Vegetative,Peru,FLD-5552,12.3,Moderate
+256,7.24,Seedling,Dominica,FLD-4823,18.8,Low
+215,5.79,Seedling,China,FLD-9399,4.3,None
+139,7.06,Mature,Faroe Islands,FLD-3045,67.3,Low
+140,7.4,Flowering,Ethiopia,FLD-3643,73.9,Moderate
+470,6.12,Seedling,New Caledonia,FLD-3024,71.1,Low
+301,6.04,Budding,Hungary,FLD-1849,33.4,High
+265,7.08,Seedling,Djibouti,FLD-9823,9.5,None
+112,5.6,Vegetative,Sudan,FLD-2716,1.5,High
+26,4.55,Flowering,Cape Verde,FLD-8070,46.7,Moderate
+19,7.62,Mature,Ireland,FLD-8913,96.5,Moderate
+471,7.55,Flowering,Grenada,FLD-7581,82.9,None
+7,8.36,Seedling,Zambia,FLD-1169,63.9,None
+56,7.59,Vegetative,Gibraltar,FLD-3599,3.1,High
+364,8.24,Flowering,Qatar,FLD-4555,17.3,Moderate
+167,4.68,Flowering,Venezuela,FLD-4286,50.8,None
+50,6.1,Seedling,Thailand,FLD-7141,9.2,Moderate
+336,5.15,Vegetative,Ireland,FLD-1943,53.8,Low
+57,6.64,Seedling,Bulgaria,FLD-7692,71.0,None
+245,5.78,Flowering,Heard Island and McDonald Islands,FLD-8290,85.9,High
+230,6.35,Vegetative,Kyrgyz Republic,FLD-3760,92.4,Moderate
+281,4.74,Mature,United States Minor Outlying Islands,FLD-5406,51.6,Moderate
+174,4.59,Budding,Argentina,FLD-1671,83.0,Moderate
+302,5.78,Mature,Turkey,FLD-4474,79.1,None
+490,4.95,Vegetative,Nauru,FLD-1276,8.6,Moderate
+37,6.13,Flowering,Poland,FLD-5567,83.4,None
+177,6.4,Seedling,Mauritania,FLD-4392,50.6,Low
+142,6.33,Mature,Korea,FLD-7688,21.2,High
+290,5.27,Budding,New Caledonia,FLD-8013,20.9,Low
+278,7.57,Vegetative,French Southern Territories,FLD-9575,12.9,Moderate
+202,5.08,Vegetative,Vietnam,FLD-7205,40.3,High
+433,8.14,Flowering,Mayotte,FLD-2045,35.5,High
+97,5.2,Vegetative,Rwanda,FLD-7609,26.7,Moderate
+182,8.29,Vegetative,Taiwan,FLD-3635,72.6,None
+5,4.76,Vegetative,Bahamas,FLD-7590,27.0,High
+421,5.46,Flowering,Cameroon,FLD-4949,28.3,Moderate
+492,4.87,Flowering,Northern Mariana Islands,FLD-8889,43.9,Low
+449,6.3,Vegetative,Saint Vincent and the Grenadines,FLD-3751,87.7,High
+149,7.88,Seedling,Aruba,FLD-7195,40.7,Moderate
+38,8.42,Flowering,Gambia,FLD-7993,51.1,Low
+151,7.7,Budding,Eritrea,FLD-6209,7.9,High
+175,8.24,Flowering,San Marino,FLD-4344,38.1,Moderate
+231,5.45,Flowering,Dominican Republic,FLD-4090,96.9,Moderate
+140,5.02,Budding,Oman,FLD-9904,4.8,Moderate
+218,8.17,Seedling,Zambia,FLD-8532,7.7,Low
+295,8.5,Budding,Aruba,FLD-2239,53.5,Moderate
+343,4.87,Budding,Estonia,FLD-5926,66.6,High
+147,5.3,Flowering,Canada,FLD-2276,14.7,Low
+254,7.75,Seedling,Seychelles,FLD-9933,18.7,High
+222,5.78,Mature,Jamaica,FLD-8452,69.3,High
+325,5.8,Budding,Peru,FLD-7188,30.2,None
+162,6.8,Mature,Saint Martin,FLD-8493,87.5,Moderate
+79,6.44,Flowering,Paraguay,FLD-9674,34.8,Moderate
+330,6.45,Budding,Guinea-Bissau,FLD-8094,90.0,None
+262,7.44,Flowering,Netherlands,FLD-5673,87.8,Low
+338,4.52,Vegetative,Turkmenistan,FLD-9677,50.3,Moderate
+248,5.45,Budding,Papua New Guinea,FLD-1397,65.0,Low
+372,7.49,Mature,Serbia,FLD-7488,33.0,None
+423,7.87,Flowering,Lithuania,FLD-8367,75.2,Low
+166,7.84,Flowering,Tuvalu,FLD-2357,85.7,Moderate
+431,6.85,Mature,Netherlands,FLD-2814,50.2,None
+414,6.55,Vegetative,Burundi,FLD-7864,86.2,High
+99,8.16,Mature,Andorra,FLD-3465,66.6,High
+66,5.83,Budding,Portugal,FLD-5191,86.9,None
+413,5.55,Seedling,Equatorial Guinea,FLD-8622,9.6,Moderate
+271,6.03,Mature,Turkmenistan,FLD-7754,38.0,Moderate
+203,7.61,Seedling,Ghana,FLD-5221,19.3,Low
+350,7.55,Budding,Macao,FLD-7543,0.8,Low
+77,7.06,Seedling,French Guiana,FLD-6894,88.0,High
+174,4.89,Vegetative,New Caledonia,FLD-1611,9.8,Moderate
+243,5.56,Mature,New Zealand,FLD-2628,29.4,None
+358,4.65,Flowering,Turks and Caicos Islands,FLD-9714,49.6,High
+137,5.72,Budding,Gambia,FLD-2245,11.7,High
+408,6.57,Budding,Jersey,FLD-4420,99.1,High
+391,4.59,Vegetative,Palau,FLD-5096,69.7,Low
+155,4.92,Vegetative,Thailand,FLD-9746,48.4,Moderate
+110,7.98,Seedling,Belize,FLD-8043,15.4,None
+290,5.0,Seedling,New Caledonia,FLD-8606,3.2,Low
+198,8.37,Flowering,Bouvet Island (Bouvetoya),FLD-2958,85.7,High
+242,5.09,Flowering,Belize,FLD-9783,52.8,None
+20,7.95,Mature,El Salvador,FLD-7866,10.9,High
+382,6.39,Flowering,Cape Verde,FLD-6672,19.0,Low
+127,4.9,Flowering,New Caledonia,FLD-1665,12.0,None
+19,7.7,Budding,Madagascar,FLD-1169,61.9,High
+308,8.04,Mature,Portugal,FLD-5998,19.5,None
+63,7.9,Mature,Cape Verde,FLD-9241,42.4,None
+391,8.33,Budding,Tanzania,FLD-7098,44.2,High
+309,4.54,Vegetative,Panama,FLD-3708,51.9,High
+392,5.75,Vegetative,Burkina Faso,FLD-1019,94.1,Moderate
+177,7.68,Budding,Finland,FLD-4210,65.6,Low
+60,7.4,Budding,Switzerland,FLD-4632,72.1,Moderate
+98,5.36,Seedling,Jordan,FLD-5725,19.6,None
+112,7.59,Vegetative,Iraq,FLD-2574,12.1,Moderate
+195,5.75,Vegetative,Nigeria,FLD-7488,25.8,None
+398,5.02,Flowering,Indonesia,FLD-6630,57.5,High
+60,6.96,Flowering,Seychelles,FLD-4292,55.4,Low
+325,4.89,Mature,Sri Lanka,FLD-6391,14.5,Low
+167,4.84,Mature,Jamaica,FLD-3582,89.2,None
+227,7.47,Mature,Mayotte,FLD-9961,20.1,Moderate
+311,6.55,Flowering,Netherlands,FLD-4909,28.3,Low
+497,5.6,Seedling,United Kingdom,FLD-9713,46.2,None
+111,4.53,Budding,Belgium,FLD-2091,20.8,Low
+139,6.03,Budding,Jersey,FLD-4901,86.5,High
+108,7.89,Flowering,Ukraine,FLD-1519,58.5,Low
+239,5.58,Mature,Holy See (Vatican City State),FLD-8104,34.7,Moderate
+472,6.74,Seedling,Iran,FLD-5358,98.2,None
+424,4.76,Mature,French Southern Territories,FLD-9935,77.8,None
+279,8.32,Seedling,Philippines,FLD-9104,45.5,Low
+194,5.26,Vegetative,Uruguay,FLD-6589,75.3,Moderate
+178,6.12,Budding,Albania,FLD-9102,30.1,High
+239,7.72,Budding,Gibraltar,FLD-2396,28.5,High
+357,6.27,Vegetative,Bhutan,FLD-6781,2.5,None
+474,6.01,Budding,Switzerland,FLD-1932,68.3,Moderate
+31,6.14,Seedling,Uruguay,FLD-3835,43.1,High
+259,6.12,Vegetative,Czech Republic,FLD-6763,52.5,Moderate
+342,7.96,Budding,Slovenia,FLD-8444,50.8,None
+62,7.2,Vegetative,Cook Islands,FLD-7819,12.8,None
+226,5.37,Budding,Venezuela,FLD-2370,2.3,High
+411,7.27,Vegetative,Paraguay,FLD-3738,61.0,Moderate
+89,5.1,Seedling,Seychelles,FLD-8900,2.3,Low
+12,7.14,Vegetative,Ecuador,FLD-4425,81.3,High
+10,8.16,Budding,Vanuatu,FLD-7301,45.4,Moderate
+241,8.11,Budding,Burundi,FLD-8249,37.3,Low
+280,7.32,Vegetative,Maldives,FLD-1267,27.3,None
+235,6.33,Flowering,Holy See (Vatican City State),FLD-9526,81.9,None
+226,7.17,Mature,Puerto Rico,FLD-8536,26.5,Low
+202,7.26,Vegetative,Bosnia and Herzegovina,FLD-8099,57.0,None
+126,5.14,Flowering,Kuwait,FLD-9874,71.7,Moderate
+83,6.92,Mature,Mongolia,FLD-8436,36.0,None
+322,8.24,Mature,Solomon Islands,FLD-7414,65.2,None
+401,7.45,Seedling,Comoros,FLD-6305,2.3,Moderate
+348,4.61,Flowering,Malawi,FLD-3186,32.6,None
+36,5.43,Mature,Slovenia,FLD-4390,27.1,Low
+110,6.09,Mature,Barbados,FLD-3044,73.8,Moderate
+438,6.8,Flowering,Myanmar,FLD-8245,97.9,Low
+339,6.02,Vegetative,Bermuda,FLD-9211,16.5,None
+318,4.89,Budding,Brunei Darussalam,FLD-7599,98.3,None
+429,7.29,Seedling,Guatemala,FLD-5951,71.7,High
+46,7.06,Seedling,South Africa,FLD-2836,98.2,Low
+339,8.06,Seedling,Togo,FLD-7625,99.5,None
+438,7.48,Budding,Oman,FLD-9614,54.1,Low
+246,5.04,Vegetative,Kenya,FLD-4948,26.7,Moderate
+349,5.71,Seedling,Denmark,FLD-2512,59.1,Moderate
+259,6.7,Mature,Sweden,FLD-3683,84.0,High
+423,7.85,Flowering,Belgium,FLD-6065,49.1,High
+373,4.97,Budding,Argentina,FLD-5350,81.5,High
+115,5.76,Vegetative,Sudan,FLD-5728,95.4,None
+205,7.34,Seedling,Ecuador,FLD-6692,30.9,Moderate
+353,6.29,Budding,Vietnam,FLD-8713,81.1,None
+86,7.27,Budding,Senegal,FLD-6363,91.5,Moderate
+307,4.6,Mature,Samoa,FLD-6038,77.5,Moderate
+15,5.66,Flowering,Azerbaijan,FLD-8281,71.4,None
+395,5.13,Mature,Turkey,FLD-1826,82.3,Moderate
+431,8.07,Vegetative,Mayotte,FLD-5260,35.7,Moderate
+492,7.01,Budding,Armenia,FLD-2362,72.1,Low
+242,8.2,Seedling,Montenegro,FLD-5222,27.3,Moderate
+372,6.21,Vegetative,Saint Pierre and Miquelon,FLD-7422,32.2,High
+214,6.54,Mature,Mozambique,FLD-6588,42.5,High
+151,8.26,Budding,Saint Pierre and Miquelon,FLD-3595,32.1,Low
+378,5.24,Budding,Lebanon,FLD-7919,23.4,Low
+272,5.32,Seedling,Montserrat,FLD-7115,10.1,Low
+23,4.56,Budding,Guadeloupe,FLD-4676,39.5,Low
+130,4.54,Vegetative,Papua New Guinea,FLD-3531,25.3,Moderate
+243,5.05,Mature,Iran,FLD-1745,83.3,Low
+255,5.56,Budding,Algeria,FLD-5963,72.4,High
+165,4.7,Seedling,New Caledonia,FLD-9989,30.4,Low
+108,7.29,Mature,Cayman Islands,FLD-4900,1.9,High
+288,5.37,Budding,Ecuador,FLD-6379,63.3,None
+19,7.49,Budding,Kyrgyz Republic,FLD-9837,80.8,High
+497,8.05,Seedling,Oman,FLD-8350,11.1,None
+94,4.74,Budding,French Guiana,FLD-5770,93.7,Moderate
+259,5.32,Budding,Australia,FLD-6598,36.2,Low
+402,5.64,Mature,Ireland,FLD-8267,54.8,Low
+173,7.78,Flowering,Guinea-Bissau,FLD-9561,88.7,High
+276,6.91,Mature,Australia,FLD-1966,93.8,Low
+120,5.85,Seedling,Belarus,FLD-3949,9.4,Low
+208,5.31,Mature,Mayotte,FLD-3692,28.3,Moderate
+298,6.66,Seedling,Madagascar,FLD-3702,78.0,Low
+346,5.18,Budding,Luxembourg,FLD-2150,46.5,Moderate
+486,8.12,Mature,Denmark,FLD-8572,36.8,High
+365,5.22,Vegetative,British Virgin Islands,FLD-7678,87.1,High
+151,4.91,Seedling,Kazakhstan,FLD-4997,90.2,High
+198,6.31,Seedling,Hong Kong,FLD-1402,26.3,Moderate
+206,5.55,Vegetative,Ireland,FLD-4212,87.6,Low
+478,6.42,Seedling,Albania,FLD-6966,72.8,None
+163,8.37,Mature,Ukraine,FLD-7695,44.7,Low
+165,5.48,Vegetative,Cayman Islands,FLD-5091,94.6,Moderate
+288,4.54,Seedling,Zambia,FLD-7684,74.3,Moderate
+197,7.55,Vegetative,Cote d'Ivoire,FLD-9652,4.4,Moderate
+226,7.33,Mature,Anguilla,FLD-2720,19.7,High
+277,6.46,Vegetative,Netherlands Antilles,FLD-2852,70.6,None
+124,7.48,Mature,Trinidad and Tobago,FLD-5917,3.1,None
+384,6.18,Mature,United Arab Emirates,FLD-1037,4.4,High
+206,6.47,Seedling,Turkmenistan,FLD-7204,80.2,None
+286,4.92,Mature,Senegal,FLD-3857,28.0,High
+189,6.2,Seedling,Gibraltar,FLD-9781,22.4,Low
+110,7.52,Vegetative,Papua New Guinea,FLD-7636,5.8,High
+94,8.5,Budding,Bosnia and Herzegovina,FLD-5372,20.4,High
+64,5.13,Seedling,Trinidad and Tobago,FLD-6554,90.6,High
+108,7.17,Seedling,Svalbard & Jan Mayen Islands,FLD-8103,6.3,Moderate
+203,5.49,Seedling,Peru,FLD-9021,38.1,Moderate
+429,8.26,Seedling,Italy,FLD-2939,85.1,High
+233,7.22,Mature,Gabon,FLD-8625,46.1,High
+121,6.77,Mature,Sweden,FLD-1490,30.3,Moderate
+317,8.02,Flowering,Greenland,FLD-4079,7.2,Moderate
+289,5.11,Budding,Northern Mariana Islands,FLD-8415,85.1,High
+174,5.12,Vegetative,Uruguay,FLD-3912,40.5,High
+95,6.29,Mature,Korea,FLD-3777,98.3,Low
+425,7.02,Seedling,Bermuda,FLD-8968,63.2,High
+10,6.17,Budding,Bouvet Island (Bouvetoya),FLD-6829,2.2,Low
+345,5.67,Vegetative,Burkina Faso,FLD-6214,17.3,Moderate
+290,6.02,Budding,Dominican Republic,FLD-8131,35.0,High
+129,8.44,Vegetative,Niue,FLD-6233,58.4,Low
+486,7.8,Budding,Jamaica,FLD-3923,14.8,None
+91,5.4,Vegetative,Guyana,FLD-1091,70.5,Moderate
+383,6.07,Seedling,Bahamas,FLD-2192,11.6,High
+64,4.87,Flowering,British Virgin Islands,FLD-5261,28.7,High
+368,5.5,Flowering,Qatar,FLD-2660,75.8,Moderate
+216,4.57,Vegetative,Samoa,FLD-5296,35.2,Moderate
+116,8.32,Mature,Somalia,FLD-7274,85.0,High
+205,7.4,Vegetative,Cayman Islands,FLD-8039,55.1,Low
+86,6.1,Seedling,Malaysia,FLD-3386,98.4,High
+253,5.17,Seedling,Nauru,FLD-5553,28.7,Low
+85,4.74,Mature,Western Sahara,FLD-3739,66.3,Moderate
+120,6.94,Seedling,Belarus,FLD-4942,55.9,None
+398,5.81,Vegetative,Mongolia,FLD-7028,71.1,Low
+257,4.55,Vegetative,Albania,FLD-9382,87.9,High
+64,8.13,Budding,Samoa,FLD-6995,82.8,High
+428,5.21,Vegetative,Bulgaria,FLD-9101,93.9,High
+186,4.92,Mature,Switzerland,FLD-3615,85.1,None
+227,5.81,Mature,Benin,FLD-8223,34.4,High
+245,7.62,Budding,Lesotho,FLD-7748,69.8,None
+89,6.83,Seedling,Micronesia,FLD-7222,17.9,High
+251,5.33,Vegetative,Angola,FLD-7875,79.5,None
+170,6.67,Seedling,Vietnam,FLD-3093,95.6,None
+494,6.52,Flowering,Cambodia,FLD-3612,52.9,High
+496,6.65,Vegetative,Israel,FLD-9314,15.1,None
+492,6.82,Vegetative,Guyana,FLD-4690,6.8,None
+330,7.03,Mature,Palau,FLD-8980,13.8,Low
+225,7.55,Budding,United States Minor Outlying Islands,FLD-2070,30.5,Low
+390,6.22,Vegetative,Egypt,FLD-3821,24.5,None
+276,6.33,Mature,Italy,FLD-1324,92.7,Moderate
+416,5.92,Flowering,Lao People's Democratic Republic,FLD-6976,86.6,Low
+421,8.11,Budding,Micronesia,FLD-7113,7.8,None
+72,5.17,Seedling,Gambia,FLD-3121,61.6,Low
+66,8.47,Budding,Moldova,FLD-7006,99.6,Low
+359,7.69,Vegetative,Switzerland,FLD-4968,70.4,None
+283,8.38,Budding,Serbia,FLD-3746,51.0,Moderate
+383,4.81,Seedling,Costa Rica,FLD-3010,49.1,Moderate
+187,7.3,Vegetative,Kyrgyz Republic,FLD-6331,18.8,None
+373,6.48,Flowering,Kazakhstan,FLD-4604,41.0,None
+48,8.25,Budding,Bahrain,FLD-6863,57.7,Low
+329,4.82,Mature,Mali,FLD-8377,24.4,Moderate
+173,7.15,Mature,Dominica,FLD-3683,89.6,High
+154,8.39,Vegetative,Chile,FLD-8661,57.1,Low
+497,4.98,Budding,Suriname,FLD-9183,37.6,High
+347,4.51,Vegetative,Estonia,FLD-8020,3.6,High
+445,8.22,Seedling,Mongolia,FLD-5180,36.1,None
+181,6.76,Mature,Chad,FLD-6233,87.2,Low
+488,6.1,Budding,Kazakhstan,FLD-6106,70.7,None
+16,6.24,Seedling,French Guiana,FLD-8350,35.0,High
+225,5.94,Budding,Saudi Arabia,FLD-5465,86.1,Moderate
+458,7.51,Budding,Senegal,FLD-4648,54.4,Moderate
+210,5.4,Mature,Tajikistan,FLD-4583,36.2,Low
+97,5.49,Budding,Uganda,FLD-3242,70.8,Low
+480,5.36,Budding,Malawi,FLD-8106,57.7,High
+74,5.36,Vegetative,United Arab Emirates,FLD-7816,74.5,Low
+114,8.49,Flowering,North Macedonia,FLD-7663,16.8,None
+438,7.37,Flowering,Portugal,FLD-6524,56.2,Moderate
+384,4.7,Vegetative,Isle of Man,FLD-1855,65.0,High
+99,5.9,Vegetative,Guernsey,FLD-6478,59.5,High
+293,6.09,Mature,Algeria,FLD-5343,16.2,High
+117,7.38,Flowering,Sri Lanka,FLD-8012,94.0,None
+256,5.41,Mature,Libyan Arab Jamahiriya,FLD-7467,50.1,None
+160,6.59,Mature,Greece,FLD-7935,1.8,None
+114,6.03,Mature,Papua New Guinea,FLD-6192,90.1,High
+32,4.8,Budding,Singapore,FLD-2386,0.4,Moderate
+476,6.11,Vegetative,Panama,FLD-2419,30.6,None
+438,8.14,Seedling,Holy See (Vatican City State),FLD-9464,56.4,Moderate
+446,6.25,Vegetative,United Kingdom,FLD-4589,2.2,Moderate
+163,5.81,Budding,Tunisia,FLD-3080,14.9,High
+319,4.71,Mature,Russian Federation,FLD-4983,80.7,None
+118,6.69,Seedling,Belarus,FLD-2639,29.1,High
+304,5.09,Vegetative,Belgium,FLD-9528,10.8,None
+410,6.1,Seedling,Vanuatu,FLD-1827,28.0,Moderate
+254,5.84,Budding,Brunei Darussalam,FLD-5353,64.9,Moderate
+227,5.66,Flowering,Romania,FLD-5519,41.0,Low
+392,5.71,Mature,Denmark,FLD-3136,45.6,Moderate
+415,5.71,Mature,South Georgia and the South Sandwich Islands,FLD-8276,58.3,High
+324,6.48,Vegetative,Tonga,FLD-9305,62.9,Moderate
+396,5.72,Flowering,Peru,FLD-7266,73.9,Moderate
+358,4.88,Vegetative,United States of America,FLD-9527,38.3,Moderate
+233,8.47,Seedling,Grenada,FLD-3194,85.1,None
+375,6.68,Seedling,New Zealand,FLD-2982,5.4,Low
+230,8.16,Mature,Finland,FLD-3639,35.5,None
+294,5.08,Mature,Northern Mariana Islands,FLD-9152,25.5,Moderate
+124,7.32,Flowering,Gabon,FLD-7327,72.9,Moderate
+295,8.11,Budding,Bahrain,FLD-4921,93.7,High
+352,7.59,Seedling,Kazakhstan,FLD-6036,23.2,High
+180,7.47,Budding,Brazil,FLD-2719,95.2,None
+53,6.26,Mature,Turks and Caicos Islands,FLD-6662,63.2,Moderate
+420,5.17,Vegetative,Macao,FLD-5900,98.5,Low
+457,5.05,Vegetative,Tajikistan,FLD-2514,37.6,High
+7,5.61,Vegetative,Liechtenstein,FLD-2514,96.9,None
+264,5.4,Mature,Paraguay,FLD-5201,16.9,None
+61,6.51,Mature,Anguilla,FLD-2550,21.4,Low
+201,6.79,Flowering,Iraq,FLD-1935,76.1,High
+285,6.79,Mature,Croatia,FLD-1003,50.3,None
+186,6.43,Budding,Guinea-Bissau,FLD-9382,84.7,None
+128,5.08,Seedling,Grenada,FLD-4201,58.7,High
+99,6.93,Mature,Niue,FLD-1814,62.4,High
+277,7.72,Seedling,Algeria,FLD-4093,82.9,Moderate
+9,7.6,Flowering,Czech Republic,FLD-7820,15.9,High
+439,5.44,Budding,Uzbekistan,FLD-6058,80.6,High
+253,6.25,Flowering,Uganda,FLD-9953,52.4,Low
+259,7.86,Budding,Netherlands Antilles,FLD-5754,66.3,Low
+402,5.64,Vegetative,Latvia,FLD-9365,29.0,Moderate
+447,8.26,Flowering,Hungary,FLD-8004,97.4,Low
+396,7.54,Vegetative,India,FLD-2459,92.9,Moderate
+219,8.22,Mature,Iceland,FLD-1908,43.9,Low
+20,7.59,Flowering,Mayotte,FLD-8951,22.3,Low
+75,4.55,Budding,Antigua and Barbuda,FLD-3086,8.9,Low
+211,6.52,Vegetative,India,FLD-3351,68.6,Low
+119,6.8,Vegetative,Spain,FLD-4735,67.6,Moderate
+106,6.42,Mature,Portugal,FLD-9525,21.5,Moderate
+204,7.66,Seedling,Saudi Arabia,FLD-1719,53.8,Moderate
+455,8.01,Flowering,Guam,FLD-9676,72.9,None
+249,8.46,Budding,Djibouti,FLD-7577,81.7,High
+471,8.2,Budding,New Zealand,FLD-8087,85.9,High
+301,5.08,Flowering,Samoa,FLD-6959,92.2,Low
+262,8.19,Mature,Mauritius,FLD-2378,14.1,None
+358,5.39,Budding,Cayman Islands,FLD-7899,92.5,Low
+156,5.07,Mature,Tokelau,FLD-7996,77.5,High
+38,7.38,Budding,Jordan,FLD-1927,38.8,None
+225,4.68,Vegetative,Lao People's Democratic Republic,FLD-3352,82.6,Moderate
+325,6.06,Seedling,Cuba,FLD-4689,29.4,High
+51,6.48,Budding,Monaco,FLD-3723,12.5,High
+193,5.94,Mature,Saint Barthelemy,FLD-2442,76.9,High
+104,6.82,Budding,Philippines,FLD-9323,59.1,Low
+217,4.62,Budding,French Polynesia,FLD-3585,57.2,Moderate
+52,7.08,Flowering,Tokelau,FLD-7223,29.3,None
+471,6.45,Vegetative,Haiti,FLD-4360,47.0,None
+114,4.83,Mature,Anguilla,FLD-9392,65.7,High
+58,6.48,Seedling,Romania,FLD-8122,37.0,Moderate
+474,6.7,Vegetative,Czech Republic,FLD-5184,28.0,High
+492,7.05,Seedling,Saint Lucia,FLD-7490,19.2,None
+159,6.55,Budding,Czech Republic,FLD-4889,81.4,Moderate
+341,6.19,Vegetative,British Virgin Islands,FLD-8978,43.1,None
+409,6.04,Mature,Bolivia,FLD-2526,44.1,Low
+424,5.12,Mature,Saint Helena,FLD-1544,97.8,Low
+8,6.49,Vegetative,Mayotte,FLD-8749,90.1,None
+471,4.67,Flowering,Tajikistan,FLD-3700,43.1,Low
+74,7.26,Flowering,Armenia,FLD-6068,96.7,Low
+111,6.41,Mature,Cyprus,FLD-4369,16.3,High
+447,6.16,Seedling,Netherlands,FLD-9119,11.8,Moderate
+360,4.9,Vegetative,Grenada,FLD-7284,24.6,Moderate
+42,6.12,Mature,Ethiopia,FLD-8920,23.6,High
+107,8.05,Budding,Netherlands,FLD-3577,46.6,None
+73,8.4,Mature,Afghanistan,FLD-8991,40.4,None
+135,4.67,Vegetative,Tokelau,FLD-9114,70.1,High
+230,6.56,Seedling,Falkland Islands (Malvinas),FLD-9410,78.6,Low
+459,7.87,Vegetative,Israel,FLD-8691,91.3,None
+486,5.66,Mature,Kenya,FLD-5663,28.0,Low
+75,4.73,Flowering,Montserrat,FLD-6127,4.4,High
+397,5.98,Seedling,Uzbekistan,FLD-5153,78.3,High
+90,7.26,Vegetative,Maldives,FLD-8338,78.1,Moderate
+136,6.92,Budding,Nicaragua,FLD-9699,24.0,None
+50,7.01,Seedling,Belarus,FLD-7654,46.4,Moderate
+80,5.36,Flowering,Falkland Islands (Malvinas),FLD-5399,7.4,Low
+149,7.5,Flowering,British Virgin Islands,FLD-4280,76.2,High
+421,4.79,Seedling,Lebanon,FLD-7650,84.6,High
+73,6.41,Budding,Macao,FLD-9788,37.5,High
+69,8.19,Seedling,Czech Republic,FLD-1840,20.8,Moderate
+79,7.29,Flowering,Mauritania,FLD-8351,14.6,None
+120,4.94,Flowering,Falkland Islands (Malvinas),FLD-7146,17.6,High
+448,7.13,Flowering,Honduras,FLD-2926,30.0,High
+249,5.68,Mature,Benin,FLD-3999,49.6,None
+304,5.74,Seedling,United Kingdom,FLD-3153,91.9,Moderate
+499,4.86,Seedling,Croatia,FLD-8415,41.2,Moderate
+5,8.4,Seedling,Nauru,FLD-1759,10.1,High
+131,6.49,Budding,Ghana,FLD-2117,44.2,High
+376,8.19,Mature,Liberia,FLD-7279,22.1,None
+394,5.0,Budding,Malta,FLD-7590,80.1,High
+201,5.14,Mature,Cape Verde,FLD-3526,95.8,High
+129,6.05,Vegetative,Georgia,FLD-7152,81.6,High
+88,8.34,Vegetative,Ghana,FLD-4655,54.9,Moderate
+76,8.27,Flowering,Cook Islands,FLD-1682,41.3,None
+374,8.05,Vegetative,Marshall Islands,FLD-1772,61.9,Low
+384,5.57,Mature,San Marino,FLD-2131,84.6,Low
+269,6.74,Mature,Saint Kitts and Nevis,FLD-2144,64.7,None
+76,8.42,Seedling,Guernsey,FLD-2160,64.5,Moderate
+160,6.31,Flowering,Bangladesh,FLD-2345,92.4,Moderate
+224,6.7,Budding,Antarctica (the territory South of 60 deg S),FLD-6123,1.0,Low
+318,4.63,Budding,Morocco,FLD-2149,75.0,None
+134,5.07,Vegetative,Belize,FLD-6440,61.6,Moderate
+254,7.29,Flowering,Hungary,FLD-7101,7.5,Low
+254,6.91,Vegetative,Russian Federation,FLD-5097,99.5,High
+121,8.12,Budding,Bahrain,FLD-5123,87.0,High
+430,6.33,Budding,Jordan,FLD-9702,61.5,Low
+425,8.18,Mature,Bolivia,FLD-6529,62.8,Moderate
+364,4.84,Vegetative,Nicaragua,FLD-9950,87.1,None
+333,6.31,Mature,Antigua and Barbuda,FLD-8073,92.8,None
+280,7.46,Mature,Cuba,FLD-6763,85.5,Moderate
+380,6.86,Budding,Cook Islands,FLD-5578,24.5,Moderate
+314,5.93,Flowering,Grenada,FLD-8799,27.8,Low
+367,7.32,Flowering,Tanzania,FLD-2076,44.1,Moderate
+75,8.0,Flowering,Grenada,FLD-8737,46.2,Moderate
+337,4.94,Vegetative,Benin,FLD-6930,61.3,High
+259,5.43,Flowering,Ethiopia,FLD-6051,46.0,High
+65,8.42,Flowering,Panama,FLD-1439,11.3,Moderate
+251,8.41,Mature,Comoros,FLD-6336,91.1,None
+208,5.14,Flowering,Tonga,FLD-2634,38.2,Moderate
+205,7.89,Vegetative,Comoros,FLD-1952,21.7,High
+42,5.11,Budding,Christmas Island,FLD-9721,43.0,None
+221,7.79,Seedling,Kenya,FLD-6308,84.7,None
+188,7.74,Mature,Guinea,FLD-9794,17.9,High
+417,6.03,Flowering,Norfolk Island,FLD-2116,41.2,Low
+211,6.51,Budding,Saint Martin,FLD-7759,79.7,Low
+219,6.16,Flowering,Korea,FLD-8691,6.8,None
+401,4.81,Seedling,United States of America,FLD-5085,76.1,Low
+408,4.83,Mature,British Virgin Islands,FLD-8893,15.4,None
+483,6.78,Flowering,Chile,FLD-2324,45.0,High
+167,5.21,Seedling,Switzerland,FLD-3437,32.0,None
+113,6.86,Seedling,Greenland,FLD-1638,14.8,Low
+484,4.53,Budding,Hungary,FLD-4893,19.9,None
+317,8.21,Vegetative,Costa Rica,FLD-1414,31.6,Moderate
+162,7.06,Budding,Qatar,FLD-8423,33.7,None
+150,5.52,Seedling,Afghanistan,FLD-6158,24.7,High
+196,6.42,Budding,Yemen,FLD-2635,71.7,High
+246,6.01,Budding,Bahamas,FLD-2586,76.3,Moderate
+259,7.13,Budding,Montserrat,FLD-3071,88.1,Low
+205,7.04,Budding,Cote d'Ivoire,FLD-1656,82.8,High
+65,7.17,Budding,Monaco,FLD-5055,42.8,Moderate
+456,6.9,Seedling,Turkey,FLD-8084,14.2,Low
+77,8.39,Mature,Costa Rica,FLD-3361,70.7,High
+337,7.05,Budding,Ecuador,FLD-1863,53.5,Moderate
+31,7.8,Mature,Tunisia,FLD-1095,71.4,None
+278,5.96,Mature,Lebanon,FLD-3290,49.3,Low
+293,6.65,Mature,Ghana,FLD-7729,17.7,Low
+19,5.14,Flowering,Israel,FLD-9622,66.3,Low
+11,6.59,Mature,Trinidad and Tobago,FLD-2422,18.6,None
+494,8.16,Budding,Senegal,FLD-4852,65.6,None
+235,7.67,Budding,Bhutan,FLD-5186,19.9,Moderate
+298,5.5,Mature,Cape Verde,FLD-6277,75.8,Low
+392,7.62,Flowering,Palestinian Territory,FLD-3372,82.9,None
+184,7.38,Seedling,Guinea-Bissau,FLD-6142,79.0,Moderate
+448,4.67,Vegetative,Indonesia,FLD-2229,31.9,Moderate
+274,6.61,Vegetative,Liechtenstein,FLD-9333,81.4,High
+389,7.38,Flowering,Canada,FLD-9873,89.5,High
+471,8.47,Budding,Heard Island and McDonald Islands,FLD-2274,64.0,Moderate
+382,6.1,Flowering,Guyana,FLD-7396,69.6,High
+424,5.02,Budding,Maldives,FLD-5995,23.1,None
+130,8.25,Flowering,Ecuador,FLD-9901,95.6,Low
+88,8.2,Seedling,Zimbabwe,FLD-3602,97.5,Low
+365,5.41,Budding,Hong Kong,FLD-8831,50.4,Moderate
+254,6.33,Flowering,Greece,FLD-5255,36.7,None
+305,5.45,Flowering,Sao Tome and Principe,FLD-3609,79.8,Low
+138,6.86,Budding,Peru,FLD-4170,98.3,High
+116,7.07,Vegetative,Niue,FLD-6635,34.0,None
+190,5.57,Flowering,Syrian Arab Republic,FLD-4196,92.2,Moderate
+155,8.01,Vegetative,Mozambique,FLD-3914,88.4,None
+282,7.56,Vegetative,Yemen,FLD-2352,31.1,High
+255,7.12,Vegetative,Eritrea,FLD-7168,51.7,High
+467,5.67,Seedling,Nicaragua,FLD-7997,85.8,Low
+448,5.19,Seedling,Netherlands Antilles,FLD-5354,22.4,Low
+365,6.38,Budding,Swaziland,FLD-8544,1.5,High
+190,6.27,Mature,Norfolk Island,FLD-2839,21.1,High
+446,7.04,Flowering,Guadeloupe,FLD-5023,57.7,Moderate
+492,5.21,Mature,Algeria,FLD-7804,18.6,Low
+174,7.26,Seedling,Togo,FLD-5909,60.5,Low
+351,5.43,Budding,Saint Lucia,FLD-5829,44.5,Low
+78,8.3,Budding,Isle of Man,FLD-2531,8.4,Low
+27,5.6,Seedling,Greece,FLD-1288,14.1,None
+228,5.97,Mature,Mongolia,FLD-9234,1.8,Low
+337,7.49,Vegetative,New Caledonia,FLD-9020,13.5,Moderate
+340,7.41,Budding,Guyana,FLD-3450,65.7,None
+371,7.6,Mature,Niger,FLD-2504,20.9,None
+308,4.54,Vegetative,Sudan,FLD-7367,9.8,None
+146,8.07,Seedling,Nauru,FLD-9116,15.0,None
+12,8.13,Mature,Kyrgyz Republic,FLD-5054,47.3,High
+298,6.94,Vegetative,Iceland,FLD-5324,45.0,High
+331,7.01,Mature,Botswana,FLD-3659,89.2,None
+257,4.67,Seedling,Bangladesh,FLD-4774,56.4,Moderate
+35,7.73,Seedling,Anguilla,FLD-1292,67.6,Moderate
+70,8.49,Seedling,China,FLD-5746,84.0,Low
+343,8.22,Seedling,Moldova,FLD-9377,79.4,None
+196,6.68,Budding,Jordan,FLD-4566,59.9,None
+161,6.42,Mature,Antarctica (the territory South of 60 deg S),FLD-1290,79.4,Moderate
+401,8.01,Flowering,Russian Federation,FLD-5728,40.0,High
+133,7.79,Budding,Bosnia and Herzegovina,FLD-8754,4.4,High
+144,4.83,Flowering,Australia,FLD-4033,78.7,None
+23,7.74,Mature,Ghana,FLD-9383,24.3,Moderate
+226,7.77,Seedling,Qatar,FLD-1924,76.3,Moderate
+435,7.94,Seedling,Japan,FLD-7664,25.8,None
+136,5.85,Flowering,Nepal,FLD-7863,89.7,None
+116,4.62,Flowering,Saint Vincent and the Grenadines,FLD-4339,80.3,Low
+487,7.91,Mature,Benin,FLD-8784,1.7,Low
+388,6.7,Mature,Tanzania,FLD-7669,66.9,High
+499,7.48,Mature,Madagascar,FLD-2151,61.2,None
+496,6.59,Vegetative,Macao,FLD-5457,89.9,None
+305,4.6,Flowering,British Indian Ocean Territory (Chagos Archipelago),FLD-6760,44.2,None
+461,6.92,Vegetative,Botswana,FLD-9664,72.5,High
+261,6.99,Seedling,Lithuania,FLD-6830,96.6,Moderate
+352,4.58,Mature,Uganda,FLD-3117,53.5,None
+311,8.27,Flowering,Georgia,FLD-1058,64.8,None
+328,5.11,Seedling,Somalia,FLD-9403,7.9,None
+241,6.76,Budding,Jordan,FLD-3850,20.1,High
+119,5.31,Mature,Mongolia,FLD-7680,32.6,Low
+422,7.38,Vegetative,Cape Verde,FLD-9900,46.3,Moderate
+13,5.97,Mature,United States Minor Outlying Islands,FLD-2652,12.4,Moderate
+358,8.01,Flowering,Lebanon,FLD-2524,4.0,Moderate
+297,7.45,Budding,India,FLD-4228,61.4,None
+43,5.41,Vegetative,Morocco,FLD-3552,57.0,Low
+220,8.17,Flowering,Saudi Arabia,FLD-4659,36.9,Moderate
+56,7.4,Flowering,Haiti,FLD-1188,27.4,High
+309,4.65,Seedling,Sweden,FLD-6347,45.6,Moderate
+425,5.22,Seedling,Bahrain,FLD-6978,86.0,None
+445,7.27,Seedling,Micronesia,FLD-6016,59.9,High
+487,7.14,Budding,Sierra Leone,FLD-8512,72.9,None
+486,5.73,Budding,Heard Island and McDonald Islands,FLD-6860,65.3,None
+253,4.63,Seedling,Samoa,FLD-2183,50.9,Low
+380,5.54,Vegetative,British Virgin Islands,FLD-5624,72.6,High
+320,7.75,Mature,Liberia,FLD-2716,21.3,Low
+193,5.58,Seedling,North Macedonia,FLD-3166,8.7,Moderate
+39,5.55,Vegetative,Turkmenistan,FLD-2769,17.9,Moderate
+471,4.71,Vegetative,Swaziland,FLD-5053,4.2,Moderate
+316,7.72,Flowering,Macao,FLD-7731,36.4,None
+2,6.23,Budding,Ghana,FLD-9527,9.9,Moderate
+240,5.93,Seedling,South Georgia and the South Sandwich Islands,FLD-2792,31.6,None
+376,5.58,Budding,Botswana,FLD-1593,92.2,High
+116,7.12,Flowering,Tuvalu,FLD-4610,80.2,None
+466,5.27,Mature,Tanzania,FLD-8712,87.0,None
+449,8.08,Vegetative,Gabon,FLD-8721,43.7,Low
+430,7.75,Vegetative,Georgia,FLD-8916,86.8,Moderate
+143,8.23,Mature,North Macedonia,FLD-7365,68.5,High
+491,6.78,Seedling,Montenegro,FLD-5617,64.9,Low
+144,4.66,Seedling,Angola,FLD-3429,82.1,None
+114,5.82,Budding,Barbados,FLD-1253,53.0,Moderate
+217,6.25,Flowering,Algeria,FLD-4785,12.8,None
+282,8.2,Flowering,Saint Pierre and Miquelon,FLD-6122,47.6,Low
+74,6.06,Seedling,Ghana,FLD-5561,44.5,Moderate
+360,7.04,Seedling,British Indian Ocean Territory (Chagos Archipelago),FLD-1666,67.1,Moderate
+56,6.13,Seedling,Colombia,FLD-1394,7.0,Low
+118,7.15,Vegetative,Korea,FLD-7840,79.8,Moderate
+278,4.99,Seedling,Greenland,FLD-5599,88.5,Low
+286,5.94,Vegetative,Albania,FLD-8460,0.2,Moderate
+397,8.41,Budding,New Caledonia,FLD-3358,50.8,Moderate
+321,8.35,Flowering,Rwanda,FLD-3729,26.9,Low
+482,6.88,Budding,Austria,FLD-3488,59.1,None
+59,5.53,Budding,Bahrain,FLD-8625,68.5,Moderate
+485,4.98,Flowering,Lesotho,FLD-8878,35.1,Low
+353,6.93,Vegetative,Burundi,FLD-5701,80.7,High
+1,6.2,Budding,Congo,FLD-3095,44.6,Low
+308,8.25,Flowering,Poland,FLD-3501,90.1,None
+310,6.55,Budding,Mongolia,FLD-1359,85.2,High
+125,4.83,Seedling,Azerbaijan,FLD-6814,29.6,Moderate
+88,5.1,Vegetative,Haiti,FLD-6582,29.0,Low
+145,5.81,Seedling,Tuvalu,FLD-1545,95.4,Low
+163,5.2,Seedling,Turkey,FLD-6131,44.6,High
+28,5.3,Budding,Ukraine,FLD-2946,87.0,None
+328,6.69,Mature,Anguilla,FLD-7707,87.3,Moderate
+470,5.64,Vegetative,Brunei Darussalam,FLD-2895,17.3,None
+17,7.26,Budding,Italy,FLD-2111,56.9,Low
+71,8.48,Seedling,Guatemala,FLD-5332,83.3,None
+476,8.21,Vegetative,French Southern Territories,FLD-1714,24.3,Moderate
+300,4.66,Vegetative,Lebanon,FLD-1478,15.3,High
+301,6.53,Mature,Kiribati,FLD-6652,9.7,High
+226,4.65,Mature,Egypt,FLD-4338,1.2,Low
+354,5.6,Flowering,Costa Rica,FLD-8337,57.1,None
+89,7.48,Budding,Samoa,FLD-3829,99.0,None
+337,4.67,Vegetative,Benin,FLD-9557,0.8,Low
+307,5.01,Mature,Saint Kitts and Nevis,FLD-1672,68.1,None
+323,6.95,Mature,Libyan Arab Jamahiriya,FLD-5611,31.8,Low
+131,7.11,Budding,Saint Kitts and Nevis,FLD-3163,85.3,Moderate
+478,7.25,Mature,Italy,FLD-8980,21.0,Low
+465,8.12,Mature,Croatia,FLD-5700,71.9,High
+322,6.03,Mature,Antarctica (the territory South of 60 deg S),FLD-9504,58.8,Moderate
+342,7.16,Seedling,San Marino,FLD-3289,65.0,None
+370,4.96,Vegetative,Mali,FLD-1057,77.9,None
+235,7.89,Budding,Mauritius,FLD-5222,56.2,None
+156,7.45,Seedling,Greenland,FLD-6904,85.1,None
+239,5.51,Seedling,Philippines,FLD-1648,34.0,Low
+376,7.34,Seedling,French Guiana,FLD-2313,59.2,High
+452,8.02,Budding,United States Virgin Islands,FLD-4075,70.9,Moderate
+66,4.97,Budding,Mexico,FLD-4122,86.1,Low
+191,8.14,Vegetative,Venezuela,FLD-5788,7.1,Low
+361,6.37,Mature,Germany,FLD-7574,28.7,None
+423,6.73,Seedling,Taiwan,FLD-2479,58.1,Moderate
+56,6.28,Flowering,Mexico,FLD-3213,14.6,Low
+500,5.78,Flowering,Guyana,FLD-9599,89.7,Moderate
+256,8.08,Seedling,Trinidad and Tobago,FLD-2864,26.7,Moderate
+242,6.76,Mature,Kenya,FLD-9262,72.3,None
+136,5.45,Mature,Guadeloupe,FLD-1769,44.3,High
+232,5.05,Flowering,Korea,FLD-1112,74.0,Low
+59,7.5,Mature,Tunisia,FLD-8407,5.2,Low
+313,7.14,Flowering,Central African Republic,FLD-4313,18.2,Low
+491,4.86,Vegetative,Cyprus,FLD-4706,88.9,Low
+174,7.18,Budding,Bosnia and Herzegovina,FLD-7676,1.0,High
+194,5.29,Vegetative,Rwanda,FLD-2211,79.4,High
+100,4.58,Budding,Cameroon,FLD-8578,25.6,High
+256,6.96,Budding,Liberia,FLD-6209,53.0,High
+371,5.01,Vegetative,Greenland,FLD-3668,61.6,Low
+286,6.13,Seedling,Turks and Caicos Islands,FLD-1548,43.4,High
+159,6.3,Budding,Botswana,FLD-4274,48.6,High
+270,4.81,Mature,Iran,FLD-1002,84.2,Low
+188,7.03,Seedling,Armenia,FLD-9203,97.8,Moderate
+368,6.65,Seedling,Guernsey,FLD-3487,17.4,High
+260,6.36,Seedling,Liberia,FLD-6477,34.8,None
+148,7.23,Seedling,Dominica,FLD-5742,80.2,Low
+283,4.55,Mature,Botswana,FLD-8245,6.8,None
+365,7.89,Flowering,Senegal,FLD-9615,67.0,Moderate
+389,6.85,Seedling,Tokelau,FLD-3083,62.2,None
+295,8.25,Vegetative,Mexico,FLD-2112,0.8,Moderate
+489,5.39,Vegetative,Timor-Leste,FLD-2339,76.0,Moderate
+344,6.47,Budding,Lesotho,FLD-1227,90.1,Moderate
+201,6.45,Flowering,Guinea-Bissau,FLD-9247,81.6,None
+451,7.93,Budding,Cameroon,FLD-7565,99.4,Moderate
+301,6.94,Budding,Azerbaijan,FLD-1555,34.7,Moderate
+267,6.15,Flowering,Syrian Arab Republic,FLD-6321,77.5,Moderate
+245,7.28,Budding,Sri Lanka,FLD-9146,3.8,High
+84,5.05,Vegetative,Paraguay,FLD-7563,96.9,Moderate
+83,6.61,Budding,Tunisia,FLD-6042,65.2,High
+207,5.13,Budding,Sudan,FLD-6221,80.6,Low
+447,4.88,Vegetative,Norway,FLD-7204,12.8,None
+433,4.64,Flowering,Tonga,FLD-5128,25.8,None
+368,8.04,Mature,Bolivia,FLD-1486,68.0,Moderate
+311,6.52,Vegetative,Benin,FLD-7188,5.6,Moderate
+494,6.27,Mature,Madagascar,FLD-7112,69.6,Moderate
+36,5.27,Budding,Hungary,FLD-3656,0.2,Low
+167,7.71,Flowering,Equatorial Guinea,FLD-7756,70.1,Moderate
+91,6.92,Flowering,United States of America,FLD-8854,57.3,Low
+98,8.41,Budding,Gabon,FLD-3582,35.9,Moderate
+86,5.02,Budding,Cameroon,FLD-1956,5.9,None
+423,4.77,Vegetative,Malaysia,FLD-4204,56.1,None
+305,4.95,Seedling,Tajikistan,FLD-9402,57.4,High
+398,6.27,Seedling,Fiji,FLD-2676,74.3,Low
+40,7.02,Seedling,Tajikistan,FLD-6759,56.9,None
+137,4.56,Vegetative,Niger,FLD-5310,56.1,Low
+410,7.96,Flowering,Syrian Arab Republic,FLD-7435,93.0,High
+227,8.16,Budding,Guam,FLD-2202,79.1,High
+231,4.85,Mature,Namibia,FLD-6871,62.6,Low
+474,4.89,Budding,Guinea-Bissau,FLD-7499,16.1,Moderate
+459,5.43,Flowering,Palau,FLD-6671,94.2,Low
+171,7.21,Vegetative,Cape Verde,FLD-6666,3.2,Moderate
+181,8.08,Vegetative,Gambia,FLD-2131,67.3,Low
+46,6.35,Budding,Palestinian Territory,FLD-2079,73.1,None
+463,4.88,Vegetative,Poland,FLD-8784,96.7,High
+15,6.67,Seedling,Norfolk Island,FLD-7598,9.0,High
+333,5.82,Budding,Georgia,FLD-8039,38.8,High
+401,7.18,Seedling,Argentina,FLD-3921,53.0,High
+492,4.99,Flowering,Vanuatu,FLD-9721,22.8,Low
+207,5.64,Seedling,Saint Barthelemy,FLD-3625,97.1,Moderate
+280,5.02,Vegetative,Libyan Arab Jamahiriya,FLD-7617,76.0,None
+77,6.25,Mature,Samoa,FLD-5598,5.8,High
+131,5.38,Budding,United Arab Emirates,FLD-6297,15.3,Moderate
+456,5.33,Vegetative,Mozambique,FLD-1458,37.6,High
+64,6.48,Seedling,Germany,FLD-2694,75.9,High
+35,8.46,Seedling,Norway,FLD-1798,54.5,None
+323,8.11,Seedling,Togo,FLD-7341,70.9,Moderate
+217,5.24,Flowering,Guadeloupe,FLD-9056,86.7,Moderate
+150,7.13,Flowering,Bosnia and Herzegovina,FLD-4125,77.0,High
+478,7.08,Flowering,Norfolk Island,FLD-4096,7.0,None
+165,6.16,Flowering,Zambia,FLD-2693,54.9,Moderate
+207,8.06,Seedling,Botswana,FLD-9855,85.5,Moderate
+352,7.93,Seedling,Bulgaria,FLD-3444,94.7,None
+289,6.12,Mature,Iran,FLD-9982,37.9,Moderate
+46,5.08,Flowering,Thailand,FLD-6250,94.9,Moderate
+426,6.74,Budding,Austria,FLD-2365,8.0,Low
+338,7.64,Mature,Bahamas,FLD-2038,66.0,High
+418,7.17,Seedling,Egypt,FLD-4839,83.4,Low
+28,5.77,Budding,Montserrat,FLD-8352,29.1,None
+369,5.99,Seedling,Latvia,FLD-2114,11.9,None
+398,8.3,Flowering,Guadeloupe,FLD-8185,4.0,High
+350,7.66,Mature,Gibraltar,FLD-2265,40.0,Low
+28,7.08,Vegetative,Guernsey,FLD-8798,16.1,Moderate
+314,6.55,Vegetative,Thailand,FLD-8265,76.5,Moderate
+177,7.23,Mature,Cook Islands,FLD-3051,77.3,None
+183,8.32,Budding,Trinidad and Tobago,FLD-3348,27.9,None
+428,4.8,Seedling,Zimbabwe,FLD-8880,88.5,High
+180,5.69,Flowering,Somalia,FLD-8774,90.9,Moderate
+406,4.59,Budding,Greenland,FLD-8940,85.7,None
+454,7.55,Flowering,Seychelles,FLD-2158,98.2,High
+42,7.06,Flowering,Barbados,FLD-6028,65.2,Moderate
+65,5.28,Vegetative,Bouvet Island (Bouvetoya),FLD-3334,54.3,Moderate
+211,7.61,Budding,Congo,FLD-3568,45.6,Moderate
+45,6.61,Vegetative,Netherlands,FLD-9862,8.5,Moderate
+5,5.74,Flowering,Mali,FLD-4430,19.7,Moderate
+365,5.25,Budding,Northern Mariana Islands,FLD-5128,63.4,Low
+499,4.58,Mature,Philippines,FLD-2544,41.4,High
+85,7.07,Mature,Falkland Islands (Malvinas),FLD-3019,92.5,Low
+52,5.48,Mature,Benin,FLD-4507,81.4,High
+232,6.94,Budding,Kuwait,FLD-4883,19.1,Low
+346,7.41,Vegetative,Venezuela,FLD-5883,34.9,None
+356,7.2,Vegetative,Barbados,FLD-8645,18.6,None
+13,8.43,Flowering,Kenya,FLD-7131,19.7,High
+105,7.66,Mature,Vanuatu,FLD-4159,12.9,Low
+296,7.1,Flowering,Panama,FLD-9932,60.2,Moderate
+401,6.14,Mature,Sri Lanka,FLD-1494,35.1,High
+220,7.98,Seedling,Malawi,FLD-8579,18.7,High
+177,7.87,Flowering,Guernsey,FLD-3251,33.0,None
+497,7.67,Mature,Gibraltar,FLD-6395,11.6,High
+25,7.78,Seedling,New Zealand,FLD-2591,97.0,None
+152,4.74,Seedling,Madagascar,FLD-4073,70.8,High
+145,4.69,Vegetative,Moldova,FLD-2537,25.1,Low
+153,6.52,Flowering,Switzerland,FLD-9948,56.2,Moderate
+216,4.76,Flowering,French Polynesia,FLD-1068,12.1,Moderate
+465,4.98,Budding,Comoros,FLD-7797,15.2,High
+362,8.37,Mature,Venezuela,FLD-9961,57.6,High
+31,5.51,Budding,Belarus,FLD-3304,3.7,High
+477,6.13,Budding,Austria,FLD-7421,40.4,None
+360,4.85,Budding,Bolivia,FLD-5809,70.7,Moderate
+53,6.47,Mature,Egypt,FLD-7995,40.2,Moderate
+48,5.71,Budding,Azerbaijan,FLD-9168,82.4,High
+227,5.58,Vegetative,Romania,FLD-8913,81.1,High
+56,7.1,Budding,Ireland,FLD-7317,9.0,None
+306,5.75,Mature,Seychelles,FLD-6382,33.7,Low
+304,5.24,Mature,Denmark,FLD-6101,76.6,High
+384,5.63,Mature,Congo,FLD-2789,94.5,Moderate
+486,8.1,Vegetative,Saint Kitts and Nevis,FLD-7209,31.3,Low
+99,8.09,Budding,Tuvalu,FLD-8185,5.5,Moderate
+272,4.94,Mature,Vietnam,FLD-4341,39.3,Moderate
+303,6.76,Vegetative,Monaco,FLD-8687,47.2,High
+121,8.5,Vegetative,Timor-Leste,FLD-8833,71.7,Low
+274,6.35,Mature,Mexico,FLD-3239,73.5,High
+266,5.4,Flowering,British Indian Ocean Territory (Chagos Archipelago),FLD-2953,76.0,High
+105,4.84,Mature,Svalbard & Jan Mayen Islands,FLD-9378,93.9,None
+214,5.89,Seedling,Monaco,FLD-6130,33.1,High
+309,5.98,Mature,Luxembourg,FLD-9558,28.1,Low
+434,8.11,Budding,Tonga,FLD-2706,8.9,Moderate
+154,7.7,Vegetative,Brazil,FLD-4679,39.3,High
+295,6.91,Vegetative,Bangladesh,FLD-5253,42.9,Low
+356,6.16,Mature,Ghana,FLD-7130,22.0,Low
+346,8.49,Mature,Grenada,FLD-4138,66.5,High
+4,7.48,Vegetative,Fiji,FLD-7511,90.1,Moderate
+248,5.55,Mature,Guinea,FLD-2725,55.2,Low
+272,5.33,Budding,Morocco,FLD-1956,90.3,Low
+5,6.27,Mature,French Polynesia,FLD-8029,43.5,High
+408,6.6,Flowering,Syrian Arab Republic,FLD-5538,70.5,Low
+303,4.85,Vegetative,Palau,FLD-1979,34.7,None
+200,8.22,Flowering,Afghanistan,FLD-1082,16.6,Moderate
+201,7.42,Vegetative,Norfolk Island,FLD-2819,23.4,Moderate
+164,7.26,Mature,Micronesia,FLD-8465,53.2,Low
+389,7.4,Flowering,Korea,FLD-6619,42.1,Moderate
+50,8.08,Seedling,Pakistan,FLD-2758,77.9,Low
+140,7.99,Budding,Italy,FLD-2946,6.0,None
+199,4.9,Seedling,Slovenia,FLD-6308,65.8,Low
+76,6.87,Flowering,Brazil,FLD-4208,42.8,Moderate
+458,8.44,Flowering,Afghanistan,FLD-1027,46.3,High
+221,7.65,Seedling,Slovakia (Slovak Republic),FLD-2513,17.0,High
+186,7.69,Mature,Turkey,FLD-2616,70.2,Moderate
+434,5.8,Vegetative,Marshall Islands,FLD-2467,35.1,None
+394,7.79,Flowering,Honduras,FLD-8451,27.7,Low
+329,7.84,Vegetative,Nigeria,FLD-5943,90.3,Moderate
+148,5.07,Flowering,Spain,FLD-7316,48.8,High
+63,6.31,Vegetative,Burkina Faso,FLD-4361,0.1,High
+245,7.27,Budding,Rwanda,FLD-3127,71.8,Low
+5,7.39,Mature,American Samoa,FLD-2520,10.1,Low
+89,7.08,Vegetative,Bahrain,FLD-8912,71.1,High
+57,5.75,Mature,Heard Island and McDonald Islands,FLD-6090,70.4,None
+452,7.08,Seedling,Japan,FLD-2214,66.1,None
+391,6.74,Vegetative,Armenia,FLD-1120,20.0,None
+358,4.54,Mature,Kenya,FLD-8060,61.4,Moderate
+354,4.78,Mature,Lao People's Democratic Republic,FLD-1789,53.6,High
+106,7.69,Flowering,Estonia,FLD-6183,30.5,High
+322,6.81,Vegetative,Saint Kitts and Nevis,FLD-1269,88.1,High
+215,5.58,Mature,Belize,FLD-2666,79.7,High
+141,6.15,Flowering,Costa Rica,FLD-2044,51.2,Moderate
+415,5.53,Vegetative,Samoa,FLD-3165,49.6,High
+275,5.17,Vegetative,Gambia,FLD-2572,41.1,None
+419,4.56,Seedling,Svalbard & Jan Mayen Islands,FLD-5859,32.9,High
+395,4.59,Flowering,Dominica,FLD-5437,55.5,None
+47,7.58,Flowering,Timor-Leste,FLD-7656,48.4,High
+356,5.22,Vegetative,Nicaragua,FLD-6414,42.5,None
+302,4.53,Mature,Comoros,FLD-1584,55.0,High
+257,8.34,Mature,Paraguay,FLD-9304,78.3,Low
+104,4.81,Seedling,San Marino,FLD-9834,25.3,High
+109,5.88,Mature,Faroe Islands,FLD-8001,74.4,High
+325,6.66,Mature,British Indian Ocean Territory (Chagos Archipelago),FLD-5777,33.3,Moderate
+461,6.1,Vegetative,Cayman Islands,FLD-2645,11.0,None
+422,5.95,Flowering,Turkey,FLD-2603,32.9,High
+59,7.6,Mature,Lithuania,FLD-4412,43.0,Moderate
+316,4.74,Mature,Korea,FLD-3071,62.8,Moderate
+220,7.18,Seedling,Brunei Darussalam,FLD-1588,85.0,High
+364,5.47,Vegetative,Benin,FLD-1703,7.7,Low
+41,5.05,Vegetative,Venezuela,FLD-5333,81.3,Low
+495,4.88,Budding,Chile,FLD-1836,14.3,High
+401,7.77,Mature,Saint Lucia,FLD-9624,62.0,Moderate
+86,8.49,Flowering,Puerto Rico,FLD-9046,47.1,None
+420,5.95,Seedling,French Southern Territories,FLD-8901,84.2,High
+138,8.47,Flowering,Armenia,FLD-4912,99.7,Moderate
+234,4.98,Budding,Indonesia,FLD-3453,69.1,High
+47,5.17,Flowering,Liberia,FLD-2273,57.2,High
+210,6.52,Flowering,Ireland,FLD-1480,78.2,Low
+207,5.9,Flowering,Central African Republic,FLD-3010,73.7,Low
+202,6.56,Flowering,Turkmenistan,FLD-4639,12.5,High
+187,7.26,Vegetative,Trinidad and Tobago,FLD-8274,87.1,Moderate
+53,5.49,Flowering,Poland,FLD-2540,35.4,None
+122,7.11,Flowering,Trinidad and Tobago,FLD-6020,42.7,High
+71,7.69,Budding,Azerbaijan,FLD-8584,77.9,Moderate
+433,7.08,Flowering,Haiti,FLD-6341,14.3,Moderate
+393,5.11,Seedling,Cote d'Ivoire,FLD-7059,6.0,None
+450,5.42,Vegetative,Vietnam,FLD-5435,10.9,None
+452,8.22,Seedling,Brunei Darussalam,FLD-7410,67.1,Moderate
+471,6.59,Vegetative,Papua New Guinea,FLD-1075,57.8,Moderate
+241,7.12,Flowering,Saint Barthelemy,FLD-2349,44.9,None
+438,6.05,Mature,Lao People's Democratic Republic,FLD-4715,24.0,None
+111,8.13,Vegetative,Botswana,FLD-8264,49.6,Moderate
+94,5.19,Flowering,Guinea-Bissau,FLD-7238,44.8,Moderate
+43,6.67,Mature,Italy,FLD-1992,75.3,None
+174,6.47,Budding,Serbia,FLD-5528,99.2,None
+28,8.21,Seedling,Italy,FLD-3746,12.7,None
+463,5.14,Vegetative,Liberia,FLD-4364,23.1,Moderate
+480,6.83,Seedling,Jersey,FLD-9649,93.2,Moderate
+361,5.97,Flowering,Australia,FLD-3955,51.4,Low
+223,5.38,Flowering,Saint Lucia,FLD-3769,49.3,Moderate
+345,6.55,Flowering,Czech Republic,FLD-8976,82.9,Moderate
+151,6.9,Flowering,Haiti,FLD-8425,19.5,Moderate
+451,5.22,Vegetative,Cocos (Keeling) Islands,FLD-8588,55.8,Moderate
+210,7.21,Flowering,Rwanda,FLD-3219,39.2,High
+333,4.55,Seedling,Kiribati,FLD-4497,14.7,Low
+226,5.39,Mature,Aruba,FLD-4966,94.0,Low
+472,4.71,Vegetative,Reunion,FLD-8885,57.1,None
+321,5.17,Vegetative,Greece,FLD-9009,45.9,Low
+152,6.08,Vegetative,Cambodia,FLD-8383,77.7,Low
+295,6.03,Budding,French Southern Territories,FLD-7629,61.1,High
+476,6.65,Budding,Cambodia,FLD-1060,63.9,None
+424,7.9,Mature,Gibraltar,FLD-6461,61.6,Low
+228,7.17,Flowering,Saint Helena,FLD-3328,18.3,None
+323,5.66,Flowering,Barbados,FLD-5851,12.2,None
+348,5.82,Flowering,Nicaragua,FLD-5290,78.2,Low
+84,6.28,Flowering,Martinique,FLD-2387,12.0,None
+135,7.37,Seedling,Lebanon,FLD-6028,35.5,High
+23,6.67,Vegetative,Jersey,FLD-2445,23.4,Low
+412,5.65,Budding,American Samoa,FLD-2257,38.4,None
+5,6.42,Seedling,Belarus,FLD-7566,2.2,Low
+90,5.12,Vegetative,Swaziland,FLD-7676,31.5,Moderate
+143,5.59,Mature,Malawi,FLD-2150,37.6,Low
+351,7.88,Seedling,China,FLD-2403,96.2,Low
+206,7.39,Mature,Pitcairn Islands,FLD-3127,55.8,High
+236,5.25,Vegetative,Gabon,FLD-7744,32.6,High
+21,7.7,Vegetative,Bahamas,FLD-8033,21.8,None
+255,5.7,Vegetative,Solomon Islands,FLD-8265,55.1,High
+334,4.63,Seedling,Svalbard & Jan Mayen Islands,FLD-2841,82.0,None
+473,5.22,Mature,Saint Vincent and the Grenadines,FLD-3285,81.8,Low
+48,6.4,Mature,Austria,FLD-1373,90.3,Low
+19,6.59,Seedling,United States Virgin Islands,FLD-3317,68.1,High
+329,6.21,Mature,Cocos (Keeling) Islands,FLD-1454,77.8,Low
+207,7.16,Mature,Luxembourg,FLD-1452,28.9,None
+253,6.22,Flowering,Saint Vincent and the Grenadines,FLD-8930,19.0,High
+102,5.33,Flowering,Ukraine,FLD-4114,29.2,Low
+431,4.78,Budding,Georgia,FLD-2638,22.3,None
+372,5.26,Flowering,Aruba,FLD-5979,68.5,None
+60,6.42,Seedling,Heard Island and McDonald Islands,FLD-2021,86.5,Moderate
+263,6.89,Seedling,Cameroon,FLD-9060,4.9,None
+43,7.67,Flowering,France,FLD-5448,6.9,Moderate
+34,6.14,Budding,Gibraltar,FLD-8977,4.6,None
+16,6.92,Seedling,Uruguay,FLD-5571,84.3,Moderate
+442,4.67,Seedling,Mongolia,FLD-4262,8.8,Moderate
+223,5.89,Budding,Indonesia,FLD-3239,89.9,High
+139,5.93,Seedling,Falkland Islands (Malvinas),FLD-5908,17.6,None
+132,4.93,Vegetative,Suriname,FLD-9284,10.9,Moderate
+245,7.84,Mature,Sao Tome and Principe,FLD-8363,99.7,Moderate
+313,5.9,Budding,Bahamas,FLD-9555,25.8,Moderate
+187,6.42,Mature,Sierra Leone,FLD-3876,5.4,Low
+123,5.69,Budding,Zimbabwe,FLD-1879,55.2,None
+183,5.92,Flowering,Dominica,FLD-2178,25.2,Moderate
+183,7.6,Mature,Venezuela,FLD-2047,34.4,None
+262,6.29,Flowering,Azerbaijan,FLD-3690,11.8,None
+220,7.38,Vegetative,Ukraine,FLD-5427,57.1,None
+14,7.12,Seedling,Gambia,FLD-4688,46.3,Low
+119,4.84,Vegetative,Croatia,FLD-9648,30.6,High
+347,6.34,Flowering,Saudi Arabia,FLD-1475,52.4,Low
+437,8.46,Vegetative,Finland,FLD-9106,78.1,High
+238,8.13,Flowering,France,FLD-6459,19.2,Moderate
+414,8.46,Flowering,Paraguay,FLD-6762,75.6,High
+462,5.2,Mature,Madagascar,FLD-5655,36.3,Low
+37,6.3,Flowering,Estonia,FLD-3019,30.8,None
+30,5.23,Vegetative,Mexico,FLD-9290,13.7,Moderate
+92,8.39,Vegetative,Bangladesh,FLD-9405,73.2,Moderate
+30,7.01,Flowering,Tanzania,FLD-6288,78.7,High
+65,5.03,Seedling,Bahamas,FLD-5916,78.0,Moderate
+206,7.88,Seedling,Gibraltar,FLD-2685,61.7,Low
+26,5.17,Mature,Bermuda,FLD-2342,38.9,Low
+202,6.88,Mature,Israel,FLD-7969,19.7,Low
+490,6.2,Budding,Greece,FLD-1914,27.6,Moderate
+32,6.19,Budding,Ghana,FLD-3522,2.8,None
+242,6.69,Vegetative,North Macedonia,FLD-8699,96.9,Moderate
+80,5.7,Budding,Puerto Rico,FLD-2428,74.1,Moderate
+72,5.17,Budding,Romania,FLD-5234,13.1,None
+58,5.27,Vegetative,Luxembourg,FLD-5597,22.5,Moderate
+7,4.79,Vegetative,Mauritania,FLD-4681,74.1,None
+444,7.13,Vegetative,Bosnia and Herzegovina,FLD-5181,97.5,Moderate
+338,8.35,Budding,Barbados,FLD-6876,95.8,High
+7,5.94,Vegetative,Libyan Arab Jamahiriya,FLD-2760,90.9,Low
+407,7.19,Flowering,Saint Martin,FLD-3636,98.9,Moderate
+107,4.9,Budding,Bosnia and Herzegovina,FLD-9315,20.4,Low
+363,8.31,Mature,British Virgin Islands,FLD-7770,88.1,High
+263,5.04,Mature,Jersey,FLD-4961,18.3,Low
+335,7.61,Mature,Martinique,FLD-8556,65.2,High
+156,5.54,Seedling,Djibouti,FLD-6032,97.8,Low
+490,8.17,Vegetative,Swaziland,FLD-3173,97.7,Low
+47,4.86,Flowering,Malawi,FLD-5709,93.3,High
+116,6.24,Flowering,Namibia,FLD-5918,77.8,Low
+457,7.37,Budding,Russian Federation,FLD-6865,40.4,High
+343,5.24,Seedling,Palestinian Territory,FLD-2986,99.7,Moderate
+349,6.71,Mature,Mayotte,FLD-2880,57.7,High
+432,4.88,Flowering,Zimbabwe,FLD-3791,66.7,Moderate
+197,5.98,Mature,Korea,FLD-9763,27.4,Moderate
+344,4.76,Flowering,Italy,FLD-1471,31.0,High
+146,5.66,Flowering,Venezuela,FLD-3891,74.1,None
+413,8.38,Flowering,Martinique,FLD-2722,29.3,Moderate
+360,8.35,Vegetative,Antarctica (the territory South of 60 deg S),FLD-3378,94.2,None
+386,6.31,Mature,Iceland,FLD-9830,77.8,High
+202,6.09,Flowering,Comoros,FLD-7557,67.8,High
+287,6.86,Mature,Rwanda,FLD-4060,86.8,Low
+418,4.78,Vegetative,American Samoa,FLD-1986,31.6,None
+304,4.68,Mature,Haiti,FLD-7307,93.5,Low
+432,5.49,Budding,Paraguay,FLD-8297,50.5,Moderate
+300,7.11,Mature,Eritrea,FLD-8129,62.9,None
+308,5.3,Budding,Kyrgyz Republic,FLD-5890,96.6,None
+274,5.77,Vegetative,Saint Lucia,FLD-1201,25.8,Moderate
+494,7.51,Mature,Guyana,FLD-5063,52.1,Low
+454,5.98,Flowering,Northern Mariana Islands,FLD-6877,97.0,Low
+112,7.92,Mature,Pitcairn Islands,FLD-2751,96.3,Low
+297,6.89,Mature,Bolivia,FLD-3860,68.2,None
+239,7.84,Seedling,Mexico,FLD-8834,96.8,Moderate
+491,7.01,Budding,South Africa,FLD-4034,10.4,Moderate
+462,8.45,Vegetative,Indonesia,FLD-5055,14.9,Low
+345,4.61,Mature,Barbados,FLD-9760,27.4,None
+206,8.01,Budding,Nepal,FLD-2026,19.4,Moderate
+394,5.42,Budding,Wallis and Futuna,FLD-3349,65.6,High
+339,5.51,Mature,Guatemala,FLD-7577,30.7,High
+435,4.53,Mature,Namibia,FLD-3958,29.8,Moderate
+198,5.69,Flowering,Brazil,FLD-5901,6.6,None
+128,7.0,Vegetative,Lesotho,FLD-4353,70.1,Moderate
+379,5.13,Vegetative,Burundi,FLD-1966,92.4,None
+461,7.42,Seedling,Eritrea,FLD-5894,29.1,Low
+71,4.83,Flowering,Pitcairn Islands,FLD-6878,45.8,Moderate
+182,4.66,Mature,Bosnia and Herzegovina,FLD-8910,23.9,None
+354,7.19,Vegetative,Iceland,FLD-1133,72.0,None
+237,8.32,Vegetative,Timor-Leste,FLD-9983,67.8,None
+36,6.35,Vegetative,Luxembourg,FLD-2626,96.6,High
+254,7.4,Seedling,Taiwan,FLD-8320,59.0,Low
+411,5.82,Flowering,New Caledonia,FLD-9249,54.9,Moderate
+478,7.28,Budding,Iran,FLD-2019,71.6,Low
+305,8.23,Vegetative,Norfolk Island,FLD-7145,25.7,None
+378,4.85,Seedling,Nepal,FLD-4147,32.2,None
+116,7.48,Flowering,Nicaragua,FLD-1183,86.5,Moderate
+426,5.92,Budding,Solomon Islands,FLD-6180,86.8,None
+331,5.08,Mature,American Samoa,FLD-4859,92.7,Low
+165,8.0,Mature,Palau,FLD-1518,36.9,High
+239,6.55,Flowering,Brunei Darussalam,FLD-5809,81.4,Low
+441,5.75,Vegetative,Zambia,FLD-7470,87.4,Low
+101,6.33,Vegetative,Maldives,FLD-1210,98.2,None
+101,7.51,Budding,Bhutan,FLD-5636,51.7,None
+90,8.41,Seedling,Austria,FLD-8487,27.1,High
+418,6.05,Budding,French Guiana,FLD-4343,10.8,Moderate
+89,6.82,Vegetative,Canada,FLD-9307,74.1,Low
+316,7.14,Budding,Czech Republic,FLD-8481,24.4,None
+173,4.61,Vegetative,Palestinian Territory,FLD-7330,38.2,Moderate
+90,5.51,Flowering,Bahrain,FLD-1052,40.5,High
+89,5.09,Flowering,Ireland,FLD-2517,43.1,None
+116,6.14,Budding,Ireland,FLD-9461,63.7,None
+23,5.8,Vegetative,Tajikistan,FLD-5021,67.0,Moderate
+239,7.1,Seedling,Algeria,FLD-4792,88.9,Moderate
+73,5.6,Flowering,United Arab Emirates,FLD-5069,24.3,None
+363,7.57,Mature,Netherlands Antilles,FLD-3390,46.1,High
+365,7.87,Budding,Chad,FLD-7745,7.0,Low
+184,7.98,Seedling,Bahamas,FLD-4379,51.1,None
+99,4.51,Mature,Niger,FLD-8906,16.8,Moderate
+233,6.22,Flowering,Indonesia,FLD-7454,53.2,None
+316,7.92,Seedling,Russian Federation,FLD-3462,9.2,High
+153,8.11,Budding,Guinea,FLD-2580,9.7,High
+417,6.96,Seedling,Tonga,FLD-9759,52.1,High
+32,6.91,Budding,French Southern Territories,FLD-5932,17.2,None
+468,7.91,Vegetative,Vanuatu,FLD-3416,64.5,High
+487,4.57,Vegetative,Antigua and Barbuda,FLD-4366,99.4,Low
+453,7.94,Mature,United Arab Emirates,FLD-9104,89.4,Low
+334,6.69,Mature,Nigeria,FLD-6791,56.5,High
+497,7.14,Vegetative,Puerto Rico,FLD-5406,51.7,None
+266,6.18,Seedling,Algeria,FLD-9813,60.4,Low
+177,8.23,Mature,Ghana,FLD-4712,41.7,Moderate
+36,7.86,Mature,Barbados,FLD-8739,46.5,High
+410,6.35,Budding,Montenegro,FLD-8983,81.8,Moderate
+39,6.32,Budding,Isle of Man,FLD-8432,50.4,Moderate
+345,8.33,Seedling,Turks and Caicos Islands,FLD-4081,46.2,Moderate
+310,5.44,Vegetative,French Polynesia,FLD-6829,13.4,High
+300,5.04,Flowering,Benin,FLD-2253,68.3,High
+487,6.87,Vegetative,Tonga,FLD-1358,22.2,None
+97,5.65,Flowering,Lao People's Democratic Republic,FLD-1295,27.6,None
+144,5.06,Flowering,Northern Mariana Islands,FLD-9463,50.2,Moderate
+388,5.81,Seedling,Switzerland,FLD-7735,56.3,Low
+189,4.85,Seedling,Hungary,FLD-3497,47.2,None
+169,5.92,Budding,Tunisia,FLD-7601,12.8,Low
+278,7.78,Vegetative,Botswana,FLD-5569,73.3,Low
+35,5.07,Budding,Tunisia,FLD-3335,21.7,Low
+136,6.9,Vegetative,Kazakhstan,FLD-3183,95.3,High
+18,8.1,Budding,Saint Martin,FLD-4562,88.5,Low
+159,8.29,Mature,Antarctica (the territory South of 60 deg S),FLD-7930,69.1,Low
+369,7.61,Vegetative,Turks and Caicos Islands,FLD-3519,43.2,None
+290,5.26,Seedling,Mali,FLD-9006,26.8,Low
+193,7.35,Mature,Cocos (Keeling) Islands,FLD-5496,49.4,None
+421,5.08,Mature,Turks and Caicos Islands,FLD-3303,36.3,High
+419,5.15,Budding,Saudi Arabia,FLD-1402,18.4,Moderate
+407,6.63,Mature,Samoa,FLD-1602,14.6,High
+60,6.53,Flowering,Sudan,FLD-3574,17.5,None
+145,8.09,Flowering,French Southern Territories,FLD-6146,40.2,None
+82,5.87,Budding,Malawi,FLD-5646,41.6,None
+456,6.78,Seedling,Benin,FLD-4673,55.6,Low
+8,5.76,Budding,Ireland,FLD-4869,3.1,Moderate
+297,7.61,Seedling,Mozambique,FLD-1344,44.8,Low
+130,4.89,Mature,Mexico,FLD-2610,84.2,Low
+303,4.66,Flowering,Andorra,FLD-7920,40.6,Moderate
+74,7.91,Flowering,Faroe Islands,FLD-1225,78.9,High
+239,5.12,Budding,Macao,FLD-5055,84.3,None
+238,7.19,Budding,Paraguay,FLD-8667,42.1,High
+252,8.35,Mature,Brunei Darussalam,FLD-6706,19.0,None
+231,6.97,Mature,Indonesia,FLD-1539,95.9,High
+436,5.5,Seedling,Lao People's Democratic Republic,FLD-1349,74.2,None
+168,5.83,Mature,Luxembourg,FLD-2627,74.0,High
+7,7.04,Flowering,Swaziland,FLD-9163,99.5,High
+225,6.15,Flowering,Martinique,FLD-6122,0.2,High
+66,7.38,Seedling,Luxembourg,FLD-5857,80.9,High
+364,8.5,Vegetative,Monaco,FLD-6033,28.0,Low
+244,7.8,Vegetative,Canada,FLD-2762,46.9,High
+366,7.28,Flowering,Ecuador,FLD-1399,52.1,None
+219,6.2,Seedling,Indonesia,FLD-1567,40.4,Moderate
+4,6.33,Flowering,Sri Lanka,FLD-7139,17.7,High
+315,5.74,Flowering,Somalia,FLD-9646,68.7,None
+416,6.39,Mature,Indonesia,FLD-1888,10.0,Low
+9,5.19,Flowering,Greece,FLD-5963,38.9,High
+383,5.01,Seedling,Anguilla,FLD-4075,56.0,Low
+277,5.3,Flowering,Somalia,FLD-9644,51.8,High
+398,6.62,Mature,United States of America,FLD-9246,45.0,Moderate
+407,5.35,Flowering,Samoa,FLD-7094,88.9,Moderate
+253,7.04,Vegetative,Saint Kitts and Nevis,FLD-1972,37.3,High
+144,7.04,Vegetative,Mongolia,FLD-9758,51.2,None
+486,6.89,Seedling,Dominica,FLD-3619,63.4,Low
+242,5.06,Budding,Reunion,FLD-6014,82.8,None
+2,8.35,Mature,El Salvador,FLD-5566,21.4,Low
+14,4.84,Seedling,Heard Island and McDonald Islands,FLD-6364,24.5,Low
+225,8.01,Mature,Falkland Islands (Malvinas),FLD-7944,7.5,None
+117,4.88,Budding,Afghanistan,FLD-5026,35.8,High
+456,6.05,Vegetative,Norway,FLD-4127,12.4,Low
+75,7.78,Vegetative,Lao People's Democratic Republic,FLD-9544,36.6,Moderate
+48,5.29,Seedling,Aruba,FLD-5840,29.5,High
+52,7.56,Vegetative,Kyrgyz Republic,FLD-5570,97.0,Moderate
+231,5.66,Seedling,Israel,FLD-6573,55.0,Moderate
+329,7.81,Seedling,Norway,FLD-2768,87.1,Moderate
+442,8.38,Vegetative,Nicaragua,FLD-3034,67.8,Low
+231,6.26,Seedling,Burkina Faso,FLD-9707,77.9,Low
+459,6.06,Seedling,Saint Helena,FLD-1796,80.6,Moderate
+165,8.17,Flowering,Senegal,FLD-4762,73.1,Low
+130,7.32,Vegetative,Palestinian Territory,FLD-5934,48.9,Moderate
+22,7.74,Budding,Marshall Islands,FLD-1846,43.0,Moderate
+89,6.99,Budding,Eritrea,FLD-1183,87.2,Low
+381,6.27,Budding,Guam,FLD-5850,79.7,Low
+112,6.26,Seedling,Benin,FLD-8677,10.3,Moderate
+114,7.35,Seedling,Bahamas,FLD-8484,76.2,High
+499,5.86,Mature,Guatemala,FLD-2341,58.7,None
+322,6.48,Seedling,Ethiopia,FLD-9147,6.6,Low
+477,7.51,Seedling,South Georgia and the South Sandwich Islands,FLD-7698,45.4,High
+258,7.41,Vegetative,Brazil,FLD-2914,42.2,High
+140,8.24,Vegetative,New Caledonia,FLD-2709,4.5,High
+54,6.64,Mature,Denmark,FLD-9379,40.0,High
+70,4.92,Flowering,New Zealand,FLD-3787,39.5,Low
+293,6.42,Seedling,Bahamas,FLD-6069,23.3,None
+168,5.55,Budding,Turkey,FLD-2588,39.4,Moderate
+485,5.14,Seedling,Norfolk Island,FLD-9335,54.6,High
+276,5.62,Mature,Spain,FLD-7705,73.2,Low
+425,6.57,Flowering,Burundi,FLD-8835,32.9,Low
+463,8.16,Flowering,Canada,FLD-4690,90.9,None
+26,7.09,Vegetative,Djibouti,FLD-2762,79.6,None
+337,6.56,Budding,Honduras,FLD-8069,33.6,None
+466,7.42,Seedling,Palau,FLD-8670,2.0,None
+94,4.54,Flowering,Sudan,FLD-4105,72.2,None
+264,6.64,Flowering,Turkey,FLD-7750,72.5,Low
+445,6.3,Seedling,Kenya,FLD-4567,36.1,Moderate
+463,6.82,Vegetative,Palau,FLD-7597,97.2,None
+288,5.82,Mature,Togo,FLD-4357,39.9,Low
+214,8.17,Mature,India,FLD-6025,54.4,Moderate
+481,6.9,Mature,Greece,FLD-9122,47.5,None
+182,5.28,Vegetative,Saint Barthelemy,FLD-1714,89.2,High
+217,5.81,Mature,Mexico,FLD-8982,82.1,Moderate
+403,5.59,Budding,Iceland,FLD-1056,54.3,None
+163,5.74,Seedling,Kiribati,FLD-9471,6.4,Low
+310,8.22,Vegetative,Saint Barthelemy,FLD-1171,85.7,High
+59,5.1,Seedling,Liechtenstein,FLD-4140,43.7,None
+96,7.58,Seedling,Georgia,FLD-8724,26.8,Low
+249,5.4,Flowering,Czech Republic,FLD-7287,16.2,Low
+185,8.06,Budding,Antigua and Barbuda,FLD-5421,89.6,None
+12,5.18,Seedling,Nepal,FLD-3090,8.5,High
+206,6.94,Vegetative,Libyan Arab Jamahiriya,FLD-1010,79.6,High
+301,8.08,Flowering,Guatemala,FLD-1837,8.8,Moderate
+148,6.58,Seedling,Northern Mariana Islands,FLD-9726,93.7,Moderate
+189,5.91,Vegetative,Rwanda,FLD-7538,12.6,None
+465,7.03,Mature,Uruguay,FLD-5509,37.4,Moderate
+444,6.4,Budding,Madagascar,FLD-5204,62.3,Moderate
+317,7.01,Flowering,British Indian Ocean Territory (Chagos Archipelago),FLD-2638,85.3,High
+69,8.31,Mature,Western Sahara,FLD-9908,50.5,Moderate
+240,6.03,Seedling,Bermuda,FLD-9871,1.1,None
+86,4.84,Mature,Lebanon,FLD-9357,20.9,High
+437,7.04,Seedling,Niger,FLD-2595,62.9,Low
+491,7.84,Vegetative,Liechtenstein,FLD-9761,38.7,High
+469,7.34,Vegetative,Christmas Island,FLD-8275,58.0,None
+208,5.75,Seedling,Mexico,FLD-5246,85.3,Moderate
+461,6.07,Vegetative,Gambia,FLD-8129,36.2,Low
+449,6.01,Flowering,Bulgaria,FLD-5327,98.3,Low
+269,6.45,Mature,Timor-Leste,FLD-7460,82.6,Low
+346,7.79,Vegetative,Niue,FLD-6593,83.3,Low
+404,7.05,Seedling,Comoros,FLD-9579,20.7,Moderate
+207,5.73,Mature,Kiribati,FLD-9932,59.3,None
+45,6.78,Budding,Ghana,FLD-3306,53.3,Low
+420,7.31,Vegetative,Saint Barthelemy,FLD-7563,16.0,High
+81,7.3,Seedling,Canada,FLD-4709,51.2,None
+58,5.89,Seedling,Malta,FLD-5118,34.0,None
+347,8.13,Budding,Libyan Arab Jamahiriya,FLD-2518,78.7,Low
+406,6.84,Vegetative,Singapore,FLD-5815,82.2,Moderate
+188,5.73,Flowering,British Indian Ocean Territory (Chagos Archipelago),FLD-8056,58.0,None
+89,7.71,Budding,Kyrgyz Republic,FLD-3370,89.7,None
+448,5.69,Flowering,Samoa,FLD-6712,78.8,None
+357,7.79,Budding,Denmark,FLD-1156,11.8,Moderate
+332,5.69,Vegetative,United States of America,FLD-8808,85.4,Moderate
+455,4.79,Budding,El Salvador,FLD-5377,4.2,Moderate
+11,7.33,Vegetative,Bosnia and Herzegovina,FLD-3976,44.9,None
+15,8.33,Budding,Tajikistan,FLD-3833,36.8,High
+365,6.78,Budding,Mayotte,FLD-5452,31.9,High
+486,4.8,Flowering,Samoa,FLD-6211,54.5,Low
+120,6.17,Flowering,Western Sahara,FLD-6936,87.1,High
+276,8.21,Vegetative,Poland,FLD-9832,17.6,High
+54,7.79,Flowering,Tokelau,FLD-7605,89.8,Moderate
+439,8.36,Seedling,Heard Island and McDonald Islands,FLD-2643,42.5,None
+340,4.94,Flowering,Guam,FLD-5637,58.4,High
+224,6.45,Vegetative,Martinique,FLD-5524,62.8,Low
+488,6.13,Budding,Christmas Island,FLD-4154,81.0,None
+226,5.45,Vegetative,Canada,FLD-9640,66.6,High
+44,6.69,Vegetative,Palestinian Territory,FLD-9322,55.2,High
+79,5.05,Flowering,Guadeloupe,FLD-3690,14.6,Low
+256,6.14,Vegetative,French Southern Territories,FLD-5373,78.4,Moderate
+500,5.8,Budding,Western Sahara,FLD-4115,81.6,Moderate
+500,6.82,Budding,Iceland,FLD-7533,46.3,Low
+274,8.01,Flowering,Comoros,FLD-3998,27.8,Low
+27,4.62,Budding,Mauritius,FLD-3545,96.9,None
+55,8.35,Flowering,Saint Martin,FLD-8225,52.0,Moderate
+342,5.73,Flowering,Cameroon,FLD-7840,77.6,High
+241,6.71,Mature,Oman,FLD-8483,60.0,None
+2,5.53,Mature,Western Sahara,FLD-1591,88.7,Moderate
+226,6.72,Budding,Rwanda,FLD-5747,97.8,None
+250,7.95,Budding,Rwanda,FLD-2959,1.9,None
+492,4.81,Seedling,Thailand,FLD-4777,46.3,Moderate
+225,5.44,Mature,Yemen,FLD-2296,20.3,Moderate
+106,6.91,Vegetative,Gambia,FLD-4259,16.2,Moderate
+462,4.68,Flowering,Saint Pierre and Miquelon,FLD-9652,95.8,None
+84,4.78,Seedling,Somalia,FLD-5192,57.1,Moderate
+227,8.45,Budding,Mauritania,FLD-9702,27.2,Low
+359,6.38,Budding,Saint Lucia,FLD-7481,86.5,High
+266,5.02,Mature,Malawi,FLD-5266,75.2,Low
+141,5.01,Flowering,Nauru,FLD-3424,7.4,None
+24,8.26,Mature,Namibia,FLD-5065,57.9,Low
+19,7.93,Budding,South Africa,FLD-8396,61.2,Low
+179,5.33,Flowering,Tuvalu,FLD-2661,34.1,Low
+36,6.46,Mature,Indonesia,FLD-4630,55.6,High
+335,7.59,Vegetative,Tuvalu,FLD-7135,17.9,None
+373,8.19,Seedling,United States Virgin Islands,FLD-6450,42.1,Low
+284,5.04,Flowering,Ecuador,FLD-9148,31.4,None
+114,6.73,Vegetative,Italy,FLD-2249,75.8,None
+46,4.87,Flowering,Pitcairn Islands,FLD-7112,53.1,Moderate
+173,4.54,Flowering,Burundi,FLD-8500,58.1,Low
+258,6.1,Vegetative,Equatorial Guinea,FLD-9882,15.1,High
+25,6.46,Vegetative,Guinea,FLD-3096,58.6,Moderate
+240,6.42,Seedling,Bosnia and Herzegovina,FLD-5260,79.5,Low
+366,6.4,Seedling,Morocco,FLD-1019,13.0,Low
+451,8.29,Mature,Costa Rica,FLD-5099,78.7,None
+17,7.81,Seedling,Brunei Darussalam,FLD-7845,12.2,Low
+248,6.64,Mature,Moldova,FLD-5966,41.9,Moderate
+179,7.04,Flowering,Iran,FLD-5004,10.1,Low
+175,7.66,Seedling,Tajikistan,FLD-1297,37.3,Low
+490,8.03,Flowering,Malawi,FLD-4786,89.2,None
+332,6.43,Seedling,North Macedonia,FLD-4835,61.4,Low
+338,5.81,Mature,Guyana,FLD-1887,70.1,Low
+278,6.33,Flowering,Bouvet Island (Bouvetoya),FLD-3453,51.0,Low
+257,8.07,Seedling,Jersey,FLD-7111,66.5,Moderate
+28,5.79,Seedling,Netherlands,FLD-3503,82.9,Low
+397,8.02,Vegetative,Micronesia,FLD-6075,3.4,Low
+41,8.48,Mature,Belgium,FLD-9478,82.6,None
+112,5.58,Seedling,Belize,FLD-2676,70.7,Moderate
+212,7.26,Budding,India,FLD-9714,27.2,High
+289,7.7,Seedling,Czech Republic,FLD-7667,21.1,Moderate
+80,5.48,Vegetative,Guinea,FLD-7208,73.7,High
+482,6.27,Vegetative,Switzerland,FLD-9488,70.9,Moderate
+427,7.81,Budding,Grenada,FLD-9065,83.9,Moderate
+67,6.52,Mature,Sao Tome and Principe,FLD-2577,94.6,Low
+163,6.87,Budding,Cameroon,FLD-8347,95.6,Low
+488,4.79,Seedling,Croatia,FLD-2082,69.1,Low
+203,7.45,Seedling,Guinea,FLD-7327,30.4,Low
+451,6.85,Flowering,Iraq,FLD-7268,98.8,None
+43,5.58,Flowering,Bosnia and Herzegovina,FLD-9382,39.7,High
+356,7.33,Seedling,Montserrat,FLD-7597,12.0,Low
+311,5.85,Mature,Finland,FLD-3649,60.3,None
+49,5.23,Vegetative,Afghanistan,FLD-3072,7.1,Low
+259,5.91,Budding,British Indian Ocean Territory (Chagos Archipelago),FLD-5184,94.4,High
+390,7.76,Flowering,Ukraine,FLD-4697,35.3,Low
+160,5.32,Flowering,Argentina,FLD-6432,45.0,Low
+247,5.34,Flowering,Gambia,FLD-3465,45.7,Moderate
+423,5.89,Mature,Somalia,FLD-6278,94.9,High
+324,4.94,Vegetative,Central African Republic,FLD-5501,80.5,High
+390,6.04,Budding,Japan,FLD-4049,80.8,Moderate
+440,5.34,Mature,Nauru,FLD-4506,19.1,None
+315,6.77,Vegetative,Guernsey,FLD-7551,30.9,Low
+218,4.74,Flowering,Bahamas,FLD-1674,63.8,Moderate
+149,7.76,Mature,Northern Mariana Islands,FLD-4162,65.7,None
+272,6.96,Seedling,Iran,FLD-6182,96.6,High
+487,7.3,Flowering,United States Minor Outlying Islands,FLD-9325,14.2,None
+324,7.74,Flowering,Guam,FLD-3571,6.3,Moderate
+299,5.58,Budding,Northern Mariana Islands,FLD-6047,37.0,Moderate
+63,6.74,Flowering,Malta,FLD-4567,66.9,Low
+257,7.62,Seedling,Syrian Arab Republic,FLD-4733,60.0,None
+417,6.26,Seedling,Bosnia and Herzegovina,FLD-1879,52.0,None
+485,4.76,Flowering,Bahamas,FLD-5805,1.5,High
+133,6.26,Budding,Turkmenistan,FLD-3926,55.1,Low
+4,6.87,Vegetative,Liechtenstein,FLD-6540,96.4,Low
+408,5.31,Mature,Mongolia,FLD-9903,45.6,Low
+274,8.38,Mature,Switzerland,FLD-8954,35.5,Low
+275,7.85,Seedling,Iceland,FLD-2814,83.6,Low
+146,8.17,Budding,Saint Helena,FLD-2451,75.4,High
+246,6.27,Seedling,Philippines,FLD-7158,26.9,Moderate
+203,6.13,Mature,South Africa,FLD-9613,58.0,None
+359,8.32,Seedling,Ukraine,FLD-2559,77.0,None
+464,6.85,Mature,Cyprus,FLD-7158,58.0,High
+480,7.63,Mature,Moldova,FLD-3382,75.4,Low
+132,4.96,Seedling,Zambia,FLD-8777,22.6,Low
+121,6.73,Budding,Spain,FLD-1368,38.0,High
+220,6.17,Flowering,Iceland,FLD-5106,79.6,Moderate
+260,5.64,Budding,Cambodia,FLD-2871,36.7,High
+284,5.83,Seedling,Switzerland,FLD-7119,74.5,Moderate
+447,7.89,Vegetative,Kenya,FLD-5641,62.5,None
+464,6.54,Flowering,Turks and Caicos Islands,FLD-3538,84.1,None
+229,7.39,Mature,Jersey,FLD-5813,88.2,Moderate
+222,7.38,Mature,Luxembourg,FLD-5484,75.9,Moderate
+89,5.34,Budding,San Marino,FLD-1733,76.4,High
+400,5.53,Flowering,Guatemala,FLD-2802,54.7,Moderate
+119,6.08,Seedling,Barbados,FLD-8925,49.1,High
+106,7.3,Vegetative,Puerto Rico,FLD-1440,37.7,None
+301,5.66,Mature,Denmark,FLD-3502,59.2,Low
+256,5.82,Vegetative,Central African Republic,FLD-5290,86.3,Moderate
+272,6.44,Vegetative,Bouvet Island (Bouvetoya),FLD-6822,97.3,Low
+12,5.09,Seedling,Spain,FLD-6871,68.7,None
+417,4.58,Budding,Brunei Darussalam,FLD-7099,69.8,None
+52,6.65,Flowering,Montenegro,FLD-5854,87.8,None
+257,5.55,Budding,Equatorial Guinea,FLD-7563,55.1,Moderate
+267,6.28,Seedling,Israel,FLD-3810,41.1,Moderate
+58,7.81,Budding,Estonia,FLD-1024,23.4,Low
+54,6.95,Flowering,Faroe Islands,FLD-8396,62.2,Low
+431,4.82,Vegetative,Sudan,FLD-5609,91.8,None
+328,7.18,Vegetative,Netherlands,FLD-6094,36.1,None
+141,5.61,Flowering,Saint Vincent and the Grenadines,FLD-3343,93.7,High
+70,6.3,Mature,Bermuda,FLD-4416,63.8,Moderate
+147,6.57,Budding,Equatorial Guinea,FLD-4178,30.7,Moderate
+134,7.63,Mature,Mongolia,FLD-8634,70.5,Moderate
+400,7.41,Seedling,North Macedonia,FLD-9698,9.9,None
+199,6.59,Flowering,Sri Lanka,FLD-4628,38.9,None
+297,8.22,Mature,Albania,FLD-2057,48.2,High
+359,7.89,Mature,Algeria,FLD-3087,12.3,Low
+238,8.34,Vegetative,Pakistan,FLD-1558,71.1,Moderate
+385,4.51,Flowering,Serbia,FLD-7433,94.8,Moderate
+286,5.41,Seedling,Estonia,FLD-7229,11.3,None
+355,6.23,Mature,Kuwait,FLD-9104,85.3,High
+54,7.01,Budding,Nigeria,FLD-7420,23.8,None
+279,8.03,Vegetative,Nauru,FLD-6454,72.0,Low
+312,7.56,Flowering,Congo,FLD-8123,23.6,Low
+13,5.54,Seedling,Guernsey,FLD-4746,11.4,Moderate
+12,6.13,Vegetative,British Indian Ocean Territory (Chagos Archipelago),FLD-3650,29.3,Low
+375,7.33,Vegetative,United Kingdom,FLD-4102,34.1,Low
+117,4.66,Flowering,Palestinian Territory,FLD-9022,11.6,Moderate
+197,7.73,Mature,Bahamas,FLD-1658,38.9,High
+11,6.65,Budding,Yemen,FLD-2562,82.0,None
+134,5.99,Vegetative,Jersey,FLD-7712,40.2,High
+158,7.54,Vegetative,South Georgia and the South Sandwich Islands,FLD-5966,51.5,None
+403,5.96,Budding,Bermuda,FLD-2852,8.5,None
+424,7.7,Flowering,Haiti,FLD-3632,8.7,Moderate
+359,6.41,Flowering,Estonia,FLD-1050,33.5,None
+315,7.22,Flowering,Somalia,FLD-8399,72.2,Low
+153,5.86,Budding,Tokelau,FLD-4675,25.0,High
+281,7.45,Vegetative,Ethiopia,FLD-9665,57.5,None
+434,5.06,Flowering,Saint Helena,FLD-7181,19.8,Low
+442,7.31,Seedling,Congo,FLD-9469,89.3,High
+189,6.56,Budding,Palestinian Territory,FLD-5362,37.9,Moderate
+432,5.06,Vegetative,Bahamas,FLD-4016,12.0,None
+127,6.73,Mature,Malawi,FLD-3302,22.6,Low
+117,7.22,Mature,Palau,FLD-5388,15.2,None
+376,5.72,Vegetative,Gibraltar,FLD-9468,50.7,Moderate
+488,5.76,Flowering,Turkey,FLD-4631,85.7,Moderate
+270,5.65,Mature,Russian Federation,FLD-3310,91.0,Moderate
+139,7.75,Vegetative,Seychelles,FLD-1964,80.1,High
+146,8.1,Seedling,Tuvalu,FLD-5944,72.9,None
+401,8.35,Flowering,Honduras,FLD-8063,23.6,High
+221,7.06,Budding,Cyprus,FLD-1234,87.7,Moderate
+278,8.49,Vegetative,Kazakhstan,FLD-7214,24.9,None
+1,4.53,Mature,Bermuda,FLD-2062,48.7,Moderate
+390,6.74,Seedling,Bosnia and Herzegovina,FLD-5032,42.2,Moderate
+341,5.87,Mature,Syrian Arab Republic,FLD-6676,67.2,High
+446,7.95,Flowering,French Polynesia,FLD-4401,81.1,High
+129,6.8,Vegetative,Equatorial Guinea,FLD-9877,51.8,High
+143,7.46,Budding,Venezuela,FLD-1217,23.7,None
+444,7.9,Flowering,Brazil,FLD-6314,11.6,Low
+384,5.56,Flowering,Cameroon,FLD-3395,51.3,High
+131,7.65,Flowering,Australia,FLD-9834,18.7,High
+201,7.72,Budding,Lao People's Democratic Republic,FLD-6025,55.9,None
+408,7.24,Mature,New Caledonia,FLD-7278,95.1,Low
+380,7.46,Flowering,Palestinian Territory,FLD-4255,12.6,High
+322,7.9,Flowering,Malawi,FLD-5546,4.3,High
+218,5.91,Seedling,Venezuela,FLD-3423,20.5,Moderate
+144,7.91,Seedling,South Georgia and the South Sandwich Islands,FLD-8174,10.3,None
+321,6.12,Mature,Iraq,FLD-5448,41.9,High
+125,4.55,Budding,Saint Lucia,FLD-9966,63.0,Moderate
+84,7.62,Budding,Japan,FLD-3326,1.4,High
+401,7.28,Budding,New Caledonia,FLD-5153,59.5,Moderate
+182,6.68,Vegetative,Suriname,FLD-4032,3.3,High
+229,6.43,Seedling,Malta,FLD-8596,31.1,High
+461,5.6,Flowering,Oman,FLD-5614,55.7,High
+13,5.73,Vegetative,Austria,FLD-4129,21.6,Moderate
+106,8.3,Vegetative,Kiribati,FLD-2244,70.3,None
+473,5.98,Vegetative,United States Minor Outlying Islands,FLD-7152,39.9,Low
+271,7.62,Flowering,French Polynesia,FLD-6289,21.8,Low
+487,5.99,Mature,Algeria,FLD-8707,2.6,High
+395,8.01,Mature,Russian Federation,FLD-2988,13.9,Moderate
+198,5.66,Budding,Poland,FLD-3611,96.8,Moderate
+306,6.38,Flowering,Korea,FLD-2267,48.8,None
+466,8.07,Flowering,Cayman Islands,FLD-3608,53.5,None
+218,6.62,Mature,Samoa,FLD-3450,7.7,Low
+206,6.33,Budding,Switzerland,FLD-7426,33.3,Moderate
+108,5.72,Seedling,Cote d'Ivoire,FLD-1127,69.9,High
+14,6.65,Budding,Solomon Islands,FLD-3597,73.3,None
+162,7.53,Vegetative,Aruba,FLD-2577,4.8,High
+71,4.97,Seedling,France,FLD-7808,71.4,Moderate
+188,7.71,Vegetative,Libyan Arab Jamahiriya,FLD-7837,53.4,Low
+173,5.35,Mature,Pitcairn Islands,FLD-4912,23.7,Moderate
+458,8.35,Budding,Saint Barthelemy,FLD-2512,60.1,Low
+195,6.47,Mature,Tanzania,FLD-9598,38.3,None
+47,5.41,Seedling,Saint Kitts and Nevis,FLD-8153,77.5,High
+168,6.27,Seedling,Cambodia,FLD-1205,13.4,High
+357,6.53,Vegetative,Tunisia,FLD-3802,31.8,Low
+199,7.85,Seedling,Kiribati,FLD-6559,63.4,High
+40,6.86,Seedling,Guam,FLD-8293,23.9,High
+88,8.19,Budding,Venezuela,FLD-6163,53.4,Moderate
+344,5.23,Vegetative,Israel,FLD-7564,28.4,Low
+168,5.97,Vegetative,Netherlands,FLD-2779,61.5,Moderate
+203,5.25,Mature,Norway,FLD-5629,75.6,None
+284,8.27,Budding,Tuvalu,FLD-6625,52.2,Low
+168,7.68,Vegetative,Guyana,FLD-5182,20.7,None
+381,7.43,Flowering,French Polynesia,FLD-4713,71.1,Moderate
+355,5.9,Vegetative,Denmark,FLD-6674,20.8,High
+168,7.31,Budding,Oman,FLD-3754,88.9,None
+88,6.55,Vegetative,Myanmar,FLD-2871,24.3,None
+86,5.58,Budding,Tonga,FLD-8049,45.1,None
+109,6.78,Budding,Vietnam,FLD-6054,22.4,High
+282,8.31,Mature,Serbia,FLD-6142,90.9,High
+288,7.48,Vegetative,Saint Helena,FLD-7227,17.9,Low
+444,5.87,Mature,Saint Vincent and the Grenadines,FLD-4098,77.8,None
+213,5.08,Flowering,Nepal,FLD-4765,1.1,Moderate
+53,5.81,Budding,French Southern Territories,FLD-2405,4.1,High
+4,8.39,Budding,Guatemala,FLD-4781,87.4,Low
+93,6.88,Mature,Grenada,FLD-6987,98.5,Low
+136,6.02,Mature,Belarus,FLD-2968,54.9,Moderate
+356,7.63,Vegetative,Antigua and Barbuda,FLD-7725,45.9,Moderate
+400,8.45,Seedling,Tuvalu,FLD-5529,43.1,None
+300,6.94,Vegetative,El Salvador,FLD-3805,94.6,Low
+66,6.44,Mature,Congo,FLD-4800,73.5,High
+79,8.46,Seedling,Malaysia,FLD-1034,60.6,None
+144,7.65,Seedling,Faroe Islands,FLD-2135,3.2,None
+398,8.26,Seedling,Guatemala,FLD-4648,66.3,Moderate
+82,6.81,Vegetative,Seychelles,FLD-4964,56.0,None
+312,7.11,Vegetative,Armenia,FLD-1676,0.6,Moderate
+5,6.91,Seedling,Belgium,FLD-1024,85.7,Low
+1,5.91,Budding,Macao,FLD-6856,38.9,Low
+3,8.07,Flowering,Ethiopia,FLD-7213,64.8,High
+380,7.86,Seedling,Syrian Arab Republic,FLD-5939,79.3,Moderate
+333,8.08,Budding,United States Virgin Islands,FLD-2229,32.6,Low
+276,7.58,Budding,Faroe Islands,FLD-4618,7.7,Moderate
+238,7.18,Seedling,Nepal,FLD-6113,3.3,None
+39,7.24,Seedling,Cote d'Ivoire,FLD-6566,56.9,None
+285,6.58,Seedling,Holy See (Vatican City State),FLD-1019,70.8,Low
+92,6.17,Seedling,Niue,FLD-1250,33.4,Moderate
+441,7.58,Mature,Sweden,FLD-1450,78.3,Low
+286,5.02,Vegetative,Svalbard & Jan Mayen Islands,FLD-6137,3.6,None
+217,7.7,Budding,Burundi,FLD-1805,36.9,Low
+334,6.41,Seedling,Seychelles,FLD-4533,88.9,High
+163,5.91,Mature,Paraguay,FLD-4926,55.9,Low
+46,4.92,Seedling,Iraq,FLD-2089,46.3,None
+124,4.97,Flowering,Cayman Islands,FLD-7722,90.8,Low
+28,6.7,Budding,Western Sahara,FLD-7112,41.3,None
+296,5.19,Mature,Macao,FLD-6260,64.9,None
+49,6.09,Seedling,Korea,FLD-7399,61.5,None
+374,8.08,Seedling,Mauritius,FLD-8039,72.6,Low
+309,7.21,Budding,Somalia,FLD-6027,16.5,Moderate
+212,6.95,Seedling,Saint Martin,FLD-5144,96.9,High
+360,5.53,Mature,Canada,FLD-2977,10.7,High
+178,7.41,Flowering,Guam,FLD-2539,53.2,None
+195,7.55,Mature,Saint Vincent and the Grenadines,FLD-9379,15.6,Moderate
+138,6.32,Budding,Belize,FLD-7283,36.7,Moderate
+431,5.41,Budding,Saint Vincent and the Grenadines,FLD-8668,47.6,None
+165,7.01,Budding,Tajikistan,FLD-8429,47.6,Low
+2,6.4,Mature,Guinea-Bissau,FLD-8044,74.4,Moderate
+496,5.6,Mature,Saint Martin,FLD-8642,49.1,None
+249,5.36,Vegetative,South Africa,FLD-1846,24.4,Moderate
+478,4.84,Seedling,Pakistan,FLD-1395,71.7,Low
+256,5.84,Flowering,Senegal,FLD-1709,19.8,Moderate
+265,6.72,Vegetative,Vanuatu,FLD-6377,46.8,High
+8,4.64,Budding,Poland,FLD-5939,78.1,Moderate
+242,4.79,Mature,French Guiana,FLD-1260,43.1,High
+291,6.94,Mature,Liberia,FLD-2217,49.2,Moderate
+339,5.3,Budding,Syrian Arab Republic,FLD-5926,20.1,None
+341,4.95,Vegetative,Heard Island and McDonald Islands,FLD-5752,50.8,High
+486,8.17,Vegetative,British Indian Ocean Territory (Chagos Archipelago),FLD-9261,52.3,High
+457,6.77,Mature,Western Sahara,FLD-7086,20.9,Moderate
+29,8.44,Mature,Moldova,FLD-8063,33.8,Low
+74,4.76,Budding,Burundi,FLD-8402,63.3,None
+383,5.21,Flowering,Malawi,FLD-3654,96.0,High
+57,7.72,Vegetative,Brazil,FLD-2394,44.7,Moderate
+2,6.65,Budding,Malawi,FLD-9320,48.8,High
+33,8.35,Vegetative,Romania,FLD-6131,93.7,High
+258,6.76,Budding,Norway,FLD-5509,67.8,Moderate
+364,8.38,Seedling,Angola,FLD-3751,41.6,High
+295,5.29,Flowering,Iran,FLD-2979,57.7,High
+339,5.19,Flowering,Papua New Guinea,FLD-5238,99.2,Moderate
+142,6.99,Seedling,Mayotte,FLD-7184,65.9,Low
+397,5.2,Mature,Lebanon,FLD-2584,16.5,Moderate
+205,7.36,Vegetative,Holy See (Vatican City State),FLD-8067,96.4,High
+453,4.74,Mature,Sri Lanka,FLD-3568,20.1,None
+351,5.04,Flowering,Singapore,FLD-7483,5.4,None
+410,4.8,Budding,Montenegro,FLD-2656,28.9,None
+237,5.6,Flowering,Slovenia,FLD-6612,19.3,High
+366,4.57,Flowering,United States of America,FLD-3917,93.1,Moderate
+188,7.99,Mature,Sweden,FLD-1438,81.4,Low
+264,7.77,Flowering,Lebanon,FLD-3183,0.1,High
+136,5.48,Seedling,Sao Tome and Principe,FLD-1829,51.8,Low
+99,5.07,Vegetative,Lao People's Democratic Republic,FLD-4365,60.6,High
+379,7.43,Vegetative,Chad,FLD-8383,98.1,High
+153,6.34,Vegetative,Korea,FLD-6983,37.1,High
+149,6.49,Budding,Tajikistan,FLD-6287,35.5,None
+189,7.38,Mature,Mali,FLD-6741,84.6,Low
+117,6.93,Budding,Vanuatu,FLD-9542,86.7,Moderate
+99,8.08,Seedling,Belize,FLD-2840,16.4,Moderate
+142,5.84,Budding,Moldova,FLD-9333,43.9,None
+147,8.23,Seedling,Azerbaijan,FLD-3372,16.6,Low
+337,6.15,Vegetative,Wallis and Futuna,FLD-9012,95.4,Low
+421,4.92,Mature,Equatorial Guinea,FLD-2940,33.2,Low
+292,6.73,Vegetative,China,FLD-4647,62.4,None
+217,4.92,Seedling,Dominica,FLD-1131,69.3,Moderate
+340,4.85,Budding,Suriname,FLD-6069,31.6,Low
+400,7.72,Seedling,Monaco,FLD-5536,82.3,Low
+280,5.48,Seedling,Gabon,FLD-7153,54.7,None
+97,7.1,Mature,Comoros,FLD-2568,65.0,High
+156,7.38,Mature,Christmas Island,FLD-4443,86.8,None
+483,6.59,Budding,Moldova,FLD-4427,9.1,Moderate
+311,4.77,Seedling,Romania,FLD-8830,31.2,None
+216,8.23,Budding,Bolivia,FLD-8271,62.4,Moderate
+369,5.06,Vegetative,Sierra Leone,FLD-5960,98.0,Moderate
+227,5.54,Budding,Ecuador,FLD-1729,63.9,High
+231,7.6,Budding,Cook Islands,FLD-7473,88.0,High
+337,6.01,Vegetative,Kazakhstan,FLD-7770,99.1,High
+308,5.48,Flowering,Cameroon,FLD-6413,61.1,High
+239,6.36,Budding,South Africa,FLD-2673,82.3,Low
+52,6.05,Budding,Trinidad and Tobago,FLD-4472,48.2,None
+41,8.32,Flowering,Uganda,FLD-2646,2.8,Low
+150,4.97,Budding,Zimbabwe,FLD-9509,76.8,Low
+69,5.68,Seedling,Isle of Man,FLD-6264,73.0,Moderate
+414,6.67,Mature,Burkina Faso,FLD-9759,35.3,High
+487,5.42,Budding,Tajikistan,FLD-8318,42.0,Moderate
+17,7.93,Flowering,Netherlands Antilles,FLD-3310,97.4,Moderate
+8,5.29,Budding,Netherlands Antilles,FLD-6442,54.1,None
+45,4.94,Budding,Iceland,FLD-5977,89.6,Moderate
+223,6.82,Budding,Bangladesh,FLD-5077,57.6,Low
+26,7.18,Flowering,Mauritania,FLD-1681,45.0,High
+92,6.85,Vegetative,South Georgia and the South Sandwich Islands,FLD-3259,34.4,Moderate
+138,5.34,Mature,North Macedonia,FLD-7006,75.1,None
+151,6.29,Flowering,Nigeria,FLD-6709,11.5,Moderate
+318,7.85,Mature,Bermuda,FLD-5218,95.9,High
+281,6.67,Mature,Mauritania,FLD-6848,45.8,High
+309,8.28,Flowering,Maldives,FLD-7118,95.5,None
+480,8.05,Seedling,Latvia,FLD-3456,67.3,High
+45,6.73,Mature,Botswana,FLD-2895,64.5,Low
+420,4.75,Vegetative,Cote d'Ivoire,FLD-9661,68.4,Low
+143,6.28,Flowering,Djibouti,FLD-7105,53.6,High
+350,6.15,Vegetative,Belarus,FLD-7585,99.0,None
+102,6.21,Vegetative,Ethiopia,FLD-3389,4.3,Moderate
+54,6.54,Flowering,Qatar,FLD-9451,68.5,Low
+477,7.65,Vegetative,Saint Martin,FLD-7575,7.5,High
+257,6.71,Mature,United Arab Emirates,FLD-8791,26.3,High
+128,7.78,Vegetative,Tajikistan,FLD-4986,92.5,Moderate
+56,5.47,Mature,Australia,FLD-3828,90.5,None
+204,6.93,Mature,Saint Kitts and Nevis,FLD-4359,98.0,None
+443,7.32,Flowering,Cambodia,FLD-9715,40.6,Moderate
+59,4.74,Vegetative,Uganda,FLD-5513,45.1,None
+235,8.07,Mature,Comoros,FLD-6531,88.8,High
+229,5.03,Mature,Liechtenstein,FLD-6836,32.3,Moderate
+20,7.2,Vegetative,Azerbaijan,FLD-7227,93.3,None
+158,5.15,Vegetative,Austria,FLD-9352,58.2,High
+348,6.89,Vegetative,Armenia,FLD-2737,44.3,Low
+418,4.89,Flowering,French Guiana,FLD-8012,80.0,None
+479,6.54,Vegetative,Mozambique,FLD-5498,53.5,Moderate
+92,7.77,Vegetative,Andorra,FLD-8350,60.0,Low
+182,8.41,Flowering,Norway,FLD-5309,49.6,None
+307,6.73,Seedling,Nigeria,FLD-8763,30.2,None
+168,5.06,Budding,Uzbekistan,FLD-5013,2.0,Moderate
+28,7.25,Mature,Afghanistan,FLD-3479,3.9,Moderate
+315,5.45,Flowering,Montserrat,FLD-5901,83.7,Moderate
+162,6.09,Vegetative,Puerto Rico,FLD-5420,15.9,Low
+78,4.7,Flowering,Senegal,FLD-9788,43.1,Low
+217,7.92,Mature,Argentina,FLD-2360,50.2,High
+434,6.4,Flowering,Wallis and Futuna,FLD-3957,99.9,Moderate
+70,7.15,Flowering,Belgium,FLD-1713,33.3,Moderate
+106,8.25,Mature,Grenada,FLD-9158,76.2,Moderate
+319,5.53,Vegetative,Poland,FLD-2857,88.3,High
+101,7.54,Budding,Palau,FLD-7264,52.3,Low
+190,7.35,Seedling,Vietnam,FLD-5088,11.3,High
+363,7.19,Flowering,Luxembourg,FLD-1346,6.2,High
+265,6.07,Flowering,Cocos (Keeling) Islands,FLD-3713,84.9,Moderate
+382,6.11,Flowering,Kyrgyz Republic,FLD-3710,70.6,Low
+33,4.53,Budding,Maldives,FLD-5027,58.3,High
+397,6.14,Seedling,Equatorial Guinea,FLD-4856,69.8,High
+30,5.64,Seedling,Taiwan,FLD-7692,35.2,Low
+19,6.7,Flowering,Montenegro,FLD-6975,70.7,None
+22,7.09,Seedling,South Georgia and the South Sandwich Islands,FLD-5384,14.3,None
+53,7.26,Flowering,Congo,FLD-2790,70.9,None
+31,6.19,Seedling,Martinique,FLD-1454,64.7,Moderate
+476,5.1,Seedling,Netherlands Antilles,FLD-4790,74.1,Moderate
+392,5.66,Flowering,Thailand,FLD-5865,49.2,None
+135,5.21,Budding,Slovenia,FLD-7726,87.8,None
+72,4.88,Flowering,Haiti,FLD-7913,85.0,Moderate
+344,5.89,Budding,Poland,FLD-1779,91.4,Low
+335,5.95,Seedling,Lebanon,FLD-6778,44.0,Moderate
+86,5.2,Vegetative,Syrian Arab Republic,FLD-3418,24.2,High
+123,7.99,Flowering,Jamaica,FLD-1028,88.5,None
+416,6.23,Vegetative,Kiribati,FLD-8675,24.5,Moderate
+369,6.13,Flowering,Georgia,FLD-5541,85.5,None
+291,4.52,Seedling,Luxembourg,FLD-6823,42.6,None
+218,7.31,Budding,Ukraine,FLD-2809,88.5,Moderate
+131,7.12,Flowering,Tajikistan,FLD-1184,99.1,Low
+376,7.83,Seedling,Malta,FLD-9704,55.1,High
+500,7.69,Seedling,United States Minor Outlying Islands,FLD-3897,77.7,Moderate
+365,5.62,Budding,Mongolia,FLD-3672,75.5,None
+1,5.46,Budding,Comoros,FLD-4628,63.7,None
+498,5.08,Budding,Nepal,FLD-4785,54.8,None
+351,5.02,Flowering,Algeria,FLD-1448,27.5,Moderate
+400,8.04,Vegetative,Palau,FLD-9829,59.4,None
+441,5.1,Budding,Liberia,FLD-2223,47.7,Low
+317,5.32,Mature,Moldova,FLD-6249,19.5,Moderate
+278,7.39,Vegetative,Antigua and Barbuda,FLD-6987,75.2,None
+119,7.78,Vegetative,Azerbaijan,FLD-5610,66.3,High
+477,8.22,Flowering,Cote d'Ivoire,FLD-4452,1.3,Low
+484,5.04,Flowering,Liberia,FLD-3676,67.5,High
+21,7.96,Seedling,Guernsey,FLD-3720,8.7,Moderate
+397,8.02,Seedling,Bolivia,FLD-3786,4.9,Low
+158,8.02,Mature,Austria,FLD-3872,70.6,High
+172,6.4,Budding,Turkey,FLD-7737,68.0,High
+462,6.16,Vegetative,Guadeloupe,FLD-3737,11.1,High
+223,5.56,Budding,Guam,FLD-2084,71.3,High
+257,6.18,Vegetative,Western Sahara,FLD-1519,64.6,High
+138,7.48,Mature,Angola,FLD-7990,46.0,Low
+201,5.13,Seedling,Gabon,FLD-8853,20.7,Moderate
+147,8.47,Budding,Fiji,FLD-6670,35.6,Low
+487,6.01,Vegetative,United States Minor Outlying Islands,FLD-9080,14.3,None
+365,5.43,Seedling,Heard Island and McDonald Islands,FLD-5100,14.8,Low
+173,6.53,Flowering,Nicaragua,FLD-6451,19.5,High
+18,6.43,Flowering,Djibouti,FLD-8257,36.3,Moderate
+297,8.36,Flowering,Denmark,FLD-7680,45.9,Moderate
+250,7.49,Seedling,Pakistan,FLD-9755,7.5,Moderate
+261,8.26,Mature,El Salvador,FLD-8620,34.5,Moderate
+238,7.22,Vegetative,Sao Tome and Principe,FLD-4642,63.5,Low
+437,6.24,Seedling,United States of America,FLD-4500,36.3,High
+173,7.16,Vegetative,Morocco,FLD-7150,37.7,High
+269,7.94,Flowering,Japan,FLD-4713,28.3,Moderate
+215,4.51,Vegetative,Nepal,FLD-8500,39.6,Moderate
+306,5.93,Flowering,Burkina Faso,FLD-4876,80.7,None
+487,4.64,Seedling,Greece,FLD-2927,90.4,Moderate
+459,5.0,Seedling,Bahrain,FLD-5112,27.5,None
+79,7.98,Vegetative,Slovakia (Slovak Republic),FLD-8380,15.2,None
+157,4.89,Vegetative,Croatia,FLD-5203,79.2,Moderate
+146,5.49,Vegetative,Pitcairn Islands,FLD-1755,54.1,Moderate
+146,5.59,Budding,Comoros,FLD-2844,13.1,High
+226,4.66,Mature,Vietnam,FLD-8755,4.6,High
+328,5.41,Vegetative,Belize,FLD-4139,81.7,Low
+29,6.51,Vegetative,Lesotho,FLD-9151,93.4,None
+329,7.46,Seedling,Germany,FLD-5077,45.2,Moderate
+387,4.92,Budding,Antarctica (the territory South of 60 deg S),FLD-6283,20.9,High
+246,4.86,Seedling,Ghana,FLD-5012,5.3,Low
+337,8.01,Budding,Sweden,FLD-8965,30.0,Moderate
+402,5.49,Budding,Pitcairn Islands,FLD-5442,3.7,None
+370,5.2,Flowering,Kuwait,FLD-8487,26.2,None
+36,7.21,Budding,China,FLD-4623,75.0,High
+129,7.09,Budding,Angola,FLD-5682,45.8,High
+309,6.23,Seedling,Barbados,FLD-1868,63.0,Moderate
+135,5.0,Mature,Nauru,FLD-5593,43.4,High
+22,7.83,Seedling,Ecuador,FLD-2142,40.1,Moderate
+442,6.94,Vegetative,Liechtenstein,FLD-1814,16.6,Moderate
+266,7.22,Mature,Guyana,FLD-4588,9.4,High
+428,5.3,Flowering,Zimbabwe,FLD-8416,94.7,High
+492,5.28,Seedling,Netherlands Antilles,FLD-9241,93.9,High
+205,4.97,Seedling,Morocco,FLD-1424,65.6,Low
+77,4.6,Vegetative,Sao Tome and Principe,FLD-5756,74.8,None
+20,7.41,Vegetative,Ethiopia,FLD-4854,60.8,High
+67,5.84,Mature,Canada,FLD-2003,74.8,Moderate
+40,5.26,Mature,Puerto Rico,FLD-9755,26.9,Low
+34,7.93,Mature,Zambia,FLD-1997,83.4,None
+390,5.82,Budding,Hong Kong,FLD-2351,67.3,Moderate
+173,4.75,Vegetative,Western Sahara,FLD-2756,92.6,High
+104,6.26,Flowering,Belize,FLD-9249,88.2,Low
+449,8.21,Budding,Peru,FLD-3942,31.7,Moderate
+35,5.41,Flowering,Bhutan,FLD-7195,28.6,Low
+257,7.63,Budding,Brazil,FLD-7335,82.6,High
+112,4.65,Budding,United States Virgin Islands,FLD-5796,47.6,Moderate
+237,4.89,Vegetative,Saint Pierre and Miquelon,FLD-1424,98.7,Low
+466,8.03,Seedling,Bermuda,FLD-8839,23.3,None
+198,4.95,Flowering,Czech Republic,FLD-8715,68.5,None
+68,4.66,Vegetative,Faroe Islands,FLD-3622,25.6,Low
+261,7.04,Budding,Saint Vincent and the Grenadines,FLD-2452,14.8,Low
+195,5.49,Seedling,Italy,FLD-1553,94.9,None
+22,5.11,Flowering,Israel,FLD-7527,67.8,Moderate
+260,8.07,Budding,Netherlands,FLD-6645,75.4,Moderate
+299,5.51,Seedling,Indonesia,FLD-8839,17.4,Low
+308,5.27,Vegetative,Slovenia,FLD-3207,25.8,High
+406,5.82,Mature,Honduras,FLD-8596,41.4,Moderate
+1,8.13,Vegetative,Indonesia,FLD-4673,45.0,Moderate
+461,8.36,Seedling,Costa Rica,FLD-6398,10.6,High
+110,7.7,Seedling,Luxembourg,FLD-8816,9.4,Low
+481,5.55,Mature,Saint Kitts and Nevis,FLD-9272,45.0,Moderate
+148,7.01,Vegetative,Yemen,FLD-2975,66.3,High
+73,5.8,Mature,Malaysia,FLD-6840,17.3,Moderate
+371,8.13,Budding,Bangladesh,FLD-4869,85.1,Low
+37,5.38,Mature,Mexico,FLD-9810,39.7,Low
+155,7.51,Budding,Guam,FLD-7115,62.1,None
+429,5.23,Seedling,Togo,FLD-7484,58.5,None
+496,7.13,Vegetative,Argentina,FLD-1149,31.6,High
+164,6.09,Budding,Croatia,FLD-2870,32.0,High
+107,4.75,Budding,Congo,FLD-7765,57.7,Low
+404,5.28,Budding,Latvia,FLD-7371,10.0,Low
+291,7.48,Flowering,Puerto Rico,FLD-7697,40.2,Moderate
+290,6.09,Mature,Turks and Caicos Islands,FLD-4175,86.0,Moderate
+213,8.16,Mature,Liberia,FLD-8143,29.4,None
+262,5.05,Mature,Malawi,FLD-4649,84.3,Low
+419,6.45,Seedling,India,FLD-1591,9.4,Moderate
+414,8.1,Budding,Mauritius,FLD-8656,87.3,High
+375,7.43,Seedling,Czech Republic,FLD-5648,18.0,Moderate
+118,6.88,Budding,Philippines,FLD-1147,90.7,High
+66,7.59,Seedling,Equatorial Guinea,FLD-6153,6.0,High
+395,6.15,Seedling,Mauritius,FLD-3713,29.9,Moderate
+165,6.44,Mature,France,FLD-5535,46.2,Low
+228,5.48,Seedling,Malta,FLD-1251,26.0,High
+212,6.9,Vegetative,Hungary,FLD-9595,22.2,None
+370,5.49,Budding,Iceland,FLD-5260,84.6,None
+207,6.54,Mature,Cook Islands,FLD-6204,2.8,Low
+313,7.05,Budding,Suriname,FLD-4530,53.8,Moderate
+342,6.74,Seedling,Congo,FLD-3453,18.9,Moderate
+482,7.46,Budding,Somalia,FLD-7939,83.0,Moderate
+334,5.38,Flowering,Kenya,FLD-7594,58.4,Moderate
+95,6.41,Budding,Swaziland,FLD-2293,89.5,High
+499,6.08,Vegetative,Greece,FLD-2153,52.0,High
+497,7.35,Budding,Saint Helena,FLD-7067,62.3,Moderate
+382,7.04,Vegetative,French Southern Territories,FLD-2679,41.1,Moderate
+42,8.35,Seedling,France,FLD-3057,34.8,Moderate
+176,4.53,Seedling,Maldives,FLD-3426,68.5,None
+135,5.18,Mature,Israel,FLD-3512,13.7,High
+87,4.5,Vegetative,Libyan Arab Jamahiriya,FLD-7106,25.2,High
+331,7.27,Mature,Gibraltar,FLD-7533,10.3,Moderate
+374,8.37,Vegetative,Argentina,FLD-5263,96.2,Moderate
+220,8.05,Seedling,Nauru,FLD-1703,91.0,Low
+455,5.81,Seedling,Mayotte,FLD-5286,63.3,Low
+133,8.41,Budding,Cook Islands,FLD-6615,86.2,Low
+75,6.68,Flowering,Gambia,FLD-6553,30.5,Low
+149,8.45,Vegetative,Kiribati,FLD-3220,10.4,High
+415,6.24,Vegetative,Russian Federation,FLD-3082,17.6,High
+455,6.15,Seedling,Saint Lucia,FLD-8563,9.9,None
+12,7.7,Vegetative,Nauru,FLD-7062,76.7,High
+402,5.3,Vegetative,Uzbekistan,FLD-1411,66.9,Moderate
+191,6.44,Vegetative,Lithuania,FLD-5166,17.7,Low
+436,7.17,Seedling,Falkland Islands (Malvinas),FLD-1822,76.6,High
+300,5.56,Budding,Zimbabwe,FLD-2963,55.9,None
+273,6.83,Mature,Zimbabwe,FLD-1253,65.9,Moderate
+418,8.06,Seedling,Qatar,FLD-8399,36.2,None
+182,5.24,Budding,Greece,FLD-6172,61.4,High
+21,6.27,Flowering,Cuba,FLD-6274,52.4,High
+265,7.34,Seedling,Slovakia (Slovak Republic),FLD-8997,67.3,High
+290,7.93,Mature,Uruguay,FLD-6491,22.6,None
+340,5.56,Budding,Montenegro,FLD-5131,87.4,Low
+13,5.51,Budding,Jersey,FLD-7183,55.7,High
+31,5.52,Budding,United States Minor Outlying Islands,FLD-2624,19.7,Low
+29,8.27,Budding,Micronesia,FLD-9165,12.0,None
+354,6.15,Seedling,Palestinian Territory,FLD-7095,80.6,None
+347,4.94,Seedling,Tuvalu,FLD-7004,36.8,Low
+158,6.18,Mature,Austria,FLD-3894,95.1,Moderate
+289,8.46,Flowering,Uruguay,FLD-5214,88.3,Moderate
+218,4.68,Mature,Norfolk Island,FLD-6205,85.1,None
+114,6.99,Seedling,Guinea,FLD-8276,50.4,None
+118,5.19,Mature,Marshall Islands,FLD-8000,97.7,Moderate
+325,8.21,Seedling,Jordan,FLD-9927,24.9,None
+243,5.55,Flowering,Liberia,FLD-8966,10.3,Low
+24,5.02,Seedling,Netherlands Antilles,FLD-9530,58.4,High
+493,5.65,Budding,Bolivia,FLD-8373,12.3,Moderate
+219,5.28,Seedling,Saint Pierre and Miquelon,FLD-3406,2.3,High
+464,7.87,Vegetative,French Southern Territories,FLD-3624,33.6,Low
+129,7.14,Budding,Maldives,FLD-3315,67.6,Low
+260,5.73,Seedling,Congo,FLD-3966,32.6,High
+354,6.86,Seedling,Nepal,FLD-3293,39.1,High
+180,6.1,Seedling,Cayman Islands,FLD-6340,39.3,Low
+98,5.3,Budding,Puerto Rico,FLD-2081,33.9,High
+353,8.31,Seedling,Monaco,FLD-1977,56.8,Low
+336,6.84,Seedling,Switzerland,FLD-4637,64.3,None
+177,5.88,Budding,Cambodia,FLD-7542,2.3,High
+493,7.24,Mature,Jersey,FLD-7453,66.3,Low
+280,5.82,Budding,Italy,FLD-8800,93.2,Moderate
+135,6.8,Flowering,Senegal,FLD-8378,90.0,Low
+364,7.68,Seedling,Philippines,FLD-3416,52.7,Low
+367,6.11,Vegetative,Cape Verde,FLD-9249,58.9,None
+356,6.78,Vegetative,Djibouti,FLD-6423,38.9,Moderate
+355,8.45,Seedling,Bouvet Island (Bouvetoya),FLD-3465,87.1,None
+218,5.93,Budding,Russian Federation,FLD-7639,13.9,None
+193,5.05,Seedling,Dominican Republic,FLD-4607,14.1,High
+41,8.49,Vegetative,Benin,FLD-4517,78.2,Moderate
+378,7.71,Seedling,Indonesia,FLD-2827,11.1,Low
+2,5.0,Budding,Barbados,FLD-3426,93.8,Low
+472,7.03,Seedling,Burundi,FLD-4854,35.2,High
+299,5.25,Budding,Poland,FLD-9683,69.5,Moderate
+168,6.05,Mature,Czech Republic,FLD-7995,94.6,Moderate
+20,8.2,Budding,French Polynesia,FLD-5398,93.6,Low
+338,8.06,Flowering,Moldova,FLD-6759,57.8,High
+360,8.49,Flowering,Lithuania,FLD-1619,8.7,Low
+354,6.92,Flowering,Palau,FLD-6887,63.5,None
+297,7.25,Budding,Antarctica (the territory South of 60 deg S),FLD-5527,7.8,None
+366,5.75,Vegetative,Spain,FLD-9317,7.9,Moderate
+85,5.12,Flowering,Romania,FLD-2622,96.0,High
+58,7.66,Budding,French Polynesia,FLD-4151,3.2,Moderate
+3,4.61,Flowering,Guatemala,FLD-2467,92.8,High
+253,4.97,Flowering,Mayotte,FLD-7772,59.9,Low
+473,8.49,Budding,Vanuatu,FLD-4582,6.9,High
+429,6.26,Seedling,Seychelles,FLD-4951,98.6,Moderate
+89,7.71,Seedling,Jordan,FLD-7823,27.1,High
+76,8.05,Mature,Brunei Darussalam,FLD-8872,95.5,Moderate
+351,6.89,Mature,Wallis and Futuna,FLD-4105,5.3,None
+403,6.89,Flowering,French Southern Territories,FLD-3362,73.0,Moderate
+428,8.49,Mature,Sierra Leone,FLD-9517,25.0,Low
+235,8.3,Flowering,Venezuela,FLD-5389,45.4,High
+379,6.24,Vegetative,Bulgaria,FLD-6636,84.3,Low
+49,7.82,Budding,Belgium,FLD-5459,73.8,High
+120,7.48,Vegetative,Guinea-Bissau,FLD-4861,67.9,Moderate
+72,6.86,Flowering,Bosnia and Herzegovina,FLD-7645,14.4,High
+274,7.43,Seedling,Jamaica,FLD-2942,82.1,Moderate
+158,5.59,Vegetative,Australia,FLD-7359,81.7,Moderate
+161,5.43,Seedling,Argentina,FLD-7448,57.1,Low
+268,6.79,Budding,Uruguay,FLD-5624,58.2,High
+408,6.64,Budding,Pakistan,FLD-7008,37.2,High
+421,4.8,Mature,Belarus,FLD-6895,33.2,None
+359,7.11,Vegetative,Iceland,FLD-7796,23.1,None
+176,4.93,Mature,Niue,FLD-8225,40.7,High
+429,5.53,Flowering,Malta,FLD-9714,51.8,Low
+491,4.57,Vegetative,Greenland,FLD-3383,36.7,High
+379,6.39,Seedling,Romania,FLD-7929,1.8,High
+424,8.26,Budding,China,FLD-2238,29.6,Moderate
+386,6.57,Seedling,Peru,FLD-8458,99.4,Low
+331,5.7,Flowering,Mozambique,FLD-6817,84.2,High
+57,5.43,Budding,Burundi,FLD-3976,60.8,High
+197,6.22,Mature,United Arab Emirates,FLD-2371,66.1,None
+495,5.24,Seedling,Northern Mariana Islands,FLD-6053,7.4,Moderate
+403,6.03,Mature,Monaco,FLD-8957,34.6,None
+303,6.64,Flowering,Kiribati,FLD-2442,82.5,None
+411,7.7,Budding,Antarctica (the territory South of 60 deg S),FLD-8326,60.4,None
+315,5.95,Mature,United States Virgin Islands,FLD-5314,11.8,Moderate
+230,5.09,Budding,Philippines,FLD-3869,99.4,Moderate
+257,8.46,Flowering,Mexico,FLD-2352,16.0,Moderate
+108,8.08,Mature,Guam,FLD-7176,72.1,None
+145,6.06,Budding,Iraq,FLD-8284,35.6,None
+106,4.56,Seedling,Sri Lanka,FLD-1229,28.5,High
+336,6.09,Seedling,Switzerland,FLD-1793,80.2,High
+311,6.84,Seedling,Zambia,FLD-6655,58.5,High
+126,7.26,Mature,Japan,FLD-5294,94.2,None
+387,8.13,Seedling,Sao Tome and Principe,FLD-9858,62.2,Low
+100,7.35,Vegetative,Spain,FLD-2964,34.8,Low
+391,5.7,Seedling,Oman,FLD-4244,12.3,High
+274,6.18,Budding,United States of America,FLD-3106,32.2,Low
+266,8.1,Mature,Faroe Islands,FLD-2549,32.7,None
+464,5.61,Vegetative,Norway,FLD-2714,64.9,None
+230,4.93,Seedling,Turkmenistan,FLD-3446,94.2,Low
+453,8.0,Vegetative,Estonia,FLD-2598,34.0,Moderate
+159,7.52,Budding,Yemen,FLD-1300,15.5,High
+479,6.81,Vegetative,Moldova,FLD-2879,37.2,High
+318,7.45,Flowering,Uzbekistan,FLD-1738,39.5,Low
+457,5.02,Mature,Yemen,FLD-3909,19.0,None
+8,6.91,Budding,United Kingdom,FLD-1238,24.3,Low
+91,6.3,Vegetative,Syrian Arab Republic,FLD-2479,54.6,High
+464,5.99,Flowering,Monaco,FLD-5826,10.2,Moderate
+320,6.05,Mature,Bulgaria,FLD-8182,88.4,High
+113,7.03,Seedling,Lesotho,FLD-7660,21.5,Low
+2,5.19,Budding,Timor-Leste,FLD-6835,60.5,None
+369,6.77,Seedling,Falkland Islands (Malvinas),FLD-5070,15.5,Moderate
+271,5.22,Mature,Nauru,FLD-5746,42.0,Low
+443,7.25,Vegetative,Kuwait,FLD-3037,93.5,High
+306,5.81,Budding,Kuwait,FLD-6627,57.4,Moderate
+108,5.43,Vegetative,Cook Islands,FLD-6933,94.7,None
+107,5.11,Vegetative,Montserrat,FLD-3234,81.8,Low
+174,6.94,Mature,French Southern Territories,FLD-4719,41.4,None
+112,5.99,Seedling,Italy,FLD-8670,9.1,High
+209,7.32,Mature,Burundi,FLD-8370,13.7,Low
+312,7.77,Mature,Haiti,FLD-6429,58.0,High
+396,8.32,Mature,Argentina,FLD-9891,98.5,Moderate
+7,7.28,Budding,Sudan,FLD-9237,99.5,Low
+179,6.55,Vegetative,Uzbekistan,FLD-8717,18.7,Moderate
+59,7.92,Budding,Ethiopia,FLD-8599,19.7,Low
+238,8.24,Vegetative,France,FLD-1973,11.1,Low
+143,6.67,Mature,Aruba,FLD-6516,76.2,High
+126,5.7,Seedling,Ecuador,FLD-9340,33.4,Low
+2,5.79,Flowering,Fiji,FLD-1579,12.2,None
+417,7.12,Seedling,British Virgin Islands,FLD-4513,77.9,Low
+154,6.41,Flowering,South Africa,FLD-9971,44.6,Moderate
+365,6.2,Flowering,Belgium,FLD-3223,58.5,Moderate
+441,7.01,Mature,Brazil,FLD-3421,48.3,Low
+314,6.38,Seedling,Equatorial Guinea,FLD-3947,23.7,High
+411,4.96,Vegetative,Cook Islands,FLD-3725,20.8,None
+335,7.05,Seedling,Panama,FLD-8335,85.1,None
+482,6.53,Seedling,China,FLD-6275,69.6,Moderate
+6,5.65,Vegetative,Kazakhstan,FLD-7848,78.1,Low
+36,5.36,Mature,Dominica,FLD-7141,57.2,Low
+55,4.62,Mature,Mozambique,FLD-4274,16.3,High
+438,5.73,Vegetative,Qatar,FLD-2445,53.4,None
+163,4.67,Mature,Guinea-Bissau,FLD-5679,12.5,None
+461,7.5,Flowering,Anguilla,FLD-8164,63.0,High
+53,5.97,Mature,Faroe Islands,FLD-1632,49.7,Moderate
+439,5.33,Mature,Bulgaria,FLD-1306,89.1,Moderate
+174,5.78,Mature,Kuwait,FLD-1821,75.0,Low
+276,4.55,Vegetative,Portugal,FLD-1818,41.5,None
+149,8.19,Budding,Vietnam,FLD-1615,61.5,Moderate
+273,6.32,Budding,Kenya,FLD-3599,8.1,Moderate
+13,5.65,Vegetative,Somalia,FLD-7730,63.8,Moderate
+460,7.53,Vegetative,Paraguay,FLD-1302,12.2,Moderate
+350,4.53,Flowering,Seychelles,FLD-8248,79.2,Low
+486,5.51,Seedling,Uruguay,FLD-8042,1.8,Moderate
+258,7.68,Seedling,Estonia,FLD-9355,45.4,High
+421,8.38,Seedling,Papua New Guinea,FLD-4045,51.9,Low
+246,5.63,Flowering,Peru,FLD-4637,21.6,Moderate
+241,6.81,Budding,Equatorial Guinea,FLD-8440,30.5,None
+317,5.05,Budding,Qatar,FLD-4600,46.5,High
+499,5.91,Seedling,Switzerland,FLD-8031,95.3,Low
+197,7.19,Mature,Madagascar,FLD-8592,37.3,Moderate
+50,7.13,Vegetative,Saint Pierre and Miquelon,FLD-2048,73.9,None
+422,5.99,Budding,Chile,FLD-8562,25.1,Moderate
+45,7.41,Vegetative,Pakistan,FLD-4460,55.2,None
+254,6.79,Budding,Christmas Island,FLD-1320,77.7,Moderate
+5,8.45,Flowering,Botswana,FLD-4717,21.0,High
+327,7.77,Budding,Angola,FLD-2621,57.4,Moderate
+217,8.12,Budding,Burkina Faso,FLD-3897,58.3,None
+353,5.88,Mature,Poland,FLD-1256,89.5,None
+427,4.92,Budding,Nepal,FLD-9286,57.4,High
+394,5.23,Flowering,Namibia,FLD-8632,94.3,Low
+412,4.59,Flowering,Holy See (Vatican City State),FLD-2694,66.5,Moderate
+435,5.69,Mature,Cook Islands,FLD-2643,22.5,Low
+120,4.74,Vegetative,Spain,FLD-2995,64.2,Moderate
+37,4.62,Budding,Antarctica (the territory South of 60 deg S),FLD-2240,77.7,Low
+445,7.66,Seedling,Liechtenstein,FLD-8584,65.0,Moderate
+185,4.81,Flowering,Vanuatu,FLD-2226,18.0,High
+306,6.08,Seedling,Montenegro,FLD-5827,12.9,Low
+152,4.72,Seedling,Cyprus,FLD-2335,5.4,Low
+77,8.05,Mature,Seychelles,FLD-8188,31.6,Low
+359,7.85,Seedling,Oman,FLD-6597,46.6,Low
+403,6.67,Vegetative,Somalia,FLD-4622,9.7,Low
+492,8.38,Budding,Puerto Rico,FLD-3820,69.3,Moderate
+239,6.02,Flowering,Macao,FLD-9436,30.3,Moderate
+254,5.8,Flowering,Turkmenistan,FLD-2830,34.9,None
+426,6.49,Seedling,Uruguay,FLD-2657,7.0,None
+445,5.68,Mature,Svalbard & Jan Mayen Islands,FLD-1143,83.5,None
+461,5.6,Seedling,Brazil,FLD-6847,49.6,Moderate
+280,6.72,Mature,Burkina Faso,FLD-1037,97.2,Low
+374,5.13,Flowering,Tunisia,FLD-6282,90.5,Moderate
+22,6.35,Vegetative,Papua New Guinea,FLD-4088,19.1,High
+358,8.08,Flowering,Philippines,FLD-4295,28.5,Moderate
+474,7.92,Seedling,Ukraine,FLD-5172,32.3,High
+323,7.31,Seedling,Tonga,FLD-9359,48.6,Low
+164,7.74,Mature,Montserrat,FLD-4325,31.5,None
+342,5.5,Flowering,Grenada,FLD-9318,74.5,High
+374,6.7,Seedling,Uganda,FLD-5239,3.7,Low
+257,4.55,Flowering,Tunisia,FLD-6245,86.9,None
+447,5.47,Seedling,Gibraltar,FLD-4726,41.7,Moderate
+159,4.91,Vegetative,Mexico,FLD-6632,98.8,High
+391,8.21,Flowering,Gibraltar,FLD-8907,43.6,High

@@ -1,0 +1,3001 @@
+billing_code,dose_mg,med_name,city,covered_amount_usd,department,patient_id,respiratory_rate
+B994,50,Lisinopril,Jenniferberg,31193.84,Pediatrics,PT-32603,25
+B113,498,Lisinopril,West Larry,2542.47,Emergency,PT-65446,16
+B479,169,Atorvastatin,North Dustin,28951.77,Oncology,PT-90665,25
+B389,126,Atorvastatin,Lake Nicholas,38461.54,Orthopedics,PT-69161,24
+B538,842,Insulin,Paulville,14508.24,Pediatrics,PT-73711,24
+B656,607,Ibuprofen,Pettyview,17761.62,Orthopedics,PT-13973,21
+B284,457,Lisinopril,Lake Rebecca,3317.32,Oncology,PT-12520,15
+B350,934,Atorvastatin,Davidhaven,34429.86,Oncology,PT-91116,19
+B655,810,Insulin,West Danielleborough,31793.95,Pediatrics,PT-21078,22
+B595,252,Ibuprofen,Hayesburgh,21743.44,Cardiology,PT-99617,23
+B991,739,Atorvastatin,Jamesview,31754.93,Emergency,PT-30252,13
+B790,403,Ibuprofen,East Leslieberg,9306.43,Pediatrics,PT-26509,15
+B792,395,Insulin,South Susanside,12312.64,Oncology,PT-81960,13
+B318,634,Atorvastatin,Rebeccaton,33969.13,Emergency,PT-31462,13
+B062,234,Metformin,North Christopher,11829.92,Cardiology,PT-24197,12
+B283,908,Insulin,Angelamouth,33920.85,Pediatrics,PT-20882,20
+B315,363,Metformin,North Michele,1314.79,Orthopedics,PT-29085,24
+B742,245,Lisinopril,Lindseychester,14121.18,Emergency,PT-88410,16
+B815,474,Insulin,New Alexander,1978.47,Emergency,PT-29490,17
+B243,199,Metformin,North Michael,7886.66,Emergency,PT-12019,22
+B354,790,Lisinopril,South Beth,22164.18,Emergency,PT-82541,12
+B804,310,Ibuprofen,South Mary,5377.46,Emergency,PT-12156,23
+B026,782,Atorvastatin,Olsonborough,28555.44,Emergency,PT-36570,14
+B386,108,Lisinopril,Charlestown,7570.07,Orthopedics,PT-22014,18
+B318,81,Ibuprofen,West Meganport,1817.29,Cardiology,PT-49291,21
+B212,438,Ibuprofen,Lake Melissa,2315.78,Pediatrics,PT-95749,23
+B478,11,Metformin,Sanderschester,21104.47,Oncology,PT-23236,16
+B316,303,Metformin,North Donnamouth,4645.78,Cardiology,PT-29925,12
+B474,171,Insulin,Briannafurt,21585.09,Cardiology,PT-94634,25
+B472,228,Lisinopril,Andersonfurt,39158.01,Pediatrics,PT-15044,24
+B227,563,Ibuprofen,Port John,6068.13,Cardiology,PT-10310,15
+B602,968,Metformin,Lake Cheryl,13470.91,Orthopedics,PT-93842,14
+B919,256,Atorvastatin,Mooreville,25662.68,Pediatrics,PT-91722,18
+B460,875,Metformin,East Michellebury,13510.01,Pediatrics,PT-18221,20
+B924,394,Atorvastatin,Kelleyville,12183.64,Oncology,PT-52289,16
+B707,670,Metformin,East Carlosburgh,2735.28,Emergency,PT-31772,14
+B301,844,Atorvastatin,East Markton,24421.84,Pediatrics,PT-35330,21
+B017,793,Atorvastatin,Nicoleville,30018.9,Pediatrics,PT-55119,20
+B868,274,Atorvastatin,Howardland,9136.97,Orthopedics,PT-44880,20
+B067,429,Insulin,Sextonbury,2601.58,Orthopedics,PT-44125,12
+B900,603,Metformin,Michellechester,30793.16,Cardiology,PT-64598,16
+B938,261,Insulin,Lake Michael,13434.07,Cardiology,PT-16673,15
+B692,780,Atorvastatin,Meghantown,33568.16,Pediatrics,PT-78354,22
+B731,87,Metformin,Katherinemouth,36188.67,Emergency,PT-90693,19
+B362,581,Metformin,Kingland,34727.34,Orthopedics,PT-20996,17
+B284,603,Atorvastatin,South Brandonfort,35352.47,Oncology,PT-26781,22
+B748,613,Metformin,West Bradley,9709.33,Orthopedics,PT-67425,14
+B915,956,Ibuprofen,Hernandezchester,21117.2,Orthopedics,PT-46894,12
+B931,439,Ibuprofen,Thompsonport,35922.71,Orthopedics,PT-10633,18
+B632,766,Atorvastatin,Castillostad,31906.22,Pediatrics,PT-88872,23
+B925,154,Ibuprofen,Jonesmouth,1834.8,Oncology,PT-44817,12
+B167,51,Ibuprofen,East Bryanview,24579.23,Orthopedics,PT-70644,15
+B164,129,Insulin,New James,15596.99,Cardiology,PT-73607,22
+B766,905,Ibuprofen,Rickeyside,35253.61,Pediatrics,PT-23221,15
+B255,673,Insulin,Matthewborough,22370.7,Cardiology,PT-56288,24
+B975,984,Metformin,Port Justin,16453.81,Oncology,PT-41587,22
+B505,617,Lisinopril,North Brandy,38642.27,Pediatrics,PT-67210,23
+B575,270,Insulin,Wheelerfort,23292.68,Emergency,PT-30932,23
+B963,444,Insulin,East Micheleton,2560.17,Oncology,PT-51398,23
+B388,946,Lisinopril,East Katie,8981.94,Pediatrics,PT-25061,20
+B516,524,Metformin,Port Matthew,9226.01,Orthopedics,PT-17396,13
+B297,952,Metformin,Smithstad,24554.0,Pediatrics,PT-89225,25
+B201,640,Metformin,Port Josephland,13132.23,Emergency,PT-64404,25
+B350,703,Insulin,Port Dianamouth,17646.83,Emergency,PT-99219,16
+B208,363,Insulin,Stanleyton,16735.77,Cardiology,PT-51457,14
+B675,647,Metformin,Craighaven,9789.05,Pediatrics,PT-44952,20
+B041,451,Lisinopril,North Christopher,35882.23,Cardiology,PT-41285,25
+B010,952,Ibuprofen,West Rachelland,20728.32,Oncology,PT-69863,15
+B505,490,Metformin,West Jamesshire,36421.8,Pediatrics,PT-86038,19
+B492,407,Lisinopril,West Natalie,35123.8,Orthopedics,PT-68583,13
+B377,86,Insulin,East Derek,34652.2,Orthopedics,PT-25130,16
+B797,170,Metformin,New Valerie,30435.36,Pediatrics,PT-66367,22
+B730,74,Lisinopril,South Rhonda,35676.94,Pediatrics,PT-99661,18
+B665,410,Lisinopril,Lake Elizabeth,24560.76,Cardiology,PT-67003,22
+B229,73,Insulin,Nguyenhaven,17853.63,Orthopedics,PT-59583,18
+B266,932,Lisinopril,Danieltown,20581.62,Cardiology,PT-74055,24
+B307,836,Metformin,New Daniel,6068.21,Oncology,PT-86818,25
+B995,539,Atorvastatin,East Matthewchester,18755.47,Pediatrics,PT-15947,14
+B012,864,Insulin,Lake Scottshire,25400.54,Orthopedics,PT-47735,22
+B114,40,Lisinopril,New Cherylberg,4793.21,Oncology,PT-86389,21
+B041,735,Atorvastatin,Christopherborough,23426.39,Emergency,PT-38331,16
+B589,317,Atorvastatin,Lopezstad,2439.63,Pediatrics,PT-13023,14
+B070,143,Metformin,Marquezview,30349.43,Orthopedics,PT-41318,12
+B453,860,Metformin,Port Bryanburgh,36496.03,Emergency,PT-55111,13
+B860,255,Insulin,South Thomas,2802.15,Orthopedics,PT-41109,16
+B997,780,Lisinopril,Rodriguezburgh,8838.38,Orthopedics,PT-41210,20
+B071,260,Atorvastatin,Lake Ronald,13983.64,Pediatrics,PT-92014,23
+B440,288,Insulin,Lake Lisaside,35467.54,Orthopedics,PT-74742,25
+B117,470,Insulin,Robertchester,13969.3,Emergency,PT-81702,21
+B288,976,Lisinopril,Jennifershire,21591.65,Orthopedics,PT-73070,24
+B051,767,Insulin,Ginaton,11309.32,Cardiology,PT-94916,20
+B065,636,Lisinopril,Timothymouth,9687.95,Cardiology,PT-45960,18
+B839,578,Lisinopril,Schmidtside,16063.76,Emergency,PT-56184,17
+B677,294,Insulin,Richardberg,10746.45,Orthopedics,PT-74873,15
+B236,307,Lisinopril,East Ashley,2721.36,Pediatrics,PT-38273,16
+B886,518,Metformin,South Emilyville,31916.26,Oncology,PT-78941,22
+B469,579,Atorvastatin,Amberhaven,19908.42,Orthopedics,PT-60143,22
+B988,121,Lisinopril,Schmittville,16661.26,Orthopedics,PT-70341,21
+B725,50,Atorvastatin,Kaylaburgh,7932.13,Oncology,PT-85452,18
+B844,177,Lisinopril,Michaelton,26718.92,Orthopedics,PT-65786,25
+B752,382,Metformin,West Virginiabury,2326.34,Pediatrics,PT-22590,12
+B492,972,Ibuprofen,Powellstad,33195.31,Oncology,PT-78270,13
+B236,705,Metformin,West Christopher,22677.84,Orthopedics,PT-35843,20
+B119,80,Lisinopril,Jasonborough,32439.28,Cardiology,PT-38584,25
+B805,344,Metformin,Kimberlyfort,37392.44,Emergency,PT-25956,21
+B338,747,Insulin,Lake Heatherside,38475.87,Cardiology,PT-65101,19
+B508,135,Metformin,East Victoriaview,29890.91,Emergency,PT-20019,17
+B078,104,Metformin,Shortville,26838.13,Pediatrics,PT-48443,17
+B263,406,Insulin,Lake Shane,4922.05,Orthopedics,PT-98158,25
+B580,883,Metformin,Meganton,25542.37,Emergency,PT-31212,17
+B297,633,Atorvastatin,Elliston,18547.44,Oncology,PT-92996,25
+B501,67,Insulin,Donaldview,24640.03,Orthopedics,PT-69838,12
+B395,260,Metformin,North Charleston,12469.09,Pediatrics,PT-87004,24
+B513,473,Metformin,South Emily,10995.67,Pediatrics,PT-84208,16
+B063,980,Atorvastatin,Sharonside,36565.91,Orthopedics,PT-60947,21
+B871,913,Atorvastatin,West Jessica,7527.25,Oncology,PT-16171,14
+B917,53,Metformin,South Kathleen,21880.5,Emergency,PT-39700,20
+B661,360,Ibuprofen,Moorebury,23487.38,Pediatrics,PT-58076,15
+B532,935,Lisinopril,Gordonborough,29801.33,Pediatrics,PT-52073,16
+B925,322,Lisinopril,South Jamesside,14204.16,Pediatrics,PT-50241,12
+B101,205,Lisinopril,Victoriaview,17321.99,Emergency,PT-19098,17
+B731,170,Atorvastatin,Montesburgh,2065.12,Cardiology,PT-65102,18
+B416,51,Insulin,Andreabury,2175.25,Emergency,PT-56696,16
+B923,728,Ibuprofen,Jeffreyport,1981.05,Oncology,PT-25974,14
+B121,127,Metformin,Alanside,19421.99,Pediatrics,PT-42216,18
+B431,639,Atorvastatin,Dennisbury,30684.63,Pediatrics,PT-50857,13
+B972,992,Metformin,West Richardburgh,18921.72,Orthopedics,PT-48916,23
+B940,384,Atorvastatin,Lake Teresastad,37138.46,Oncology,PT-46409,18
+B621,750,Ibuprofen,West Marcusfort,21608.91,Orthopedics,PT-66870,19
+B351,620,Atorvastatin,West Davidchester,660.84,Cardiology,PT-44160,18
+B983,376,Ibuprofen,Robinsonside,19596.51,Oncology,PT-96732,13
+B841,849,Metformin,New Matthew,38838.42,Oncology,PT-69654,22
+B531,879,Atorvastatin,South Madisonbury,25849.56,Emergency,PT-24659,21
+B736,162,Atorvastatin,North Nancy,1298.35,Pediatrics,PT-44283,25
+B476,229,Atorvastatin,East Annetteshire,33451.87,Emergency,PT-96634,21
+B727,618,Metformin,West Joseph,34077.94,Cardiology,PT-96499,21
+B163,179,Atorvastatin,South Mariaville,16587.94,Oncology,PT-35815,21
+B001,706,Metformin,Rayhaven,2531.1,Emergency,PT-30055,15
+B153,351,Insulin,Matthewmouth,32645.73,Emergency,PT-33087,16
+B507,533,Metformin,Sierraport,7969.39,Emergency,PT-11646,16
+B524,814,Metformin,Edwardtown,37759.16,Cardiology,PT-74416,19
+B747,391,Lisinopril,Ingrammouth,20908.19,Orthopedics,PT-49875,25
+B521,815,Atorvastatin,South Johnfurt,2496.5,Oncology,PT-67606,24
+B863,827,Metformin,South Mary,239.77,Oncology,PT-76494,18
+B066,167,Metformin,Whitechester,29873.05,Cardiology,PT-71792,22
+B352,415,Insulin,North Brittanyberg,15307.22,Emergency,PT-22726,18
+B941,294,Lisinopril,Reneeville,23041.6,Cardiology,PT-76120,19
+B374,61,Atorvastatin,Port Shawn,26557.23,Orthopedics,PT-40512,19
+B148,674,Ibuprofen,Randyshire,3638.77,Emergency,PT-74505,14
+B991,497,Metformin,Gibsonstad,25130.31,Pediatrics,PT-75505,23
+B246,106,Ibuprofen,Port Brianport,9574.96,Emergency,PT-17000,22
+B899,907,Ibuprofen,Ashleychester,39363.0,Cardiology,PT-72937,12
+B340,653,Atorvastatin,West Danny,2012.72,Oncology,PT-66548,18
+B131,306,Insulin,Lake Chad,6824.33,Orthopedics,PT-53359,20
+B021,972,Metformin,Catherineland,8247.97,Oncology,PT-91059,20
+B229,671,Atorvastatin,West Kaitlyn,18861.94,Orthopedics,PT-25615,15
+B570,445,Atorvastatin,East Robin,5220.29,Orthopedics,PT-52208,22
+B139,140,Lisinopril,Nicholasborough,4678.19,Orthopedics,PT-35341,14
+B282,677,Metformin,Kimberlychester,12645.34,Oncology,PT-47552,21
+B044,929,Metformin,West Tammy,14858.35,Orthopedics,PT-85627,21
+B915,705,Atorvastatin,New James,30345.0,Emergency,PT-31459,13
+B114,217,Metformin,Port Tonya,22184.72,Emergency,PT-18414,20
+B490,399,Insulin,Richardshire,33486.93,Orthopedics,PT-48572,25
+B858,855,Metformin,Bryanfort,3966.96,Oncology,PT-16087,17
+B576,70,Lisinopril,New Rachelhaven,4640.16,Pediatrics,PT-27591,22
+B147,152,Atorvastatin,Andrewmouth,25533.58,Cardiology,PT-59530,25
+B954,634,Lisinopril,Port Aaron,2097.66,Orthopedics,PT-42669,23
+B093,551,Lisinopril,Greeneshire,6871.39,Emergency,PT-20801,13
+B955,138,Metformin,Lake Andrewfurt,2041.21,Emergency,PT-71141,20
+B625,554,Metformin,Jenniferview,34780.61,Oncology,PT-27591,16
+B367,743,Ibuprofen,Lake Jenniferland,1842.07,Orthopedics,PT-49885,13
+B981,885,Insulin,Jessicabury,16445.84,Orthopedics,PT-73141,24
+B711,712,Insulin,Lake Lisa,33553.1,Cardiology,PT-47000,22
+B197,521,Insulin,Smithberg,15526.44,Oncology,PT-92146,12
+B784,643,Ibuprofen,Tiffanyfurt,36325.16,Orthopedics,PT-12408,13
+B886,876,Insulin,Moyerborough,31996.96,Pediatrics,PT-41441,15
+B244,99,Lisinopril,Nicoletown,7862.3,Pediatrics,PT-27088,16
+B793,731,Insulin,New Anthony,294.93,Oncology,PT-57523,13
+B274,214,Lisinopril,West Amandaborough,2034.59,Orthopedics,PT-15137,17
+B900,712,Ibuprofen,Sarahshire,16122.09,Emergency,PT-46501,18
+B168,167,Ibuprofen,East Saramouth,25617.53,Emergency,PT-21958,20
+B100,172,Atorvastatin,Jonesport,3273.1,Pediatrics,PT-35001,16
+B394,243,Ibuprofen,New Danielle,5465.19,Oncology,PT-16780,17
+B796,282,Metformin,South Ray,19334.14,Orthopedics,PT-87791,15
+B917,778,Ibuprofen,West Michelefurt,12885.88,Orthopedics,PT-30182,25
+B246,729,Metformin,Kimberlyside,20178.44,Cardiology,PT-52498,19
+B451,475,Lisinopril,Riverastad,3404.66,Orthopedics,PT-51275,16
+B977,839,Metformin,Jeremyport,19082.19,Cardiology,PT-65732,16
+B554,144,Atorvastatin,South Antoniostad,35777.87,Pediatrics,PT-73756,23
+B156,517,Atorvastatin,Victoriaborough,9112.57,Emergency,PT-55287,25
+B838,698,Metformin,New Hunter,3866.74,Oncology,PT-46656,21
+B318,223,Insulin,Stewartchester,19027.05,Emergency,PT-47008,24
+B935,494,Insulin,Maxwellshire,27297.95,Pediatrics,PT-68094,25
+B745,302,Metformin,Ramirezbury,26529.4,Oncology,PT-94190,23
+B656,169,Metformin,Stevenstad,32123.12,Oncology,PT-96619,15
+B770,332,Atorvastatin,West Jillmouth,4816.33,Oncology,PT-57671,19
+B750,703,Insulin,West Christopherside,15852.11,Oncology,PT-48785,20
+B515,370,Atorvastatin,West Christopherfort,21969.45,Pediatrics,PT-51467,21
+B457,670,Atorvastatin,Kennedyshire,27642.56,Oncology,PT-44598,18
+B154,983,Ibuprofen,Nelsonton,29789.64,Pediatrics,PT-69318,25
+B362,656,Atorvastatin,Reginaldville,31718.32,Oncology,PT-82831,21
+B843,348,Insulin,South Elizabethmouth,38940.45,Oncology,PT-13486,25
+B942,26,Atorvastatin,Kristinahaven,7816.26,Emergency,PT-42071,24
+B203,266,Insulin,Robertsonside,5269.44,Pediatrics,PT-12806,15
+B904,495,Atorvastatin,Anthonyville,8028.84,Emergency,PT-39191,22
+B249,689,Ibuprofen,Lake Mollyshire,4002.05,Pediatrics,PT-15603,21
+B559,433,Lisinopril,North Nicole,15970.58,Cardiology,PT-37727,19
+B438,914,Ibuprofen,Kristieview,22912.9,Orthopedics,PT-29616,15
+B920,665,Insulin,Mendozaton,22994.65,Oncology,PT-67139,12
+B878,742,Insulin,Hinesburgh,6118.31,Cardiology,PT-57512,19
+B206,80,Atorvastatin,New Kimberly,34012.69,Pediatrics,PT-29772,23
+B436,25,Metformin,Dorseybury,16563.64,Orthopedics,PT-31643,13
+B004,67,Metformin,New Rodney,33142.85,Emergency,PT-37680,17
+B298,412,Ibuprofen,New Megan,7175.85,Oncology,PT-14434,22
+B051,618,Ibuprofen,Underwoodside,56.61,Cardiology,PT-72473,20
+B011,110,Ibuprofen,West George,22659.39,Pediatrics,PT-61180,21
+B828,845,Insulin,Christinefort,22754.54,Orthopedics,PT-61507,24
+B052,451,Ibuprofen,Karenview,27809.62,Cardiology,PT-76823,21
+B315,775,Lisinopril,East Stephanie,6817.56,Emergency,PT-54207,14
+B705,820,Insulin,Gutierrezhaven,3967.91,Pediatrics,PT-47428,21
+B964,411,Metformin,West Lindaland,3083.78,Pediatrics,PT-90207,21
+B566,782,Metformin,Kristinberg,8084.94,Cardiology,PT-60195,12
+B727,43,Ibuprofen,Wilsonfort,13782.97,Cardiology,PT-81386,23
+B088,913,Atorvastatin,Jamesside,35898.13,Emergency,PT-48092,14
+B851,963,Lisinopril,Brownhaven,6721.93,Cardiology,PT-81386,21
+B708,956,Ibuprofen,Stevenville,22964.23,Pediatrics,PT-58854,18
+B781,602,Lisinopril,Lake Mary,17320.94,Orthopedics,PT-33225,25
+B000,740,Insulin,Andersonhaven,29221.27,Orthopedics,PT-44520,20
+B140,785,Atorvastatin,Kinghaven,26866.48,Emergency,PT-61584,17
+B884,163,Insulin,Keithborough,31777.05,Pediatrics,PT-66493,20
+B382,761,Ibuprofen,New Michael,38230.82,Oncology,PT-38585,14
+B912,389,Ibuprofen,Michaelberg,23241.29,Orthopedics,PT-91333,13
+B078,48,Metformin,New Tara,23718.71,Orthopedics,PT-83508,23
+B144,113,Insulin,Pamelaton,31505.19,Emergency,PT-80237,24
+B523,976,Lisinopril,Kristenstad,29038.47,Pediatrics,PT-13964,17
+B268,326,Ibuprofen,Taylormouth,29756.38,Orthopedics,PT-37957,21
+B778,344,Insulin,Joseview,16432.67,Pediatrics,PT-91298,25
+B501,84,Ibuprofen,West Miguel,25717.32,Oncology,PT-87414,13
+B957,900,Insulin,Castroport,27205.25,Pediatrics,PT-29433,17
+B600,981,Insulin,Gloverchester,3039.24,Oncology,PT-20188,17
+B538,755,Insulin,New Michaelport,18637.67,Cardiology,PT-97726,19
+B480,147,Atorvastatin,Brookefurt,5376.29,Cardiology,PT-73931,19
+B178,708,Atorvastatin,North Johnside,17862.37,Emergency,PT-26224,25
+B269,613,Ibuprofen,Port William,39781.46,Orthopedics,PT-57426,16
+B407,336,Ibuprofen,Martinezmouth,31302.08,Oncology,PT-27815,23
+B678,788,Insulin,Pamelaborough,24427.88,Cardiology,PT-80691,14
+B675,468,Ibuprofen,Lake Crystal,7257.23,Orthopedics,PT-22381,13
+B037,540,Insulin,South Tonytown,16153.93,Oncology,PT-95902,19
+B209,733,Metformin,Stevenfort,24272.8,Orthopedics,PT-42347,25
+B305,268,Atorvastatin,Josephstad,34515.31,Orthopedics,PT-39205,22
+B257,209,Metformin,Hannahshire,2295.08,Oncology,PT-78839,25
+B054,431,Ibuprofen,South Joseph,21657.93,Emergency,PT-46489,22
+B225,878,Lisinopril,Tonychester,30750.49,Pediatrics,PT-17017,15
+B099,835,Atorvastatin,Michaelfurt,5803.02,Cardiology,PT-20242,18
+B490,526,Metformin,Cartertown,20155.11,Emergency,PT-61956,21
+B678,231,Insulin,Port Christopherbury,22239.8,Pediatrics,PT-91942,25
+B797,532,Ibuprofen,Martinport,33930.08,Pediatrics,PT-51811,19
+B274,748,Ibuprofen,Valeriebury,272.33,Cardiology,PT-55864,18
+B721,294,Metformin,Stevenport,23051.48,Cardiology,PT-83340,15
+B601,858,Atorvastatin,Port Cody,5246.86,Oncology,PT-94946,25
+B196,548,Metformin,Port Juliaside,7707.76,Orthopedics,PT-62312,22
+B385,699,Lisinopril,Millerbury,4311.7,Emergency,PT-70297,18
+B654,886,Ibuprofen,South Michaelfort,11747.06,Pediatrics,PT-65382,22
+B127,810,Metformin,Sharonville,16713.73,Pediatrics,PT-58104,14
+B829,7,Atorvastatin,Gonzalezland,28114.57,Orthopedics,PT-90984,15
+B148,395,Ibuprofen,Port Sara,14273.31,Pediatrics,PT-57199,16
+B435,566,Lisinopril,South Rhondafurt,24186.93,Orthopedics,PT-59905,12
+B575,717,Lisinopril,Sancheztown,3434.98,Pediatrics,PT-92506,14
+B740,807,Lisinopril,Lake Lindachester,25611.19,Oncology,PT-10711,22
+B609,673,Insulin,East Christopher,4071.84,Oncology,PT-78729,22
+B755,503,Atorvastatin,Davisville,18294.78,Cardiology,PT-51126,12
+B708,252,Lisinopril,Miguelstad,35790.07,Orthopedics,PT-12789,15
+B250,381,Ibuprofen,Lake Eric,24443.94,Oncology,PT-86721,25
+B777,382,Lisinopril,Torresberg,37583.18,Oncology,PT-93864,15
+B102,391,Lisinopril,Dorothyhaven,7432.35,Cardiology,PT-34028,19
+B343,379,Lisinopril,North Jonathonside,2260.91,Pediatrics,PT-45696,16
+B970,813,Lisinopril,Mcguirebury,10303.37,Orthopedics,PT-73298,15
+B167,129,Metformin,Ronnieberg,37232.35,Cardiology,PT-25499,15
+B185,790,Ibuprofen,Jasonton,30353.69,Orthopedics,PT-63245,13
+B130,194,Insulin,Port Alexis,9107.45,Oncology,PT-92559,14
+B463,906,Lisinopril,Rayview,31542.74,Orthopedics,PT-96614,16
+B888,194,Metformin,Juliehaven,26090.38,Orthopedics,PT-93129,13
+B922,265,Lisinopril,Nathanielbury,963.63,Oncology,PT-19316,18
+B206,424,Ibuprofen,Spencershire,10757.17,Emergency,PT-20337,22
+B182,161,Metformin,Josephfurt,14492.46,Oncology,PT-72431,20
+B538,103,Ibuprofen,Port Susan,29138.11,Emergency,PT-54392,13
+B424,711,Atorvastatin,West Jacquelineside,668.26,Orthopedics,PT-43056,14
+B545,892,Insulin,Lake Jacobmouth,30745.22,Cardiology,PT-13975,23
+B420,594,Metformin,Paulashire,23347.51,Cardiology,PT-39078,25
+B637,843,Lisinopril,Harrellfurt,3003.92,Orthopedics,PT-30807,13
+B400,444,Ibuprofen,Michaelstad,30451.32,Pediatrics,PT-14326,19
+B983,539,Lisinopril,Port Ashley,33376.31,Cardiology,PT-25823,25
+B398,920,Lisinopril,East Mark,7698.12,Cardiology,PT-18873,23
+B834,829,Atorvastatin,Hamiltontown,37986.89,Pediatrics,PT-40390,24
+B879,303,Lisinopril,East Travisburgh,21970.54,Orthopedics,PT-96353,21
+B745,154,Lisinopril,Johnsonview,11457.07,Cardiology,PT-71104,15
+B390,202,Ibuprofen,Port Kelly,5339.83,Emergency,PT-32878,20
+B238,139,Ibuprofen,New Benjaminshire,15360.11,Cardiology,PT-86545,15
+B111,619,Metformin,Jenniferhaven,13152.21,Pediatrics,PT-37581,14
+B390,576,Ibuprofen,Mcintoshview,14356.2,Cardiology,PT-81708,14
+B134,217,Atorvastatin,Ronaldland,31965.0,Orthopedics,PT-52971,17
+B464,649,Ibuprofen,New Leslie,22926.87,Emergency,PT-86224,13
+B586,491,Insulin,Carmenport,9299.54,Cardiology,PT-60477,16
+B386,453,Ibuprofen,North Jessicaville,37137.25,Oncology,PT-34865,14
+B060,844,Ibuprofen,South Kim,34462.68,Orthopedics,PT-69273,25
+B265,632,Atorvastatin,North Emilybury,6402.01,Orthopedics,PT-54589,19
+B149,449,Atorvastatin,East Michaelmouth,15102.81,Orthopedics,PT-30111,13
+B098,946,Lisinopril,Lake Johnberg,8726.61,Emergency,PT-87077,13
+B368,833,Lisinopril,Fordstad,34925.54,Orthopedics,PT-12204,19
+B806,987,Metformin,Stevenview,9497.34,Emergency,PT-29968,17
+B639,853,Insulin,Tracyside,27637.22,Orthopedics,PT-38345,13
+B305,869,Lisinopril,East Rita,31649.21,Orthopedics,PT-62201,21
+B283,996,Metformin,Everettside,3558.57,Oncology,PT-65406,16
+B745,749,Lisinopril,North Misty,4291.43,Emergency,PT-51726,18
+B127,482,Atorvastatin,West Joel,6351.49,Pediatrics,PT-45156,14
+B584,97,Atorvastatin,Foxport,28792.62,Orthopedics,PT-52385,12
+B095,210,Lisinopril,East Charlene,5940.76,Oncology,PT-98258,20
+B438,282,Insulin,West Lesliemouth,22466.7,Oncology,PT-49084,24
+B906,319,Atorvastatin,Parsonsmouth,33917.12,Pediatrics,PT-89433,20
+B365,715,Lisinopril,East Aprilstad,17227.06,Emergency,PT-48656,23
+B516,28,Insulin,Jodyburgh,11401.19,Cardiology,PT-17081,12
+B210,924,Lisinopril,New Kristina,29405.59,Emergency,PT-11018,12
+B085,932,Metformin,Sarachester,38307.51,Oncology,PT-41930,17
+B179,286,Atorvastatin,Christinaland,15113.21,Oncology,PT-17668,19
+B282,235,Ibuprofen,Oliverburgh,13293.3,Oncology,PT-66358,14
+B381,804,Insulin,East Eric,2407.59,Oncology,PT-28118,12
+B930,588,Metformin,New Curtisburgh,25681.31,Oncology,PT-74495,18
+B845,664,Atorvastatin,Lake Laurafort,23391.2,Orthopedics,PT-63786,16
+B320,65,Ibuprofen,Maryshire,9308.01,Cardiology,PT-31197,18
+B762,498,Atorvastatin,Davidchester,32439.4,Orthopedics,PT-89311,13
+B927,717,Metformin,Port Brittneyview,24499.08,Cardiology,PT-31458,18
+B100,785,Ibuprofen,South Amandatown,14208.24,Orthopedics,PT-59471,20
+B057,796,Metformin,Nelsontown,35051.14,Oncology,PT-36075,19
+B717,458,Atorvastatin,East Heathermouth,17636.54,Oncology,PT-46361,14
+B150,429,Metformin,Natashamouth,21076.31,Pediatrics,PT-19650,16
+B331,683,Ibuprofen,Thomasmouth,5741.6,Emergency,PT-12138,25
+B941,545,Atorvastatin,Lake Cathyport,7413.32,Pediatrics,PT-21850,22
+B885,608,Metformin,Caseyport,13433.68,Cardiology,PT-80936,17
+B632,939,Insulin,West Dennisborough,5482.65,Cardiology,PT-59796,17
+B458,685,Insulin,East Micheleland,18620.15,Orthopedics,PT-38590,14
+B197,519,Metformin,Timothybury,35029.81,Cardiology,PT-48115,24
+B778,581,Atorvastatin,West Amyview,6626.6,Emergency,PT-78757,24
+B825,654,Atorvastatin,Port Joshua,28883.95,Cardiology,PT-36458,13
+B494,876,Lisinopril,Port Jennifer,11207.07,Emergency,PT-39590,24
+B490,214,Insulin,Edwardston,26175.28,Pediatrics,PT-52519,19
+B259,988,Ibuprofen,South Melissa,6372.02,Cardiology,PT-88765,21
+B978,799,Insulin,South Richardview,1940.65,Emergency,PT-91200,23
+B259,539,Insulin,Brownland,6878.14,Pediatrics,PT-47657,25
+B452,979,Metformin,North Katherineview,19297.57,Pediatrics,PT-29613,25
+B055,431,Ibuprofen,East Jessicaville,32380.3,Cardiology,PT-32577,19
+B328,630,Insulin,North Suzannehaven,19747.49,Emergency,PT-30945,25
+B936,130,Metformin,Johnstonshire,4193.88,Pediatrics,PT-72862,23
+B634,953,Metformin,Lake Melanie,30448.88,Pediatrics,PT-65453,15
+B287,936,Insulin,North Caseyfurt,6804.33,Cardiology,PT-43974,22
+B932,708,Ibuprofen,New David,26257.32,Pediatrics,PT-40966,18
+B963,683,Lisinopril,Smithborough,29853.44,Cardiology,PT-35666,23
+B009,632,Ibuprofen,North Thomasfort,16270.25,Emergency,PT-27886,12
+B678,119,Insulin,Port Todd,20118.92,Orthopedics,PT-13632,18
+B520,736,Lisinopril,New Melissa,23965.9,Cardiology,PT-60651,16
+B365,377,Ibuprofen,Millerport,3137.45,Pediatrics,PT-14762,16
+B499,397,Metformin,Burnschester,8216.34,Oncology,PT-52319,17
+B426,197,Atorvastatin,Maryfort,12905.08,Oncology,PT-37875,17
+B710,484,Insulin,East Levistad,15881.48,Oncology,PT-52158,16
+B830,733,Atorvastatin,New Sierra,9897.11,Pediatrics,PT-53484,24
+B022,921,Ibuprofen,Lake Keith,35092.05,Emergency,PT-78060,16
+B555,637,Metformin,West Janet,23292.44,Oncology,PT-91558,21
+B923,591,Ibuprofen,Seanside,4572.21,Cardiology,PT-32878,23
+B982,923,Insulin,Lake Leslie,6510.27,Orthopedics,PT-66669,21
+B000,691,Metformin,Thomasland,30634.81,Pediatrics,PT-50154,18
+B684,931,Metformin,Stephenland,30175.61,Cardiology,PT-33678,13
+B940,797,Atorvastatin,West Larry,15006.05,Emergency,PT-56458,12
+B125,114,Metformin,Cindyville,34999.29,Emergency,PT-60236,13
+B197,723,Lisinopril,West Pamelaview,4220.17,Pediatrics,PT-62982,21
+B188,376,Atorvastatin,Calvinmouth,28588.82,Pediatrics,PT-79803,18
+B686,11,Insulin,Courtneyburgh,25697.06,Orthopedics,PT-64999,15
+B165,156,Atorvastatin,New Nathanstad,2840.98,Oncology,PT-49476,22
+B305,700,Insulin,Coxfort,3180.37,Cardiology,PT-84884,25
+B327,266,Ibuprofen,Christopherchester,2922.61,Oncology,PT-69233,12
+B118,754,Ibuprofen,South Brian,39858.18,Emergency,PT-27229,21
+B326,815,Insulin,Gibsonborough,37838.48,Cardiology,PT-22938,13
+B875,442,Metformin,Thomasport,36772.8,Emergency,PT-85773,15
+B772,62,Metformin,New Donnastad,22646.07,Pediatrics,PT-10007,22
+B751,139,Lisinopril,East Jillberg,20486.99,Oncology,PT-67688,23
+B355,959,Metformin,Carterbury,1664.14,Pediatrics,PT-86649,25
+B869,372,Insulin,Melissaville,23142.12,Emergency,PT-58517,19
+B747,181,Lisinopril,Mooretown,5580.83,Cardiology,PT-17042,25
+B819,482,Metformin,Jessicamouth,36444.91,Oncology,PT-65804,19
+B250,267,Insulin,Johnfurt,14075.52,Cardiology,PT-40566,24
+B367,423,Ibuprofen,Smithfurt,28252.89,Pediatrics,PT-44816,16
+B662,543,Metformin,West Erica,7934.9,Pediatrics,PT-36122,20
+B588,444,Metformin,Port Denisestad,21248.9,Orthopedics,PT-75665,16
+B409,896,Metformin,East Daniel,17608.84,Orthopedics,PT-89643,15
+B117,315,Ibuprofen,South Gordonville,14787.68,Pediatrics,PT-59291,21
+B808,175,Ibuprofen,Catherinetown,35288.39,Cardiology,PT-13180,21
+B494,361,Insulin,Hunthaven,7031.96,Cardiology,PT-47268,15
+B562,685,Lisinopril,Beverlyview,37566.27,Cardiology,PT-71121,20
+B931,50,Lisinopril,East Sarahshire,7508.78,Oncology,PT-92024,13
+B994,504,Ibuprofen,Lisaland,6286.2,Emergency,PT-91856,24
+B320,79,Lisinopril,Chavezfort,37130.54,Emergency,PT-87608,24
+B741,140,Lisinopril,Lake Ryan,20309.59,Pediatrics,PT-71500,22
+B659,182,Insulin,Reginaville,32499.43,Emergency,PT-41114,21
+B741,368,Atorvastatin,Dunlaphaven,11243.04,Oncology,PT-35214,13
+B611,628,Ibuprofen,Port Ashley,7080.81,Cardiology,PT-89670,15
+B189,683,Atorvastatin,North Susanmouth,14353.08,Cardiology,PT-66850,16
+B644,926,Metformin,Bakerchester,12942.63,Oncology,PT-58542,16
+B320,608,Metformin,New Teresahaven,34222.62,Oncology,PT-18112,18
+B751,747,Ibuprofen,East Jillchester,18555.18,Orthopedics,PT-22737,16
+B211,464,Insulin,Port Jennifer,34432.31,Pediatrics,PT-34660,19
+B793,837,Lisinopril,Lake Tim,19831.33,Orthopedics,PT-42763,24
+B800,77,Ibuprofen,West Nicole,39120.69,Pediatrics,PT-77827,17
+B562,255,Lisinopril,West John,23677.7,Orthopedics,PT-53473,25
+B133,83,Metformin,Timothytown,10059.0,Orthopedics,PT-15573,23
+B067,862,Ibuprofen,Brandiville,25311.29,Orthopedics,PT-77285,21
+B967,886,Metformin,Frederickborough,29886.36,Orthopedics,PT-90119,21
+B479,316,Ibuprofen,Stephanieview,32020.91,Orthopedics,PT-88237,20
+B215,872,Insulin,Avilaton,11356.82,Orthopedics,PT-16608,18
+B859,750,Lisinopril,South Derek,2068.15,Pediatrics,PT-16677,23
+B908,447,Lisinopril,Nicholeburgh,27282.14,Oncology,PT-84068,14
+B265,374,Insulin,West Lindseyshire,2430.24,Emergency,PT-62786,19
+B206,490,Lisinopril,Garciaville,4432.07,Pediatrics,PT-77122,25
+B566,599,Metformin,West Deanna,2753.5,Emergency,PT-54935,23
+B340,107,Metformin,Nicholasside,23026.98,Emergency,PT-69120,19
+B088,966,Atorvastatin,Lake Elizabeth,27555.32,Emergency,PT-93297,16
+B642,461,Ibuprofen,North Caseyton,1980.68,Pediatrics,PT-57160,25
+B039,545,Atorvastatin,North Christopherville,36875.53,Orthopedics,PT-17246,20
+B043,891,Metformin,Frankchester,17876.95,Orthopedics,PT-30135,18
+B832,592,Lisinopril,East Barry,2549.52,Cardiology,PT-74737,24
+B108,728,Lisinopril,Markview,38214.02,Cardiology,PT-60417,18
+B220,712,Atorvastatin,West Antonio,20648.2,Emergency,PT-75539,24
+B788,936,Metformin,Kurtstad,30469.15,Oncology,PT-84806,22
+B489,539,Atorvastatin,Lisatown,6397.33,Oncology,PT-66072,24
+B562,410,Ibuprofen,Jonathanburgh,28035.76,Oncology,PT-45390,16
+B945,367,Atorvastatin,Lindaville,13100.91,Pediatrics,PT-52488,20
+B665,474,Lisinopril,East Tanyafort,24135.6,Oncology,PT-97353,18
+B944,776,Metformin,Jessicamouth,37913.53,Emergency,PT-94051,15
+B210,64,Lisinopril,New Katrina,36017.29,Cardiology,PT-91344,12
+B421,332,Insulin,East Johnathanshire,26007.98,Orthopedics,PT-85910,13
+B071,425,Ibuprofen,Leechester,33337.35,Emergency,PT-68905,12
+B690,755,Ibuprofen,North Johnview,7318.27,Oncology,PT-35975,20
+B024,81,Metformin,Lake Jessicamouth,24581.45,Cardiology,PT-39157,23
+B509,956,Metformin,North Patriciashire,15393.41,Pediatrics,PT-19877,18
+B000,130,Lisinopril,East Kimberlystad,3523.07,Pediatrics,PT-18670,22
+B101,508,Metformin,Port Raymondberg,26904.94,Orthopedics,PT-92514,15
+B299,427,Metformin,Raybury,22900.71,Cardiology,PT-50150,21
+B617,301,Insulin,Baileymouth,23687.3,Cardiology,PT-89116,17
+B189,828,Atorvastatin,Robertport,32181.02,Oncology,PT-29769,16
+B517,748,Metformin,Thomasburgh,29675.56,Cardiology,PT-13248,24
+B044,315,Metformin,West Kimberly,20294.11,Cardiology,PT-82639,20
+B869,468,Atorvastatin,Lake Josephshire,12135.76,Orthopedics,PT-22206,25
+B744,314,Ibuprofen,New Dustin,23583.25,Oncology,PT-32601,23
+B163,406,Lisinopril,Port Yvonneshire,30952.45,Pediatrics,PT-76530,23
+B359,289,Ibuprofen,Port Richardburgh,31847.31,Emergency,PT-68677,24
+B747,629,Atorvastatin,Melendezside,14737.51,Orthopedics,PT-48479,23
+B832,603,Atorvastatin,Blackbury,5412.46,Cardiology,PT-45772,23
+B659,28,Ibuprofen,Deborahbury,21993.51,Pediatrics,PT-83069,22
+B176,483,Lisinopril,South Jenniferport,21917.89,Emergency,PT-25775,12
+B270,967,Atorvastatin,Kaylastad,9810.27,Pediatrics,PT-23480,17
+B466,600,Lisinopril,Phillipsbury,1879.16,Oncology,PT-96769,15
+B811,912,Lisinopril,Port Heather,34582.9,Cardiology,PT-45182,14
+B260,14,Ibuprofen,Shirleyfort,35802.56,Pediatrics,PT-70504,14
+B307,422,Metformin,South Williammouth,8067.0,Orthopedics,PT-16576,21
+B924,13,Ibuprofen,North Jeffrey,13715.88,Orthopedics,PT-91396,17
+B420,740,Atorvastatin,Jamesside,13867.63,Oncology,PT-62081,22
+B505,438,Lisinopril,South Vanessa,7071.06,Oncology,PT-49712,15
+B964,831,Metformin,Josephfort,30781.33,Cardiology,PT-62250,14
+B733,13,Atorvastatin,Hollyborough,19605.43,Orthopedics,PT-89115,15
+B237,384,Insulin,Robersonstad,33604.55,Emergency,PT-28625,15
+B009,87,Insulin,Port Julie,33692.96,Emergency,PT-75185,15
+B477,670,Lisinopril,Wadebury,2892.89,Cardiology,PT-43021,23
+B498,909,Insulin,West Jessica,15022.83,Oncology,PT-68481,15
+B939,881,Lisinopril,Port Marie,23554.32,Oncology,PT-80049,24
+B623,309,Lisinopril,New Theresahaven,5679.64,Oncology,PT-93061,25
+B745,5,Lisinopril,East Chase,421.34,Oncology,PT-43020,23
+B705,985,Lisinopril,South Michael,4274.97,Emergency,PT-64152,25
+B562,484,Metformin,Lake Daniellefurt,5841.32,Pediatrics,PT-60405,25
+B341,160,Insulin,West Davidfort,5534.95,Orthopedics,PT-14989,17
+B754,960,Lisinopril,Christophertown,7138.12,Orthopedics,PT-15099,12
+B379,310,Lisinopril,Parkerborough,21501.62,Orthopedics,PT-53213,14
+B648,716,Metformin,East Cynthia,19661.5,Cardiology,PT-46045,18
+B575,800,Atorvastatin,Tuckershire,36462.37,Pediatrics,PT-43409,23
+B743,377,Atorvastatin,Timothymouth,17957.25,Pediatrics,PT-13420,25
+B104,170,Lisinopril,West Jessica,22283.67,Pediatrics,PT-21386,16
+B118,612,Insulin,West Roberthaven,35909.72,Cardiology,PT-98626,21
+B631,532,Atorvastatin,Laurenburgh,12492.44,Orthopedics,PT-10790,15
+B181,76,Metformin,South Tammyberg,2182.26,Pediatrics,PT-55862,16
+B955,778,Atorvastatin,Hughesfort,37837.97,Cardiology,PT-43622,17
+B552,165,Lisinopril,East Michelle,30245.4,Oncology,PT-52767,23
+B844,730,Ibuprofen,West Richard,10489.11,Pediatrics,PT-95786,19
+B061,768,Metformin,East Amber,6788.73,Orthopedics,PT-15211,16
+B859,298,Insulin,Phillipsview,34791.45,Cardiology,PT-98868,14
+B612,14,Lisinopril,Tylerborough,26009.09,Pediatrics,PT-47791,15
+B930,60,Ibuprofen,Tanyaland,870.22,Pediatrics,PT-87975,23
+B539,769,Metformin,Lopezville,23646.86,Cardiology,PT-40311,20
+B822,714,Atorvastatin,Wileymouth,31099.48,Oncology,PT-44584,12
+B009,351,Atorvastatin,East Joshuatown,16216.59,Cardiology,PT-35432,25
+B306,534,Lisinopril,West Charlesburgh,19175.87,Emergency,PT-41946,14
+B704,422,Lisinopril,Toddchester,1554.93,Emergency,PT-26545,22
+B012,993,Ibuprofen,New Theresaberg,30232.64,Cardiology,PT-75295,22
+B505,230,Lisinopril,Chadville,37975.33,Pediatrics,PT-18837,13
+B121,179,Ibuprofen,Jacobsfurt,4847.47,Oncology,PT-71092,20
+B282,77,Atorvastatin,Armstrongfurt,10006.95,Cardiology,PT-91271,18
+B802,478,Lisinopril,East Leroy,31487.74,Cardiology,PT-87781,15
+B476,492,Insulin,North Joseph,11293.76,Orthopedics,PT-17928,23
+B430,369,Metformin,North Katelyn,21713.12,Emergency,PT-88896,12
+B906,45,Atorvastatin,Wilsonbury,21190.88,Orthopedics,PT-46570,14
+B215,559,Ibuprofen,Lake Caitlinside,39478.07,Cardiology,PT-40489,15
+B049,146,Atorvastatin,South Samanthashire,3981.67,Cardiology,PT-76320,25
+B500,201,Insulin,Santosmouth,35807.33,Cardiology,PT-76582,19
+B033,682,Metformin,Alyssaton,15469.83,Orthopedics,PT-91220,19
+B980,254,Metformin,Josephburgh,7760.42,Emergency,PT-17065,18
+B882,651,Lisinopril,Lake Brittany,35082.25,Orthopedics,PT-24460,23
+B837,244,Ibuprofen,Samanthachester,38979.35,Pediatrics,PT-65846,12
+B897,577,Atorvastatin,Michaelton,6608.72,Oncology,PT-41335,23
+B895,899,Insulin,Port Danielton,10022.47,Orthopedics,PT-46209,18
+B954,188,Ibuprofen,Bethchester,9356.96,Cardiology,PT-55498,22
+B860,424,Insulin,Port Amy,9288.23,Orthopedics,PT-82184,19
+B581,221,Metformin,Johnnytown,32604.43,Emergency,PT-29352,17
+B180,406,Lisinopril,West John,13051.93,Cardiology,PT-16219,25
+B040,981,Insulin,Greenland,39414.94,Oncology,PT-64095,25
+B383,312,Lisinopril,Brownbury,33389.85,Oncology,PT-46352,20
+B035,367,Metformin,Millermouth,21369.07,Cardiology,PT-55159,24
+B003,320,Ibuprofen,Lake Aprilland,13137.96,Cardiology,PT-14304,19
+B481,159,Insulin,Johnstontown,17659.6,Emergency,PT-84453,13
+B716,27,Lisinopril,Amybury,14054.4,Emergency,PT-60459,20
+B984,261,Ibuprofen,Hunterberg,11362.16,Emergency,PT-64189,23
+B874,498,Metformin,New Herbert,28549.55,Oncology,PT-35300,12
+B478,590,Ibuprofen,Reneeview,1977.01,Oncology,PT-99298,12
+B358,612,Ibuprofen,Parkerburgh,20189.73,Orthopedics,PT-94633,12
+B876,74,Insulin,Lake Paul,34495.92,Pediatrics,PT-23266,17
+B812,896,Ibuprofen,North Danielton,29080.62,Orthopedics,PT-75677,22
+B640,852,Metformin,Shelleystad,3073.65,Cardiology,PT-56781,12
+B261,108,Atorvastatin,Karenborough,31687.96,Orthopedics,PT-63063,24
+B175,955,Insulin,South Jessicabury,16902.66,Oncology,PT-91776,16
+B810,349,Insulin,Kathyland,22459.97,Pediatrics,PT-80449,15
+B880,504,Ibuprofen,Lake Vickie,36483.09,Emergency,PT-25830,22
+B528,15,Metformin,Dennishaven,13131.01,Orthopedics,PT-42392,19
+B920,557,Ibuprofen,Lake Darrentown,25620.15,Oncology,PT-48358,17
+B630,121,Insulin,New Natalie,20508.81,Cardiology,PT-90842,17
+B006,387,Insulin,Codyfort,33457.87,Oncology,PT-58807,16
+B244,876,Insulin,North Johnborough,33861.6,Orthopedics,PT-43694,24
+B341,414,Lisinopril,North Jaychester,13722.19,Emergency,PT-68918,17
+B905,818,Insulin,Butlermouth,36022.51,Emergency,PT-21592,19
+B585,329,Ibuprofen,Edwardsfort,12965.51,Orthopedics,PT-69956,22
+B236,748,Insulin,Mackenzieton,29820.24,Orthopedics,PT-71385,17
+B265,192,Metformin,Muellerburgh,23293.2,Oncology,PT-78877,13
+B172,930,Metformin,Marvinton,23543.41,Orthopedics,PT-70661,14
+B550,253,Lisinopril,Quinnchester,16025.9,Pediatrics,PT-62576,15
+B835,513,Ibuprofen,Port Richard,23538.41,Emergency,PT-30997,25
+B756,448,Metformin,East Carly,22395.21,Cardiology,PT-98858,25
+B200,651,Metformin,Ethanland,17262.38,Oncology,PT-60163,16
+B271,373,Insulin,Macdonaldport,20297.52,Oncology,PT-68334,13
+B416,601,Atorvastatin,South Catherine,4319.39,Oncology,PT-89429,16
+B102,868,Ibuprofen,North Christinafort,39522.51,Oncology,PT-23632,20
+B352,902,Ibuprofen,New Jennifer,2378.55,Pediatrics,PT-75755,19
+B512,267,Ibuprofen,South Jimmy,4921.39,Pediatrics,PT-55550,15
+B168,134,Atorvastatin,Sarahville,39849.59,Pediatrics,PT-48226,18
+B729,705,Metformin,South Amandafurt,2952.19,Pediatrics,PT-48993,13
+B414,287,Insulin,East Jacob,33291.6,Orthopedics,PT-80971,20
+B124,284,Insulin,Calebmouth,1582.07,Pediatrics,PT-61792,25
+B560,570,Ibuprofen,Lake Alexander,19117.42,Orthopedics,PT-27192,20
+B565,701,Metformin,Bateston,1837.65,Cardiology,PT-21625,17
+B815,750,Ibuprofen,Vincentland,24103.21,Pediatrics,PT-67042,23
+B239,910,Atorvastatin,Virginiachester,33986.89,Orthopedics,PT-71267,16
+B934,876,Ibuprofen,East Kathleen,36071.33,Pediatrics,PT-90913,23
+B842,5,Atorvastatin,North Edward,15959.2,Oncology,PT-37157,16
+B081,517,Atorvastatin,Port Michelleside,13706.6,Cardiology,PT-39973,17
+B873,732,Metformin,Melaniechester,15408.42,Orthopedics,PT-20704,18
+B048,535,Metformin,South Jasonton,7022.61,Orthopedics,PT-13083,20
+B462,688,Ibuprofen,Bobbymouth,11547.58,Emergency,PT-96708,12
+B042,983,Metformin,New Allen,30569.93,Pediatrics,PT-66277,12
+B136,736,Ibuprofen,North James,30624.47,Pediatrics,PT-26932,14
+B871,475,Metformin,Jamesland,1694.59,Orthopedics,PT-47891,12
+B211,468,Metformin,West Alexaport,25659.52,Emergency,PT-26914,24
+B733,665,Insulin,Chambersshire,14203.91,Cardiology,PT-65849,16
+B764,211,Ibuprofen,South Julie,24504.97,Cardiology,PT-36862,17
+B203,766,Atorvastatin,Reginafurt,14886.02,Orthopedics,PT-73334,12
+B168,680,Lisinopril,Debraborough,25691.4,Emergency,PT-79326,17
+B350,227,Atorvastatin,West Danielfort,13615.47,Emergency,PT-45855,14
+B904,289,Metformin,Hendersontown,18404.63,Emergency,PT-65986,12
+B255,466,Insulin,West Melvinberg,32786.19,Emergency,PT-18973,13
+B197,885,Ibuprofen,New Deborah,30476.81,Emergency,PT-17740,16
+B089,267,Atorvastatin,West Russellfort,30778.38,Orthopedics,PT-13945,22
+B660,773,Lisinopril,South Melissastad,30628.46,Pediatrics,PT-18401,22
+B733,450,Insulin,New Danielton,14563.59,Oncology,PT-51290,19
+B966,717,Atorvastatin,East Bradley,6587.53,Emergency,PT-89468,22
+B333,200,Atorvastatin,North Jacobmouth,20536.9,Oncology,PT-47464,13
+B818,954,Lisinopril,Michaelchester,32151.7,Emergency,PT-91344,13
+B097,733,Insulin,New Shannonstad,25812.69,Pediatrics,PT-62495,16
+B108,846,Metformin,Port Laurafort,24326.83,Emergency,PT-81288,17
+B898,250,Metformin,South Alan,38500.97,Orthopedics,PT-10282,17
+B873,149,Metformin,Matthewstad,35002.25,Orthopedics,PT-60469,17
+B278,940,Metformin,North Margaretberg,9730.07,Emergency,PT-86265,23
+B003,321,Atorvastatin,Williamsville,21762.7,Orthopedics,PT-96403,18
+B300,9,Metformin,Lake Scott,184.54,Pediatrics,PT-53780,14
+B935,956,Atorvastatin,Williamsborough,14302.78,Orthopedics,PT-38656,25
+B928,931,Insulin,Lake Jacqueline,20088.5,Emergency,PT-67510,23
+B890,323,Insulin,West Melissa,22325.66,Orthopedics,PT-47730,15
+B683,372,Lisinopril,Angelaburgh,21614.98,Orthopedics,PT-33547,19
+B941,422,Insulin,Brucebury,3950.12,Cardiology,PT-25250,22
+B151,402,Atorvastatin,Sherifurt,34623.98,Emergency,PT-68201,20
+B413,179,Lisinopril,Rogerstad,5182.96,Emergency,PT-19066,12
+B217,424,Metformin,New Kirstenside,19169.69,Pediatrics,PT-95018,21
+B893,672,Ibuprofen,Trevorstad,39845.86,Oncology,PT-70880,15
+B309,357,Metformin,Port Markton,23122.2,Oncology,PT-54967,15
+B223,692,Atorvastatin,Port Joshua,3720.81,Oncology,PT-94833,18
+B379,299,Lisinopril,North Julieberg,20007.81,Emergency,PT-81010,22
+B385,369,Atorvastatin,Gordonfurt,22145.56,Orthopedics,PT-80691,23
+B182,962,Metformin,Nancyborough,31685.63,Pediatrics,PT-34421,16
+B647,506,Insulin,North Craig,6242.86,Cardiology,PT-82058,12
+B314,514,Atorvastatin,Riceberg,7424.57,Emergency,PT-57695,23
+B328,159,Atorvastatin,Julieton,29695.83,Pediatrics,PT-15727,21
+B344,431,Metformin,Milesburgh,26606.92,Pediatrics,PT-29444,19
+B587,228,Metformin,Lake Rogerville,27871.6,Emergency,PT-92049,25
+B182,837,Metformin,Kristinabury,29168.53,Oncology,PT-38845,19
+B680,146,Atorvastatin,Lake Adrianmouth,38601.24,Oncology,PT-30860,14
+B519,491,Metformin,Williamton,4726.93,Cardiology,PT-55604,17
+B276,379,Lisinopril,Christiantown,33108.13,Pediatrics,PT-91239,12
+B645,974,Metformin,West Christopherside,16091.32,Oncology,PT-80108,17
+B419,424,Insulin,Courtneyton,20758.77,Pediatrics,PT-21522,14
+B239,573,Metformin,West Kevinside,24869.27,Emergency,PT-52290,20
+B538,847,Lisinopril,Larsonview,38466.83,Cardiology,PT-57765,13
+B522,34,Metformin,Harrisbury,2641.22,Pediatrics,PT-90388,25
+B460,289,Lisinopril,Laurastad,8108.41,Emergency,PT-72545,22
+B018,753,Insulin,Christianborough,27085.75,Pediatrics,PT-75126,21
+B532,942,Ibuprofen,Lake Marisaburgh,31940.14,Pediatrics,PT-49891,13
+B981,501,Ibuprofen,Lake Benjamin,5263.27,Pediatrics,PT-48416,22
+B341,721,Atorvastatin,East Robert,11770.06,Oncology,PT-95445,16
+B712,468,Metformin,South Stephaniebury,14829.58,Pediatrics,PT-53786,12
+B733,893,Atorvastatin,Lake Joshuaville,36632.64,Emergency,PT-89905,20
+B747,500,Metformin,West Carolyn,32934.36,Orthopedics,PT-81641,16
+B817,753,Ibuprofen,Michelleshire,17607.17,Emergency,PT-80115,19
+B488,315,Atorvastatin,Bairdside,9393.57,Orthopedics,PT-55864,20
+B702,114,Atorvastatin,Jasonton,19132.87,Pediatrics,PT-37998,23
+B465,898,Ibuprofen,North Sharon,18849.63,Pediatrics,PT-55682,22
+B856,394,Lisinopril,Ellistown,3902.05,Emergency,PT-97537,13
+B534,279,Atorvastatin,New Teresaton,13999.03,Orthopedics,PT-44634,13
+B900,545,Atorvastatin,East Steven,9546.86,Orthopedics,PT-15458,17
+B961,860,Insulin,Jessicashire,12455.02,Oncology,PT-91253,13
+B545,830,Lisinopril,Joneschester,21303.34,Emergency,PT-38631,20
+B693,316,Lisinopril,New Megan,21499.03,Orthopedics,PT-70657,24
+B314,746,Metformin,Millerport,17048.9,Orthopedics,PT-89674,19
+B005,12,Metformin,North James,8688.8,Pediatrics,PT-36961,17
+B351,120,Insulin,Port Bradytown,20399.2,Emergency,PT-29937,24
+B615,286,Lisinopril,Port Kim,37958.35,Emergency,PT-17437,21
+B459,440,Lisinopril,Stephentown,31275.13,Emergency,PT-79218,12
+B084,774,Lisinopril,New Stacey,625.12,Oncology,PT-75719,13
+B473,389,Lisinopril,Tiffanyberg,11551.09,Pediatrics,PT-81495,21
+B510,709,Insulin,South Stevenview,8355.91,Orthopedics,PT-88202,18
+B835,719,Metformin,North James,24686.51,Oncology,PT-18733,24
+B915,115,Ibuprofen,Jamesland,27639.11,Emergency,PT-67853,22
+B685,713,Insulin,North Benjaminhaven,21009.13,Orthopedics,PT-17529,19
+B700,401,Atorvastatin,Collinsville,29242.2,Cardiology,PT-97703,20
+B139,646,Metformin,North Scotthaven,27833.35,Pediatrics,PT-14965,13
+B163,777,Atorvastatin,West Erinshire,16842.57,Oncology,PT-67652,24
+B233,102,Lisinopril,North William,24544.03,Emergency,PT-35708,20
+B970,394,Lisinopril,Johnsonhaven,35803.21,Orthopedics,PT-83400,20
+B240,709,Lisinopril,Ryantown,33919.52,Oncology,PT-47103,22
+B865,384,Atorvastatin,Garciaberg,5268.28,Orthopedics,PT-44831,21
+B907,306,Insulin,Lake Denise,19926.04,Orthopedics,PT-23745,19
+B070,621,Metformin,East Tony,20087.08,Emergency,PT-74769,18
+B159,31,Ibuprofen,East Vanessaborough,37795.13,Orthopedics,PT-78887,22
+B427,885,Insulin,North Benjamin,15232.39,Emergency,PT-36981,14
+B093,645,Ibuprofen,North Adam,34910.19,Orthopedics,PT-61805,14
+B244,39,Ibuprofen,Lopezton,35013.31,Orthopedics,PT-65288,16
+B974,611,Lisinopril,Davidtown,27527.28,Oncology,PT-13932,23
+B310,246,Atorvastatin,West Anthony,2726.87,Orthopedics,PT-20117,15
+B266,888,Ibuprofen,North Bethany,21572.34,Pediatrics,PT-34310,20
+B213,416,Metformin,New Karen,21120.73,Emergency,PT-60326,21
+B846,602,Ibuprofen,New Jacqueline,4256.07,Oncology,PT-42818,13
+B039,802,Metformin,Jeffreyport,27937.1,Emergency,PT-33430,25
+B635,474,Metformin,New Alexander,39048.21,Oncology,PT-97672,25
+B802,286,Metformin,North Cristian,37322.51,Oncology,PT-93465,14
+B228,118,Atorvastatin,New Rachelmouth,37708.74,Emergency,PT-38726,25
+B445,570,Atorvastatin,West Christopherhaven,35831.96,Cardiology,PT-21029,21
+B599,381,Lisinopril,Woodardberg,27152.35,Cardiology,PT-57906,24
+B158,290,Insulin,Weberberg,10331.66,Orthopedics,PT-41306,19
+B339,182,Insulin,Andrewville,26722.24,Cardiology,PT-66612,12
+B639,791,Lisinopril,Graychester,34470.42,Orthopedics,PT-28966,24
+B408,971,Ibuprofen,New Cody,24365.05,Oncology,PT-25740,22
+B456,72,Ibuprofen,South David,20342.28,Pediatrics,PT-69166,14
+B016,420,Lisinopril,East Jamie,34431.01,Emergency,PT-96454,15
+B903,551,Atorvastatin,New Jennifer,22891.48,Pediatrics,PT-23168,21
+B915,911,Ibuprofen,Carlamouth,24361.94,Emergency,PT-62501,12
+B738,964,Lisinopril,Duanemouth,12477.72,Oncology,PT-38568,17
+B703,797,Atorvastatin,New Cindy,15730.74,Cardiology,PT-67327,12
+B252,785,Ibuprofen,Wendyview,5785.85,Orthopedics,PT-14285,20
+B254,313,Ibuprofen,Lake James,24360.83,Oncology,PT-10969,16
+B020,866,Insulin,West Thomasside,21585.89,Cardiology,PT-87267,15
+B898,650,Atorvastatin,West Tamara,6982.54,Pediatrics,PT-76601,17
+B113,790,Ibuprofen,East Jennifer,37644.52,Orthopedics,PT-31176,25
+B064,152,Ibuprofen,Port Jasmineberg,17281.91,Orthopedics,PT-94430,16
+B057,77,Metformin,Port Alexander,2198.45,Emergency,PT-86452,15
+B926,229,Atorvastatin,Rosalesstad,22248.47,Orthopedics,PT-84299,12
+B243,269,Insulin,Millermouth,13411.58,Cardiology,PT-46351,12
+B003,856,Ibuprofen,East Jeffreyfurt,10571.76,Cardiology,PT-24246,16
+B432,512,Metformin,Lake James,39991.34,Pediatrics,PT-84892,19
+B941,838,Ibuprofen,New Sarah,38045.82,Emergency,PT-44675,16
+B358,326,Metformin,Suttonfurt,5789.06,Oncology,PT-43969,14
+B750,49,Insulin,Port Jennifer,34998.72,Cardiology,PT-66028,13
+B584,464,Lisinopril,Christophertown,18464.12,Emergency,PT-46282,24
+B498,844,Insulin,Lake Kevinborough,20997.22,Cardiology,PT-97388,12
+B628,760,Metformin,East Jasonchester,13862.23,Emergency,PT-80254,17
+B686,98,Metformin,East Stacey,19758.22,Cardiology,PT-31704,18
+B901,633,Insulin,Port Nicole,3579.53,Pediatrics,PT-39969,19
+B773,558,Insulin,Evansmouth,21488.52,Emergency,PT-64865,22
+B890,425,Metformin,East Frank,3522.27,Emergency,PT-11155,23
+B660,635,Atorvastatin,Scottton,16548.04,Cardiology,PT-31263,25
+B365,418,Metformin,Lopezton,35501.42,Pediatrics,PT-98628,20
+B759,184,Metformin,Denisemouth,27484.63,Emergency,PT-63926,23
+B242,221,Atorvastatin,Erinbury,17090.17,Cardiology,PT-37862,24
+B004,291,Atorvastatin,Michaelbury,22078.03,Orthopedics,PT-25736,14
+B846,179,Ibuprofen,West Heather,10105.26,Cardiology,PT-25201,20
+B960,281,Atorvastatin,Orozcostad,37740.01,Cardiology,PT-17357,19
+B561,44,Ibuprofen,West Cynthia,24636.45,Emergency,PT-78623,15
+B627,480,Metformin,Jessicaport,7183.98,Oncology,PT-95298,17
+B440,685,Atorvastatin,South Alexanderfurt,8107.05,Emergency,PT-66603,16
+B712,119,Lisinopril,Port Tammymouth,3049.75,Pediatrics,PT-58156,22
+B114,772,Insulin,Elliottport,20635.4,Emergency,PT-54661,21
+B848,50,Lisinopril,New Joseph,5144.88,Pediatrics,PT-34746,24
+B203,952,Insulin,Port Danielside,39541.97,Cardiology,PT-15893,14
+B861,915,Lisinopril,Port Ashley,19229.3,Oncology,PT-11290,16
+B083,235,Atorvastatin,Dawnmouth,25025.43,Pediatrics,PT-51292,22
+B661,917,Metformin,North Edward,9616.06,Oncology,PT-47351,19
+B731,336,Lisinopril,Reedshire,26543.89,Pediatrics,PT-31391,12
+B110,975,Insulin,Sanchezshire,21908.84,Orthopedics,PT-34169,13
+B818,551,Atorvastatin,Santosland,17334.88,Orthopedics,PT-68080,15
+B857,176,Insulin,Mcleanton,26983.22,Cardiology,PT-74803,25
+B107,762,Insulin,Port Cathyberg,13387.61,Orthopedics,PT-12973,21
+B974,666,Metformin,Zimmermanport,3359.21,Pediatrics,PT-14789,13
+B682,30,Atorvastatin,Valdezfort,35079.42,Emergency,PT-87086,13
+B916,574,Ibuprofen,Lake Kevinview,32465.68,Cardiology,PT-25840,17
+B129,175,Lisinopril,Desireeport,38304.46,Cardiology,PT-40673,20
+B502,161,Lisinopril,Thomasshire,35741.66,Oncology,PT-84717,12
+B487,330,Atorvastatin,Khanside,25290.45,Cardiology,PT-59159,15
+B324,964,Lisinopril,Melissabury,15281.92,Cardiology,PT-12786,12
+B787,112,Insulin,New Garrett,2208.15,Cardiology,PT-29535,16
+B187,193,Atorvastatin,New Andrewport,21135.08,Pediatrics,PT-89593,18
+B073,625,Metformin,East Charlesborough,39860.65,Orthopedics,PT-17474,20
+B848,799,Metformin,East Jefferyport,22957.76,Emergency,PT-51865,18
+B416,550,Ibuprofen,Kaitlynberg,33886.28,Orthopedics,PT-75869,19
+B046,426,Atorvastatin,Lake Marciaton,1028.64,Oncology,PT-86848,24
+B323,905,Insulin,Port Timothybury,37998.75,Emergency,PT-82137,19
+B269,739,Lisinopril,Lake Russell,22265.3,Emergency,PT-84078,20
+B455,49,Insulin,Christopherside,6159.89,Cardiology,PT-24896,16
+B148,562,Lisinopril,Hensonfort,4799.57,Oncology,PT-54097,20
+B960,91,Lisinopril,New Deborahchester,17683.6,Orthopedics,PT-24856,18
+B336,582,Metformin,Jenniferborough,31938.65,Orthopedics,PT-58520,20
+B916,70,Atorvastatin,Robertsland,19884.65,Pediatrics,PT-50080,24
+B875,107,Insulin,Andrewborough,27673.38,Emergency,PT-20461,25
+B853,103,Atorvastatin,South Hannah,33780.5,Emergency,PT-70897,13
+B887,652,Metformin,Lake Deborahbury,6924.45,Cardiology,PT-30736,14
+B160,235,Ibuprofen,South Matthewport,25058.23,Pediatrics,PT-96882,20
+B915,19,Metformin,Phillipsfort,10881.73,Pediatrics,PT-93881,13
+B527,348,Lisinopril,Codymouth,3209.78,Cardiology,PT-48707,12
+B885,10,Metformin,Josephchester,36924.79,Oncology,PT-69336,18
+B472,440,Ibuprofen,North Megan,9105.17,Cardiology,PT-44363,12
+B894,140,Metformin,North Meganfort,3880.29,Pediatrics,PT-28628,16
+B881,484,Metformin,Zavalaland,21771.2,Oncology,PT-31051,25
+B611,437,Lisinopril,Belltown,6426.92,Oncology,PT-43176,12
+B771,353,Ibuprofen,Carrport,1835.63,Oncology,PT-26903,15
+B528,853,Ibuprofen,Lake Andrewfort,35090.42,Pediatrics,PT-12803,16
+B675,191,Insulin,New Timothy,22877.1,Cardiology,PT-24945,21
+B052,723,Ibuprofen,East Cindytown,21433.64,Oncology,PT-99966,21
+B997,145,Insulin,Martinmouth,4007.71,Orthopedics,PT-23444,19
+B045,781,Metformin,Rodriguezmouth,27463.53,Pediatrics,PT-43295,24
+B344,666,Atorvastatin,Evanston,2198.39,Cardiology,PT-62112,22
+B179,359,Insulin,South Shane,20453.15,Orthopedics,PT-83899,18
+B117,201,Metformin,Lake Gilbert,3469.71,Emergency,PT-79368,18
+B139,468,Atorvastatin,North Madison,11988.18,Oncology,PT-35938,12
+B889,741,Insulin,Lauriebury,22044.89,Cardiology,PT-96189,21
+B410,493,Ibuprofen,Bobbytown,35856.19,Emergency,PT-47680,14
+B582,261,Lisinopril,Sandersfurt,28708.92,Oncology,PT-31031,25
+B377,728,Atorvastatin,West Jennifer,6971.66,Orthopedics,PT-98490,13
+B186,531,Metformin,Port Sarah,3821.7,Pediatrics,PT-89663,21
+B698,397,Insulin,Meganland,897.46,Pediatrics,PT-61194,24
+B085,865,Lisinopril,Townsendside,28049.07,Orthopedics,PT-26306,20
+B915,764,Metformin,Lake Kyle,28325.39,Emergency,PT-62687,18
+B722,524,Metformin,Michellemouth,13332.29,Cardiology,PT-44051,22
+B283,392,Ibuprofen,Oliverchester,2747.18,Oncology,PT-55447,16
+B118,454,Atorvastatin,Juanfurt,27628.24,Oncology,PT-15281,14
+B131,762,Ibuprofen,East Elizabeth,35147.28,Emergency,PT-29469,15
+B651,796,Insulin,Christinaberg,10758.42,Oncology,PT-98212,19
+B242,922,Atorvastatin,South Taraland,5962.05,Orthopedics,PT-26677,16
+B471,797,Metformin,Jessicamouth,18148.8,Oncology,PT-99363,21
+B247,844,Lisinopril,New Debbieton,21375.62,Pediatrics,PT-22977,24
+B426,735,Metformin,Lake Natalie,6772.89,Cardiology,PT-94992,17
+B895,185,Ibuprofen,West Zacharyfurt,1049.1,Orthopedics,PT-72093,12
+B805,588,Lisinopril,New Emma,18480.8,Cardiology,PT-57893,16
+B608,185,Lisinopril,Mitchellstad,16351.29,Oncology,PT-13725,18
+B538,474,Insulin,East Ricardohaven,31447.79,Oncology,PT-90117,16
+B341,994,Metformin,Carterberg,39963.34,Orthopedics,PT-66490,14
+B355,101,Ibuprofen,New Dawnborough,6272.57,Emergency,PT-13567,16
+B579,392,Lisinopril,Cervantesmouth,16713.26,Emergency,PT-54975,15
+B016,81,Insulin,South Jerryburgh,35413.0,Cardiology,PT-14285,16
+B954,290,Metformin,North Jeremystad,37333.37,Orthopedics,PT-39319,15
+B652,646,Lisinopril,West Holly,8959.16,Orthopedics,PT-16199,22
+B062,265,Atorvastatin,North Tinaton,161.0,Orthopedics,PT-12333,18
+B064,925,Ibuprofen,East Brianaton,24521.22,Orthopedics,PT-36152,12
+B984,624,Insulin,Castroborough,30640.23,Orthopedics,PT-85663,22
+B404,173,Atorvastatin,Chanfort,5635.47,Cardiology,PT-35176,25
+B424,177,Lisinopril,Tiffanymouth,38984.52,Pediatrics,PT-39356,15
+B347,109,Metformin,Ronaldmouth,25659.12,Pediatrics,PT-23796,24
+B633,315,Ibuprofen,Tinashire,30125.65,Orthopedics,PT-50080,13
+B198,526,Ibuprofen,Lynnfort,33945.41,Pediatrics,PT-56440,15
+B457,551,Lisinopril,South Linda,6431.82,Pediatrics,PT-22913,20
+B207,704,Insulin,Powersshire,30739.83,Cardiology,PT-49956,18
+B496,223,Ibuprofen,Port Tony,13637.38,Pediatrics,PT-48507,13
+B320,142,Metformin,Dayland,23601.24,Oncology,PT-85144,15
+B885,385,Ibuprofen,East Jonathan,34306.48,Pediatrics,PT-25867,13
+B482,151,Ibuprofen,South Tonya,6952.48,Pediatrics,PT-87485,21
+B497,971,Insulin,Coxmouth,38628.95,Cardiology,PT-34498,22
+B829,742,Lisinopril,Brownberg,25529.96,Emergency,PT-81459,14
+B976,757,Metformin,Matthewfort,823.6,Emergency,PT-62554,19
+B772,426,Metformin,West Laura,34998.17,Emergency,PT-47573,12
+B717,939,Metformin,East Felicia,26367.02,Pediatrics,PT-75353,23
+B303,251,Ibuprofen,Jacksonport,27295.14,Oncology,PT-26949,15
+B142,463,Ibuprofen,East Crystal,37654.93,Oncology,PT-91883,24
+B959,703,Insulin,Tonyatown,21090.7,Emergency,PT-39644,12
+B239,911,Lisinopril,Englishmouth,13154.81,Pediatrics,PT-25060,25
+B390,115,Lisinopril,New Courtneytown,35446.39,Orthopedics,PT-87933,22
+B685,300,Lisinopril,South Jennifer,3515.59,Emergency,PT-13722,15
+B862,881,Atorvastatin,Port Heather,23368.06,Cardiology,PT-70093,23
+B245,205,Ibuprofen,Jacquelineview,7008.32,Orthopedics,PT-46650,17
+B774,970,Lisinopril,North Barbara,11302.0,Pediatrics,PT-85154,16
+B475,397,Lisinopril,West Sandyland,24039.76,Pediatrics,PT-85113,14
+B957,675,Lisinopril,Saratown,29792.1,Pediatrics,PT-73171,18
+B812,608,Ibuprofen,Edwardtown,24711.06,Pediatrics,PT-91670,23
+B506,798,Lisinopril,Lopezshire,11043.18,Orthopedics,PT-18414,21
+B243,411,Ibuprofen,West Jasonfort,31174.37,Orthopedics,PT-56701,25
+B938,407,Insulin,Lake Leslieberg,4374.39,Oncology,PT-99299,19
+B142,824,Atorvastatin,Lauramouth,6827.17,Cardiology,PT-10989,24
+B189,22,Ibuprofen,North Brandon,33008.62,Cardiology,PT-37995,21
+B534,505,Ibuprofen,South Cynthia,10821.56,Orthopedics,PT-19506,12
+B845,744,Lisinopril,Brownburgh,28042.0,Emergency,PT-67497,12
+B382,716,Insulin,Bethanyport,11423.35,Oncology,PT-19053,22
+B483,748,Ibuprofen,Kellyton,8557.48,Emergency,PT-85535,20
+B164,718,Lisinopril,West Jessicastad,33055.48,Cardiology,PT-16909,16
+B304,188,Atorvastatin,Sanchezmouth,13449.07,Cardiology,PT-12435,18
+B152,738,Atorvastatin,Kimberlyport,9655.76,Pediatrics,PT-86333,15
+B353,243,Ibuprofen,Boonebury,29868.49,Orthopedics,PT-18992,16
+B152,384,Metformin,Port Diane,585.47,Emergency,PT-46304,25
+B937,228,Ibuprofen,Harrisonberg,13594.91,Orthopedics,PT-17596,19
+B839,341,Metformin,Tracymouth,29601.4,Pediatrics,PT-79384,18
+B633,66,Ibuprofen,East Amy,29276.09,Orthopedics,PT-48805,21
+B132,185,Atorvastatin,Chapmantown,20995.69,Cardiology,PT-67313,25
+B887,945,Atorvastatin,New Deannaberg,32389.49,Oncology,PT-72813,12
+B633,523,Metformin,Shannonchester,37301.7,Orthopedics,PT-22005,17
+B082,531,Metformin,Tapiaville,23265.31,Oncology,PT-28817,24
+B511,445,Lisinopril,North Joannashire,10411.54,Pediatrics,PT-38812,18
+B987,210,Lisinopril,West Mariamouth,720.6,Pediatrics,PT-88847,15
+B809,311,Insulin,Kristinatown,26930.3,Cardiology,PT-49885,24
+B483,493,Ibuprofen,Baileyshire,22183.58,Pediatrics,PT-52502,18
+B863,105,Metformin,Port Jeremymouth,29427.08,Orthopedics,PT-25830,16
+B472,699,Atorvastatin,Port Michelleton,4777.12,Cardiology,PT-25050,16
+B859,135,Insulin,South Karen,2559.14,Orthopedics,PT-97096,14
+B207,68,Lisinopril,Danaport,29955.53,Emergency,PT-17179,24
+B551,604,Insulin,Houseport,20449.46,Pediatrics,PT-68630,24
+B179,954,Insulin,South Kevin,3193.84,Pediatrics,PT-18898,18
+B039,630,Insulin,Patriciaview,16121.39,Cardiology,PT-83282,15
+B234,413,Insulin,West Jonathanport,17360.42,Emergency,PT-99962,25
+B416,577,Metformin,Chandlershire,21037.26,Orthopedics,PT-24073,15
+B873,581,Insulin,Valeriestad,16114.57,Orthopedics,PT-41723,21
+B885,135,Insulin,New Karenton,3586.64,Emergency,PT-69059,16
+B376,774,Ibuprofen,Averyborough,5207.44,Emergency,PT-43674,13
+B135,202,Ibuprofen,West Christopherside,15190.87,Pediatrics,PT-39877,15
+B722,493,Atorvastatin,South Nicholas,13343.53,Emergency,PT-10362,22
+B465,920,Insulin,Joshuaville,31427.84,Orthopedics,PT-27706,14
+B311,397,Insulin,Burkestad,38200.71,Cardiology,PT-84020,24
+B526,184,Lisinopril,Christophermouth,9928.89,Emergency,PT-16360,14
+B664,110,Lisinopril,North Jessicaborough,12372.02,Orthopedics,PT-84367,17
+B054,306,Atorvastatin,Christinefurt,2594.45,Pediatrics,PT-46694,23
+B740,149,Atorvastatin,North Marcstad,37464.58,Oncology,PT-68662,12
+B766,83,Insulin,Lake Erica,5050.53,Cardiology,PT-65115,17
+B827,59,Atorvastatin,Velazquezshire,33377.64,Orthopedics,PT-34803,20
+B372,36,Insulin,South Danielle,31390.06,Pediatrics,PT-14748,13
+B013,830,Atorvastatin,Desireebury,33014.16,Cardiology,PT-96886,15
+B391,915,Lisinopril,Port Ryanside,14682.23,Oncology,PT-89173,12
+B579,375,Atorvastatin,Fitzgeraldshire,23590.97,Emergency,PT-64331,15
+B202,448,Insulin,Lake Jeffery,19659.06,Orthopedics,PT-15900,24
+B356,393,Insulin,Timothyland,37115.28,Cardiology,PT-54894,22
+B122,818,Insulin,Port Erica,35254.46,Orthopedics,PT-95645,23
+B892,213,Metformin,Birdview,32532.96,Oncology,PT-19187,14
+B723,366,Insulin,Joelview,20739.31,Emergency,PT-57331,20
+B635,822,Lisinopril,New Kathryn,38471.32,Orthopedics,PT-83987,19
+B596,674,Lisinopril,North Jamie,21972.25,Orthopedics,PT-43881,20
+B247,959,Ibuprofen,Port Kaitlynton,24649.58,Emergency,PT-63279,19
+B589,57,Ibuprofen,Paynechester,32383.46,Cardiology,PT-50078,25
+B035,31,Insulin,Lake Charlene,11203.36,Cardiology,PT-45965,13
+B855,723,Atorvastatin,Lambertton,27848.11,Oncology,PT-15122,25
+B290,31,Atorvastatin,Port Daisy,16581.26,Cardiology,PT-76060,20
+B630,700,Insulin,East Cheyennechester,2208.64,Oncology,PT-43729,24
+B934,602,Insulin,Dunnland,4682.57,Oncology,PT-12788,12
+B024,296,Metformin,North Jeffreystad,17986.12,Emergency,PT-68785,19
+B255,867,Atorvastatin,Kelleyhaven,5484.89,Pediatrics,PT-24819,13
+B607,829,Atorvastatin,Gallowayville,1283.72,Emergency,PT-44077,13
+B931,212,Metformin,West Michael,13779.59,Emergency,PT-57789,20
+B349,764,Atorvastatin,Lake Mary,26257.09,Cardiology,PT-92933,23
+B931,368,Metformin,West Jenniferbury,29994.59,Oncology,PT-77427,16
+B403,777,Lisinopril,Cookmouth,39130.08,Pediatrics,PT-91786,20
+B165,198,Atorvastatin,Port Angieland,35609.86,Emergency,PT-95841,25
+B576,663,Metformin,Ruizshire,12554.03,Oncology,PT-44099,21
+B157,669,Atorvastatin,Port Johnborough,5975.27,Oncology,PT-85112,14
+B031,482,Metformin,Martinezton,30146.99,Emergency,PT-85423,23
+B063,451,Insulin,Lake Kathleen,8558.46,Cardiology,PT-90317,18
+B916,174,Insulin,Courtneymouth,94.7,Emergency,PT-96888,15
+B296,987,Atorvastatin,Brownhaven,31521.92,Cardiology,PT-87604,20
+B856,825,Lisinopril,South Scott,235.55,Pediatrics,PT-36719,14
+B733,837,Ibuprofen,Gillborough,26714.51,Oncology,PT-94960,21
+B256,837,Ibuprofen,Tammieton,10732.08,Cardiology,PT-90743,18
+B246,640,Lisinopril,Jacksonshire,10578.59,Pediatrics,PT-73600,23
+B650,19,Insulin,South Matthewfort,17757.82,Cardiology,PT-86889,21
+B716,38,Lisinopril,Jennifertown,37163.25,Emergency,PT-95608,25
+B916,615,Metformin,Colemanshire,23867.44,Oncology,PT-14638,19
+B139,714,Atorvastatin,Danamouth,19613.63,Oncology,PT-66672,18
+B285,456,Metformin,Rivasville,20550.21,Pediatrics,PT-49776,21
+B417,373,Insulin,New Kimberly,18114.5,Pediatrics,PT-86707,23
+B186,955,Lisinopril,East John,458.48,Oncology,PT-85060,12
+B409,577,Lisinopril,South Tyler,16228.06,Orthopedics,PT-35830,18
+B847,167,Metformin,West Joshua,35232.4,Orthopedics,PT-94362,20
+B030,304,Lisinopril,Jameschester,29579.65,Emergency,PT-36175,19
+B472,45,Ibuprofen,North Cherylview,5553.95,Cardiology,PT-73522,24
+B671,441,Atorvastatin,South Guy,39037.51,Orthopedics,PT-77424,24
+B393,981,Insulin,Shannonland,26677.99,Pediatrics,PT-61306,25
+B948,989,Metformin,East Davidbury,35292.61,Orthopedics,PT-96910,18
+B881,952,Insulin,Sparksberg,16445.09,Oncology,PT-97458,17
+B017,331,Lisinopril,Tamaraside,4194.87,Cardiology,PT-59928,21
+B481,100,Ibuprofen,Tiffanyfort,39409.86,Oncology,PT-19752,16
+B293,611,Metformin,Cabreramouth,15664.67,Oncology,PT-57085,18
+B100,95,Ibuprofen,Port Joshuachester,9096.37,Orthopedics,PT-72394,21
+B513,943,Lisinopril,Cynthiachester,20879.02,Pediatrics,PT-89662,15
+B215,542,Metformin,Andersonfurt,23334.09,Emergency,PT-27228,22
+B308,645,Ibuprofen,Millerville,18997.21,Pediatrics,PT-62348,14
+B454,346,Lisinopril,Kevinland,17219.59,Cardiology,PT-19260,19
+B222,84,Lisinopril,East Carolyn,8365.8,Pediatrics,PT-99338,25
+B437,366,Atorvastatin,Sellersland,34285.67,Emergency,PT-68486,13
+B843,470,Insulin,Pamelaville,26440.73,Orthopedics,PT-97101,15
+B766,274,Lisinopril,Crawfordmouth,23470.73,Cardiology,PT-81754,21
+B054,708,Metformin,Hudsonberg,25779.17,Pediatrics,PT-34746,15
+B196,210,Lisinopril,South Johnathan,6685.89,Pediatrics,PT-61098,12
+B970,451,Lisinopril,East Rachelview,17554.49,Cardiology,PT-90242,16
+B638,393,Atorvastatin,Lake Marvinhaven,11342.96,Cardiology,PT-10933,15
+B923,881,Lisinopril,New Jessica,18509.81,Cardiology,PT-83821,13
+B736,922,Insulin,Sarahchester,28019.26,Pediatrics,PT-34784,21
+B035,272,Atorvastatin,West Amandaland,37571.41,Oncology,PT-34527,15
+B197,204,Atorvastatin,Singletonside,12996.25,Oncology,PT-97526,19
+B141,570,Metformin,Carpentermouth,7268.05,Pediatrics,PT-67273,12
+B941,647,Ibuprofen,Prestonberg,7026.61,Cardiology,PT-91199,19
+B977,379,Atorvastatin,Christianfort,4550.88,Oncology,PT-19677,13
+B592,843,Atorvastatin,Hendersonside,3136.23,Emergency,PT-18480,24
+B759,532,Insulin,West Ericville,23003.48,Orthopedics,PT-39964,22
+B934,291,Atorvastatin,West Brian,1864.59,Oncology,PT-15642,20
+B582,520,Insulin,Millermouth,7525.86,Orthopedics,PT-89752,16
+B280,113,Metformin,Lake Jessicafurt,14774.55,Orthopedics,PT-83596,12
+B964,533,Metformin,Lake Brandon,25939.04,Pediatrics,PT-42024,21
+B483,269,Insulin,Alexandermouth,22173.74,Cardiology,PT-22338,14
+B606,385,Insulin,Thompsonview,1102.66,Cardiology,PT-75115,23
+B250,318,Metformin,New Matthew,37548.45,Oncology,PT-42283,19
+B323,139,Lisinopril,South Edwardshire,37224.96,Pediatrics,PT-34034,17
+B742,947,Atorvastatin,Floresmouth,461.38,Oncology,PT-10797,15
+B847,697,Atorvastatin,Wardview,25034.18,Emergency,PT-64907,18
+B953,725,Insulin,Port Wendystad,15014.84,Oncology,PT-94067,24
+B389,645,Atorvastatin,Fletcherberg,5962.46,Cardiology,PT-46529,24
+B626,739,Ibuprofen,Lake Dean,12134.27,Emergency,PT-18806,19
+B285,8,Metformin,Desireeside,12791.41,Orthopedics,PT-60908,20
+B970,479,Atorvastatin,Jacksonbury,10015.34,Pediatrics,PT-53470,12
+B444,644,Atorvastatin,Garciamouth,12309.79,Oncology,PT-30821,21
+B037,864,Atorvastatin,Curtisside,36312.32,Emergency,PT-54315,20
+B337,175,Lisinopril,Port Catherine,34725.52,Orthopedics,PT-23186,22
+B424,264,Lisinopril,Jennifershire,13031.61,Oncology,PT-64514,15
+B070,502,Lisinopril,New Jason,18572.69,Emergency,PT-43468,17
+B257,687,Metformin,North Roberthaven,368.15,Oncology,PT-73737,24
+B262,284,Lisinopril,East Henry,16442.72,Pediatrics,PT-42060,22
+B564,441,Lisinopril,Allisonland,4655.14,Emergency,PT-16887,24
+B986,393,Metformin,Shawfurt,1618.33,Emergency,PT-26154,13
+B746,491,Lisinopril,Harrisfurt,27465.2,Oncology,PT-35065,14
+B395,802,Insulin,Lake Kimberly,39644.81,Pediatrics,PT-84922,13
+B220,897,Insulin,Port Michael,28428.7,Orthopedics,PT-10838,25
+B744,545,Insulin,North Annaburgh,19441.02,Oncology,PT-89392,12
+B005,705,Lisinopril,Richmouth,11742.39,Orthopedics,PT-53063,12
+B126,838,Lisinopril,West Travisport,22790.34,Cardiology,PT-86646,20
+B117,372,Ibuprofen,Lake Gailside,23457.96,Oncology,PT-63137,25
+B697,848,Metformin,South Ericfort,15211.99,Oncology,PT-54116,23
+B660,75,Metformin,North Michaelmouth,38266.29,Emergency,PT-21773,25
+B395,631,Metformin,Destinybury,32466.95,Oncology,PT-24032,13
+B244,161,Ibuprofen,East Natalie,18314.28,Emergency,PT-28510,22
+B941,831,Metformin,Jeremiahland,1659.92,Cardiology,PT-38647,24
+B690,832,Ibuprofen,Port Frank,23102.99,Emergency,PT-46699,18
+B572,671,Metformin,East Amanda,39340.09,Emergency,PT-55321,18
+B505,647,Lisinopril,Brandontown,9375.54,Orthopedics,PT-51584,12
+B874,909,Atorvastatin,North Bryan,561.76,Orthopedics,PT-34398,14
+B339,942,Insulin,East Michaelmouth,19958.6,Oncology,PT-93236,14
+B287,898,Insulin,Fisherhaven,17422.38,Pediatrics,PT-60812,17
+B788,210,Insulin,Janetburgh,20059.51,Oncology,PT-14165,20
+B399,88,Atorvastatin,Wisefort,13178.24,Oncology,PT-45751,19
+B184,906,Insulin,New Cassandra,39612.04,Emergency,PT-77856,20
+B047,334,Metformin,Castilloland,9674.75,Orthopedics,PT-35264,17
+B363,404,Insulin,Laurenfort,18554.71,Orthopedics,PT-54613,14
+B295,130,Insulin,Hughesbury,2338.6,Orthopedics,PT-94522,14
+B516,79,Ibuprofen,Angelaville,18958.71,Cardiology,PT-89160,19
+B051,690,Lisinopril,South Ericstad,21723.03,Pediatrics,PT-61762,12
+B748,91,Atorvastatin,Joannabury,8839.26,Cardiology,PT-53787,18
+B087,714,Lisinopril,South Katherine,12075.66,Oncology,PT-50159,24
+B130,338,Insulin,Lake Leah,27291.58,Orthopedics,PT-57675,19
+B996,684,Lisinopril,Port Jamesberg,39445.86,Pediatrics,PT-80341,20
+B549,55,Atorvastatin,West Davidburgh,17279.01,Oncology,PT-23937,18
+B005,820,Lisinopril,New Heather,34726.09,Orthopedics,PT-97229,14
+B290,530,Insulin,Port Seth,7532.44,Orthopedics,PT-50245,17
+B487,831,Lisinopril,Deannafurt,22629.57,Emergency,PT-54068,15
+B851,230,Lisinopril,New Jonathan,33607.62,Emergency,PT-64845,12
+B281,794,Ibuprofen,Rhodesmouth,5736.31,Pediatrics,PT-28867,14
+B323,980,Ibuprofen,Turnerborough,2809.09,Oncology,PT-70411,12
+B360,917,Atorvastatin,South Janet,39994.3,Orthopedics,PT-77020,19
+B872,427,Lisinopril,Ronaldfort,23249.43,Cardiology,PT-69482,25
+B546,337,Metformin,Pattyview,15478.33,Oncology,PT-28592,24
+B678,705,Metformin,Lake Melanie,34145.06,Cardiology,PT-88293,12
+B398,388,Lisinopril,Lake Melissabury,18268.94,Cardiology,PT-17526,22
+B534,500,Insulin,West Davidland,1184.78,Emergency,PT-43683,24
+B542,552,Atorvastatin,Lake Jimmyport,9824.45,Emergency,PT-22620,15
+B664,986,Atorvastatin,East Davidbury,28398.75,Cardiology,PT-85150,20
+B172,738,Lisinopril,Stephenstad,3116.38,Pediatrics,PT-95148,19
+B073,220,Atorvastatin,New Gabrielville,32733.46,Orthopedics,PT-62192,15
+B875,287,Atorvastatin,Lindseyton,24543.5,Cardiology,PT-55094,14
+B180,627,Metformin,North Anthony,19957.61,Orthopedics,PT-91631,14
+B862,444,Lisinopril,North Joyce,11424.36,Emergency,PT-28117,24
+B902,542,Atorvastatin,Jamesstad,14088.59,Orthopedics,PT-87937,24
+B280,414,Ibuprofen,East William,22015.44,Oncology,PT-50619,16
+B834,80,Ibuprofen,Christopherfort,35332.55,Orthopedics,PT-16265,25
+B254,263,Atorvastatin,Victorialand,5746.09,Cardiology,PT-91094,13
+B815,818,Metformin,North Sally,12491.28,Cardiology,PT-41378,15
+B930,611,Metformin,Stephaniefurt,18329.66,Oncology,PT-11088,20
+B531,875,Metformin,Courtneyport,23420.63,Pediatrics,PT-30573,24
+B039,452,Atorvastatin,South Corey,7912.42,Emergency,PT-70298,13
+B419,579,Ibuprofen,East Elizabeth,1330.64,Pediatrics,PT-96857,15
+B115,730,Ibuprofen,Washingtonton,29558.26,Orthopedics,PT-66770,14
+B340,73,Atorvastatin,Riveramouth,18568.42,Oncology,PT-75622,19
+B466,709,Insulin,Maryborough,7966.41,Cardiology,PT-49443,14
+B404,454,Lisinopril,Brucemouth,23555.84,Pediatrics,PT-52103,20
+B929,13,Atorvastatin,East Richardville,2879.31,Orthopedics,PT-12456,24
+B091,216,Insulin,Gonzalezmouth,30100.91,Cardiology,PT-36319,18
+B154,747,Metformin,Tinashire,26151.28,Cardiology,PT-51741,24
+B468,525,Lisinopril,Port Natashaland,34765.54,Cardiology,PT-91795,18
+B298,956,Metformin,Thomasfort,17811.55,Oncology,PT-24760,19
+B959,816,Ibuprofen,Port Colleen,19452.41,Orthopedics,PT-54226,23
+B912,325,Metformin,Nicoleburgh,35859.15,Emergency,PT-92197,20
+B943,604,Lisinopril,Port Denisetown,13952.82,Oncology,PT-23387,23
+B289,57,Insulin,South Debra,8146.51,Orthopedics,PT-26870,22
+B821,757,Ibuprofen,Port Ginaview,37087.49,Emergency,PT-35541,14
+B877,113,Metformin,Port Lori,28973.61,Pediatrics,PT-90363,14
+B431,153,Ibuprofen,New Matthewhaven,39361.73,Emergency,PT-21678,24
+B377,671,Metformin,Tammystad,9479.75,Pediatrics,PT-82335,16
+B105,570,Ibuprofen,Moorehaven,12224.51,Pediatrics,PT-42774,19
+B221,282,Metformin,South Candace,25330.29,Oncology,PT-37533,20
+B605,528,Ibuprofen,Lake Kimberly,32750.23,Cardiology,PT-58001,13
+B938,532,Insulin,New John,27249.12,Oncology,PT-37953,14
+B169,630,Metformin,South Amanda,21217.97,Pediatrics,PT-98917,13
+B634,873,Atorvastatin,East Jeff,16135.38,Pediatrics,PT-36427,24
+B933,29,Lisinopril,South Robinville,17601.14,Oncology,PT-49696,17
+B690,497,Metformin,Francisberg,15843.95,Orthopedics,PT-11351,14
+B097,476,Metformin,Johnville,34262.34,Emergency,PT-56102,24
+B104,563,Metformin,South Steve,18329.75,Cardiology,PT-10430,14
+B228,399,Insulin,New Derekberg,38399.37,Pediatrics,PT-19406,19
+B379,366,Atorvastatin,South Yvettebury,39990.57,Oncology,PT-64314,16
+B700,820,Atorvastatin,Melaniehaven,37563.04,Orthopedics,PT-63264,17
+B276,183,Ibuprofen,New Paul,20208.25,Oncology,PT-28496,16
+B350,802,Lisinopril,South Sierra,22568.43,Pediatrics,PT-35741,14
+B110,438,Insulin,Michaelview,38512.4,Cardiology,PT-52074,23
+B948,771,Atorvastatin,Ashleyfort,10518.0,Oncology,PT-57335,15
+B214,435,Insulin,New Amber,10912.18,Orthopedics,PT-79183,20
+B664,851,Atorvastatin,Tylerfurt,32829.14,Cardiology,PT-50262,15
+B125,751,Atorvastatin,South Michaelchester,37727.97,Orthopedics,PT-31927,17
+B777,625,Atorvastatin,South Walterbury,8675.66,Orthopedics,PT-34784,25
+B825,905,Insulin,North Jameshaven,23614.1,Pediatrics,PT-73643,21
+B580,563,Metformin,Phillipsstad,19353.1,Orthopedics,PT-51328,19
+B681,917,Lisinopril,Weeksport,507.49,Cardiology,PT-77222,22
+B593,571,Metformin,Lake Lynn,9018.73,Cardiology,PT-98673,19
+B290,427,Insulin,West Laura,12609.14,Oncology,PT-89284,12
+B089,46,Ibuprofen,Maureenport,11556.2,Emergency,PT-97857,18
+B837,208,Lisinopril,West Spencer,4196.04,Orthopedics,PT-65443,12
+B381,43,Ibuprofen,Danielfurt,22924.04,Oncology,PT-55685,17
+B699,57,Ibuprofen,North Samanthaton,38201.84,Pediatrics,PT-56319,16
+B234,399,Insulin,West William,26115.7,Oncology,PT-97537,20
+B407,119,Metformin,Williamshaven,4426.38,Emergency,PT-41491,22
+B043,624,Ibuprofen,Butlerton,463.98,Emergency,PT-87789,22
+B596,377,Ibuprofen,West Richardburgh,22991.19,Orthopedics,PT-93122,23
+B226,325,Metformin,East Dennishaven,29223.87,Oncology,PT-22252,16
+B424,476,Ibuprofen,Doylebury,20201.75,Orthopedics,PT-26123,22
+B764,974,Lisinopril,Lake Scott,16499.13,Emergency,PT-59244,15
+B351,635,Atorvastatin,East Feliciashire,30538.87,Oncology,PT-78707,12
+B542,646,Metformin,Leestad,35380.22,Pediatrics,PT-46942,21
+B305,36,Ibuprofen,Port Mikeland,16245.06,Cardiology,PT-42092,23
+B297,891,Ibuprofen,Leebury,27996.37,Pediatrics,PT-31929,17
+B600,715,Ibuprofen,Port Joseph,21659.4,Cardiology,PT-17501,22
+B014,221,Insulin,Lake Cory,402.0,Oncology,PT-92211,21
+B630,178,Ibuprofen,East Anthony,16054.1,Oncology,PT-93431,21
+B270,110,Lisinopril,North Gabrielamouth,34968.06,Emergency,PT-40778,16
+B494,680,Atorvastatin,Lambertberg,35054.87,Pediatrics,PT-87804,23
+B411,109,Ibuprofen,Lake Raymondchester,11708.71,Pediatrics,PT-86720,25
+B518,352,Metformin,New Luis,2515.55,Orthopedics,PT-69536,12
+B481,302,Metformin,Leestad,6277.19,Orthopedics,PT-13406,16
+B988,886,Insulin,Parkerport,30016.95,Cardiology,PT-48952,22
+B609,177,Ibuprofen,Sharpport,27353.85,Emergency,PT-45279,21
+B716,931,Atorvastatin,South Cassandraport,14091.27,Pediatrics,PT-18506,18
+B894,664,Ibuprofen,Steventon,22496.67,Pediatrics,PT-77028,19
+B446,572,Insulin,Russellberg,31159.84,Oncology,PT-66077,22
+B848,763,Ibuprofen,Roytown,17525.44,Cardiology,PT-10498,25
+B966,294,Lisinopril,South Joseph,12454.43,Emergency,PT-65902,23
+B612,707,Ibuprofen,East Sandraside,15911.4,Orthopedics,PT-31281,15
+B830,145,Ibuprofen,New Charlottebury,35121.75,Orthopedics,PT-86683,13
+B179,255,Metformin,Rachaelstad,35283.37,Oncology,PT-66098,24
+B694,128,Metformin,Floresville,2768.54,Pediatrics,PT-88408,17
+B561,846,Insulin,Riverashire,30957.98,Oncology,PT-98800,16
+B179,884,Metformin,Davidfurt,24934.33,Orthopedics,PT-20746,19
+B923,85,Metformin,New Emilyport,22217.03,Orthopedics,PT-31446,25
+B327,888,Lisinopril,East William,19397.14,Cardiology,PT-37364,19
+B371,225,Metformin,South Clayton,14083.21,Pediatrics,PT-53021,12
+B029,617,Ibuprofen,Eduardoton,8683.53,Oncology,PT-25607,21
+B425,288,Ibuprofen,Villaborough,26245.36,Oncology,PT-72980,25
+B107,436,Atorvastatin,Port Sharonview,22971.48,Oncology,PT-28288,24
+B801,995,Atorvastatin,New Johnmouth,11715.86,Orthopedics,PT-87644,16
+B850,122,Insulin,Gravesville,26198.81,Pediatrics,PT-90245,12
+B575,605,Atorvastatin,Jonesville,5585.9,Emergency,PT-43714,15
+B813,845,Lisinopril,Petersonfurt,31922.02,Cardiology,PT-29234,14
+B890,871,Lisinopril,Kellyfort,6771.0,Orthopedics,PT-19523,15
+B611,523,Atorvastatin,East Noah,32387.32,Pediatrics,PT-30671,19
+B294,711,Ibuprofen,Lake Kevinchester,20060.79,Pediatrics,PT-67410,25
+B490,348,Lisinopril,Amyport,4840.67,Pediatrics,PT-83977,12
+B414,667,Metformin,North Erin,18061.52,Emergency,PT-81547,19
+B021,600,Lisinopril,West Michele,27934.69,Oncology,PT-93107,25
+B183,185,Insulin,Daltonmouth,33060.73,Emergency,PT-28362,13
+B094,444,Metformin,New Kyleport,13422.69,Pediatrics,PT-52573,23
+B387,132,Atorvastatin,Taylorview,21319.36,Orthopedics,PT-26264,17
+B273,386,Metformin,Port Joseph,6933.8,Cardiology,PT-33810,22
+B102,146,Lisinopril,Abigailshire,34226.28,Cardiology,PT-15223,19
+B898,436,Insulin,Mooreton,16039.81,Orthopedics,PT-19800,17
+B654,890,Lisinopril,Hughestown,31179.81,Cardiology,PT-49372,12
+B893,913,Insulin,South Alexis,18302.88,Oncology,PT-15040,15
+B163,79,Ibuprofen,Lorifurt,16383.66,Orthopedics,PT-33838,21
+B596,228,Atorvastatin,Lisaport,22470.03,Orthopedics,PT-12040,15
+B701,608,Metformin,North Justinfurt,28920.33,Cardiology,PT-23507,12
+B053,649,Ibuprofen,Franciscochester,29519.92,Pediatrics,PT-64692,25
+B995,118,Metformin,Olsonberg,33901.61,Oncology,PT-59066,17
+B550,981,Lisinopril,Jimenezfurt,6096.14,Pediatrics,PT-47269,19
+B475,455,Atorvastatin,West Monica,27392.22,Orthopedics,PT-69246,20
+B648,625,Insulin,Mcneilshire,3801.76,Oncology,PT-95893,17
+B657,537,Ibuprofen,Jennifershire,5892.83,Emergency,PT-59361,15
+B949,467,Metformin,East Nataliefort,13885.51,Cardiology,PT-20386,19
+B853,921,Insulin,Patrickborough,34482.36,Pediatrics,PT-38764,23
+B400,795,Ibuprofen,South James,15225.39,Cardiology,PT-17046,13
+B332,438,Ibuprofen,East Michelle,36945.13,Oncology,PT-81663,19
+B866,719,Atorvastatin,Lake Whitneychester,7146.43,Orthopedics,PT-20744,14
+B136,449,Atorvastatin,West David,16072.52,Oncology,PT-85781,18
+B974,55,Insulin,Lake Timothyview,3531.68,Cardiology,PT-98671,22
+B449,997,Atorvastatin,North Matthew,10016.86,Oncology,PT-61386,19
+B085,935,Insulin,East Zacharymouth,19094.06,Emergency,PT-29050,12
+B862,828,Lisinopril,North Johnchester,6515.17,Pediatrics,PT-15476,12
+B701,863,Lisinopril,Lake Virginia,11000.5,Cardiology,PT-32204,24
+B111,107,Insulin,East Brandon,28976.48,Cardiology,PT-16789,14
+B754,740,Atorvastatin,West Johnchester,33567.66,Cardiology,PT-22137,17
+B517,779,Lisinopril,Robertsonchester,28688.02,Orthopedics,PT-21396,21
+B788,896,Ibuprofen,Fordbury,15521.9,Pediatrics,PT-22102,13
+B135,892,Metformin,Martinland,4274.41,Pediatrics,PT-28673,16
+B494,81,Insulin,Lake Daniel,23996.04,Pediatrics,PT-24932,12
+B852,809,Metformin,New Richardstad,11518.61,Oncology,PT-31652,17
+B901,856,Lisinopril,Harrisonbury,10891.62,Pediatrics,PT-40753,20
+B812,23,Insulin,West Melanieland,1334.94,Cardiology,PT-91947,21
+B757,731,Metformin,Robertmouth,35269.39,Cardiology,PT-71560,20
+B721,93,Lisinopril,Port Dalefurt,28038.65,Emergency,PT-43780,22
+B759,843,Atorvastatin,Aaronmouth,22363.96,Orthopedics,PT-95964,21
+B974,442,Insulin,Erikafort,11034.39,Cardiology,PT-15356,24
+B704,846,Lisinopril,Owensland,27243.61,Pediatrics,PT-53783,19
+B203,519,Atorvastatin,Port Randyberg,22131.88,Orthopedics,PT-19594,20
+B366,138,Lisinopril,Port Joannborough,24922.36,Cardiology,PT-77117,13
+B363,701,Atorvastatin,Schneidershire,5677.12,Orthopedics,PT-12613,12
+B925,177,Metformin,Trevorport,18033.04,Orthopedics,PT-19908,14
+B122,870,Insulin,Trujillochester,30084.91,Emergency,PT-14944,23
+B848,830,Metformin,Hallhaven,37910.34,Oncology,PT-36140,17
+B737,185,Metformin,West Lorraine,802.74,Emergency,PT-89512,13
+B058,703,Insulin,Dillonburgh,4152.13,Emergency,PT-11916,19
+B600,136,Lisinopril,Chenland,13686.53,Oncology,PT-59611,14
+B410,104,Ibuprofen,Susanhaven,3636.13,Pediatrics,PT-63508,16
+B618,349,Ibuprofen,Keithton,33184.33,Cardiology,PT-76435,19
+B602,298,Atorvastatin,South Kennethton,8180.33,Oncology,PT-11649,13
+B249,432,Lisinopril,Crystalmouth,17872.47,Emergency,PT-71644,19
+B533,771,Insulin,New Jessica,5482.55,Cardiology,PT-43114,15
+B306,275,Insulin,Lake Jason,31233.42,Oncology,PT-15302,24
+B043,282,Ibuprofen,West Phyllis,30143.5,Orthopedics,PT-68458,19
+B661,561,Atorvastatin,Cindyhaven,26333.1,Pediatrics,PT-76951,16
+B923,237,Ibuprofen,Roberttown,33845.0,Emergency,PT-23656,19
+B469,415,Lisinopril,Port Sara,9949.99,Emergency,PT-14797,13
+B882,694,Atorvastatin,North Johnfurt,6140.54,Pediatrics,PT-19744,13
+B242,994,Atorvastatin,North Michael,20850.65,Oncology,PT-62179,22
+B858,211,Insulin,West Catherine,30220.81,Pediatrics,PT-94987,20
+B606,67,Atorvastatin,Matthewmouth,14821.23,Cardiology,PT-61751,23
+B129,921,Ibuprofen,East Tamaraland,19854.13,Orthopedics,PT-27449,16
+B782,346,Ibuprofen,North Davidville,8964.72,Orthopedics,PT-97654,21
+B389,496,Ibuprofen,Anitahaven,8200.77,Cardiology,PT-84465,16
+B991,882,Ibuprofen,East Jake,4730.4,Orthopedics,PT-27574,16
+B672,161,Lisinopril,Ramseyfort,25266.86,Orthopedics,PT-95514,14
+B070,447,Atorvastatin,East Michelle,11711.6,Orthopedics,PT-41820,15
+B697,700,Ibuprofen,New Nicole,34981.42,Oncology,PT-82682,13
+B895,915,Atorvastatin,Port Mary,10912.75,Cardiology,PT-61230,22
+B314,670,Ibuprofen,Larsenfurt,30418.21,Cardiology,PT-60652,12
+B203,793,Ibuprofen,Murphyhaven,723.28,Orthopedics,PT-20097,22
+B314,231,Lisinopril,East Jennifer,7123.02,Emergency,PT-57672,23
+B925,100,Metformin,New Dustin,36527.87,Emergency,PT-39465,18
+B781,606,Metformin,Port Kathyville,28085.35,Pediatrics,PT-92142,16
+B999,946,Lisinopril,New Peter,3016.11,Emergency,PT-80808,24
+B192,706,Ibuprofen,East Michaelton,2016.82,Cardiology,PT-80353,24
+B773,843,Lisinopril,Charlottemouth,27647.69,Oncology,PT-56435,14
+B865,106,Insulin,Brennanview,18753.94,Cardiology,PT-14503,12
+B492,435,Metformin,Wrightborough,20919.95,Orthopedics,PT-47153,15
+B757,404,Insulin,West Ginaville,20591.79,Pediatrics,PT-24361,13
+B532,369,Ibuprofen,East Amanda,32562.18,Oncology,PT-32482,20
+B871,839,Lisinopril,Charlesland,8670.96,Orthopedics,PT-77117,22
+B695,418,Atorvastatin,Francisstad,11196.0,Cardiology,PT-61689,16
+B915,708,Insulin,South Brenda,10715.83,Orthopedics,PT-24215,13
+B135,512,Lisinopril,North Rebecca,37603.78,Oncology,PT-77024,19
+B807,623,Lisinopril,New Richardside,10635.52,Cardiology,PT-88476,21
+B875,900,Insulin,West James,17550.32,Cardiology,PT-88333,13
+B488,871,Ibuprofen,Timothyton,19381.25,Pediatrics,PT-98368,16
+B895,518,Lisinopril,Lunahaven,7978.52,Oncology,PT-26156,14
+B723,419,Insulin,Moorechester,25344.06,Pediatrics,PT-78980,25
+B874,543,Atorvastatin,East Pamela,22186.74,Pediatrics,PT-18571,21
+B504,981,Ibuprofen,Leslieshire,24276.37,Pediatrics,PT-96238,15
+B931,202,Insulin,West Rodney,35044.92,Pediatrics,PT-94906,18
+B826,350,Insulin,Schmidtberg,6698.84,Emergency,PT-70990,12
+B767,79,Atorvastatin,South James,1528.72,Emergency,PT-27487,25
+B847,690,Atorvastatin,Jasonville,18444.23,Emergency,PT-77013,13
+B538,36,Metformin,Jenkinsfurt,2486.23,Oncology,PT-85495,16
+B171,368,Atorvastatin,Lake Katelynhaven,39014.87,Emergency,PT-13413,24
+B067,720,Insulin,North Rachelberg,34660.38,Emergency,PT-31573,16
+B450,566,Atorvastatin,East Rebecca,25337.4,Orthopedics,PT-92865,22
+B372,971,Insulin,New Katrinaland,8970.43,Emergency,PT-55894,18
+B717,378,Atorvastatin,Rosemouth,16020.41,Orthopedics,PT-52812,14
+B318,53,Lisinopril,Port Sherry,24527.29,Emergency,PT-77401,23
+B848,53,Ibuprofen,East Jenniferfurt,10129.96,Cardiology,PT-67049,12
+B525,293,Insulin,North Susanshire,7744.19,Cardiology,PT-57955,19
+B542,705,Insulin,Finleyton,29447.61,Cardiology,PT-15757,15
+B346,83,Ibuprofen,Mcdanielmouth,15380.99,Pediatrics,PT-10030,24
+B791,723,Insulin,South Oscarstad,3619.02,Oncology,PT-18239,23
+B580,357,Insulin,East Thomasborough,25260.28,Pediatrics,PT-51568,25
+B696,868,Metformin,New Michaelfort,26038.23,Emergency,PT-52132,21
+B424,974,Ibuprofen,New Karatown,25216.64,Emergency,PT-37989,24
+B175,472,Lisinopril,Joelshire,11617.72,Pediatrics,PT-51342,17
+B595,478,Atorvastatin,Teresabury,838.01,Orthopedics,PT-45069,16
+B518,233,Atorvastatin,Harrisonfort,10393.24,Cardiology,PT-47484,24
+B700,561,Insulin,North Zoeberg,26983.57,Cardiology,PT-38609,22
+B264,647,Ibuprofen,Danielleport,14151.0,Emergency,PT-86116,21
+B239,53,Lisinopril,West Tonyaville,24367.96,Cardiology,PT-62546,12
+B055,419,Lisinopril,Smithstad,12842.47,Pediatrics,PT-31494,16
+B665,576,Metformin,Andrewton,25602.74,Cardiology,PT-20541,12
+B309,898,Insulin,Anthonyland,35747.98,Orthopedics,PT-51165,23
+B722,829,Metformin,New Andre,10401.29,Pediatrics,PT-99029,18
+B551,545,Atorvastatin,South Ricardohaven,24556.55,Pediatrics,PT-75101,16
+B640,249,Lisinopril,Lake Michele,28285.51,Orthopedics,PT-89489,19
+B133,753,Metformin,Cruzborough,25683.59,Orthopedics,PT-35384,17
+B843,894,Atorvastatin,Lake Kathleenview,6642.06,Oncology,PT-80264,16
+B053,947,Lisinopril,Port Cassandraville,13338.02,Oncology,PT-13385,17
+B116,784,Metformin,East Nathan,3405.59,Pediatrics,PT-42792,13
+B543,604,Lisinopril,South Justin,28161.13,Oncology,PT-26407,22
+B736,210,Insulin,Richardburgh,29799.95,Orthopedics,PT-14787,13
+B529,132,Atorvastatin,Millertown,14645.7,Pediatrics,PT-35064,25
+B512,390,Atorvastatin,North Jennifer,11698.48,Pediatrics,PT-53830,16
+B768,567,Atorvastatin,Arthurville,1255.67,Pediatrics,PT-88205,18
+B934,860,Insulin,Marthaberg,711.35,Emergency,PT-48492,17
+B029,425,Insulin,Lake Cherylville,14281.13,Orthopedics,PT-21925,23
+B249,485,Ibuprofen,Brianville,12126.74,Pediatrics,PT-37071,21
+B502,882,Insulin,Hansonmouth,27555.92,Pediatrics,PT-17590,12
+B200,495,Atorvastatin,New Brenda,8041.88,Emergency,PT-56444,19
+B639,67,Atorvastatin,Turnerland,20510.14,Emergency,PT-37054,20
+B844,102,Ibuprofen,Watsonfurt,19625.88,Pediatrics,PT-74793,20
+B491,529,Lisinopril,Hooverberg,22909.39,Oncology,PT-84688,24
+B115,664,Lisinopril,South Brendabury,31585.3,Oncology,PT-86418,21
+B379,393,Lisinopril,Paulburgh,17812.45,Orthopedics,PT-72941,19
+B201,267,Lisinopril,Jessicaton,35510.38,Oncology,PT-19104,22
+B583,197,Insulin,West Deborah,4267.23,Cardiology,PT-46566,18
+B660,894,Atorvastatin,West Angela,37478.4,Oncology,PT-18695,15
+B534,713,Atorvastatin,North Jessica,18952.6,Cardiology,PT-55160,25
+B365,329,Ibuprofen,West Veronica,175.69,Oncology,PT-91480,18
+B775,106,Lisinopril,Stacybury,19094.49,Cardiology,PT-51085,17
+B076,540,Insulin,Oliverfort,20564.04,Pediatrics,PT-24015,20
+B418,167,Ibuprofen,Kathleenbury,18329.56,Orthopedics,PT-60957,18
+B662,548,Ibuprofen,Port Kirstenport,38378.8,Orthopedics,PT-59386,18
+B331,830,Ibuprofen,Lake Brianchester,34767.02,Orthopedics,PT-16987,25
+B829,142,Ibuprofen,New Jamesstad,19400.0,Cardiology,PT-68104,16
+B937,230,Lisinopril,Kevinberg,37970.1,Emergency,PT-17180,18
+B053,253,Lisinopril,Hernandeztown,8096.77,Pediatrics,PT-19401,13
+B155,439,Insulin,Flemingmouth,38777.89,Orthopedics,PT-49530,15
+B022,38,Metformin,New Scott,31180.79,Orthopedics,PT-16634,21
+B733,472,Insulin,Armstrongland,23872.0,Orthopedics,PT-72525,21
+B313,148,Ibuprofen,South Gabriel,1489.28,Pediatrics,PT-29249,21
+B591,804,Ibuprofen,South Douglasberg,31658.34,Pediatrics,PT-94917,20
+B382,516,Lisinopril,Stephaniemouth,3184.97,Oncology,PT-49361,20
+B336,107,Lisinopril,Coryborough,12860.43,Pediatrics,PT-65127,16
+B124,17,Ibuprofen,Walkerton,26668.86,Oncology,PT-82247,21
+B089,304,Lisinopril,Jeremystad,10495.14,Cardiology,PT-87309,13
+B748,310,Insulin,Zacharybury,6246.94,Orthopedics,PT-50285,12
+B613,935,Atorvastatin,Hillmouth,1147.15,Oncology,PT-89750,20
+B599,253,Atorvastatin,Sherrimouth,10683.29,Cardiology,PT-13793,21
+B962,747,Insulin,New Alex,20773.55,Emergency,PT-82861,15
+B364,105,Lisinopril,Browntown,16472.88,Orthopedics,PT-73453,20
+B781,372,Metformin,Port Lisa,37586.66,Emergency,PT-12850,18
+B057,750,Insulin,Port Leslieborough,23244.96,Cardiology,PT-12008,17
+B803,230,Metformin,Montgomerychester,15676.98,Emergency,PT-19231,23
+B165,834,Metformin,Maryton,39402.64,Pediatrics,PT-19177,25
+B432,960,Metformin,Shelleyside,33465.95,Emergency,PT-48723,21
+B213,70,Lisinopril,Lake Jessica,13776.15,Orthopedics,PT-67725,22
+B298,939,Ibuprofen,Batesborough,25224.81,Orthopedics,PT-18703,13
+B870,861,Lisinopril,Joannehaven,6650.44,Orthopedics,PT-67920,12
+B041,439,Ibuprofen,Michaelfort,3180.06,Oncology,PT-41352,25
+B088,576,Ibuprofen,Romeroborough,10878.31,Pediatrics,PT-65120,21
+B548,518,Insulin,Jasonside,19194.71,Pediatrics,PT-48615,25
+B291,139,Insulin,North Lisaton,28542.63,Pediatrics,PT-46891,21
+B779,278,Metformin,Lake Pamela,31900.92,Emergency,PT-52742,16
+B150,736,Ibuprofen,East Natashaview,4255.64,Cardiology,PT-64507,15
+B724,363,Ibuprofen,Lake Adamland,30979.61,Orthopedics,PT-13121,14
+B057,16,Metformin,Josephville,8814.29,Orthopedics,PT-11060,16
+B385,401,Metformin,Luisside,28760.02,Orthopedics,PT-93131,19
+B266,123,Metformin,Fergusonview,16352.74,Oncology,PT-27674,20
+B386,852,Lisinopril,Brianmouth,33665.46,Cardiology,PT-86869,13
+B657,870,Lisinopril,East William,27566.41,Cardiology,PT-38909,24
+B427,814,Atorvastatin,Lake Jeffrey,17830.39,Orthopedics,PT-36844,25
+B049,777,Insulin,Marshallbury,21661.79,Orthopedics,PT-63492,18
+B884,51,Ibuprofen,Michaelshire,26278.24,Orthopedics,PT-73405,19
+B562,723,Ibuprofen,North Nicholasbury,25312.02,Cardiology,PT-99267,14
+B505,321,Metformin,West Angelside,19215.3,Oncology,PT-23145,24
+B604,397,Metformin,Johnfort,22598.48,Orthopedics,PT-98348,23
+B539,5,Metformin,West Davidberg,16759.5,Cardiology,PT-88420,12
+B311,204,Lisinopril,New Justin,39743.16,Pediatrics,PT-98318,16
+B096,979,Ibuprofen,Youngfurt,5364.48,Cardiology,PT-55745,22
+B143,111,Insulin,Drakechester,26918.14,Cardiology,PT-78300,14
+B816,846,Lisinopril,Josephmouth,25947.57,Cardiology,PT-27586,12
+B155,412,Lisinopril,Gabrielborough,37646.69,Oncology,PT-65956,19
+B742,712,Ibuprofen,South Meganshire,39189.06,Pediatrics,PT-88939,24
+B031,892,Ibuprofen,Delgadotown,11190.35,Orthopedics,PT-22598,20
+B870,226,Lisinopril,Lake Misty,9699.92,Pediatrics,PT-42076,21
+B388,776,Metformin,Sampsonberg,36643.59,Cardiology,PT-61121,23
+B574,126,Ibuprofen,Lake James,20820.6,Cardiology,PT-87598,25
+B904,305,Insulin,West Valeriehaven,23862.56,Emergency,PT-23364,14
+B808,573,Lisinopril,East Amyton,8294.74,Emergency,PT-10645,16
+B843,571,Ibuprofen,Lake Stevenmouth,32223.26,Pediatrics,PT-32917,18
+B902,24,Ibuprofen,Port Sarah,10304.25,Orthopedics,PT-77277,14
+B542,109,Atorvastatin,Cherrymouth,29828.57,Oncology,PT-24238,13
+B424,436,Atorvastatin,Cummingsport,13282.62,Pediatrics,PT-94045,22
+B235,116,Metformin,Lake Robertton,9623.37,Cardiology,PT-48367,12
+B820,805,Atorvastatin,Wintersborough,13466.06,Cardiology,PT-30529,23
+B376,397,Ibuprofen,Brianville,38469.8,Orthopedics,PT-94367,15
+B319,149,Insulin,East Kylehaven,31482.48,Oncology,PT-76703,22
+B492,133,Metformin,Rodriguezland,9653.09,Oncology,PT-80246,23
+B910,986,Ibuprofen,North Tylerborough,38676.04,Oncology,PT-48655,22
+B005,216,Atorvastatin,Rachelport,38508.24,Oncology,PT-39887,20
+B627,821,Insulin,Aliciastad,39232.38,Emergency,PT-38847,13
+B977,914,Ibuprofen,Sandovalmouth,29198.77,Cardiology,PT-85419,15
+B865,777,Atorvastatin,West Anthony,25070.74,Cardiology,PT-84607,21
+B104,42,Metformin,Brianland,31135.09,Orthopedics,PT-12908,19
+B803,40,Insulin,East Stacyberg,14272.55,Oncology,PT-86972,25
+B993,505,Atorvastatin,South Meganfort,1174.56,Orthopedics,PT-17809,13
+B303,130,Lisinopril,East Roberttown,27630.94,Emergency,PT-51186,22
+B045,395,Atorvastatin,Port Marvin,10435.1,Orthopedics,PT-20396,23
+B660,257,Insulin,New Danielleton,1875.69,Orthopedics,PT-39468,25
+B468,809,Metformin,Ashleychester,27577.44,Cardiology,PT-59150,23
+B381,919,Insulin,North Desiree,26661.96,Cardiology,PT-41714,17
+B875,308,Lisinopril,New Jeremymouth,14619.43,Cardiology,PT-47978,17
+B886,632,Lisinopril,South Heidi,29974.71,Oncology,PT-24506,20
+B940,31,Lisinopril,East Travis,32638.36,Cardiology,PT-91148,16
+B664,571,Insulin,Nancystad,364.54,Cardiology,PT-45234,22
+B445,322,Lisinopril,Jenniferchester,8617.07,Orthopedics,PT-71182,25
+B513,477,Ibuprofen,Blakeborough,30572.25,Pediatrics,PT-65405,21
+B975,629,Lisinopril,New Jamesville,11315.66,Oncology,PT-83564,18
+B139,562,Metformin,New Joseview,10647.65,Pediatrics,PT-77611,14
+B968,313,Insulin,Port Markside,9619.29,Pediatrics,PT-78373,18
+B607,934,Atorvastatin,Johnstad,199.22,Cardiology,PT-92417,18
+B976,852,Metformin,Justinview,36874.16,Orthopedics,PT-89956,12
+B630,514,Metformin,New Melanieview,16017.1,Emergency,PT-68746,16
+B394,173,Metformin,Cookshire,29516.48,Cardiology,PT-78092,16
+B265,901,Lisinopril,Mcgrathshire,29918.06,Cardiology,PT-13798,12
+B628,840,Lisinopril,Lake Jane,28177.87,Emergency,PT-13824,22
+B316,121,Atorvastatin,Leslieview,20552.09,Pediatrics,PT-53520,22
+B361,655,Ibuprofen,Costaberg,38778.01,Pediatrics,PT-22115,24
+B747,35,Lisinopril,Lewisborough,29820.24,Orthopedics,PT-13395,22
+B788,93,Insulin,Morriston,3606.7,Orthopedics,PT-36714,22
+B871,317,Insulin,East Toddview,19023.25,Emergency,PT-77141,21
+B845,360,Metformin,Jonesmouth,29446.27,Pediatrics,PT-25761,12
+B773,312,Insulin,Jennaland,24513.0,Cardiology,PT-47378,18
+B915,55,Ibuprofen,Gloverport,5380.75,Cardiology,PT-41297,23
+B723,677,Metformin,North Jasonchester,34459.8,Pediatrics,PT-31042,21
+B612,260,Ibuprofen,Joshuafurt,6133.34,Oncology,PT-22215,14
+B886,134,Metformin,Weaverfurt,7584.14,Emergency,PT-45181,20
+B503,830,Ibuprofen,Albertchester,18528.11,Emergency,PT-57034,12
+B328,985,Metformin,Port Denise,8104.45,Emergency,PT-74074,23
+B507,858,Lisinopril,West Samantha,27941.79,Orthopedics,PT-18578,15
+B061,341,Ibuprofen,South Steven,23912.66,Cardiology,PT-36997,15
+B291,780,Insulin,Carpenterburgh,5810.98,Orthopedics,PT-30142,23
+B261,342,Ibuprofen,Jacquelinestad,2592.92,Oncology,PT-72919,12
+B046,410,Lisinopril,Lake Danielleside,4353.01,Orthopedics,PT-13101,18
+B483,94,Ibuprofen,Julieberg,6844.52,Emergency,PT-67563,21
+B607,342,Insulin,New James,3368.07,Oncology,PT-39598,21
+B395,637,Ibuprofen,Port Shawn,39964.63,Orthopedics,PT-87861,12
+B040,340,Lisinopril,Lake Tammyfurt,19626.09,Cardiology,PT-56090,20
+B665,823,Atorvastatin,Vegastad,35590.83,Pediatrics,PT-55793,25
+B617,49,Lisinopril,Carsonborough,5382.92,Emergency,PT-85676,21
+B310,860,Insulin,Carriefort,11464.59,Oncology,PT-67526,15
+B530,727,Atorvastatin,Lake Logan,19524.33,Cardiology,PT-80161,15
+B723,867,Lisinopril,Middletonton,13976.63,Oncology,PT-28686,19
+B446,816,Metformin,Lanceland,36167.01,Emergency,PT-62138,19
+B250,129,Ibuprofen,Harmonburgh,7569.63,Oncology,PT-11968,21
+B249,769,Insulin,Angelaport,26408.46,Pediatrics,PT-62157,15
+B109,209,Ibuprofen,Port Joel,21975.59,Orthopedics,PT-21330,16
+B502,209,Ibuprofen,New Rickystad,36235.56,Oncology,PT-36542,23
+B579,659,Atorvastatin,Cherylton,8885.05,Pediatrics,PT-40904,15
+B281,32,Atorvastatin,North Timothyburgh,31996.91,Oncology,PT-37516,19
+B389,971,Insulin,Juanside,36179.41,Cardiology,PT-86312,16
+B222,583,Metformin,Bakershire,37855.2,Emergency,PT-98165,12
+B312,728,Metformin,Haleyhaven,7452.25,Oncology,PT-94791,22
+B374,670,Atorvastatin,Watsonville,3084.88,Pediatrics,PT-72423,19
+B515,492,Metformin,Christopherport,23123.87,Pediatrics,PT-55459,24
+B559,975,Insulin,Ericburgh,36658.21,Oncology,PT-92195,20
+B417,994,Ibuprofen,Martinhaven,9451.84,Pediatrics,PT-29294,14
+B851,233,Lisinopril,East Jeremyfurt,27494.46,Oncology,PT-25557,20
+B319,538,Insulin,Stevensonport,35531.24,Emergency,PT-46583,17
+B703,197,Atorvastatin,Christinechester,18311.7,Cardiology,PT-96407,17
+B213,299,Metformin,Lake Rita,13238.37,Cardiology,PT-14487,22
+B082,294,Lisinopril,Terrystad,10300.96,Cardiology,PT-24921,17
+B585,465,Insulin,Kelleyland,28458.44,Cardiology,PT-98296,13
+B965,199,Atorvastatin,South Marilyn,31712.71,Pediatrics,PT-43648,16
+B108,729,Metformin,North Josephshire,14963.51,Pediatrics,PT-34641,19
+B970,56,Atorvastatin,Brownside,17811.16,Orthopedics,PT-41248,16
+B155,403,Ibuprofen,Sharpborough,10796.56,Pediatrics,PT-21636,18
+B846,153,Insulin,Ryanhaven,24660.16,Emergency,PT-12500,12
+B104,668,Atorvastatin,West Jessica,8937.75,Pediatrics,PT-35865,23
+B906,152,Atorvastatin,South Kathrynland,19425.03,Emergency,PT-83896,18
+B847,323,Lisinopril,New Adam,3574.96,Oncology,PT-60548,17
+B887,59,Ibuprofen,New Lisa,9242.52,Pediatrics,PT-43344,17
+B570,177,Metformin,South Misty,17043.11,Emergency,PT-47166,23
+B838,700,Lisinopril,South Christopherfort,771.37,Pediatrics,PT-86327,13
+B849,469,Metformin,Leeshire,12589.98,Oncology,PT-10737,23
+B731,88,Insulin,Kimberlyton,29340.76,Cardiology,PT-77704,16
+B656,295,Metformin,South Mathew,1905.83,Oncology,PT-90584,23
+B132,594,Ibuprofen,East Claireton,9600.37,Emergency,PT-77594,23
+B453,306,Ibuprofen,New Marisa,30109.91,Emergency,PT-67119,24
+B436,410,Insulin,East Victoriahaven,28963.07,Cardiology,PT-43562,19
+B386,987,Atorvastatin,Sheilaland,39764.91,Cardiology,PT-16256,19
+B464,526,Atorvastatin,South David,39267.46,Pediatrics,PT-40988,12
+B017,293,Insulin,Hernandezburgh,9243.7,Cardiology,PT-55746,17
+B838,768,Lisinopril,Mooremouth,30918.99,Cardiology,PT-71270,21
+B268,487,Lisinopril,North Claire,26288.19,Pediatrics,PT-36875,21
+B057,751,Ibuprofen,Matthewshire,13657.87,Cardiology,PT-70718,21
+B580,137,Atorvastatin,Cobbview,35876.44,Orthopedics,PT-42947,24
+B764,361,Lisinopril,Port Elizabethville,24345.02,Cardiology,PT-63649,14
+B276,485,Atorvastatin,Richardstad,23596.12,Emergency,PT-73357,25
+B714,684,Atorvastatin,Christopherport,20556.96,Oncology,PT-89379,17
+B539,738,Atorvastatin,Simmonsview,12045.03,Emergency,PT-98560,14
+B805,741,Atorvastatin,Meganland,18600.61,Oncology,PT-66054,12
+B073,45,Metformin,Port Victoria,31754.34,Cardiology,PT-94087,20
+B223,924,Lisinopril,New David,30664.31,Oncology,PT-59591,16
+B842,452,Atorvastatin,Williamport,7137.22,Pediatrics,PT-95029,24
+B882,731,Ibuprofen,New Monique,20494.38,Cardiology,PT-88293,21
+B651,267,Lisinopril,West Lisa,13001.88,Orthopedics,PT-59476,20
+B299,561,Ibuprofen,East Timothy,7264.12,Emergency,PT-19306,24
+B946,974,Metformin,Lake Jessica,26613.75,Oncology,PT-84600,23
+B940,261,Insulin,Port Luke,38559.35,Cardiology,PT-62299,24
+B671,616,Insulin,New Haley,26820.21,Oncology,PT-51140,14
+B621,598,Ibuprofen,South Dannyhaven,499.65,Orthopedics,PT-62889,12
+B503,585,Lisinopril,Fergusonchester,6007.09,Oncology,PT-73079,18
+B272,510,Lisinopril,Port Jackburgh,14048.33,Cardiology,PT-13755,15
+B405,310,Insulin,Richardport,14126.49,Orthopedics,PT-70213,23
+B474,711,Insulin,Matthewside,689.85,Oncology,PT-82240,20
+B142,912,Ibuprofen,Davisstad,27580.81,Oncology,PT-58957,16
+B948,921,Atorvastatin,Owensland,10969.49,Cardiology,PT-49230,18
+B634,986,Insulin,Belindaborough,21400.11,Pediatrics,PT-59799,25
+B772,578,Ibuprofen,Briannafort,10853.05,Orthopedics,PT-88410,15
+B061,137,Ibuprofen,Jacksonville,27509.5,Orthopedics,PT-44323,15
+B409,775,Metformin,Kathleenfort,1006.93,Orthopedics,PT-69162,24
+B839,842,Ibuprofen,Bondburgh,21248.12,Orthopedics,PT-84291,13
+B198,565,Atorvastatin,Jamesfurt,12395.17,Pediatrics,PT-34192,13
+B576,573,Ibuprofen,New Tracie,5703.98,Cardiology,PT-19743,22
+B669,565,Metformin,Averytown,30943.37,Oncology,PT-82652,25
+B576,57,Lisinopril,Medinaburgh,11516.13,Emergency,PT-74658,21
+B572,320,Atorvastatin,Dawnfurt,14242.69,Oncology,PT-62191,13
+B155,710,Atorvastatin,Alexandrashire,5181.05,Cardiology,PT-95902,16
+B363,790,Atorvastatin,Donnahaven,11295.86,Oncology,PT-76483,18
+B859,49,Insulin,West Joshua,20986.78,Emergency,PT-51430,12
+B499,836,Lisinopril,Ronaldland,10935.43,Emergency,PT-37424,22
+B543,867,Lisinopril,New Marvin,1900.02,Cardiology,PT-66003,15
+B180,765,Ibuprofen,Smithmouth,6189.9,Emergency,PT-50773,20
+B346,359,Insulin,Sharonhaven,5558.85,Emergency,PT-20249,19
+B380,503,Ibuprofen,East Samueltown,5097.77,Oncology,PT-30845,19
+B542,203,Metformin,South Frederickborough,21556.62,Oncology,PT-51741,22
+B890,637,Ibuprofen,Port Roberttown,21176.49,Pediatrics,PT-24087,13
+B788,89,Ibuprofen,East Cathy,26632.51,Oncology,PT-70448,15
+B307,712,Metformin,Audreyborough,23752.57,Oncology,PT-25778,24
+B342,274,Insulin,Muellerstad,1975.01,Cardiology,PT-23875,23
+B205,630,Atorvastatin,West Benjaminchester,10719.94,Oncology,PT-39530,25
+B015,564,Ibuprofen,Hensleystad,24198.34,Pediatrics,PT-66571,14
+B460,193,Ibuprofen,Jonesmouth,30151.62,Emergency,PT-76498,23
+B323,531,Insulin,Tracyville,28864.44,Emergency,PT-45182,14
+B604,303,Lisinopril,South Mary,9511.95,Orthopedics,PT-51346,21
+B076,540,Atorvastatin,Danielfort,6705.63,Pediatrics,PT-90554,16
+B736,839,Lisinopril,West Dean,38364.17,Emergency,PT-29487,19
+B837,272,Metformin,North Ruth,30146.82,Emergency,PT-28421,18
+B544,418,Metformin,Lake Lisaville,26283.34,Cardiology,PT-39108,20
+B609,120,Metformin,Krystalmouth,23698.78,Cardiology,PT-48377,24
+B422,410,Lisinopril,Nicholaston,17018.15,Emergency,PT-95759,17
+B233,790,Ibuprofen,North Erinberg,4688.93,Orthopedics,PT-33223,24
+B547,941,Ibuprofen,North Tylerburgh,27545.59,Pediatrics,PT-46248,13
+B418,331,Insulin,South Erikaside,10149.05,Orthopedics,PT-73784,19
+B810,625,Lisinopril,East Stacy,7465.36,Cardiology,PT-30510,14
+B780,706,Lisinopril,Port Carl,36848.52,Oncology,PT-24978,14
+B771,413,Atorvastatin,Spencerborough,8008.77,Emergency,PT-88385,24
+B070,954,Atorvastatin,Lake Annafurt,21268.73,Cardiology,PT-68648,13
+B818,957,Ibuprofen,Martinland,39411.83,Orthopedics,PT-56725,13
+B996,718,Lisinopril,South Michael,27952.89,Pediatrics,PT-55639,20
+B518,243,Ibuprofen,Craigburgh,4058.2,Oncology,PT-62811,13
+B490,70,Ibuprofen,Port Zacharyborough,12681.9,Pediatrics,PT-36175,18
+B806,175,Atorvastatin,West Sarah,17460.42,Cardiology,PT-21338,18
+B520,57,Metformin,South Jimmytown,32861.92,Cardiology,PT-35103,22
+B455,990,Metformin,Port Jeremyshire,11606.77,Oncology,PT-15024,24
+B884,468,Lisinopril,Joetown,9984.15,Pediatrics,PT-29643,18
+B994,294,Insulin,Danielleville,9241.82,Oncology,PT-47706,25
+B133,355,Atorvastatin,New Zacharyborough,24455.03,Pediatrics,PT-73184,17
+B187,212,Ibuprofen,Andersonbury,6579.89,Oncology,PT-39275,25
+B010,233,Ibuprofen,Acostahaven,26377.21,Pediatrics,PT-35305,22
+B370,880,Insulin,South Samuelshire,1745.67,Pediatrics,PT-63317,17
+B011,933,Atorvastatin,Lake Hannahside,13993.64,Orthopedics,PT-44632,13
+B131,253,Insulin,Kellerstad,2287.86,Pediatrics,PT-31799,23
+B953,662,Metformin,New Patriciamouth,37778.5,Oncology,PT-12075,23
+B244,415,Insulin,Smithside,24609.73,Pediatrics,PT-15970,24
+B371,523,Lisinopril,Davisshire,23955.92,Oncology,PT-48465,16
+B190,218,Metformin,Leonardmouth,36889.0,Cardiology,PT-47689,18
+B338,274,Insulin,West Gabriel,30414.65,Emergency,PT-21817,20
+B723,748,Metformin,South Mary,6615.39,Orthopedics,PT-61141,14
+B786,402,Lisinopril,Lake Stacy,10321.02,Oncology,PT-67806,16
+B719,258,Insulin,Randolphborough,6093.32,Oncology,PT-44991,16
+B526,647,Ibuprofen,Joshuaborough,37900.03,Oncology,PT-44150,16
+B311,630,Insulin,Wilsonfort,25591.17,Orthopedics,PT-24701,15
+B047,66,Insulin,Reillyberg,2088.64,Pediatrics,PT-10198,17
+B734,30,Ibuprofen,Gavinmouth,34542.92,Pediatrics,PT-25684,13
+B186,936,Atorvastatin,New Justin,24289.48,Orthopedics,PT-36197,12
+B631,272,Metformin,East Janiceborough,6932.3,Orthopedics,PT-13176,17
+B315,187,Ibuprofen,Lake Davidview,24133.51,Oncology,PT-59564,12
+B805,734,Metformin,Smithbury,12162.45,Cardiology,PT-56943,23
+B304,254,Lisinopril,West Matthewton,36911.03,Pediatrics,PT-20705,15
+B664,654,Atorvastatin,Perezshire,5487.26,Oncology,PT-35388,12
+B276,970,Atorvastatin,Lake Sheila,30758.29,Cardiology,PT-32813,17
+B288,136,Insulin,Port Miranda,16704.58,Orthopedics,PT-59402,20
+B783,580,Ibuprofen,Lake Matthewchester,13862.2,Cardiology,PT-10439,20
+B637,809,Lisinopril,Sanchezville,39436.64,Pediatrics,PT-51160,20
+B614,200,Insulin,North Cody,20892.43,Emergency,PT-77574,21
+B415,249,Ibuprofen,South Jay,23086.24,Emergency,PT-34287,23
+B792,452,Lisinopril,Moralesborough,18122.83,Pediatrics,PT-22736,12
+B581,440,Ibuprofen,East Michael,8123.33,Emergency,PT-44475,14
+B173,462,Atorvastatin,Philipmouth,26010.1,Emergency,PT-75326,17
+B433,246,Metformin,West Scottchester,35887.74,Emergency,PT-94111,12
+B348,474,Atorvastatin,North Joycefurt,21978.49,Pediatrics,PT-94772,13
+B134,630,Atorvastatin,West Marymouth,21228.24,Oncology,PT-57829,12
+B595,194,Ibuprofen,Lake Anthony,5171.49,Oncology,PT-55726,24
+B959,342,Ibuprofen,Darrellview,37224.12,Orthopedics,PT-66249,20
+B234,659,Lisinopril,Johnburgh,15725.89,Orthopedics,PT-26309,25
+B672,814,Lisinopril,Rebeccafurt,479.41,Cardiology,PT-41981,12
+B947,748,Ibuprofen,South Melissa,16319.61,Pediatrics,PT-23712,18
+B289,363,Atorvastatin,Michelletown,29521.24,Orthopedics,PT-92194,15
+B754,944,Metformin,North Jose,14696.37,Cardiology,PT-99712,20
+B460,136,Insulin,Timchester,9742.28,Orthopedics,PT-73007,25
+B165,891,Insulin,Port Veronica,8938.23,Emergency,PT-10774,19
+B868,256,Ibuprofen,North Keith,18760.58,Pediatrics,PT-39003,19
+B762,195,Lisinopril,Franklinton,958.81,Cardiology,PT-97380,24
+B552,757,Insulin,Chadborough,9405.18,Orthopedics,PT-40715,17
+B657,420,Ibuprofen,East Nathanbury,1873.87,Pediatrics,PT-71603,13
+B235,161,Lisinopril,New Lindseyberg,2311.09,Cardiology,PT-46494,12
+B142,160,Atorvastatin,Melissaton,31717.12,Orthopedics,PT-16744,21
+B553,308,Lisinopril,North Laurie,4440.82,Pediatrics,PT-10467,18
+B864,361,Atorvastatin,West Alexandria,32205.96,Cardiology,PT-72899,15
+B215,912,Lisinopril,South Scottmouth,22272.22,Oncology,PT-89579,25
+B136,668,Insulin,New John,7847.65,Pediatrics,PT-98187,25
+B208,215,Atorvastatin,Sellerschester,6341.38,Orthopedics,PT-20854,17
+B674,27,Metformin,North Wendyland,1276.69,Pediatrics,PT-52549,20
+B851,371,Metformin,Millerburgh,12838.62,Emergency,PT-12439,22
+B914,941,Ibuprofen,Ralphfurt,37308.02,Orthopedics,PT-43710,19
+B429,529,Ibuprofen,East Matthew,29915.73,Oncology,PT-87184,12
+B839,124,Ibuprofen,Port Kyleville,8606.44,Emergency,PT-22823,24
+B953,823,Metformin,Bowmanchester,8569.1,Oncology,PT-99025,25
+B094,465,Lisinopril,North Aliciafurt,13887.02,Cardiology,PT-81698,25
+B641,681,Atorvastatin,New Josephborough,18329.09,Oncology,PT-46888,21
+B871,389,Ibuprofen,Fisherland,26836.98,Orthopedics,PT-95150,18
+B343,279,Insulin,Lloydstad,37918.31,Oncology,PT-86552,13
+B846,680,Lisinopril,Fuentesport,36007.05,Emergency,PT-99073,24
+B330,772,Ibuprofen,West Emily,2655.31,Pediatrics,PT-99691,24
+B942,813,Lisinopril,New Zachary,1007.12,Pediatrics,PT-15009,21
+B781,407,Atorvastatin,Millertown,20096.45,Cardiology,PT-85520,25
+B001,403,Insulin,East Richardmouth,34910.03,Emergency,PT-65509,18
+B010,27,Insulin,North Joshua,8228.24,Pediatrics,PT-70038,17
+B823,528,Lisinopril,East Danielchester,25762.98,Pediatrics,PT-16978,22
+B281,793,Atorvastatin,South Davidside,16910.83,Oncology,PT-54068,12
+B862,437,Insulin,Jenniferfurt,36009.8,Orthopedics,PT-20268,20
+B379,864,Atorvastatin,Amytown,31263.54,Emergency,PT-59356,21
+B604,346,Metformin,Port Wendyborough,15786.81,Orthopedics,PT-94061,15
+B279,576,Lisinopril,West Robert,28479.06,Oncology,PT-92732,18
+B681,359,Metformin,New Angela,14993.91,Pediatrics,PT-67370,18
+B056,954,Insulin,Justinville,19172.22,Orthopedics,PT-73774,19
+B806,906,Ibuprofen,Port Stephen,28609.72,Oncology,PT-26619,16
+B806,643,Atorvastatin,Kelseyville,25766.32,Pediatrics,PT-81867,13
+B275,137,Insulin,Margaretport,38598.29,Cardiology,PT-53032,19
+B972,106,Lisinopril,Alvarezchester,15138.87,Cardiology,PT-21614,14
+B221,933,Lisinopril,Lake Ryan,14042.7,Cardiology,PT-90313,23
+B625,850,Lisinopril,New Yvonnechester,10683.17,Oncology,PT-97890,25
+B068,956,Insulin,South Spencerberg,19469.47,Orthopedics,PT-79208,17
+B362,167,Ibuprofen,Port Davidfort,10985.63,Pediatrics,PT-33044,22
+B908,142,Atorvastatin,Port Theodorefurt,15338.82,Orthopedics,PT-93757,17
+B589,459,Ibuprofen,Jeremyview,8040.69,Cardiology,PT-88285,19
+B612,91,Insulin,Christineview,13107.71,Orthopedics,PT-57527,15
+B644,885,Atorvastatin,Port Karen,1888.74,Orthopedics,PT-67419,12
+B890,147,Atorvastatin,Davidbury,13399.66,Emergency,PT-33083,16
+B532,883,Atorvastatin,Richardhaven,23354.57,Pediatrics,PT-97304,25
+B113,72,Ibuprofen,East Christopherside,15318.41,Emergency,PT-38749,17
+B145,318,Metformin,South Amandaside,34760.41,Orthopedics,PT-16174,22
+B242,423,Metformin,Port Sarah,28938.65,Oncology,PT-55380,25
+B139,226,Lisinopril,Jamesland,27474.13,Emergency,PT-79834,22
+B806,368,Lisinopril,New Richard,21813.79,Emergency,PT-57230,14
+B768,667,Lisinopril,West Kathleen,12117.81,Emergency,PT-72736,17
+B406,476,Atorvastatin,Ronaldside,8808.45,Oncology,PT-98422,21
+B438,621,Ibuprofen,South Toddchester,30355.16,Emergency,PT-82547,14
+B339,990,Atorvastatin,Port Staciebury,32972.13,Oncology,PT-64651,20
+B202,172,Lisinopril,Lake Curtisside,17202.1,Cardiology,PT-52838,25
+B793,235,Lisinopril,West Heather,26584.17,Emergency,PT-94030,22
+B955,312,Atorvastatin,East Eric,21582.28,Oncology,PT-83033,15
+B266,669,Atorvastatin,Port Caitlynside,18707.42,Pediatrics,PT-64446,19
+B006,528,Lisinopril,North Ashley,25874.9,Cardiology,PT-43329,13
+B825,187,Insulin,Lake Keith,16993.66,Cardiology,PT-67678,23
+B577,876,Lisinopril,Goodwintown,39382.41,Oncology,PT-76457,23
+B623,260,Lisinopril,West Natasha,7429.09,Pediatrics,PT-24472,25
+B581,695,Insulin,Lake Brandi,12184.36,Oncology,PT-32572,18
+B120,389,Atorvastatin,North Miranda,6991.21,Emergency,PT-88589,18
+B766,865,Ibuprofen,Port Natashafort,29420.34,Cardiology,PT-53713,22
+B588,743,Insulin,Snyderview,372.12,Cardiology,PT-24751,17
+B004,202,Insulin,Powelltown,5013.29,Cardiology,PT-60114,24
+B714,31,Atorvastatin,East Patrick,13207.22,Emergency,PT-79727,24
+B838,870,Insulin,Scottfort,1161.68,Orthopedics,PT-38493,17
+B832,139,Metformin,West Michaelville,34124.64,Cardiology,PT-71055,19
+B491,781,Lisinopril,Michaelmouth,19399.42,Oncology,PT-25940,23
+B181,720,Lisinopril,Omarfort,6069.65,Oncology,PT-86873,25
+B148,499,Atorvastatin,Lake Valerie,14822.78,Emergency,PT-94274,18
+B391,188,Lisinopril,Robertfurt,32701.94,Pediatrics,PT-73085,12
+B401,272,Insulin,Davisland,17710.09,Pediatrics,PT-20799,25
+B694,504,Lisinopril,Lake Courtneymouth,16373.26,Pediatrics,PT-31203,16
+B292,951,Atorvastatin,East Michelle,18679.49,Orthopedics,PT-67245,24
+B099,873,Metformin,Velasquezton,3101.77,Oncology,PT-81033,12
+B664,814,Ibuprofen,North Darrellbury,415.21,Pediatrics,PT-90905,18
+B513,108,Lisinopril,Wrightbury,12299.94,Oncology,PT-40458,17
+B196,524,Metformin,New Christineville,8265.75,Emergency,PT-68271,12
+B531,730,Insulin,East Regina,39663.22,Orthopedics,PT-69451,21
+B879,799,Ibuprofen,New James,21240.08,Cardiology,PT-71970,14
+B168,758,Ibuprofen,South Brian,17994.86,Pediatrics,PT-66437,20
+B387,992,Ibuprofen,Brenttown,30841.61,Pediatrics,PT-42185,13
+B158,152,Lisinopril,Zacharyberg,6929.34,Cardiology,PT-19005,16
+B380,377,Ibuprofen,East Williamview,16499.03,Emergency,PT-50266,12
+B348,509,Lisinopril,Gregoryburgh,36898.26,Oncology,PT-65747,16
+B986,153,Lisinopril,Lauraville,9477.23,Oncology,PT-42140,14
+B553,365,Insulin,Jameston,33268.43,Orthopedics,PT-13240,18
+B854,729,Metformin,East Bonnie,24486.38,Pediatrics,PT-21648,15
+B256,122,Lisinopril,Carlsonfort,8821.83,Emergency,PT-13411,21
+B359,477,Ibuprofen,West Vanessa,25175.8,Orthopedics,PT-15554,19
+B210,445,Atorvastatin,North Gregory,24803.35,Oncology,PT-26461,20
+B911,847,Insulin,Lake Kevinbury,11112.92,Oncology,PT-58886,19
+B332,496,Metformin,New Joseph,36577.38,Cardiology,PT-85506,15
+B444,89,Metformin,Brookston,12895.88,Oncology,PT-38784,13
+B913,134,Lisinopril,New Andrew,9502.07,Cardiology,PT-23407,13
+B717,641,Atorvastatin,East Andre,19953.07,Orthopedics,PT-27926,22
+B805,781,Insulin,West Mistyshire,19576.83,Orthopedics,PT-61094,16
+B499,804,Metformin,Matthewland,16925.28,Emergency,PT-39170,17
+B246,240,Atorvastatin,Kelseyton,33634.4,Emergency,PT-53099,20
+B905,260,Insulin,Port Sallyside,21884.98,Cardiology,PT-37558,24
+B046,149,Lisinopril,Joelstad,7446.99,Oncology,PT-15592,22
+B189,562,Ibuprofen,Johnsonmouth,17694.49,Pediatrics,PT-75012,24
+B498,419,Metformin,Sheltonstad,19915.24,Pediatrics,PT-71345,14
+B907,24,Insulin,South Maria,802.18,Orthopedics,PT-58585,15
+B780,826,Atorvastatin,Nicholsborough,5130.8,Emergency,PT-71320,21
+B247,471,Metformin,Gonzalesfurt,15055.54,Oncology,PT-35562,14
+B809,170,Metformin,Lanehaven,4997.47,Pediatrics,PT-95337,23
+B338,345,Insulin,Oconnorport,39920.82,Oncology,PT-85323,14
+B286,24,Metformin,Port Angelashire,4270.82,Cardiology,PT-52501,19
+B181,568,Lisinopril,South Christineland,9894.21,Cardiology,PT-22472,24
+B055,995,Ibuprofen,Murphybury,14577.96,Pediatrics,PT-85877,25
+B126,577,Metformin,Nelsonchester,16348.46,Cardiology,PT-94447,23
+B850,478,Insulin,Port Terri,28643.08,Orthopedics,PT-55390,24
+B231,556,Lisinopril,Port Nicholashaven,587.68,Oncology,PT-10325,12
+B233,701,Metformin,Nicoleborough,16387.15,Cardiology,PT-65074,25
+B315,395,Metformin,Lake Maxwellfort,15811.81,Oncology,PT-20613,18
+B437,825,Metformin,Murphychester,12567.81,Emergency,PT-79262,14
+B631,58,Insulin,New Juantown,38235.94,Orthopedics,PT-56142,20
+B452,672,Insulin,Amandaport,35393.71,Emergency,PT-30656,12
+B816,53,Insulin,West Sarahhaven,20850.77,Orthopedics,PT-24334,15
+B310,860,Lisinopril,Sheilahaven,10909.14,Cardiology,PT-48654,18
+B699,944,Ibuprofen,Tarashire,17361.71,Pediatrics,PT-85695,21
+B196,663,Atorvastatin,Clarkland,20618.24,Orthopedics,PT-37589,19
+B610,182,Metformin,Chandlertown,38635.33,Emergency,PT-25119,22
+B132,979,Ibuprofen,Port Zachary,29617.26,Emergency,PT-88797,14
+B827,110,Insulin,East Dustinburgh,5496.2,Cardiology,PT-70811,13
+B793,569,Ibuprofen,Sarahmouth,29542.16,Pediatrics,PT-23068,12
+B919,957,Atorvastatin,Katrinaport,15234.26,Oncology,PT-32121,13
+B975,453,Metformin,Kingborough,14947.94,Pediatrics,PT-12210,18
+B523,809,Lisinopril,Sullivantown,30008.83,Oncology,PT-79679,20
+B313,54,Lisinopril,North Angel,24777.61,Cardiology,PT-85452,20
+B995,113,Lisinopril,Gregoryborough,17913.44,Orthopedics,PT-42907,15
+B257,885,Insulin,West Sonyachester,21260.89,Oncology,PT-73297,12
+B385,536,Metformin,Richardsshire,5873.65,Orthopedics,PT-43690,25
+B137,66,Ibuprofen,Reedville,31520.14,Cardiology,PT-70201,13
+B465,290,Ibuprofen,Hannahstad,37170.26,Orthopedics,PT-11798,23
+B940,343,Ibuprofen,Perezville,12317.75,Cardiology,PT-44297,23
+B884,466,Insulin,South Rachaelside,30093.13,Cardiology,PT-73915,12
+B525,816,Ibuprofen,Port Tarashire,24984.23,Oncology,PT-54011,15
+B643,137,Metformin,Port Jenniferport,33625.61,Emergency,PT-90297,22
+B861,880,Lisinopril,Fosterfort,2489.36,Oncology,PT-43637,19
+B743,881,Insulin,Kathleenburgh,13834.25,Pediatrics,PT-95617,17
+B012,933,Lisinopril,Weekstown,32943.65,Oncology,PT-58144,22
+B897,336,Lisinopril,North Samanthaside,21342.87,Orthopedics,PT-88113,23
+B893,828,Metformin,Raymondshire,33231.69,Emergency,PT-66211,17
+B860,740,Ibuprofen,Adamsmouth,30507.28,Pediatrics,PT-57624,19
+B626,509,Metformin,Robertburgh,1605.69,Cardiology,PT-10904,19
+B597,769,Metformin,North Margaretchester,19889.15,Oncology,PT-92375,20
+B572,781,Insulin,Jamesstad,3615.84,Cardiology,PT-84163,23
+B667,925,Lisinopril,Lake Abigail,28752.86,Cardiology,PT-65407,20
+B954,52,Metformin,Thompsonshire,22907.83,Orthopedics,PT-11174,18
+B606,699,Insulin,Jamestown,11049.06,Oncology,PT-31406,16
+B333,945,Ibuprofen,Greenport,21686.82,Oncology,PT-96633,25
+B864,384,Lisinopril,Lake Shannonside,15624.64,Emergency,PT-35379,14
+B698,296,Lisinopril,North Julia,25970.23,Oncology,PT-31629,21
+B654,158,Insulin,East Matthew,36954.34,Emergency,PT-15245,16
+B333,650,Ibuprofen,West Samanthashire,14454.93,Pediatrics,PT-25092,22
+B263,963,Atorvastatin,Elizabethtown,37265.46,Pediatrics,PT-80450,17
+B873,335,Ibuprofen,East Jimmyville,17640.5,Oncology,PT-92746,14
+B521,8,Metformin,New Erik,29537.06,Orthopedics,PT-12495,20
+B182,446,Lisinopril,South Michelle,20175.63,Cardiology,PT-56570,12
+B503,641,Metformin,New Stevenbury,17616.29,Pediatrics,PT-71311,16
+B834,549,Insulin,South Codyville,23507.55,Pediatrics,PT-31257,19
+B944,603,Metformin,Lake Stephanieview,12881.17,Cardiology,PT-97102,19
+B527,297,Metformin,Walkerside,34556.75,Oncology,PT-20547,20
+B125,92,Metformin,North Matthewville,14304.32,Orthopedics,PT-92895,18
+B604,668,Lisinopril,Maryburgh,32635.02,Pediatrics,PT-14112,23
+B744,684,Insulin,West Juliebury,15926.51,Cardiology,PT-83178,12
+B696,742,Lisinopril,Lake Brian,33968.58,Cardiology,PT-51788,20
+B439,165,Insulin,Jessebury,31014.31,Cardiology,PT-18757,24
+B583,503,Insulin,South Gabrielle,7596.52,Orthopedics,PT-22704,16
+B777,715,Metformin,Port Timothy,39125.78,Orthopedics,PT-85920,21
+B560,886,Metformin,Williehaven,25732.97,Orthopedics,PT-45079,15
+B093,793,Ibuprofen,West Melvin,26212.95,Emergency,PT-46158,13
+B097,462,Metformin,South Christy,18638.19,Oncology,PT-50132,20
+B594,523,Atorvastatin,North Johnview,18679.26,Cardiology,PT-27033,20
+B423,135,Metformin,Lake Kimberly,22822.23,Orthopedics,PT-17082,13
+B978,352,Ibuprofen,Tammyhaven,34601.69,Oncology,PT-27958,21
+B539,581,Metformin,East Jillian,21982.33,Emergency,PT-59112,13
+B851,115,Ibuprofen,North Vanessa,25167.32,Oncology,PT-78377,21
+B317,814,Atorvastatin,South Craig,2600.02,Emergency,PT-66706,13
+B500,792,Ibuprofen,Port Kurt,2617.91,Oncology,PT-49197,13
+B727,752,Metformin,West Kimberly,25900.01,Orthopedics,PT-57063,12
+B737,353,Atorvastatin,Nguyenstad,17269.52,Orthopedics,PT-23775,14
+B292,749,Metformin,North Michael,4217.43,Pediatrics,PT-72052,15
+B214,808,Metformin,Changbury,10410.96,Pediatrics,PT-10850,22
+B053,148,Lisinopril,Shortstad,4062.27,Emergency,PT-99898,19
+B166,409,Metformin,New Matthew,1878.01,Orthopedics,PT-47634,12
+B271,195,Ibuprofen,Port Sierra,19419.77,Oncology,PT-93868,21
+B642,627,Insulin,Mosesstad,18140.27,Oncology,PT-85811,22
+B714,723,Ibuprofen,Duranton,7360.37,Orthopedics,PT-13419,22
+B966,728,Atorvastatin,North Kimberlyberg,3568.66,Pediatrics,PT-17846,15
+B341,103,Metformin,New Edward,17043.69,Cardiology,PT-98762,20
+B558,41,Atorvastatin,Gracestad,20767.45,Pediatrics,PT-60723,14
+B728,242,Metformin,Brandiview,4849.39,Cardiology,PT-98982,12
+B604,258,Insulin,Patrickfurt,26978.01,Orthopedics,PT-43550,15
+B413,422,Insulin,New Bryan,36395.4,Emergency,PT-21179,18
+B521,466,Ibuprofen,Port Cindy,33928.75,Orthopedics,PT-14340,18
+B762,934,Insulin,New Jennifer,8528.86,Oncology,PT-68407,20
+B881,167,Atorvastatin,Jodishire,22165.18,Cardiology,PT-99012,22
+B675,901,Ibuprofen,Graveshaven,5858.47,Cardiology,PT-22913,21
+B794,942,Atorvastatin,Jeremyburgh,4891.05,Cardiology,PT-77542,19
+B950,826,Atorvastatin,East Johntown,33507.88,Oncology,PT-48947,17
+B288,209,Metformin,East Toni,10117.2,Cardiology,PT-82733,25
+B187,877,Insulin,Georgestad,9442.07,Emergency,PT-42101,12
+B422,190,Insulin,North Nicolefort,18346.25,Oncology,PT-97286,22
+B140,728,Lisinopril,Lake Christophermouth,30673.14,Oncology,PT-80677,16
+B911,509,Insulin,New Brittany,8979.38,Pediatrics,PT-17099,23
+B722,52,Ibuprofen,Lake Jennifer,17267.02,Orthopedics,PT-71215,20
+B792,151,Insulin,Kellymouth,14309.88,Pediatrics,PT-15930,12
+B215,48,Lisinopril,New Jamesborough,3010.91,Cardiology,PT-53718,22
+B984,117,Atorvastatin,Brewermouth,7251.33,Cardiology,PT-61529,19
+B732,319,Metformin,North Stevenland,10390.71,Oncology,PT-41684,15
+B069,447,Insulin,Lake Kathy,3250.68,Oncology,PT-33918,22
+B802,332,Insulin,West Christine,24571.96,Pediatrics,PT-33061,24
+B002,810,Lisinopril,East Darren,4375.83,Emergency,PT-26690,14
+B798,835,Atorvastatin,Lake Jocelynbury,1502.76,Emergency,PT-97881,21
+B251,996,Ibuprofen,Sweeneybury,8195.72,Orthopedics,PT-62973,17
+B523,691,Ibuprofen,Shawborough,28309.64,Oncology,PT-62459,19
+B753,12,Atorvastatin,Holmesfurt,33757.73,Pediatrics,PT-75784,22
+B852,36,Metformin,East Christine,18917.4,Orthopedics,PT-64670,14
+B111,848,Ibuprofen,Gallowayport,31668.71,Cardiology,PT-43159,13
+B049,414,Lisinopril,Brandonfort,19680.65,Pediatrics,PT-82965,25
+B829,871,Lisinopril,New Shawnhaven,16540.22,Pediatrics,PT-87755,21
+B054,305,Metformin,Port Cody,39804.17,Cardiology,PT-80507,16
+B319,735,Lisinopril,Higginsmouth,11624.39,Cardiology,PT-14989,14
+B830,333,Insulin,Lopeztown,849.37,Cardiology,PT-64039,22
+B010,787,Ibuprofen,West Deanna,21777.64,Pediatrics,PT-31616,15
+B346,54,Ibuprofen,Garciaburgh,24227.14,Pediatrics,PT-15024,18
+B309,637,Ibuprofen,South Gabriel,36536.15,Oncology,PT-75000,13
+B572,546,Metformin,New Chad,17858.81,Pediatrics,PT-48535,18
+B083,341,Insulin,Amberberg,471.26,Pediatrics,PT-93296,18
+B951,478,Atorvastatin,Rossburgh,35020.64,Pediatrics,PT-51561,12
+B712,592,Insulin,Hobbsside,36317.65,Emergency,PT-68619,21
+B503,844,Insulin,South Joel,17336.95,Orthopedics,PT-65982,23
+B491,348,Atorvastatin,Millerland,32750.1,Cardiology,PT-78267,24
+B034,688,Atorvastatin,South Jasonmouth,22245.55,Oncology,PT-95464,22
+B492,894,Metformin,Villarrealfort,211.65,Emergency,PT-91994,19
+B962,131,Metformin,Port Davidfurt,8423.46,Pediatrics,PT-21816,20
+B551,325,Metformin,Andrewfort,30488.68,Pediatrics,PT-47848,15
+B033,161,Atorvastatin,Markfort,38812.16,Emergency,PT-74561,16
+B803,946,Lisinopril,Lake Brendachester,37320.53,Orthopedics,PT-62707,20
+B760,221,Ibuprofen,Sandramouth,33740.09,Orthopedics,PT-13367,20
+B704,117,Lisinopril,Fishershire,1641.22,Oncology,PT-56977,22
+B542,566,Atorvastatin,New Beverly,2352.16,Emergency,PT-31486,18
+B939,807,Atorvastatin,South Lucasville,36701.83,Oncology,PT-23618,19
+B630,189,Ibuprofen,Joshuafort,5780.35,Orthopedics,PT-81341,20
+B750,498,Ibuprofen,Hamiltonbury,7551.08,Cardiology,PT-94380,19
+B609,165,Metformin,North Christina,21186.9,Oncology,PT-67426,23
+B575,580,Ibuprofen,East Bridget,27476.82,Orthopedics,PT-64398,17
+B811,145,Lisinopril,Lake Catherineshire,34519.42,Emergency,PT-89474,12
+B583,900,Metformin,Herrerafort,13145.87,Pediatrics,PT-12674,16
+B544,896,Insulin,New Shelbyberg,21605.47,Orthopedics,PT-56840,16
+B697,459,Ibuprofen,Martinchester,10243.9,Pediatrics,PT-88375,15
+B933,439,Lisinopril,Wolfemouth,9497.57,Emergency,PT-99259,13
+B943,587,Insulin,North Brettside,10272.95,Oncology,PT-77328,12
+B197,308,Ibuprofen,Coxbury,21217.54,Pediatrics,PT-71822,22
+B648,988,Atorvastatin,New Alexahaven,39857.47,Oncology,PT-95632,15
+B993,57,Metformin,Bartlettbury,10780.59,Oncology,PT-15707,13
+B458,7,Insulin,East Melissaburgh,10062.68,Cardiology,PT-76448,16
+B212,900,Atorvastatin,Mcintyreside,17575.55,Emergency,PT-31440,15
+B083,621,Lisinopril,Cantrellberg,20604.04,Orthopedics,PT-58402,15
+B885,179,Ibuprofen,Annaberg,24161.84,Orthopedics,PT-18776,14
+B498,548,Atorvastatin,Lake Justin,12323.74,Emergency,PT-54817,25
+B367,308,Metformin,Christinefort,13231.26,Oncology,PT-60423,14
+B998,338,Metformin,Schwartzborough,32345.9,Oncology,PT-80094,18
+B460,481,Atorvastatin,Castrofort,13101.51,Oncology,PT-76525,13
+B645,358,Atorvastatin,New Loriburgh,11308.09,Cardiology,PT-42607,16
+B302,324,Insulin,New Leslie,21361.41,Emergency,PT-55171,19
+B563,789,Insulin,Lake Alyssaton,30149.84,Orthopedics,PT-71535,23
+B408,636,Insulin,Harrisonberg,29531.06,Oncology,PT-35901,22
+B657,238,Insulin,Lake Richardmouth,3606.95,Cardiology,PT-37911,19
+B452,232,Insulin,Brittanyberg,26176.13,Oncology,PT-32250,17
+B855,972,Metformin,Webbberg,34667.09,Oncology,PT-97981,25
+B679,83,Metformin,Jamesmouth,26388.51,Cardiology,PT-63794,12
+B873,741,Atorvastatin,North Victoria,1826.25,Emergency,PT-25792,23
+B437,536,Metformin,Jimton,3760.6,Cardiology,PT-34090,23
+B498,759,Metformin,Fergusonmouth,3471.28,Oncology,PT-13050,20
+B227,930,Metformin,Allenburgh,18100.77,Oncology,PT-87017,16
+B783,991,Atorvastatin,Amymouth,34062.77,Pediatrics,PT-30183,17
+B904,793,Insulin,Port Ryantown,2490.92,Pediatrics,PT-37724,18
+B849,197,Ibuprofen,Peterston,13090.1,Emergency,PT-99258,21
+B629,526,Lisinopril,Daviesborough,7924.04,Oncology,PT-62474,14
+B155,699,Insulin,Thomasmouth,32451.21,Cardiology,PT-57405,14
+B743,664,Atorvastatin,Harringtonland,20751.26,Emergency,PT-30488,21
+B047,260,Ibuprofen,Lake Pamela,38892.69,Pediatrics,PT-38257,19
+B556,111,Ibuprofen,Jonathanton,23901.95,Orthopedics,PT-77946,20
+B124,48,Metformin,Josephview,36772.37,Oncology,PT-69947,18
+B179,712,Ibuprofen,New Mark,32117.74,Cardiology,PT-38768,17
+B624,230,Metformin,North Ronald,23602.46,Emergency,PT-91831,22
+B757,236,Metformin,Tiffanybury,28367.23,Emergency,PT-85111,15
+B222,25,Metformin,Whitefort,34004.13,Pediatrics,PT-42175,24
+B909,130,Lisinopril,West Robert,1041.83,Pediatrics,PT-42300,15
+B588,779,Insulin,West Amanda,19706.53,Cardiology,PT-97623,13
+B422,153,Atorvastatin,New Denisemouth,3987.33,Oncology,PT-15742,19
+B251,339,Atorvastatin,Kaylahaven,7821.54,Orthopedics,PT-38041,15
+B259,393,Ibuprofen,Michaelland,38974.64,Orthopedics,PT-58118,15
+B224,279,Insulin,Coxburgh,23258.08,Orthopedics,PT-93017,19
+B393,9,Insulin,New Davidland,21893.69,Pediatrics,PT-23321,21
+B601,875,Atorvastatin,Port Hannahport,5220.22,Cardiology,PT-66286,23
+B739,321,Atorvastatin,Turnerchester,13296.24,Cardiology,PT-93066,24
+B278,128,Lisinopril,Lake Tiffanyfurt,38570.26,Cardiology,PT-37023,25
+B158,895,Ibuprofen,Lake Debbie,7832.46,Oncology,PT-63545,15
+B338,293,Insulin,West Josephfort,3314.81,Cardiology,PT-99969,23
+B376,349,Atorvastatin,North Kelly,17661.19,Cardiology,PT-15999,19
+B154,304,Metformin,East Susan,37210.17,Oncology,PT-10396,19
+B676,933,Lisinopril,Evansshire,26375.36,Emergency,PT-78428,16
+B356,794,Ibuprofen,New Wendyport,14266.73,Orthopedics,PT-59316,21
+B131,594,Ibuprofen,Mooreton,21443.61,Oncology,PT-82223,20
+B442,39,Ibuprofen,South Gabriellemouth,2990.54,Orthopedics,PT-90269,13
+B362,23,Insulin,Kristinafurt,27810.03,Orthopedics,PT-79263,24
+B307,306,Metformin,Bowmanville,9240.21,Cardiology,PT-37934,17
+B212,841,Insulin,South Andrea,39415.13,Orthopedics,PT-66887,15
+B263,941,Insulin,South Christopher,3647.29,Oncology,PT-15541,17
+B293,209,Lisinopril,Hubermouth,35712.08,Oncology,PT-96933,22
+B753,922,Lisinopril,Adamton,5632.43,Emergency,PT-64968,13
+B893,594,Insulin,New Grant,22437.79,Oncology,PT-55424,19
+B221,323,Metformin,Henrystad,10602.97,Orthopedics,PT-71677,25
+B915,305,Lisinopril,New Troy,20303.79,Oncology,PT-90394,20
+B882,867,Metformin,Silvaville,19511.99,Oncology,PT-63497,15
+B096,1000,Atorvastatin,New Caitlin,9559.43,Cardiology,PT-32592,22
+B155,372,Lisinopril,Gardnershire,11874.9,Orthopedics,PT-27465,20
+B592,53,Ibuprofen,Josephmouth,36328.6,Cardiology,PT-63698,19
+B297,176,Atorvastatin,West Maria,2225.91,Pediatrics,PT-23755,12
+B404,796,Insulin,Port Kristine,29949.2,Oncology,PT-26117,16
+B089,947,Ibuprofen,West Jeremiahmouth,10636.99,Cardiology,PT-33007,14
+B457,660,Ibuprofen,Julianport,34081.09,Cardiology,PT-54725,13
+B734,67,Insulin,East Madison,31808.27,Emergency,PT-37170,16
+B660,250,Insulin,Villegaston,8113.76,Orthopedics,PT-57770,15
+B236,40,Lisinopril,Harryburgh,16877.62,Emergency,PT-69253,18
+B306,961,Insulin,Lake Angelicafurt,15553.54,Orthopedics,PT-34612,18
+B100,116,Lisinopril,South Shawnchester,23597.48,Emergency,PT-64138,13
+B466,862,Atorvastatin,Deborahton,34519.16,Cardiology,PT-80895,13
+B657,159,Insulin,Port Elizabeth,18833.18,Orthopedics,PT-67092,17
+B459,348,Lisinopril,Johnsonview,860.97,Oncology,PT-54345,20
+B265,617,Ibuprofen,Port Heatherland,14642.17,Pediatrics,PT-59603,12
+B396,637,Insulin,South Jessicahaven,29501.14,Oncology,PT-51410,18
+B593,701,Lisinopril,West Briannamouth,16367.89,Orthopedics,PT-14786,19
+B138,205,Insulin,Lauraview,27210.3,Orthopedics,PT-52623,23
+B580,842,Metformin,Ronaldport,35316.21,Orthopedics,PT-30057,20
+B836,829,Insulin,Brendafort,34173.73,Cardiology,PT-77352,24
+B913,759,Atorvastatin,North Jerryland,27390.16,Orthopedics,PT-21725,12
+B933,337,Insulin,North Christineville,28045.21,Emergency,PT-91590,23
+B873,521,Ibuprofen,Kennethstad,35970.47,Pediatrics,PT-58551,24
+B347,321,Metformin,West Calvinchester,19409.33,Orthopedics,PT-32151,20
+B403,717,Metformin,Matthewtown,6216.39,Oncology,PT-29936,16
+B244,569,Lisinopril,South Richardfort,33103.52,Oncology,PT-82567,13
+B389,623,Atorvastatin,North Donna,29770.11,Orthopedics,PT-18403,13
+B357,767,Atorvastatin,New Dylan,20255.69,Orthopedics,PT-90373,14
+B450,307,Ibuprofen,Timothychester,33252.57,Pediatrics,PT-81717,22
+B951,384,Metformin,Port Alexander,9095.15,Emergency,PT-65315,15
+B869,19,Insulin,Greenhaven,9476.38,Cardiology,PT-15725,20
+B167,243,Atorvastatin,New Garyview,38042.7,Cardiology,PT-33376,23
+B996,934,Metformin,East Amy,11514.79,Pediatrics,PT-21399,14
+B785,622,Lisinopril,Smithton,37833.78,Pediatrics,PT-75824,14
+B247,314,Insulin,Juliabury,17033.48,Orthopedics,PT-19725,14
+B735,689,Ibuprofen,Kramerchester,13559.08,Emergency,PT-46635,12
+B750,624,Ibuprofen,Lake Michaelchester,34276.68,Orthopedics,PT-27089,15
+B464,260,Lisinopril,Davidmouth,18344.55,Orthopedics,PT-11688,23
+B054,776,Insulin,Andrewstad,3367.03,Oncology,PT-54820,19
+B474,764,Atorvastatin,Lake Russellhaven,28388.99,Orthopedics,PT-44997,19
+B229,439,Atorvastatin,New Matthewmouth,4518.49,Emergency,PT-53215,25
+B133,111,Atorvastatin,Angelchester,8059.81,Oncology,PT-33217,20
+B491,330,Insulin,Amymouth,14863.87,Emergency,PT-63411,13
+B313,522,Atorvastatin,South Douglasville,8401.63,Emergency,PT-50855,17
+B025,726,Atorvastatin,East Lindsey,30232.77,Emergency,PT-63393,15
+B088,666,Atorvastatin,Elizabethfort,33895.15,Orthopedics,PT-55429,16
+B447,753,Metformin,New Chasechester,20649.69,Oncology,PT-39052,25
+B638,618,Metformin,East Eric,27991.27,Oncology,PT-81723,22
+B550,919,Insulin,Williamschester,12992.13,Orthopedics,PT-88314,21
+B520,275,Insulin,Markton,323.98,Emergency,PT-75948,21
+B097,743,Ibuprofen,Lindsayland,26650.44,Emergency,PT-16032,17
+B968,243,Lisinopril,New Triciaview,3608.1,Orthopedics,PT-90258,22
+B330,312,Lisinopril,Harrisside,20284.43,Cardiology,PT-16349,24
+B368,144,Insulin,Wendyshire,33007.34,Oncology,PT-37182,22
+B009,880,Insulin,Santosmouth,2322.85,Oncology,PT-77500,16
+B656,179,Lisinopril,North Cathy,10639.91,Emergency,PT-95772,17
+B005,783,Metformin,Kingbury,25188.98,Emergency,PT-69744,25
+B106,613,Atorvastatin,North Jesse,24900.2,Emergency,PT-88781,14
+B995,492,Insulin,Andreahaven,25512.12,Orthopedics,PT-58694,19
+B706,526,Lisinopril,Cassiefort,38583.88,Oncology,PT-86017,16
+B383,223,Atorvastatin,West Donna,13133.3,Cardiology,PT-19045,18
+B903,281,Lisinopril,Mooreview,20232.72,Emergency,PT-72576,21
+B498,952,Lisinopril,Lake Brad,1443.49,Emergency,PT-72760,18
+B875,769,Atorvastatin,Fosterburgh,39175.93,Oncology,PT-71715,17
+B276,91,Atorvastatin,Hobbsfort,14622.24,Pediatrics,PT-97055,20
+B217,587,Lisinopril,Port Justinshire,11991.24,Oncology,PT-67398,16
+B019,949,Atorvastatin,Richardtown,641.99,Oncology,PT-95316,24
+B509,686,Insulin,New Andrewland,37639.86,Pediatrics,PT-83512,15
+B515,704,Insulin,West Lisaberg,25349.72,Pediatrics,PT-29296,22
+B183,109,Insulin,Port Thomas,38729.2,Oncology,PT-39882,19
+B907,237,Lisinopril,Port Rebecca,34271.93,Pediatrics,PT-18135,20
+B711,557,Insulin,West Janetborough,16894.87,Orthopedics,PT-49259,25
+B454,686,Lisinopril,Port Ericmouth,39108.44,Cardiology,PT-35656,16
+B135,704,Lisinopril,Amystad,30732.01,Pediatrics,PT-52497,23
+B511,392,Metformin,Ronaldfurt,33469.06,Orthopedics,PT-80372,17
+B572,26,Insulin,Higginshaven,1151.03,Pediatrics,PT-25227,17
+B143,10,Atorvastatin,Kimberlyberg,19438.56,Cardiology,PT-32792,20
+B937,705,Atorvastatin,Lake Melissaburgh,2542.82,Pediatrics,PT-22084,13
+B625,757,Insulin,Michellemouth,33924.11,Pediatrics,PT-28785,25
+B056,335,Ibuprofen,North Ricardo,4760.1,Emergency,PT-96455,13
+B771,646,Ibuprofen,Lake Jamesmouth,14926.74,Emergency,PT-75253,24
+B659,10,Insulin,Jessestad,4933.55,Cardiology,PT-73856,19
+B883,919,Lisinopril,Williamport,17440.6,Pediatrics,PT-74628,18
+B015,944,Metformin,Matthewburgh,34766.23,Orthopedics,PT-41054,23
+B771,475,Insulin,South Timothy,17955.51,Orthopedics,PT-79197,25
+B381,528,Insulin,Lake Amberberg,27741.72,Orthopedics,PT-22246,20
+B433,648,Metformin,Johnsonfort,22861.54,Orthopedics,PT-51292,12
+B334,350,Atorvastatin,Boothhaven,8050.12,Orthopedics,PT-69285,12
+B801,232,Ibuprofen,Port Alicia,2173.93,Orthopedics,PT-34478,13
+B260,662,Atorvastatin,Port Kennethburgh,5866.36,Orthopedics,PT-43317,21
+B130,610,Metformin,South Leslie,8394.53,Emergency,PT-97914,23
+B886,976,Lisinopril,Ramirezbury,14559.43,Pediatrics,PT-47951,20
+B144,350,Ibuprofen,Lake Lisa,17248.02,Cardiology,PT-42520,14
+B053,685,Ibuprofen,Norrismouth,26464.8,Cardiology,PT-91800,12
+B595,621,Atorvastatin,New Theresa,34728.65,Orthopedics,PT-16402,13
+B706,74,Metformin,North Maria,24618.28,Pediatrics,PT-19942,20
+B739,405,Lisinopril,Ashleyview,10427.87,Pediatrics,PT-36908,20
+B251,242,Lisinopril,North Kristyhaven,31993.59,Oncology,PT-73214,25
+B765,796,Lisinopril,New Kenneth,25028.42,Orthopedics,PT-68288,14
+B947,713,Atorvastatin,Sergioland,19676.99,Emergency,PT-63449,23
+B362,527,Lisinopril,Washingtonshire,39432.0,Oncology,PT-35047,22
+B908,765,Ibuprofen,South Yolandaland,38252.68,Pediatrics,PT-47949,16
+B259,804,Atorvastatin,Hillview,15277.95,Pediatrics,PT-66067,21
+B689,396,Metformin,South Robin,18622.11,Cardiology,PT-25217,12
+B261,699,Ibuprofen,Tinaside,18638.98,Cardiology,PT-47367,13
+B561,494,Insulin,Bonillamouth,7726.24,Orthopedics,PT-25737,13
+B284,480,Ibuprofen,Lake Timothymouth,34071.67,Emergency,PT-69496,22
+B463,542,Atorvastatin,Ritahaven,9187.31,Pediatrics,PT-86750,13
+B573,58,Lisinopril,Port Jeffery,24329.02,Cardiology,PT-15449,17
+B982,349,Metformin,East Joshua,4331.57,Cardiology,PT-72827,13
+B017,24,Ibuprofen,Priceborough,15749.05,Cardiology,PT-63057,14
+B294,931,Lisinopril,Santiagotown,33198.61,Oncology,PT-57488,13
+B783,268,Lisinopril,Lake Jennifer,32576.9,Emergency,PT-21819,17
+B208,670,Ibuprofen,West Robert,38873.82,Oncology,PT-53887,25
+B470,598,Metformin,Johnsonshire,1727.24,Cardiology,PT-63998,20
+B929,926,Atorvastatin,New Barbara,27101.39,Pediatrics,PT-82445,19
+B167,734,Ibuprofen,Rebeccaborough,7193.44,Oncology,PT-39000,24
+B730,633,Ibuprofen,Kristaside,5287.53,Oncology,PT-50990,15
+B300,978,Lisinopril,Matthewport,23310.35,Orthopedics,PT-35311,23
+B645,781,Metformin,Collinsbury,38179.29,Cardiology,PT-29292,17
+B364,48,Atorvastatin,Christopherborough,9995.69,Pediatrics,PT-80066,18
+B257,179,Ibuprofen,New Zachary,31774.06,Oncology,PT-96209,21
+B050,123,Lisinopril,Jacobshire,19312.77,Orthopedics,PT-33938,23
+B125,989,Ibuprofen,North Colleen,3203.91,Oncology,PT-65477,24
+B820,570,Insulin,Wademouth,14022.05,Pediatrics,PT-87643,21
+B511,802,Insulin,Angelastad,1369.05,Emergency,PT-42452,16
+B948,567,Atorvastatin,Mollyberg,20797.31,Orthopedics,PT-56050,16
+B865,897,Lisinopril,West Paige,37080.99,Oncology,PT-91778,22
+B824,469,Lisinopril,West Michael,10138.24,Oncology,PT-35483,18
+B478,512,Insulin,East Sophia,5313.98,Orthopedics,PT-20226,16
+B312,388,Insulin,Amandaville,22208.81,Oncology,PT-27396,18
+B192,207,Metformin,Williston,7995.42,Oncology,PT-20813,15
+B157,810,Metformin,Cassandrabury,562.91,Orthopedics,PT-53975,18
+B015,363,Metformin,East Marissa,33118.11,Oncology,PT-95855,19
+B918,492,Ibuprofen,East Katiechester,4751.77,Orthopedics,PT-42160,25
+B714,972,Lisinopril,Lake Michelle,6490.5,Emergency,PT-29033,18
+B971,856,Ibuprofen,Carpenterborough,33688.05,Cardiology,PT-94451,24
+B105,755,Ibuprofen,South Brianaview,15802.59,Cardiology,PT-34876,19
+B078,68,Ibuprofen,East Angela,7948.32,Orthopedics,PT-52970,21
+B303,566,Metformin,North Brandonport,38086.59,Oncology,PT-85411,17
+B840,141,Ibuprofen,Oliviachester,37543.28,Cardiology,PT-18678,19
+B177,731,Insulin,Kimberlyfurt,27931.4,Orthopedics,PT-94872,18
+B281,537,Insulin,Erinview,19546.54,Oncology,PT-30051,13
+B543,966,Ibuprofen,Port Matthew,35639.49,Orthopedics,PT-64901,14
+B698,91,Ibuprofen,South Marieview,12546.59,Emergency,PT-46424,19
+B778,592,Lisinopril,Lake Samuelfurt,4625.26,Pediatrics,PT-73504,14
+B348,424,Insulin,Karaport,18269.87,Emergency,PT-49747,16
+B463,485,Ibuprofen,Harperfort,6311.35,Pediatrics,PT-45253,18
+B192,143,Ibuprofen,Smithshire,2827.84,Pediatrics,PT-19858,20
+B647,139,Lisinopril,Angelaton,33272.2,Cardiology,PT-75993,13
+B712,593,Atorvastatin,Port Adrianside,10378.19,Pediatrics,PT-71090,13
+B440,578,Lisinopril,Port Rebeccahaven,35441.91,Oncology,PT-68489,22
+B758,526,Atorvastatin,East Annaland,36627.96,Emergency,PT-26772,15
+B304,198,Atorvastatin,South Danielle,32423.46,Emergency,PT-43288,21
+B710,905,Insulin,West Jonathan,16672.59,Emergency,PT-37474,20
+B862,929,Lisinopril,Phillipsberg,9943.77,Pediatrics,PT-83093,13
+B551,11,Ibuprofen,Larryview,36249.82,Orthopedics,PT-70715,19
+B183,694,Insulin,North Colleen,39304.52,Orthopedics,PT-28205,14
+B776,115,Atorvastatin,South Kyle,17350.75,Orthopedics,PT-33272,21
+B845,302,Ibuprofen,North Diana,34148.15,Pediatrics,PT-63734,16
+B990,28,Ibuprofen,Williamhaven,19450.6,Pediatrics,PT-69818,15
+B310,577,Insulin,New Matthewberg,37884.32,Pediatrics,PT-77696,14
+B743,719,Lisinopril,Breannaland,25675.08,Pediatrics,PT-62731,16
+B565,46,Ibuprofen,West Heidiside,6563.7,Cardiology,PT-71291,15
+B840,725,Atorvastatin,South Mackenzie,28253.99,Oncology,PT-96953,22
+B682,723,Ibuprofen,North Brianmouth,353.44,Pediatrics,PT-33139,19
+B758,771,Insulin,South Hannahview,8304.36,Pediatrics,PT-27536,13
+B892,222,Insulin,Nelsonview,13803.05,Cardiology,PT-81769,16
+B418,790,Metformin,Elizabethhaven,37657.95,Cardiology,PT-78208,17
+B136,321,Metformin,Nicholasland,20752.11,Orthopedics,PT-33053,15
+B251,922,Atorvastatin,Sandovalfurt,1885.09,Orthopedics,PT-46868,13
+B094,548,Metformin,New Heatherchester,8281.91,Cardiology,PT-87857,21
+B690,315,Metformin,Vanessaborough,7611.01,Pediatrics,PT-71387,23
+B302,321,Atorvastatin,Larryberg,39160.94,Orthopedics,PT-72260,12
+B058,728,Atorvastatin,Jimenezborough,19946.18,Orthopedics,PT-48997,13
+B057,154,Ibuprofen,Westland,36168.71,Emergency,PT-28125,15
+B950,457,Metformin,North Shawn,32135.32,Emergency,PT-85010,14
+B565,976,Lisinopril,New Priscillamouth,32660.45,Oncology,PT-19283,12
+B775,597,Insulin,Davidfort,4838.55,Emergency,PT-39782,24
+B904,264,Metformin,Lake Mary,20007.3,Oncology,PT-92676,20
+B626,200,Atorvastatin,South Kimberly,29560.15,Pediatrics,PT-18827,21
+B184,61,Atorvastatin,Michaelstad,25852.4,Cardiology,PT-80559,21
+B834,612,Lisinopril,West Pamelaborough,1593.88,Emergency,PT-72889,25
+B167,212,Lisinopril,Meadowsmouth,12553.87,Pediatrics,PT-70689,16
+B130,305,Ibuprofen,Port Patricia,19403.07,Pediatrics,PT-27473,13
+B233,174,Lisinopril,Aaronmouth,37799.78,Cardiology,PT-34040,20
+B761,349,Insulin,South David,31924.57,Orthopedics,PT-14528,15
+B970,604,Metformin,Rodriguezburgh,34550.5,Orthopedics,PT-91064,16
+B835,514,Lisinopril,South Carrie,7505.13,Oncology,PT-49535,18
+B609,868,Atorvastatin,South Michellefurt,36322.12,Orthopedics,PT-65272,13
+B543,643,Lisinopril,Ibarramouth,4348.54,Pediatrics,PT-25456,23
+B429,25,Atorvastatin,Friedmanhaven,13228.67,Pediatrics,PT-69045,21
+B072,575,Atorvastatin,Port Danielmouth,22591.94,Pediatrics,PT-54692,22
+B235,772,Ibuprofen,New Tina,16225.18,Orthopedics,PT-49663,23
+B051,333,Atorvastatin,Burgessside,14215.44,Emergency,PT-41648,13
+B682,758,Ibuprofen,Randyton,30950.93,Emergency,PT-64815,17
+B714,183,Lisinopril,Edwinland,21651.97,Orthopedics,PT-86946,21
+B217,196,Lisinopril,Port Shannon,32023.79,Cardiology,PT-79518,20
+B697,21,Insulin,Colonview,5214.84,Cardiology,PT-80627,20
+B550,890,Ibuprofen,East Stephenport,3194.38,Emergency,PT-46252,15
+B890,538,Insulin,Bauerville,23638.39,Emergency,PT-46674,21
+B565,83,Ibuprofen,New Marcustown,24785.23,Cardiology,PT-62644,15
+B412,141,Atorvastatin,West Sandrachester,5085.76,Cardiology,PT-79128,15
+B808,394,Ibuprofen,New Devin,22070.22,Pediatrics,PT-29370,14
+B707,300,Lisinopril,Eugenetown,2061.92,Pediatrics,PT-92946,24
+B938,738,Metformin,Lake Joshuaberg,14091.1,Oncology,PT-42302,21
+B183,991,Insulin,Hutchinsonview,2180.34,Pediatrics,PT-26651,17
+B637,368,Metformin,Murrayton,8402.02,Orthopedics,PT-39000,20
+B918,411,Lisinopril,Christinaview,32657.97,Emergency,PT-74745,12
+B338,640,Ibuprofen,West Johnport,17301.72,Cardiology,PT-66020,16
+B869,752,Atorvastatin,Lake Brandonview,19364.26,Pediatrics,PT-23036,13
+B932,231,Insulin,Carolynland,27216.25,Emergency,PT-57090,25
+B981,746,Ibuprofen,North Samuel,29772.03,Emergency,PT-47908,25
+B570,569,Metformin,Keithport,27650.44,Orthopedics,PT-17501,12
+B566,923,Metformin,Wrightbury,38517.75,Cardiology,PT-26304,16
+B436,172,Ibuprofen,Acostashire,38712.19,Oncology,PT-23169,24
+B819,183,Insulin,North Brianmouth,9338.46,Pediatrics,PT-30576,18
+B729,806,Lisinopril,North Rebeccamouth,33657.05,Emergency,PT-34895,25
+B747,329,Metformin,Mollyport,36925.42,Pediatrics,PT-42605,19
+B492,130,Lisinopril,Randyberg,14510.59,Orthopedics,PT-67148,21
+B156,412,Ibuprofen,Jessicastad,6910.63,Oncology,PT-52787,22
+B439,353,Metformin,Juanhaven,17448.04,Pediatrics,PT-10809,18
+B291,396,Lisinopril,West Richard,8835.08,Oncology,PT-39089,19
+B681,844,Metformin,East Lindafort,35591.49,Emergency,PT-55225,18
+B979,587,Atorvastatin,North Sean,19536.33,Emergency,PT-57930,12
+B132,516,Atorvastatin,East Tylerside,9747.86,Pediatrics,PT-94549,25
+B452,49,Insulin,Christopherstad,15068.19,Oncology,PT-47724,13
+B486,518,Lisinopril,Knoxstad,35198.41,Pediatrics,PT-44813,18
+B459,176,Insulin,Lake Christianburgh,13096.32,Emergency,PT-50223,18
+B626,750,Atorvastatin,Wongville,8890.81,Emergency,PT-46260,21
+B667,645,Ibuprofen,Christopherchester,732.61,Orthopedics,PT-41353,19
+B738,154,Lisinopril,Michaelland,17461.61,Pediatrics,PT-55493,21
+B710,271,Metformin,South Joshua,32657.96,Oncology,PT-27273,25
+B905,400,Metformin,West Christina,33972.24,Pediatrics,PT-25951,15
+B301,934,Insulin,Port Brian,13245.16,Orthopedics,PT-99916,15
+B807,919,Atorvastatin,Crystalburgh,23572.44,Orthopedics,PT-97483,20
+B664,833,Lisinopril,Harrisbury,15982.46,Emergency,PT-93957,17
+B533,103,Insulin,Port Stevenshire,38630.67,Emergency,PT-65926,12
+B879,933,Insulin,New Melissastad,36611.13,Cardiology,PT-22514,15
+B181,738,Atorvastatin,Daniellemouth,20277.94,Pediatrics,PT-55636,12
+B236,86,Metformin,North Pamelaton,7479.11,Orthopedics,PT-90268,18
+B756,118,Atorvastatin,South Richardtown,22270.81,Orthopedics,PT-46224,21
+B340,315,Lisinopril,Port Andrewton,1204.72,Cardiology,PT-22376,15
+B891,724,Insulin,Turnerstad,25586.08,Oncology,PT-87345,17
+B862,185,Metformin,South Williamchester,7187.43,Oncology,PT-79881,19
+B934,856,Insulin,Danamouth,7937.28,Emergency,PT-94217,25
+B408,288,Ibuprofen,New Daniel,25163.16,Orthopedics,PT-94685,21
+B326,731,Insulin,Marcoshire,31871.39,Orthopedics,PT-92198,25
+B559,722,Atorvastatin,South Audrey,29541.09,Cardiology,PT-17944,21
+B445,844,Insulin,Port Jacobport,11016.57,Orthopedics,PT-52005,16
+B978,935,Metformin,Lauraside,753.01,Pediatrics,PT-43970,17
+B901,164,Lisinopril,Dustinfort,31267.32,Cardiology,PT-35202,19
+B161,795,Insulin,Lindabury,23011.5,Cardiology,PT-98169,17
+B218,553,Insulin,Dominiqueborough,16119.67,Pediatrics,PT-87798,19
+B911,223,Insulin,Brendamouth,26166.88,Oncology,PT-18855,21
+B894,598,Lisinopril,Justinchester,21575.65,Oncology,PT-64716,19
+B492,863,Ibuprofen,Banksburgh,19672.3,Pediatrics,PT-15250,22
+B773,611,Lisinopril,Katelynmouth,14560.37,Oncology,PT-26998,20
+B426,792,Ibuprofen,Haroldhaven,4523.84,Oncology,PT-88894,23
+B531,152,Ibuprofen,North Craig,28193.57,Orthopedics,PT-25463,13
+B006,784,Insulin,Greenview,486.81,Oncology,PT-36567,13
+B080,814,Metformin,Rachelhaven,3430.87,Pediatrics,PT-40231,16
+B754,46,Metformin,Patriciahaven,13135.84,Emergency,PT-21264,12
+B162,414,Lisinopril,Brianborough,4584.96,Cardiology,PT-45030,17
+B354,12,Atorvastatin,West Monica,991.29,Cardiology,PT-73725,25
+B611,655,Atorvastatin,Fordstad,20565.89,Orthopedics,PT-97868,14
+B372,873,Lisinopril,West Alicia,20194.65,Oncology,PT-76153,20
+B838,453,Lisinopril,Nicholashaven,19643.25,Orthopedics,PT-81553,15
+B530,146,Metformin,New Ryanside,29108.51,Emergency,PT-70906,12
+B496,944,Lisinopril,Garciaville,26271.87,Emergency,PT-74528,16
+B123,147,Lisinopril,West Lisashire,17014.47,Pediatrics,PT-29428,15
+B788,771,Metformin,North Heathertown,19137.52,Pediatrics,PT-92405,19
+B285,678,Atorvastatin,Williamsontown,22112.75,Cardiology,PT-23711,24
+B844,60,Atorvastatin,Snowhaven,25614.02,Oncology,PT-16402,17
+B114,120,Ibuprofen,Lake Mariafurt,26295.07,Pediatrics,PT-47333,21
+B642,457,Lisinopril,West Roberttown,26512.43,Cardiology,PT-19737,25
+B284,312,Atorvastatin,East Kelly,8800.99,Orthopedics,PT-87671,21
+B877,743,Insulin,Lake Claytonberg,17686.22,Orthopedics,PT-71345,16
+B812,994,Lisinopril,West Veronica,12266.78,Cardiology,PT-56975,19
+B172,449,Ibuprofen,South Theresaview,7295.71,Orthopedics,PT-55080,17
+B830,512,Lisinopril,Hernandezfurt,14856.56,Cardiology,PT-45139,19
+B762,447,Insulin,New Markville,22808.8,Emergency,PT-18863,16
+B975,57,Metformin,Isabelview,33437.26,Emergency,PT-76435,21
+B479,217,Insulin,New Marissa,37312.21,Orthopedics,PT-60361,19
+B955,606,Insulin,Howeport,10830.51,Cardiology,PT-10278,16
+B573,62,Insulin,Lake Jonathan,25287.17,Oncology,PT-26255,19
+B703,341,Insulin,West Mistyview,34293.26,Cardiology,PT-43942,16
+B304,781,Lisinopril,New Tammy,15023.01,Emergency,PT-68613,22
+B868,235,Atorvastatin,New Brian,31615.57,Cardiology,PT-98999,22
+B902,188,Metformin,North David,8272.85,Emergency,PT-61556,18
+B030,511,Lisinopril,Yvetteburgh,16439.39,Orthopedics,PT-46491,16
+B132,779,Metformin,New Stevenfurt,27990.4,Pediatrics,PT-12328,15
+B136,313,Metformin,North Rachaelton,24632.22,Orthopedics,PT-79726,18
+B176,183,Metformin,Port Laurenland,11406.45,Pediatrics,PT-30890,15
+B593,667,Ibuprofen,South Travis,33251.38,Orthopedics,PT-28906,14
+B995,261,Ibuprofen,Port Felicia,27772.35,Oncology,PT-43047,17
+B685,588,Insulin,New Heather,28982.5,Cardiology,PT-13576,19
+B974,914,Ibuprofen,Jamesbury,32288.67,Cardiology,PT-61041,15
+B615,139,Ibuprofen,Port Kenneth,25328.81,Orthopedics,PT-15923,16
+B249,573,Metformin,Sloanburgh,39130.69,Cardiology,PT-51066,13
+B201,708,Metformin,East Josephmouth,35183.91,Orthopedics,PT-13985,12
+B942,802,Ibuprofen,Port Samuelstad,34119.81,Orthopedics,PT-89832,21
+B672,25,Metformin,West Jennifer,6509.3,Oncology,PT-52351,16
+B029,317,Ibuprofen,South Natalie,29553.35,Orthopedics,PT-96558,24
+B334,457,Atorvastatin,Lake Joseport,36404.7,Oncology,PT-84305,17
+B774,266,Metformin,Kennethland,39167.41,Emergency,PT-86182,22
+B208,247,Lisinopril,Joshuabury,26514.0,Cardiology,PT-37045,21
+B199,459,Insulin,Port Brittany,5828.35,Emergency,PT-39659,24
+B188,21,Ibuprofen,Hermanborough,13209.3,Orthopedics,PT-97706,24
+B846,916,Metformin,North Bryan,31813.2,Pediatrics,PT-32850,18
+B782,743,Insulin,Sweeneyborough,6703.7,Emergency,PT-21903,23
+B544,752,Metformin,Stephanieberg,24573.79,Oncology,PT-73977,17
+B947,821,Lisinopril,Port Heather,9940.14,Emergency,PT-22443,21
+B501,257,Atorvastatin,Dicksonborough,32748.72,Emergency,PT-41633,19
+B171,443,Lisinopril,Millerhaven,21785.58,Pediatrics,PT-43487,13
+B345,780,Metformin,East Aprilside,19508.64,Orthopedics,PT-43335,20
+B470,616,Atorvastatin,South Samanthaport,31117.04,Oncology,PT-51419,24
+B335,1000,Metformin,Miketon,8606.04,Cardiology,PT-65697,17
+B362,85,Insulin,New Anthony,10210.34,Emergency,PT-48387,12
+B410,859,Atorvastatin,Patrickville,20048.12,Oncology,PT-76569,21
+B469,522,Ibuprofen,North Jacksonborough,2213.77,Pediatrics,PT-70121,13
+B065,505,Metformin,Shannonborough,34471.68,Emergency,PT-28288,21
+B968,949,Atorvastatin,South Matthewside,22527.64,Oncology,PT-48186,22
+B899,182,Atorvastatin,Jesusberg,6077.89,Oncology,PT-15679,20
+B896,639,Insulin,Kington,8971.22,Pediatrics,PT-63745,25
+B502,310,Ibuprofen,Thomasburgh,32862.23,Orthopedics,PT-27843,22
+B899,82,Atorvastatin,Nicoleberg,17304.39,Cardiology,PT-99175,20
+B671,639,Ibuprofen,Meredithchester,36527.9,Oncology,PT-68317,20
+B049,972,Lisinopril,Katherinehaven,21804.07,Cardiology,PT-50434,22
+B650,200,Atorvastatin,Lake Gabrielleview,38291.72,Emergency,PT-50442,12
+B999,999,Ibuprofen,Randallton,3028.79,Oncology,PT-80527,16
+B229,254,Lisinopril,Kellyton,18162.39,Oncology,PT-13366,24
+B710,791,Metformin,Port Jamesberg,35245.96,Pediatrics,PT-74002,22
+B040,875,Lisinopril,Lake Ethantown,36638.0,Pediatrics,PT-59040,14
+B033,748,Insulin,East Jennifer,14690.82,Pediatrics,PT-28389,23
+B014,573,Atorvastatin,East Kellyborough,31323.85,Oncology,PT-50812,17
+B204,791,Ibuprofen,Ericport,34922.35,Pediatrics,PT-76298,14
+B387,941,Ibuprofen,Davidfort,2013.51,Emergency,PT-50550,24
+B162,886,Insulin,Davidchester,11369.16,Orthopedics,PT-20065,20
+B715,624,Metformin,Kimberlyville,38283.47,Pediatrics,PT-89346,15
+B125,518,Ibuprofen,Danieltown,34945.38,Cardiology,PT-14183,17
+B009,202,Metformin,Archerview,13178.47,Pediatrics,PT-75766,12
+B978,774,Ibuprofen,North Jermaine,25557.26,Oncology,PT-71950,22
+B836,525,Atorvastatin,Victoriafort,27834.48,Cardiology,PT-40259,24
+B639,289,Metformin,North Alison,25833.64,Pediatrics,PT-26615,21
+B596,505,Ibuprofen,New Ricky,31593.87,Orthopedics,PT-98435,16
+B867,22,Lisinopril,West Benjaminhaven,16638.94,Orthopedics,PT-99186,22
+B245,483,Lisinopril,Lake Douglasside,16234.44,Cardiology,PT-86649,18
+B231,610,Insulin,West Andrea,30275.02,Cardiology,PT-69779,17
+B809,232,Ibuprofen,Holmesmouth,1623.06,Pediatrics,PT-15236,13
+B615,746,Insulin,East Christopher,31917.22,Oncology,PT-75395,24
+B170,399,Atorvastatin,Mcdanielton,22522.87,Cardiology,PT-60704,22
+B840,1000,Atorvastatin,East Brianbury,24898.65,Emergency,PT-36826,22
+B463,674,Insulin,Aaronshire,24363.5,Pediatrics,PT-72601,13
+B742,433,Atorvastatin,West Lisa,22180.64,Orthopedics,PT-45013,23
+B505,300,Atorvastatin,Sweeneyview,31071.11,Orthopedics,PT-12345,20
+B818,60,Metformin,North Lindsey,19273.19,Emergency,PT-74893,20
+B413,984,Ibuprofen,Browningborough,8987.39,Pediatrics,PT-92018,21
+B284,231,Atorvastatin,South Loriland,36181.41,Emergency,PT-24631,18
+B578,345,Lisinopril,Johnsonchester,26016.85,Cardiology,PT-35719,22
+B904,400,Atorvastatin,Bryantbury,37285.08,Oncology,PT-59205,17
+B469,581,Ibuprofen,Garciahaven,22389.24,Pediatrics,PT-19326,25
+B004,9,Atorvastatin,West Perry,12660.08,Oncology,PT-19267,20
+B346,833,Metformin,West Raymond,19992.5,Orthopedics,PT-60311,17
+B295,915,Insulin,Montoyaland,10144.59,Pediatrics,PT-71264,19
+B816,530,Atorvastatin,New Andrewland,26545.72,Orthopedics,PT-93493,17
+B660,156,Insulin,Elainechester,31331.21,Oncology,PT-85537,22
+B889,150,Insulin,North Terri,33676.16,Emergency,PT-20376,24
+B511,641,Lisinopril,Edwinland,13704.79,Orthopedics,PT-85327,19
+B765,85,Insulin,Olsonport,26305.31,Oncology,PT-17555,25
+B313,557,Lisinopril,North Jenniferburgh,36772.73,Orthopedics,PT-29230,16
+B545,768,Insulin,Robertmouth,3893.61,Oncology,PT-58574,18
+B666,100,Metformin,West Samanthaton,4108.7,Emergency,PT-32190,24
+B071,200,Metformin,Riosmouth,16909.25,Pediatrics,PT-59862,13
+B643,16,Atorvastatin,Port Bobby,7700.42,Emergency,PT-19657,12
+B589,529,Atorvastatin,South Angelaton,10633.7,Cardiology,PT-69447,23
+B470,640,Lisinopril,South Waltertown,7372.31,Emergency,PT-29125,18
+B887,31,Insulin,South Yvonnetown,25420.62,Cardiology,PT-69717,14
+B006,688,Ibuprofen,Lisaburgh,24994.96,Pediatrics,PT-32659,17
+B614,435,Metformin,Aaronfurt,9628.46,Pediatrics,PT-31591,24
+B357,523,Lisinopril,Mataside,4867.14,Emergency,PT-22660,17
+B270,823,Lisinopril,South Denise,18080.06,Oncology,PT-77615,16
+B056,609,Metformin,New Cherylbury,3050.71,Orthopedics,PT-79196,13
+B084,522,Lisinopril,Lake Nathanport,2089.83,Oncology,PT-38733,15
+B379,353,Lisinopril,New Samantha,26106.47,Pediatrics,PT-80912,20
+B496,119,Lisinopril,Sarahport,33148.78,Pediatrics,PT-75757,13
+B192,43,Lisinopril,Sarahbury,5686.61,Emergency,PT-43407,21
+B787,261,Insulin,Kellyhaven,3306.76,Emergency,PT-34551,21
+B384,107,Ibuprofen,North Thomasville,11865.59,Oncology,PT-64801,12
+B252,836,Atorvastatin,Veronicafort,32884.39,Cardiology,PT-95841,19
+B404,606,Ibuprofen,Port Troystad,27492.11,Cardiology,PT-43397,22
+B514,295,Atorvastatin,Amberville,35144.31,Orthopedics,PT-13686,17
+B661,538,Insulin,New Jeanette,18461.71,Pediatrics,PT-70669,21
+B583,432,Metformin,Huberbury,13851.5,Cardiology,PT-62843,12
+B301,219,Lisinopril,Michellechester,34676.67,Cardiology,PT-42778,24
+B040,543,Metformin,West Joshua,35877.26,Pediatrics,PT-61797,21
+B925,526,Ibuprofen,New Kevin,7292.48,Cardiology,PT-23398,15
+B330,114,Insulin,Port Tina,23799.82,Orthopedics,PT-51481,15
+B144,515,Metformin,Ingramport,16779.57,Emergency,PT-63673,18
+B055,666,Atorvastatin,Christopherberg,4062.99,Cardiology,PT-38160,23
+B486,314,Metformin,Mooreville,8693.67,Pediatrics,PT-70184,20
+B251,950,Insulin,Brandyville,33082.25,Emergency,PT-47671,22
+B083,753,Lisinopril,Marvinview,25983.07,Emergency,PT-19156,25
+B448,971,Lisinopril,Port Erinshire,20629.33,Cardiology,PT-74102,17
+B282,241,Metformin,Taylorside,33817.87,Emergency,PT-99621,13
+B687,405,Ibuprofen,Flynnburgh,23497.14,Oncology,PT-87576,22
+B288,744,Lisinopril,Susanhaven,37398.44,Orthopedics,PT-83162,14
+B684,786,Atorvastatin,South Andreaview,33177.34,Cardiology,PT-32376,23
+B552,861,Atorvastatin,Jacobstown,19521.16,Orthopedics,PT-63665,17
+B484,172,Atorvastatin,Robintown,27743.71,Pediatrics,PT-33488,21
+B862,260,Insulin,Johnsonfort,8032.62,Pediatrics,PT-30722,20
+B619,586,Ibuprofen,Melissahaven,38345.73,Orthopedics,PT-94319,25
+B870,407,Insulin,Gainesville,14662.06,Cardiology,PT-18457,15
+B146,622,Atorvastatin,Kingbury,36250.26,Pediatrics,PT-10319,15
+B632,345,Ibuprofen,Davidland,35455.17,Orthopedics,PT-87218,15
+B673,944,Ibuprofen,Wesleyfurt,16920.39,Cardiology,PT-68782,16
+B525,813,Atorvastatin,Brianton,3795.16,Orthopedics,PT-99457,18
+B782,687,Lisinopril,Michaelchester,31999.1,Orthopedics,PT-65766,20
+B111,494,Insulin,Orozcotown,26243.44,Orthopedics,PT-73822,12
+B110,215,Lisinopril,North Shellyborough,34741.9,Orthopedics,PT-43899,22
+B698,811,Insulin,Lake Kimberlyborough,8294.84,Pediatrics,PT-94218,23
+B276,741,Insulin,West Sara,23799.91,Emergency,PT-84185,25
+B160,212,Metformin,New Lindaton,33381.26,Oncology,PT-28131,17
+B811,360,Lisinopril,Williamfort,23886.86,Cardiology,PT-26609,16
+B866,197,Metformin,Port Scottbury,23813.29,Emergency,PT-36296,16
+B746,814,Lisinopril,Ryanburgh,8526.26,Emergency,PT-43996,17
+B766,433,Metformin,Mariefurt,24300.01,Oncology,PT-30079,22
+B790,843,Atorvastatin,Travisside,19058.68,Cardiology,PT-16462,25
+B937,165,Metformin,West Katrinaview,26076.25,Emergency,PT-48653,12
+B733,215,Insulin,Hernandezstad,5086.41,Oncology,PT-27777,19
+B175,813,Atorvastatin,Aprilton,5755.39,Pediatrics,PT-17965,15
+B234,660,Insulin,Jonesmouth,25463.47,Emergency,PT-28262,14
+B929,200,Lisinopril,New Rebecca,19128.14,Emergency,PT-75817,23
+B365,380,Lisinopril,Tracymouth,1342.24,Pediatrics,PT-82500,17
+B705,981,Ibuprofen,Lake Ronald,29189.48,Emergency,PT-70966,14
+B314,451,Insulin,East Alexport,20665.82,Cardiology,PT-72583,23
+B553,229,Ibuprofen,West Adrianaton,3067.77,Cardiology,PT-10651,12
+B121,625,Atorvastatin,Adriennefort,9791.38,Oncology,PT-16074,12
+B180,120,Atorvastatin,Lindaborough,11620.03,Emergency,PT-31779,12
+B828,203,Insulin,Wattsberg,38351.18,Oncology,PT-96171,24
+B086,238,Metformin,Lake Troy,2745.45,Orthopedics,PT-18832,23
+B425,266,Lisinopril,Brendaland,13732.16,Pediatrics,PT-50042,22
+B139,427,Lisinopril,West Katherineshire,17504.6,Orthopedics,PT-59239,22
+B837,527,Lisinopril,North Lawrence,18183.83,Cardiology,PT-42708,21
+B061,348,Atorvastatin,Josephton,21006.55,Orthopedics,PT-35397,21
+B255,589,Insulin,North Kathleen,8766.25,Pediatrics,PT-20122,20
+B320,240,Insulin,Staceyland,4246.11,Pediatrics,PT-57200,13
+B187,146,Atorvastatin,Williamberg,36481.37,Cardiology,PT-76183,25
+B371,526,Ibuprofen,Port Jennamouth,9877.68,Orthopedics,PT-78395,25
+B194,172,Metformin,Davidton,23271.8,Oncology,PT-35077,24
+B362,668,Metformin,Stevenshire,22714.99,Oncology,PT-70288,14
+B478,542,Lisinopril,Wallacemouth,7791.67,Pediatrics,PT-55652,12
+B964,908,Ibuprofen,Toddfort,8497.93,Emergency,PT-19974,24
+B914,856,Atorvastatin,West Ryan,20293.54,Emergency,PT-31769,23
+B526,268,Ibuprofen,Justinmouth,5904.72,Cardiology,PT-97016,24
+B685,186,Atorvastatin,Lake Amanda,33497.78,Emergency,PT-13417,17
+B135,114,Insulin,Donnamouth,22904.02,Pediatrics,PT-15371,24
+B054,452,Ibuprofen,Grahamside,2968.05,Orthopedics,PT-88102,22
+B937,952,Ibuprofen,East Brian,15476.65,Oncology,PT-38058,22
+B324,583,Lisinopril,Mullinsland,11384.2,Pediatrics,PT-56746,14
+B776,880,Insulin,Moranville,8894.78,Cardiology,PT-80862,13
+B057,577,Ibuprofen,Shannonmouth,36719.31,Orthopedics,PT-13578,19
+B516,426,Ibuprofen,Sarahton,21505.96,Orthopedics,PT-30445,17
+B052,26,Atorvastatin,Williamsburgh,5185.83,Cardiology,PT-67451,20
+B232,678,Ibuprofen,Steventown,2086.7,Emergency,PT-52597,24
+B469,373,Insulin,Lake Nathanmouth,20345.66,Pediatrics,PT-16021,22
+B730,26,Metformin,Sherryberg,16554.53,Orthopedics,PT-92389,14
+B030,248,Ibuprofen,Port Samuel,21552.54,Emergency,PT-96710,19
+B432,478,Atorvastatin,Lake Rachel,9087.87,Orthopedics,PT-14273,13
+B047,718,Lisinopril,Padillaborough,31943.11,Emergency,PT-70827,24
+B694,900,Ibuprofen,East Robertport,31581.8,Cardiology,PT-37575,23
+B932,301,Lisinopril,New Daniel,20639.91,Cardiology,PT-19814,21
+B264,153,Ibuprofen,Atkinsonhaven,30598.05,Emergency,PT-48873,12
+B210,216,Atorvastatin,Simston,3968.36,Cardiology,PT-88871,23
+B969,118,Atorvastatin,Lake Larrystad,4376.37,Pediatrics,PT-91756,15
+B139,539,Insulin,North Timothychester,13889.81,Orthopedics,PT-42389,13
+B980,455,Insulin,East Theresa,35835.58,Emergency,PT-96703,25
+B596,933,Ibuprofen,West Anthonyburgh,33937.38,Emergency,PT-59038,14
+B720,720,Ibuprofen,Austinstad,33929.65,Cardiology,PT-96992,16
+B034,575,Ibuprofen,North Nicholas,13960.72,Oncology,PT-61797,13
+B880,532,Insulin,Jenniferside,18556.96,Pediatrics,PT-48000,19
+B648,714,Atorvastatin,Tuckerfort,5948.5,Cardiology,PT-91059,12
+B199,889,Atorvastatin,Geraldfort,21463.53,Cardiology,PT-41666,19
+B430,273,Metformin,Michaelfort,22187.77,Oncology,PT-55720,21
+B029,751,Metformin,Blackfurt,23819.74,Oncology,PT-33252,21
+B502,923,Metformin,Maryburgh,1820.72,Orthopedics,PT-40301,15
+B624,43,Metformin,Brittanyville,33909.18,Emergency,PT-53304,15
+B005,481,Ibuprofen,Fullerview,15272.9,Pediatrics,PT-31836,21
+B417,453,Metformin,Lake Anthonymouth,16283.25,Pediatrics,PT-34465,25
+B600,170,Atorvastatin,West Felicia,14752.68,Pediatrics,PT-34107,14
+B901,829,Ibuprofen,West Brandon,25957.83,Oncology,PT-60566,23
+B562,149,Lisinopril,Rayberg,9559.73,Orthopedics,PT-48880,19
+B754,141,Insulin,Millerstad,10140.54,Orthopedics,PT-32511,17
+B642,699,Lisinopril,Port Robinberg,21337.36,Cardiology,PT-44669,21
+B753,771,Metformin,New Monicaville,29863.63,Emergency,PT-45732,21
+B447,229,Atorvastatin,West Timothyshire,37178.39,Orthopedics,PT-18646,24
+B961,781,Atorvastatin,Dominguezfort,20492.89,Cardiology,PT-72266,17
+B604,744,Ibuprofen,West Jessicaville,20233.49,Oncology,PT-62178,22
+B694,519,Lisinopril,South Adamside,13272.99,Orthopedics,PT-18667,23
+B999,834,Ibuprofen,Nealstad,25204.86,Orthopedics,PT-77389,15
+B773,794,Ibuprofen,New Jeffreyton,5155.38,Oncology,PT-76738,21
+B657,385,Insulin,Suttonview,12314.02,Cardiology,PT-74682,20
+B035,943,Metformin,Brettport,5080.54,Cardiology,PT-93486,21
+B324,951,Insulin,North Samuel,35566.18,Emergency,PT-72287,19
+B728,232,Atorvastatin,West Jenniferhaven,18142.78,Oncology,PT-91075,22
+B863,606,Atorvastatin,Carolland,8069.37,Cardiology,PT-16230,13
+B896,231,Lisinopril,New Tina,31011.66,Cardiology,PT-94723,24
+B479,507,Metformin,North Joseview,2801.66,Cardiology,PT-74414,18
+B154,189,Metformin,Jenniferfort,19134.15,Cardiology,PT-56405,15
+B083,87,Lisinopril,Duranton,26266.84,Emergency,PT-86085,20
+B800,327,Atorvastatin,South Holly,21229.68,Cardiology,PT-57215,15
+B292,55,Lisinopril,North Charlesport,23489.73,Cardiology,PT-78341,15
+B217,327,Lisinopril,Riosville,38263.39,Emergency,PT-18299,17
+B947,732,Ibuprofen,New Jean,11221.69,Oncology,PT-60031,18
+B745,196,Ibuprofen,Aprilstad,36489.21,Oncology,PT-40142,14
+B698,974,Lisinopril,Dylanberg,7363.9,Orthopedics,PT-63613,20
+B214,231,Metformin,Christinebury,10696.45,Emergency,PT-28060,16
+B477,450,Metformin,Garymouth,32968.13,Pediatrics,PT-25733,19
+B983,63,Lisinopril,Lake Christophertown,26037.37,Pediatrics,PT-97653,17
+B605,13,Metformin,Ryanton,1095.5,Orthopedics,PT-44460,25
+B793,563,Ibuprofen,Lake Krystalside,14566.92,Pediatrics,PT-28078,25
+B852,124,Ibuprofen,North Anthonyhaven,12073.09,Emergency,PT-77603,22
+B006,433,Metformin,Snyderchester,32281.86,Emergency,PT-12426,22
+B298,366,Atorvastatin,South Alisonshire,23034.82,Emergency,PT-63055,19
+B636,813,Metformin,Lawrenceland,28575.25,Pediatrics,PT-48280,18
+B941,786,Insulin,Port Marvinstad,15511.37,Pediatrics,PT-14856,18
+B738,438,Ibuprofen,Alexandraland,35728.08,Pediatrics,PT-30161,20
+B548,586,Ibuprofen,West Jessica,25738.19,Cardiology,PT-94600,24
+B797,593,Lisinopril,Kristyberg,5413.29,Oncology,PT-83148,23
+B252,860,Atorvastatin,New Kaylee,16073.41,Oncology,PT-64848,19
+B487,292,Metformin,Lake Amy,2498.41,Cardiology,PT-92004,14
+B092,299,Lisinopril,Taylorville,31295.6,Oncology,PT-73521,16
+B558,996,Atorvastatin,Courtneyton,5252.88,Oncology,PT-25074,19
+B907,482,Ibuprofen,Aliciaburgh,28550.64,Emergency,PT-67087,20
+B676,464,Ibuprofen,Port Savannah,19955.87,Pediatrics,PT-30392,18
+B901,416,Lisinopril,Austinmouth,5676.35,Cardiology,PT-27333,24
+B802,535,Metformin,Waltersshire,33990.57,Emergency,PT-68545,19
+B549,981,Metformin,Brownchester,33741.86,Pediatrics,PT-29057,12
+B679,279,Ibuprofen,South Johnathanfort,25808.32,Emergency,PT-74170,17
+B511,674,Metformin,Lake Victoriaberg,32556.87,Orthopedics,PT-65948,18
+B129,995,Atorvastatin,Lake Christine,33149.27,Oncology,PT-90089,23
+B952,847,Insulin,Paulchester,25145.08,Cardiology,PT-45530,24
+B786,189,Ibuprofen,Ortizport,9523.92,Emergency,PT-34289,13
+B695,348,Metformin,North Miketon,9018.67,Oncology,PT-55339,14
+B182,105,Atorvastatin,Davisshire,19419.96,Pediatrics,PT-68069,14
+B661,154,Ibuprofen,New Danielville,21828.42,Oncology,PT-28786,25
+B733,902,Metformin,Marystad,27368.53,Pediatrics,PT-13794,21
+B770,897,Insulin,North Victoriatown,29447.58,Emergency,PT-81191,24
+B779,366,Metformin,Bonnieport,32554.95,Cardiology,PT-47099,22
+B545,548,Metformin,East Ryan,11870.6,Oncology,PT-75376,14
+B760,823,Lisinopril,Rogersberg,6129.48,Pediatrics,PT-91978,13
+B702,95,Ibuprofen,Nelsonberg,12181.11,Oncology,PT-77331,24
+B820,911,Lisinopril,Alejandrafurt,8786.42,Oncology,PT-76357,21
+B819,991,Metformin,Dorothyfurt,34772.05,Emergency,PT-56899,13
+B899,964,Atorvastatin,New Bobbyborough,34810.81,Orthopedics,PT-86459,13
+B120,211,Lisinopril,Webbfurt,2103.63,Cardiology,PT-44627,14
+B713,714,Ibuprofen,Wigginsfurt,3605.92,Cardiology,PT-50863,18
+B951,741,Metformin,North Scott,29254.15,Oncology,PT-76561,17
+B770,374,Metformin,West Timothy,38762.33,Emergency,PT-26921,12
+B981,461,Metformin,North Jose,21054.24,Orthopedics,PT-31953,16
+B512,653,Ibuprofen,New Pamela,16096.05,Cardiology,PT-71276,12
+B781,535,Ibuprofen,Ambermouth,32762.77,Emergency,PT-34121,16
+B056,274,Insulin,Lake Steven,345.56,Cardiology,PT-65229,14
+B920,85,Lisinopril,Davidmouth,28642.51,Cardiology,PT-97698,13
+B450,295,Atorvastatin,Lake Oscar,18585.76,Cardiology,PT-37156,21
+B644,888,Metformin,Markland,27908.71,Orthopedics,PT-82162,13
+B184,269,Insulin,Dawsonberg,624.16,Cardiology,PT-72471,19
+B387,290,Lisinopril,New Robertland,5531.97,Pediatrics,PT-31183,15
+B250,595,Lisinopril,Michaelfort,35931.03,Cardiology,PT-89624,15
+B613,427,Insulin,Stephaniemouth,14070.72,Emergency,PT-58728,20
+B877,825,Insulin,Masonbury,30593.36,Orthopedics,PT-42263,25
+B310,795,Ibuprofen,North Alexis,20927.71,Orthopedics,PT-31167,19
+B049,581,Atorvastatin,North Jamesland,1517.77,Orthopedics,PT-48639,20
+B931,406,Lisinopril,Sabrinaland,28788.21,Emergency,PT-39387,20
+B542,657,Atorvastatin,West Amberburgh,19271.0,Oncology,PT-91797,22
+B081,456,Lisinopril,Silvafort,27870.86,Cardiology,PT-67919,12
+B857,988,Lisinopril,Whiteville,36904.01,Orthopedics,PT-87966,16
+B969,221,Ibuprofen,Juanfurt,25728.31,Emergency,PT-54948,13
+B020,998,Atorvastatin,Wonghaven,39688.65,Emergency,PT-91894,15
+B687,196,Metformin,Garzafurt,18582.73,Emergency,PT-42465,13
+B737,119,Lisinopril,West Melissa,35609.28,Oncology,PT-87236,24
+B469,41,Metformin,Troytown,9245.21,Oncology,PT-38861,22
+B265,87,Ibuprofen,Lake Stanleystad,29255.62,Emergency,PT-36310,22
+B031,967,Insulin,Danielleview,1444.67,Pediatrics,PT-14041,14
+B937,140,Lisinopril,West Bruceside,33740.11,Oncology,PT-88859,17
+B429,650,Insulin,New Sherryborough,26199.51,Oncology,PT-72833,23
+B607,143,Atorvastatin,Scottville,37633.15,Pediatrics,PT-77137,22
+B312,650,Metformin,Traceyside,31905.06,Pediatrics,PT-43642,22
+B306,678,Insulin,Caitlynton,13670.17,Orthopedics,PT-55713,24
+B672,232,Metformin,West Tracy,9932.53,Cardiology,PT-19391,21
+B799,474,Metformin,Kellyburgh,38099.08,Oncology,PT-31318,18
+B090,557,Insulin,Gibsonstad,5576.5,Emergency,PT-79491,22
+B155,340,Lisinopril,West Andreaside,2797.74,Cardiology,PT-75276,23
+B924,599,Lisinopril,Andreaport,5516.0,Oncology,PT-26311,19
+B056,538,Insulin,Mariaport,17780.8,Oncology,PT-65973,18
+B898,891,Lisinopril,South Joseph,27020.36,Pediatrics,PT-32069,23
+B019,647,Lisinopril,West Michael,18347.47,Pediatrics,PT-75192,17
+B617,880,Atorvastatin,Griffinmouth,8351.92,Orthopedics,PT-99969,16
+B224,356,Metformin,Lake Shawnview,3980.06,Pediatrics,PT-80697,25
+B267,854,Ibuprofen,Port Jennifer,26351.54,Cardiology,PT-62194,21
+B706,472,Atorvastatin,East Richard,17769.71,Emergency,PT-29551,23
+B417,564,Lisinopril,Maureenport,20349.41,Emergency,PT-62444,19
+B767,918,Ibuprofen,East Briana,39081.92,Cardiology,PT-80077,16
+B498,155,Lisinopril,Wardhaven,27778.01,Oncology,PT-39247,20
+B030,723,Insulin,Port Jeffreymouth,373.61,Emergency,PT-49373,22
+B254,234,Metformin,Sarahtown,30183.03,Oncology,PT-79515,19
+B352,671,Lisinopril,North Evanburgh,8610.57,Emergency,PT-58593,20
+B046,494,Lisinopril,Woodview,28702.62,Pediatrics,PT-12079,13
+B656,619,Atorvastatin,Smithland,32679.83,Emergency,PT-54379,18
+B714,606,Insulin,Port Molly,12250.01,Cardiology,PT-20224,17
+B925,990,Metformin,West Antoniostad,8653.76,Oncology,PT-95260,18
+B941,555,Atorvastatin,North Stephen,1929.58,Orthopedics,PT-10079,20
+B251,467,Ibuprofen,South Kathleenburgh,12974.39,Oncology,PT-99582,20
+B449,952,Ibuprofen,West Kelseyburgh,30711.16,Cardiology,PT-55245,20
+B509,114,Ibuprofen,Port Tara,11324.55,Emergency,PT-69475,22
+B299,790,Metformin,South Karenberg,27584.56,Emergency,PT-30041,22
+B115,137,Lisinopril,New Elizabeth,10382.35,Oncology,PT-13748,23
+B547,868,Ibuprofen,Sarahside,4482.52,Emergency,PT-72559,13
+B593,433,Metformin,West Johnnyshire,15770.34,Pediatrics,PT-42137,23
+B363,896,Insulin,Heidimouth,13457.25,Emergency,PT-48125,18
+B792,621,Atorvastatin,Anabury,6088.19,Orthopedics,PT-14603,22
+B706,397,Metformin,Heidichester,32335.87,Pediatrics,PT-16942,15
+B739,32,Ibuprofen,Williamview,36538.44,Cardiology,PT-71722,18
+B817,97,Ibuprofen,New Lucasport,29447.85,Pediatrics,PT-80897,25
+B200,955,Insulin,South Daniel,26231.94,Emergency,PT-52304,22
+B455,819,Metformin,East Heiditon,36284.93,Oncology,PT-47919,23
+B683,77,Insulin,Lisaton,12099.87,Emergency,PT-93612,19
+B932,447,Metformin,Tuckermouth,12306.11,Orthopedics,PT-89772,22
+B647,809,Atorvastatin,South Jesse,20947.9,Pediatrics,PT-29350,17
+B918,606,Atorvastatin,Brianchester,13502.74,Oncology,PT-77822,22
+B336,188,Ibuprofen,North Ronald,5349.23,Cardiology,PT-37440,19
+B157,458,Insulin,East Kyle,24327.83,Pediatrics,PT-91208,24
+B859,583,Ibuprofen,Lawrencefurt,36159.48,Emergency,PT-57296,17
+B790,339,Metformin,Lake Nicole,28333.43,Pediatrics,PT-42602,23
+B545,411,Atorvastatin,North Saraland,7370.77,Emergency,PT-91847,15
+B751,24,Insulin,Curtisbury,7867.54,Pediatrics,PT-65447,25
+B524,882,Insulin,Ericborough,34931.62,Oncology,PT-69291,21
+B919,802,Insulin,Port Molly,35232.39,Pediatrics,PT-72550,15
+B237,290,Insulin,Thorntonborough,13836.33,Oncology,PT-57066,13
+B303,939,Atorvastatin,East Alyssashire,37693.44,Emergency,PT-81634,18
+B851,181,Metformin,Dawnport,34869.51,Cardiology,PT-47631,25
+B988,463,Ibuprofen,East Michaelmouth,28273.58,Emergency,PT-65053,15
+B805,933,Lisinopril,Lake Rickstad,22881.01,Pediatrics,PT-68522,20
+B069,803,Lisinopril,Laurenton,32893.51,Pediatrics,PT-36602,18
+B875,797,Insulin,Howellberg,22187.02,Orthopedics,PT-63208,19
+B928,788,Insulin,Christianhaven,27609.15,Emergency,PT-66120,18
+B061,281,Atorvastatin,West Aliciatown,20655.5,Pediatrics,PT-59021,14
+B088,684,Lisinopril,North Hailey,20202.31,Emergency,PT-73875,21
+B205,37,Ibuprofen,East Daniel,37326.53,Oncology,PT-58521,19
+B505,401,Metformin,East Lawrence,23895.89,Pediatrics,PT-40092,25
+B676,249,Lisinopril,Bowmanport,24332.98,Pediatrics,PT-82442,22
+B613,556,Atorvastatin,East Jonathan,3634.65,Orthopedics,PT-53972,14
+B905,57,Metformin,Lake Evan,1036.49,Orthopedics,PT-75435,25
+B844,82,Atorvastatin,Port Karlview,20834.64,Pediatrics,PT-61986,23
+B504,252,Ibuprofen,Danielbury,10731.98,Orthopedics,PT-93776,17
+B866,63,Metformin,East Christinaburgh,38889.43,Oncology,PT-27561,17
+B423,275,Insulin,East Andrewberg,3178.5,Orthopedics,PT-27517,22
+B396,211,Ibuprofen,South Steveville,8480.56,Emergency,PT-22152,13
+B021,610,Ibuprofen,Christopherton,9387.62,Cardiology,PT-17441,21
+B842,329,Lisinopril,Jaimehaven,36842.85,Cardiology,PT-30828,23
+B521,328,Ibuprofen,West Catherine,37593.0,Cardiology,PT-58564,24
+B382,20,Ibuprofen,Brandonhaven,33012.34,Pediatrics,PT-66711,16
+B351,721,Insulin,North Julie,6049.82,Oncology,PT-94044,23
+B368,340,Lisinopril,West Heather,16912.97,Emergency,PT-66183,23
+B764,688,Lisinopril,North Sarafort,8145.43,Cardiology,PT-66016,23
+B453,990,Metformin,West Stephenton,3864.26,Emergency,PT-66976,25
+B610,95,Atorvastatin,New Michelle,27270.96,Oncology,PT-80049,24
+B241,250,Atorvastatin,West Cindy,28335.43,Orthopedics,PT-87308,19
+B298,538,Atorvastatin,Mosesmouth,12603.82,Pediatrics,PT-27511,15
+B873,390,Atorvastatin,Michaelborough,21748.86,Emergency,PT-38935,15
+B210,981,Metformin,Bellview,28608.71,Oncology,PT-77089,24
+B129,503,Lisinopril,Mooreton,33679.97,Orthopedics,PT-92834,21
+B249,451,Ibuprofen,Parkershire,7875.04,Cardiology,PT-97546,17
+B836,621,Metformin,North Andrewmouth,8838.16,Orthopedics,PT-76015,12
+B459,949,Metformin,Toddberg,29841.36,Oncology,PT-81938,19
+B126,537,Insulin,Danaville,4848.45,Orthopedics,PT-67130,13
+B245,480,Atorvastatin,South Stephen,9379.88,Oncology,PT-46601,22
+B762,575,Metformin,West Timothy,13037.98,Orthopedics,PT-20572,12
+B490,161,Metformin,Jamesberg,22704.67,Emergency,PT-97402,21
+B192,332,Lisinopril,West Jillian,25159.12,Oncology,PT-75329,20
+B222,937,Insulin,Johnsonchester,39688.45,Emergency,PT-44565,15
+B337,344,Lisinopril,East Angelachester,14141.61,Oncology,PT-33601,23
+B730,832,Metformin,Bellmouth,23963.13,Pediatrics,PT-73097,24
+B647,874,Metformin,Port Lisabury,39407.16,Cardiology,PT-46216,12
+B969,507,Ibuprofen,West Karenshire,3604.52,Oncology,PT-89395,16
+B171,565,Ibuprofen,South Donaldburgh,11470.63,Orthopedics,PT-96860,14
+B642,597,Atorvastatin,South Max,37026.44,Oncology,PT-48733,13
+B581,762,Lisinopril,Ravenborough,1671.31,Oncology,PT-75253,21
+B175,728,Metformin,Port Tylerbury,16713.39,Oncology,PT-78412,21
+B365,701,Metformin,Port Randy,36596.94,Emergency,PT-73568,15
+B622,888,Lisinopril,South Jessicaview,2625.39,Orthopedics,PT-68925,23
+B697,522,Insulin,Lake Tonytown,33505.3,Pediatrics,PT-55301,15
+B219,987,Lisinopril,Priceview,5870.93,Cardiology,PT-75281,12
+B694,72,Lisinopril,Lake Shaunborough,15344.15,Cardiology,PT-91400,25
+B242,168,Insulin,Morganville,37438.14,Cardiology,PT-61730,18
+B261,878,Metformin,Bryanmouth,9381.03,Pediatrics,PT-94530,17
+B652,437,Lisinopril,Jesseview,25273.54,Pediatrics,PT-29356,24
+B583,598,Insulin,Deannaville,37678.64,Orthopedics,PT-71695,25
+B025,534,Metformin,East Brett,8923.5,Cardiology,PT-64918,19
+B786,549,Atorvastatin,Port Melissa,8010.65,Pediatrics,PT-68125,16
+B466,587,Ibuprofen,Hoganchester,37789.86,Pediatrics,PT-32938,16
+B332,94,Lisinopril,Danielleton,1241.61,Emergency,PT-60104,14
+B610,898,Lisinopril,South Edwinborough,11932.41,Emergency,PT-14405,24
+B040,551,Insulin,North Whitney,29972.67,Orthopedics,PT-60684,16
+B501,359,Metformin,Espinozabury,4866.36,Pediatrics,PT-78678,23
+B134,78,Ibuprofen,Port Julia,24587.35,Cardiology,PT-85479,17
+B772,232,Atorvastatin,New Madeline,4719.82,Oncology,PT-87363,21
+B428,920,Ibuprofen,Sharonmouth,24501.89,Emergency,PT-83839,21
+B733,119,Atorvastatin,Port Rebeccashire,23341.41,Oncology,PT-98844,16
+B323,271,Lisinopril,South Robertstad,19773.62,Emergency,PT-63141,25
+B345,524,Ibuprofen,Hoopermouth,6764.78,Orthopedics,PT-59404,25
+B811,92,Metformin,New Jennifermouth,20959.54,Cardiology,PT-70016,13
+B141,463,Lisinopril,Michaelside,23777.78,Orthopedics,PT-56770,14
+B171,696,Ibuprofen,North Belinda,11230.44,Oncology,PT-35924,22
+B822,499,Ibuprofen,Lake Shawnton,12515.93,Cardiology,PT-42377,15
+B497,808,Metformin,Farmerview,35536.35,Cardiology,PT-13247,20
+B667,773,Lisinopril,Basschester,28257.49,Oncology,PT-76373,13
+B034,316,Ibuprofen,Hammondberg,27796.02,Oncology,PT-92044,17
+B922,588,Insulin,West David,18148.78,Emergency,PT-61821,20
+B893,416,Insulin,South Daniel,5530.54,Oncology,PT-93085,20
+B442,727,Lisinopril,North Ashleyport,913.33,Oncology,PT-74903,21
+B964,968,Lisinopril,West Davidmouth,24230.52,Pediatrics,PT-61165,14
+B639,655,Insulin,South Kyle,11527.74,Orthopedics,PT-28588,13
+B872,462,Insulin,Port Jeremystad,9870.48,Orthopedics,PT-51770,20
+B447,313,Metformin,Port Mariah,37918.76,Pediatrics,PT-78770,15
+B164,794,Metformin,South Seanfort,28478.75,Orthopedics,PT-57834,23
+B954,769,Lisinopril,Robertsstad,5938.02,Oncology,PT-71589,16
+B412,269,Ibuprofen,Mendezville,5351.22,Pediatrics,PT-56892,16
+B348,320,Metformin,Robinsonmouth,37134.91,Cardiology,PT-87989,19
+B962,617,Ibuprofen,Burgessland,21335.23,Emergency,PT-43657,23
+B726,310,Metformin,North Joseph,13178.02,Orthopedics,PT-53384,18
+B025,800,Ibuprofen,Caintown,22537.82,Emergency,PT-51083,12
+B522,933,Insulin,Port Stacyport,726.59,Oncology,PT-50911,14
+B809,377,Ibuprofen,Jacksonport,23980.41,Oncology,PT-57059,19
+B017,997,Atorvastatin,Jessicastad,38622.94,Oncology,PT-62797,22
+B800,99,Ibuprofen,South Stephen,25993.59,Emergency,PT-45934,17
+B761,322,Insulin,Sanchezchester,34069.61,Emergency,PT-51564,13
+B843,858,Lisinopril,North Joseph,1028.82,Pediatrics,PT-74519,24
+B227,53,Ibuprofen,Lake Kristi,9868.15,Oncology,PT-85748,18
+B795,593,Ibuprofen,South Jason,16896.65,Cardiology,PT-41602,14
+B443,126,Ibuprofen,East Amanda,846.71,Oncology,PT-85442,15
+B265,928,Atorvastatin,East Megan,25436.32,Cardiology,PT-79658,12
+B538,843,Ibuprofen,Charlesbury,30761.91,Pediatrics,PT-91457,13
+B353,334,Insulin,Lowehaven,27790.09,Cardiology,PT-42798,18
+B999,795,Metformin,Lake Tommy,17746.74,Pediatrics,PT-47239,17
+B355,644,Ibuprofen,Kellychester,6705.87,Orthopedics,PT-65241,13
+B508,614,Lisinopril,Williamsmouth,32612.95,Pediatrics,PT-28804,20
+B226,18,Atorvastatin,Josephfurt,33362.19,Emergency,PT-92424,24
+B572,321,Insulin,Port Kristinamouth,6615.61,Cardiology,PT-39585,18
+B909,46,Metformin,Collinsshire,17015.14,Pediatrics,PT-35375,18
+B324,991,Atorvastatin,South Edward,29301.8,Pediatrics,PT-21011,18
+B490,122,Insulin,Jonesstad,2938.1,Cardiology,PT-57050,12
+B354,222,Lisinopril,Duanehaven,32719.8,Pediatrics,PT-42739,20
+B172,997,Atorvastatin,Taylorland,135.29,Pediatrics,PT-70002,17
+B447,378,Atorvastatin,East Melissa,16620.15,Cardiology,PT-51851,13
+B438,402,Insulin,Sandrachester,11904.03,Cardiology,PT-70329,25
+B055,711,Lisinopril,Port Kimberlyside,5841.47,Oncology,PT-93222,24
+B911,408,Metformin,East Diane,35814.43,Orthopedics,PT-36036,24
+B886,797,Ibuprofen,Virginiaborough,2641.27,Emergency,PT-89637,19
+B666,394,Insulin,North Sharon,12685.97,Emergency,PT-71437,21
+B906,305,Insulin,East Stacey,34146.44,Cardiology,PT-98698,24
+B289,580,Metformin,North Scott,24947.17,Oncology,PT-56827,14
+B968,404,Metformin,New Antonio,30521.8,Oncology,PT-10917,17
+B465,184,Metformin,East Ginaside,36318.24,Emergency,PT-66422,23
+B738,528,Metformin,Andrewton,4304.73,Emergency,PT-12601,19
+B130,277,Metformin,East Angelica,13861.15,Oncology,PT-68663,25
+B552,412,Insulin,Alyssafort,12309.26,Pediatrics,PT-74480,20
+B391,609,Lisinopril,South Sheryl,10556.5,Orthopedics,PT-71229,14
+B965,381,Insulin,Gomezberg,26074.41,Oncology,PT-31770,16
+B742,217,Atorvastatin,New Troyfort,27642.12,Cardiology,PT-68360,19
+B185,272,Ibuprofen,Dylanville,17063.19,Emergency,PT-10597,21
+B741,871,Metformin,New Morgan,24006.5,Emergency,PT-77129,19
+B992,944,Atorvastatin,Lake Juliatown,12003.19,Orthopedics,PT-82080,14
+B343,349,Atorvastatin,Lake Jason,39035.66,Orthopedics,PT-46946,17
+B524,619,Lisinopril,South Robin,33228.2,Emergency,PT-66730,20
+B608,558,Insulin,Matthewberg,20604.19,Emergency,PT-88677,23
+B934,534,Atorvastatin,Joshuahaven,32166.61,Emergency,PT-37187,20
+B113,214,Metformin,South Anthony,5363.76,Cardiology,PT-39044,25
+B513,452,Atorvastatin,New Christopher,37802.28,Orthopedics,PT-56036,17
+B018,337,Ibuprofen,West Craigborough,35114.47,Oncology,PT-77599,19
+B720,61,Ibuprofen,East Karina,35513.16,Emergency,PT-96143,13
+B598,498,Metformin,North William,25433.25,Orthopedics,PT-20345,14
+B490,659,Atorvastatin,New Apriltown,36768.6,Emergency,PT-71103,20
+B530,673,Metformin,West Charles,33542.82,Oncology,PT-26196,17
+B594,844,Metformin,West Claudia,35395.41,Pediatrics,PT-16215,18
+B275,682,Insulin,East Leslieland,29240.26,Orthopedics,PT-26218,20
+B895,514,Insulin,Joshuamouth,10999.29,Cardiology,PT-62652,25
+B064,677,Lisinopril,East Michelleborough,7790.81,Pediatrics,PT-35345,17
+B327,578,Atorvastatin,Wallaceland,8833.16,Cardiology,PT-62307,20
+B144,713,Atorvastatin,Gibsonton,17730.47,Pediatrics,PT-36783,20
+B344,161,Metformin,Hammondburgh,8244.27,Cardiology,PT-53587,13
+B866,669,Ibuprofen,Lauramouth,26263.88,Orthopedics,PT-53137,15
+B207,549,Insulin,Christopherborough,33438.91,Oncology,PT-63220,24
+B073,568,Lisinopril,North Melissaland,22247.13,Pediatrics,PT-84605,23
+B198,87,Metformin,Angiehaven,22200.88,Orthopedics,PT-21897,23
+B812,986,Insulin,Phillipshaven,30911.0,Cardiology,PT-99418,15
+B580,103,Lisinopril,South Brianview,27766.23,Emergency,PT-99154,16
+B782,780,Insulin,North Loriborough,23267.65,Orthopedics,PT-50609,17
+B893,275,Metformin,New William,5550.59,Pediatrics,PT-30000,15
+B493,483,Ibuprofen,Ellenport,2074.01,Pediatrics,PT-42666,17
+B428,735,Lisinopril,Schroederberg,36368.91,Emergency,PT-36398,15
+B597,754,Insulin,Jamesstad,11114.95,Emergency,PT-74534,19
+B940,864,Ibuprofen,North Timothyberg,14694.48,Pediatrics,PT-36611,22
+B952,132,Ibuprofen,North Gregory,7671.09,Orthopedics,PT-70283,15
+B901,293,Atorvastatin,West Stephanieland,6913.65,Pediatrics,PT-88879,19
+B211,531,Insulin,Coreyside,13472.34,Orthopedics,PT-53569,24
+B465,899,Ibuprofen,Port Christinabury,36501.22,Pediatrics,PT-82724,13
+B305,922,Atorvastatin,Larsenstad,25198.12,Cardiology,PT-21683,12
+B000,469,Insulin,New Sheila,394.03,Pediatrics,PT-46166,20
+B480,689,Metformin,North Janetfort,724.65,Emergency,PT-31241,12
+B020,758,Insulin,Lake Jessehaven,9127.86,Orthopedics,PT-61393,13
+B303,589,Lisinopril,West Joeport,7289.83,Cardiology,PT-21722,13
+B227,260,Insulin,Janetshire,27724.66,Orthopedics,PT-62643,13
+B115,471,Ibuprofen,Kelseyberg,33739.56,Emergency,PT-32171,18
+B489,280,Metformin,Joneshaven,2523.78,Orthopedics,PT-63848,23
+B349,974,Insulin,West Henryhaven,22850.54,Cardiology,PT-30110,25
+B931,243,Ibuprofen,Lake Laurenside,34046.17,Cardiology,PT-34854,21
+B984,660,Ibuprofen,East Courtney,38784.27,Orthopedics,PT-18456,12
+B052,26,Ibuprofen,Martinmouth,15204.26,Orthopedics,PT-22403,23
+B120,943,Ibuprofen,Kimberlyside,30322.78,Oncology,PT-80196,12
+B525,818,Metformin,West Richard,139.29,Orthopedics,PT-11786,13
+B103,308,Metformin,Justinstad,10440.11,Emergency,PT-33023,22
+B393,535,Metformin,Williamborough,30380.85,Emergency,PT-83405,21
+B518,206,Ibuprofen,Kristinashire,33062.77,Oncology,PT-39184,13
+B736,23,Metformin,West Colton,19950.35,Oncology,PT-49135,14
+B498,755,Insulin,New Holly,7167.64,Orthopedics,PT-20311,23
+B365,378,Ibuprofen,Ianberg,10982.44,Pediatrics,PT-71201,14
+B706,909,Lisinopril,North Douglasmouth,6947.31,Emergency,PT-34296,13
+B817,388,Ibuprofen,West Jessica,21158.09,Pediatrics,PT-69506,12
+B421,903,Atorvastatin,Kellimouth,12456.53,Oncology,PT-35406,14
+B101,838,Atorvastatin,Catherineside,35473.07,Cardiology,PT-72652,20
+B116,876,Lisinopril,East Daisyville,16993.19,Emergency,PT-31525,21
+B572,183,Metformin,North Leah,33017.46,Pediatrics,PT-87093,17
+B671,585,Atorvastatin,Lake Codyside,14207.51,Cardiology,PT-39594,21
+B643,672,Metformin,North Clifford,25326.56,Orthopedics,PT-35208,13
+B901,113,Atorvastatin,East Stevenbury,39090.33,Emergency,PT-83926,18
+B442,438,Ibuprofen,Johnsonland,39099.13,Pediatrics,PT-33271,20
+B601,880,Insulin,Lisaview,39874.12,Orthopedics,PT-44569,15
+B899,742,Metformin,East Troy,25366.19,Emergency,PT-19559,13
+B681,562,Insulin,East Sophia,32308.98,Emergency,PT-64942,15
+B810,593,Lisinopril,Paulmouth,21305.2,Emergency,PT-13522,19
+B620,842,Atorvastatin,Port Jeffrey,27401.74,Cardiology,PT-81316,23
+B672,790,Insulin,West Jessica,25834.53,Pediatrics,PT-40921,17
+B417,295,Atorvastatin,Ronaldport,36675.26,Oncology,PT-81279,24
+B238,482,Metformin,Harrisonfort,19181.27,Oncology,PT-83277,20
+B648,979,Metformin,Lake Heidiside,20196.99,Orthopedics,PT-96535,12
+B283,730,Lisinopril,North Aaronland,32925.58,Cardiology,PT-81569,19
+B575,408,Atorvastatin,Lake Cameronview,21543.86,Oncology,PT-62911,19
+B036,621,Ibuprofen,Gabrielaport,32728.82,Pediatrics,PT-32486,12
+B420,732,Ibuprofen,Laurashire,3372.73,Oncology,PT-93257,15
+B159,500,Lisinopril,Ryanport,12181.4,Oncology,PT-76684,13
+B264,627,Lisinopril,Williamsfurt,12093.39,Emergency,PT-78519,19
+B899,101,Atorvastatin,North Brian,22907.93,Oncology,PT-62718,25
+B987,884,Atorvastatin,New Loriburgh,14142.8,Cardiology,PT-28291,17
+B061,174,Metformin,North Luis,36160.17,Cardiology,PT-10777,17
+B363,55,Lisinopril,Nicholsonton,32302.89,Pediatrics,PT-79711,15
+B003,217,Insulin,Michelleville,11870.71,Emergency,PT-62139,18
+B560,734,Ibuprofen,New Maryside,6329.59,Emergency,PT-53033,16
+B750,780,Insulin,Rhondahaven,26939.29,Emergency,PT-41424,12
+B504,77,Ibuprofen,Ricardostad,17359.07,Orthopedics,PT-95134,22
+B919,8,Lisinopril,Anthonyberg,15201.82,Orthopedics,PT-89328,18
+B476,540,Atorvastatin,Lake Anthonyfurt,25977.6,Cardiology,PT-59622,25
+B382,754,Lisinopril,Port Micheleshire,25047.9,Pediatrics,PT-56182,19
+B025,273,Atorvastatin,Wilkinsborough,36874.3,Emergency,PT-64099,17
+B819,1000,Ibuprofen,Butlerhaven,1114.73,Oncology,PT-35249,20
+B638,776,Ibuprofen,Francisside,27197.31,Orthopedics,PT-47740,16
+B303,538,Insulin,Port Elizabethside,27375.52,Cardiology,PT-66995,24
+B894,966,Metformin,Santosfort,28722.08,Oncology,PT-56299,25
+B761,301,Lisinopril,Markmouth,3054.97,Pediatrics,PT-10140,14
+B490,19,Metformin,New Georgeborough,10866.87,Orthopedics,PT-52903,25
+B744,95,Lisinopril,New Michael,16272.94,Emergency,PT-97425,18
+B151,745,Atorvastatin,South David,12435.42,Oncology,PT-46094,17
+B708,860,Ibuprofen,West David,16116.92,Pediatrics,PT-34512,12
+B618,403,Insulin,West Grace,22509.18,Oncology,PT-71997,19
+B023,210,Insulin,East Juliefurt,14099.91,Orthopedics,PT-74929,19
+B901,270,Atorvastatin,Cherylbury,23369.13,Oncology,PT-69901,19
+B389,576,Atorvastatin,West Mary,38774.55,Emergency,PT-18706,13
+B893,499,Atorvastatin,Emilyville,18001.23,Cardiology,PT-94859,14
+B701,421,Insulin,Port Cameron,28696.62,Pediatrics,PT-43407,21
+B497,15,Ibuprofen,Lake Randychester,10292.07,Emergency,PT-11243,19
+B962,753,Metformin,South Karenshire,21806.48,Cardiology,PT-59699,25
+B916,928,Insulin,New Frank,30252.33,Pediatrics,PT-29001,17
+B402,643,Insulin,North Andrewborough,34011.02,Oncology,PT-46311,21
+B550,232,Atorvastatin,North Christopher,12648.72,Pediatrics,PT-64213,13
+B935,761,Atorvastatin,New Crystalside,7906.62,Oncology,PT-53388,22
+B216,516,Lisinopril,Martinezchester,13270.84,Oncology,PT-72170,15
+B460,859,Lisinopril,West Richard,12529.43,Cardiology,PT-40683,20
+B414,324,Metformin,Matthewmouth,1798.08,Cardiology,PT-94746,17
+B566,655,Atorvastatin,Katherineland,25948.43,Emergency,PT-86465,20
+B966,920,Lisinopril,Lake Margaret,6891.68,Cardiology,PT-58120,19
+B003,364,Metformin,North James,4143.0,Oncology,PT-28844,25
+B748,187,Ibuprofen,Jonathanhaven,8799.64,Emergency,PT-14461,18
+B556,76,Lisinopril,North Michael,34367.73,Oncology,PT-23714,24
+B758,336,Metformin,Greggfort,34518.1,Emergency,PT-83805,18
+B180,493,Lisinopril,Port Maryside,8400.42,Cardiology,PT-70632,15
+B144,872,Atorvastatin,Port Brooke,30387.75,Orthopedics,PT-58265,13
+B579,259,Ibuprofen,South Jason,21580.89,Emergency,PT-45397,18
+B444,671,Metformin,Patriciastad,22963.01,Cardiology,PT-61494,15
+B513,805,Insulin,North Matthewfurt,31932.55,Cardiology,PT-19532,17
+B816,170,Lisinopril,Hooverside,20899.7,Oncology,PT-29434,14
+B290,550,Ibuprofen,North Jessicaview,3353.73,Emergency,PT-31301,15
+B248,1000,Metformin,North Jessica,21344.02,Cardiology,PT-56876,13
+B141,201,Lisinopril,South Jamesfort,16319.97,Cardiology,PT-96976,23
+B498,350,Lisinopril,Johnton,3581.2,Cardiology,PT-34719,20
+B023,131,Ibuprofen,Gregoryland,1929.35,Orthopedics,PT-16189,12
+B643,565,Insulin,Port Tracychester,25112.3,Pediatrics,PT-54004,20
+B856,880,Metformin,Lake Nicholas,31414.26,Emergency,PT-11511,21
+B379,529,Insulin,Martinfort,25417.56,Pediatrics,PT-61442,15
+B891,823,Insulin,Lake Michael,8946.65,Orthopedics,PT-91099,23
+B802,727,Insulin,Oliverburgh,20135.51,Pediatrics,PT-34795,20
+B341,760,Insulin,Flynnbury,18371.58,Pediatrics,PT-68028,22
+B580,227,Insulin,Beverlyton,12572.26,Oncology,PT-24796,22
+B417,955,Ibuprofen,Robertmouth,4227.65,Cardiology,PT-92254,23
+B728,645,Insulin,Kerryland,17032.39,Cardiology,PT-25929,24
+B293,341,Insulin,Gentrystad,6387.48,Emergency,PT-89090,16
+B646,575,Insulin,Port Ann,1425.34,Oncology,PT-57151,15
+B797,491,Insulin,Williamchester,39446.48,Emergency,PT-42340,15
+B515,73,Atorvastatin,North Andrea,28129.6,Pediatrics,PT-80598,15
+B663,294,Ibuprofen,West Michelebury,5198.15,Pediatrics,PT-37175,19
+B733,624,Lisinopril,Anthonymouth,17997.91,Pediatrics,PT-10961,24
+B275,172,Metformin,Mayland,11887.96,Pediatrics,PT-41109,23
+B594,848,Lisinopril,West Justin,14823.11,Orthopedics,PT-60403,25
+B759,659,Atorvastatin,South Brittany,27916.41,Pediatrics,PT-65284,14
+B173,648,Insulin,Yoderville,27059.83,Cardiology,PT-44935,17
+B500,697,Ibuprofen,Bridgesview,16269.65,Cardiology,PT-45962,13
+B345,498,Atorvastatin,West Melissachester,31133.8,Oncology,PT-40931,20
+B943,166,Ibuprofen,Stevenberg,3516.68,Oncology,PT-95223,15
+B539,24,Atorvastatin,South Virginia,31577.8,Emergency,PT-93005,20
+B654,388,Atorvastatin,Michellemouth,24007.31,Cardiology,PT-92873,12
+B819,849,Atorvastatin,South Tammybury,20940.07,Orthopedics,PT-21456,14
+B597,95,Insulin,Port Joshua,19354.96,Cardiology,PT-88324,19
+B635,285,Insulin,North Debramouth,37226.75,Cardiology,PT-68965,18
+B030,135,Lisinopril,West Melissa,28923.74,Emergency,PT-80533,18
+B517,602,Insulin,Emilymouth,32321.22,Cardiology,PT-23719,20
+B641,401,Ibuprofen,Smithburgh,2421.18,Pediatrics,PT-97387,14
+B357,535,Metformin,Ronaldberg,29204.51,Emergency,PT-81767,16
+B905,981,Metformin,Garciaside,11942.9,Orthopedics,PT-36211,25
+B770,968,Insulin,Luisshire,7411.84,Oncology,PT-88791,23
+B408,83,Insulin,New Brian,22448.65,Pediatrics,PT-92661,20
+B003,630,Lisinopril,Carlsonbury,20857.62,Orthopedics,PT-22041,12
+B800,856,Metformin,Sarahhaven,30719.19,Oncology,PT-27387,16
+B733,578,Lisinopril,Christineside,7411.48,Pediatrics,PT-69068,17
+B593,881,Insulin,Turnerburgh,39783.91,Pediatrics,PT-55841,23
+B706,354,Metformin,East Megan,34719.57,Oncology,PT-44471,22
+B433,669,Atorvastatin,Reynoldston,24588.94,Cardiology,PT-71233,13
+B105,352,Insulin,Christopherstad,18374.06,Cardiology,PT-65846,18
+B684,104,Insulin,Chapmanchester,750.36,Cardiology,PT-70912,15
+B432,93,Insulin,Watsonland,25414.29,Orthopedics,PT-30492,15
+B140,767,Ibuprofen,Taylortown,15292.05,Emergency,PT-91251,15
+B390,452,Insulin,Port Bryan,2666.41,Oncology,PT-63730,21
+B516,975,Lisinopril,East Davidport,7644.48,Pediatrics,PT-64486,25
+B976,486,Insulin,Michaelberg,17665.84,Cardiology,PT-16961,25
+B280,665,Lisinopril,Ashleyhaven,17584.21,Emergency,PT-19491,18
+B066,817,Lisinopril,Marychester,31774.62,Emergency,PT-84420,21
+B290,802,Metformin,Rebeccaport,4630.28,Cardiology,PT-77166,18
+B468,690,Insulin,Leonardberg,19396.28,Emergency,PT-95418,23
+B900,372,Atorvastatin,West Michael,17468.82,Pediatrics,PT-17935,19
+B076,381,Metformin,West Michaelmouth,31496.09,Pediatrics,PT-62776,25
+B390,242,Metformin,Wellsfurt,39663.09,Orthopedics,PT-38355,25
+B179,483,Ibuprofen,Sarahborough,10849.2,Orthopedics,PT-39491,20
+B642,536,Metformin,West Heathertown,28869.24,Cardiology,PT-33371,17
+B957,482,Metformin,South Kyleton,20269.52,Cardiology,PT-79652,19
+B328,173,Insulin,Washingtonshire,12309.31,Oncology,PT-75065,21
+B388,415,Atorvastatin,Tranfort,25638.43,Orthopedics,PT-55043,24
+B231,650,Ibuprofen,Lake Heather,30006.0,Pediatrics,PT-55264,12
+B127,807,Insulin,New Michaelburgh,12480.64,Pediatrics,PT-35501,23
+B431,625,Ibuprofen,Catherineshire,31267.34,Oncology,PT-14012,14
+B756,760,Metformin,Suzannemouth,25830.84,Pediatrics,PT-99111,12
+B480,866,Metformin,Joshuahaven,35894.66,Emergency,PT-54781,19
+B987,568,Insulin,Lambertmouth,29264.2,Orthopedics,PT-56949,16
+B111,747,Lisinopril,North Justinville,33560.0,Orthopedics,PT-33325,24
+B844,552,Ibuprofen,East Zachary,26401.14,Emergency,PT-44551,15
+B969,607,Lisinopril,Danatown,12940.52,Emergency,PT-45092,16
+B719,824,Metformin,Lake Jonhaven,28604.39,Orthopedics,PT-74212,22
+B111,901,Atorvastatin,Lake Matthew,3964.78,Emergency,PT-23066,13
+B668,266,Insulin,East Bonnie,35214.98,Pediatrics,PT-31119,14
+B766,365,Insulin,East Sarahborough,15115.86,Pediatrics,PT-31560,22
+B959,303,Metformin,Timothyshire,20454.87,Emergency,PT-38003,25
+B203,317,Atorvastatin,Nicoleview,16711.71,Cardiology,PT-62482,25
+B201,755,Lisinopril,Brentfort,5261.57,Pediatrics,PT-66612,12
+B030,711,Atorvastatin,Kingmouth,6445.85,Cardiology,PT-58783,19
+B995,414,Ibuprofen,West Craigfurt,18580.83,Emergency,PT-62488,21
+B555,900,Ibuprofen,Port Brent,29887.68,Orthopedics,PT-26197,15
+B392,750,Metformin,South Laurabury,15341.91,Cardiology,PT-75426,25
+B818,994,Metformin,Lake Sandraborough,18857.66,Oncology,PT-68751,12
+B028,94,Metformin,Kevinberg,39466.47,Oncology,PT-34796,24
+B682,304,Ibuprofen,North Amyville,25750.54,Cardiology,PT-17910,21
+B338,165,Metformin,East Kayla,33986.97,Pediatrics,PT-23802,15
+B094,873,Atorvastatin,Goodmanborough,9932.21,Oncology,PT-36843,12
+B245,723,Lisinopril,Anitashire,30567.11,Emergency,PT-56979,13
+B599,218,Ibuprofen,Hillburgh,12768.36,Emergency,PT-42611,17
+B105,427,Metformin,Johnsonmouth,13806.38,Emergency,PT-41383,19
+B212,937,Lisinopril,East Valeriechester,20327.26,Oncology,PT-92060,23
+B059,218,Atorvastatin,East Nicole,14169.39,Emergency,PT-19569,24
+B168,257,Lisinopril,Lake Jenniferland,32606.17,Orthopedics,PT-24870,14
+B148,479,Lisinopril,West Lisamouth,13295.22,Emergency,PT-95959,20
+B770,607,Metformin,South Brian,21849.41,Pediatrics,PT-51852,24
+B893,864,Lisinopril,Jesusmouth,22814.65,Oncology,PT-83411,21
+B843,702,Ibuprofen,Lake Cheryl,12508.37,Orthopedics,PT-98700,19
+B632,649,Atorvastatin,Lake Thomasmouth,12588.36,Cardiology,PT-23616,23
+B071,339,Metformin,Lake Ryanberg,38311.91,Oncology,PT-37369,23
+B366,362,Insulin,Lake Jordan,12861.21,Emergency,PT-92774,19
+B894,976,Insulin,East Nathaniel,22020.01,Orthopedics,PT-21806,16
+B882,745,Lisinopril,New Aaron,15368.24,Orthopedics,PT-87706,21
+B279,515,Insulin,Stephensmouth,19629.94,Pediatrics,PT-42011,12
+B406,771,Metformin,Robinsonfort,2531.5,Emergency,PT-66786,23
+B502,391,Ibuprofen,North Marc,22635.29,Emergency,PT-92342,18
+B843,615,Insulin,Port Harrychester,10896.41,Emergency,PT-36793,20
+B775,433,Insulin,West Marcus,11663.91,Oncology,PT-56110,15
+B394,91,Insulin,Port Mark,30764.73,Pediatrics,PT-67641,19
+B582,364,Atorvastatin,East Margaretstad,28597.63,Oncology,PT-46742,19
+B851,273,Ibuprofen,East Michele,26598.75,Pediatrics,PT-11981,25
+B809,479,Atorvastatin,Hillmouth,526.83,Orthopedics,PT-73996,15
+B493,7,Atorvastatin,North Jenniferview,34708.66,Orthopedics,PT-63780,16
+B105,920,Atorvastatin,West Christopherborough,37470.8,Emergency,PT-74471,16
+B499,813,Atorvastatin,South Collin,10717.65,Oncology,PT-36120,14
+B357,435,Lisinopril,South Kimberlyshire,6774.52,Orthopedics,PT-23674,20
+B750,235,Metformin,Laurenbury,38370.0,Oncology,PT-90873,20
+B282,480,Insulin,West Daniellehaven,22593.3,Emergency,PT-53617,21
+B771,269,Atorvastatin,North Jeremytown,11140.53,Cardiology,PT-84115,14
+B915,205,Insulin,North Robinborough,15175.45,Oncology,PT-15015,24
+B696,483,Metformin,South Caroline,9483.14,Oncology,PT-90612,14
+B234,635,Insulin,Wrightbury,4355.75,Emergency,PT-28287,20
+B413,23,Metformin,Hernandezside,35771.34,Cardiology,PT-85076,14
+B903,185,Insulin,North Jillborough,5406.37,Emergency,PT-70181,20
+B621,105,Ibuprofen,Jamesshire,24460.74,Orthopedics,PT-17897,16
+B808,501,Insulin,Raymondmouth,34691.66,Emergency,PT-69554,14
+B367,50,Atorvastatin,Angelastad,5314.48,Oncology,PT-67334,12
+B987,193,Ibuprofen,Richardfort,10716.62,Cardiology,PT-96596,24
+B483,458,Ibuprofen,Jonside,27813.18,Cardiology,PT-25772,18
+B368,497,Atorvastatin,Port Kellybury,14340.04,Orthopedics,PT-50248,14
+B800,249,Lisinopril,New Sarahbury,2792.57,Orthopedics,PT-97571,12
+B167,603,Atorvastatin,Rubenberg,23041.67,Cardiology,PT-51933,17
+B667,320,Atorvastatin,Darrylburgh,20108.57,Cardiology,PT-22996,16
+B658,167,Ibuprofen,Angelabury,28863.27,Pediatrics,PT-58196,22
+B617,39,Insulin,Hallbury,21187.96,Pediatrics,PT-49671,18
+B833,743,Insulin,West Jenniferfurt,12383.38,Oncology,PT-55959,21
+B194,978,Insulin,Port Katherine,13099.46,Orthopedics,PT-52399,19
+B241,453,Ibuprofen,Lake Cameron,14844.16,Cardiology,PT-65378,14
+B740,915,Atorvastatin,Michaelview,30457.3,Oncology,PT-97129,24
+B938,185,Lisinopril,Lake Gary,15485.44,Cardiology,PT-14344,14
+B937,115,Ibuprofen,West Allisonborough,4551.89,Cardiology,PT-70094,25
+B632,992,Atorvastatin,West Charleschester,436.42,Orthopedics,PT-25565,23
+B975,905,Insulin,Turnerland,29333.74,Cardiology,PT-56178,12
+B441,455,Metformin,Lake Brett,13726.0,Cardiology,PT-99336,23
+B724,616,Lisinopril,West Ryanshire,39610.48,Pediatrics,PT-18980,20
+B704,899,Ibuprofen,New Sherihaven,17266.67,Cardiology,PT-89856,14
+B558,795,Atorvastatin,Duffytown,28524.82,Cardiology,PT-76159,14
+B231,444,Insulin,West Rose,31856.73,Cardiology,PT-86999,18
+B439,733,Atorvastatin,East Rhonda,25009.17,Orthopedics,PT-35193,18
+B095,686,Metformin,East Justin,9180.88,Orthopedics,PT-70962,19
+B827,19,Metformin,South Meganburgh,627.38,Pediatrics,PT-77703,12
+B502,462,Atorvastatin,New Kevin,7089.05,Pediatrics,PT-51092,21
+B317,452,Lisinopril,Vanessafort,4574.72,Oncology,PT-61551,14
+B393,253,Atorvastatin,Port Brenda,6951.26,Pediatrics,PT-23749,18
+B606,618,Metformin,Fisherland,35787.65,Oncology,PT-80468,24
+B436,314,Ibuprofen,Angelashire,19257.83,Pediatrics,PT-26087,20
+B650,942,Atorvastatin,Port Rebeccaland,25828.8,Pediatrics,PT-87356,13
+B725,285,Insulin,New Heather,20211.38,Oncology,PT-13521,14
+B756,183,Insulin,South Jose,38446.41,Emergency,PT-51422,14
+B561,95,Lisinopril,Sarahborough,17416.77,Emergency,PT-42035,21
+B774,150,Metformin,Bowmanfort,15792.77,Emergency,PT-95236,22
+B115,951,Lisinopril,Karenmouth,22671.34,Emergency,PT-46193,24
+B340,175,Lisinopril,West Kylemouth,25116.19,Pediatrics,PT-14491,12
+B319,786,Ibuprofen,Lopezmouth,33793.7,Pediatrics,PT-83755,12
+B173,699,Insulin,Ryanside,5383.73,Pediatrics,PT-34628,17
+B030,315,Ibuprofen,New Michaelport,27060.13,Orthopedics,PT-25403,22
+B819,972,Atorvastatin,Whiteborough,30225.83,Cardiology,PT-84550,22
+B038,996,Lisinopril,Colemanview,18018.78,Pediatrics,PT-27508,19
+B252,464,Ibuprofen,West Jessicamouth,2629.78,Emergency,PT-44957,25
+B810,916,Ibuprofen,South Sarahtown,25897.78,Oncology,PT-75196,14
+B496,755,Atorvastatin,Wrightberg,7545.34,Orthopedics,PT-68009,12
+B591,115,Metformin,East Charleston,26328.82,Emergency,PT-76267,21
+B236,324,Lisinopril,South Nathan,20846.35,Emergency,PT-89797,25
+B468,103,Insulin,Michaelshire,17430.05,Emergency,PT-12047,19
+B832,567,Metformin,New Janet,22831.97,Pediatrics,PT-59098,21
+B561,476,Lisinopril,Port Barbarachester,32151.97,Orthopedics,PT-57536,21
+B681,82,Ibuprofen,West Kellyburgh,6503.77,Cardiology,PT-61686,21
+B303,914,Lisinopril,Ramoston,1317.12,Orthopedics,PT-25757,17
+B795,299,Insulin,Susanmouth,22827.77,Cardiology,PT-95701,16
+B324,183,Ibuprofen,Port Joseph,9003.15,Pediatrics,PT-84857,24
+B874,157,Ibuprofen,South William,14056.67,Pediatrics,PT-14298,21
+B441,550,Metformin,Lake Justinbury,246.35,Oncology,PT-45602,20
+B530,802,Atorvastatin,Port Darlene,38962.19,Pediatrics,PT-90021,12
+B424,533,Lisinopril,Lake Michellestad,28896.3,Oncology,PT-22798,20
+B659,853,Insulin,Howardfort,9602.1,Emergency,PT-44836,18
+B130,803,Metformin,Geraldfort,28932.01,Oncology,PT-79733,17
+B712,260,Insulin,Lake Caitlyn,35981.86,Oncology,PT-16467,13
+B985,670,Metformin,North Carlos,8361.77,Oncology,PT-37988,17
+B674,289,Ibuprofen,Dawntown,3577.75,Oncology,PT-59938,19
+B716,161,Lisinopril,North Melissa,33778.49,Orthopedics,PT-24036,13
+B135,288,Ibuprofen,North Erika,11573.42,Pediatrics,PT-68250,17
+B920,211,Metformin,Williamsbury,5323.78,Orthopedics,PT-96610,14
+B398,874,Ibuprofen,West Nancy,17748.14,Orthopedics,PT-36784,23
+B153,902,Lisinopril,Clayburgh,8717.4,Oncology,PT-35414,19
+B049,803,Lisinopril,East Christianmouth,4826.79,Emergency,PT-12723,12
+B185,615,Metformin,Kathyside,39519.14,Cardiology,PT-46640,12
+B157,37,Lisinopril,Deannaborough,7052.81,Pediatrics,PT-89388,19
+B305,222,Ibuprofen,West Craigbury,17010.93,Orthopedics,PT-79932,12
+B853,630,Ibuprofen,Mooreshire,13970.22,Cardiology,PT-92408,13
+B875,490,Atorvastatin,Courtneytown,25402.64,Pediatrics,PT-17481,14
+B385,941,Atorvastatin,New Julialand,28502.91,Orthopedics,PT-56569,21
+B701,150,Insulin,Alvarezmouth,6913.37,Emergency,PT-60475,23
+B606,342,Atorvastatin,Nancybury,28666.22,Pediatrics,PT-92602,16
+B171,729,Metformin,Cookeland,17079.03,Oncology,PT-87882,18
+B910,759,Atorvastatin,Emilyshire,12898.67,Emergency,PT-29029,19
+B353,589,Lisinopril,New Jenniferstad,13115.33,Pediatrics,PT-70363,25
+B887,608,Insulin,West Aaronfurt,25635.53,Cardiology,PT-94789,15

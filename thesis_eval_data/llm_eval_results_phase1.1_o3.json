@@ -1,0 +1,488 @@
+{
+  "system_metrics": {
+    "precision": 0.88,
+    "recall": 0.79,
+    "f1": 0.84,
+    "avg_response_time": 9.82
+  },
+  "queries": [
+    {
+      "query_id": "query_1",
+      "query": "fetch data sources related to economics sector",
+      "expected": [
+        "10.csv",
+        "4.csv"
+      ],
+      "predicted": [
+        "4.csv",
+        "3.csv"
+      ],
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1": 0.5,
+      "time_sec": 8.54
+    },
+    {
+      "query_id": "query_2",
+      "query": "fetch data sources related to trading sector",
+      "expected": [
+        "3.csv"
+      ],
+      "predicted": [
+        "3.csv"
+      ],
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "time_sec": 5.74
+    },
+    {
+      "query_id": "query_3",
+      "query": "fetch data sources about stock market or trading",
+      "expected": [
+        "3.csv"
+      ],
+      "predicted": [
+        "3.csv"
+      ],
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "time_sec": 4.93
+    },
+    {
+      "query_id": "query_4",
+      "query": "fetch data sources related to economy and/or trading sectors",
+      "expected": [
+        "3.csv",
+        "10.csv",
+        "4.csv"
+      ],
+      "predicted": [
+        "4.csv",
+        "1.csv",
+        "3.csv"
+      ],
+      "precision": 0.67,
+      "recall": 0.67,
+      "f1": 0.67,
+      "time_sec": 18.02
+    },
+    {
+      "query_id": "query_5",
+      "query": "fetch data sources related to real estate sector",
+      "expected": [
+        "1.csv"
+      ],
+      "predicted": [
+        "1.csv"
+      ],
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "time_sec": 11.18
+    },
+    {
+      "query_id": "query_6",
+      "query": "fetch data sources related to automotive sector",
+      "expected": [
+        "2.csv"
+      ],
+      "predicted": [
+        "2.csv"
+      ],
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "time_sec": 7.73
+    },
+    {
+      "query_id": "query_7",
+      "query": "fetch data sources related to sales of any kind",
+      "expected": [
+        "1.csv",
+        "2.csv",
+        "8.csv"
+      ],
+      "predicted": [
+        "1.csv",
+        "8.csv"
+      ],
+      "precision": 1.0,
+      "recall": 0.67,
+      "f1": 0.8,
+      "time_sec": 17.43
+    },
+    {
+      "query_id": "query_8",
+      "query": "fetch data sources related to biology",
+      "expected": [
+        "7.csv",
+        "6.json"
+      ],
+      "predicted": [
+        "7.csv",
+        "6.json"
+      ],
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "time_sec": 8.57
+    },
+    {
+      "query_id": "query_9",
+      "query": "fetch data sources related to healthcare sector",
+      "expected": [
+        "7.csv"
+      ],
+      "predicted": [
+        "7.csv",
+        "3.csv"
+      ],
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.67,
+      "time_sec": 20.55
+    },
+    {
+      "query_id": "query_10",
+      "query": "fetch data sources related to tech industry sector",
+      "expected": [
+        "10.csv",
+        "3.csv"
+      ],
+      "predicted": [
+        "10.csv",
+        "8.csv"
+      ],
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1": 0.5,
+      "time_sec": 18.38
+    },
+    {
+      "query_id": "query_11",
+      "query": "fetch data sources related to E-commerce sector",
+      "expected": [
+        "8.csv"
+      ],
+      "predicted": [
+        "8.csv"
+      ],
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "time_sec": 11.78
+    },
+    {
+      "query_id": "query_12",
+      "query": "fetch data sources related to retail sector",
+      "expected": [
+        "8.csv",
+        "2.csv"
+      ],
+      "predicted": [
+        "8.csv"
+      ],
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.67,
+      "time_sec": 16.18
+    },
+    {
+      "query_id": "query_13",
+      "query": "fetch data sources related to space or environmental sector",
+      "expected": [
+        "5.csv"
+      ],
+      "predicted": [
+        "5.csv"
+      ],
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "time_sec": 8.28
+    },
+    {
+      "query_id": "query_14",
+      "query": "fetch data sources related to economy and healthcare",
+      "expected": [
+        "7.csv",
+        "10.csv",
+        "4.csv"
+      ],
+      "predicted": [
+        "7.csv",
+        "4.csv",
+        "3.csv"
+      ],
+      "precision": 0.67,
+      "recall": 0.67,
+      "f1": 0.67,
+      "time_sec": 8.83
+    },
+    {
+      "query_id": "query_15",
+      "query": "fetch data sources related to automotive and tech industry",
+      "expected": [
+        "10.csv",
+        "2.csv",
+        "3.csv"
+      ],
+      "predicted": [
+        "10.csv",
+        "2.csv"
+      ],
+      "precision": 1.0,
+      "recall": 0.67,
+      "f1": 0.8,
+      "time_sec": 25.11
+    },
+    {
+      "query_id": "query_16",
+      "query": "show data related to real estate and inflation trends",
+      "expected": [
+        "1.csv",
+        "4.csv"
+      ],
+      "predicted": [
+        "1.csv",
+        "4.csv"
+      ],
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "time_sec": 4.92
+    },
+    {
+      "query_id": "query_17",
+      "query": "which data sources relate to public health and education",
+      "expected": [
+        "9.json",
+        "7.csv"
+      ],
+      "predicted": [
+        "9.json",
+        "7.csv"
+      ],
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "time_sec": 6.97
+    },
+    {
+      "query_id": "query_18",
+      "query": "get data on vehicle information",
+      "expected": [
+        "2.csv"
+      ],
+      "predicted": [
+        "2.csv"
+      ],
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "time_sec": 5.91
+    },
+    {
+      "query_id": "query_19",
+      "query": "data on pandemic or virus outbreaks",
+      "expected": [
+        "7.csv"
+      ],
+      "predicted": [
+        "7.csv"
+      ],
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "time_sec": 4.95
+    },
+    {
+      "query_id": "query_20",
+      "query": "show datasets with student performance",
+      "expected": [
+        "9.json"
+      ],
+      "predicted": [
+        "9.json"
+      ],
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "time_sec": 3.9
+    },
+    {
+      "query_id": "query_21",
+      "query": "retrieve product ranking or sales popularity",
+      "expected": [
+        "8.csv"
+      ],
+      "predicted": [
+        "8.csv"
+      ],
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "time_sec": 9.09
+    },
+    {
+      "query_id": "query_22",
+      "query": "sources about environmental hazards",
+      "expected": [
+        "5.csv"
+      ],
+      "predicted": [],
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "time_sec": 18.04
+    },
+    {
+      "query_id": "query_23",
+      "query": "any files related to nature or plants",
+      "expected": [
+        "5.csv",
+        "6.json"
+      ],
+      "predicted": [
+        "6.json"
+      ],
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.67,
+      "time_sec": 10.81
+    },
+    {
+      "query_id": "query_24",
+      "query": "sources with job or salary information",
+      "expected": [
+        "10.csv"
+      ],
+      "predicted": [
+        "10.csv"
+      ],
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "time_sec": 4.5
+    },
+    {
+      "query_id": "query_25",
+      "query": "data on consumer preferences",
+      "expected": [
+        "8.csv"
+      ],
+      "predicted": [
+        "8.csv"
+      ],
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "time_sec": 8.52
+    },
+    {
+      "query_id": "query_26",
+      "query": "fetch data sources about ocean biodiversity",
+      "expected": [],
+      "predicted": [],
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "time_sec": 4.15
+    },
+    {
+      "query_id": "query_27",
+      "query": "any datasets on cryptocurrency mining",
+      "expected": [],
+      "predicted": [],
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "time_sec": 6.95
+    },
+    {
+      "query_id": "query_28",
+      "query": "show data about fashion trends",
+      "expected": [],
+      "predicted": [],
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "time_sec": 4.06
+    },
+    {
+      "query_id": "query_29",
+      "query": "fetch sources related to plumbing",
+      "expected": [],
+      "predicted": [],
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "time_sec": 3.73
+    },
+    {
+      "query_id": "query_30",
+      "query": "fetch data sources related to consumer behavior and online shopping",
+      "expected": [
+        "8.csv"
+      ],
+      "predicted": [
+        "8.csv"
+      ],
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "time_sec": 6.26
+    },
+    {
+      "query_id": "query_31",
+      "query": "fetch sources related to environmental hazards or public health",
+      "expected": [
+        "7.csv",
+        "5.csv"
+      ],
+      "predicted": [
+        "7.csv"
+      ],
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.67,
+      "time_sec": 6.58
+    },
+    {
+      "query_id": "query_32",
+      "query": "fetch economic and/or technological sector datasets",
+      "expected": [
+        "3.csv",
+        "10.csv",
+        "4.csv"
+      ],
+      "predicted": [
+        "3.csv",
+        "10.csv",
+        "4.csv"
+      ],
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "time_sec": 10.25
+    },
+    {
+      "query_id": "query_33",
+      "query": "get data sources with indicators on education and/or consumer preferences",
+      "expected": [
+        "9.json",
+        "8.csv"
+      ],
+      "predicted": [
+        "9.json",
+        "8.csv"
+      ],
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "time_sec": 13.26
+    }
+  ]
+}
